@@ -1,0 +1,483 @@
+{
+  "id": 21630,
+  "title": "Lantern Festival",
+  "japanese_title": "元宵節",
+  "level": "Beginner",
+  "hsk_tags": [
+    "HSK2"
+  ],
+  "slug": "lantern-festival",
+  "audio_url": "/audio/japanese/21630_lantern-festival.mp3",
+  "english_paragraphs": [
+    "The Lantern Festival is a Chinese festival. It means that the Spring Festival is over and spring is coming.",
+    "On this day, families will eat Yuanxiao together. Yuanxiao is white, round, and very delicious. It's beautiful outside at night, and you can see many red lanterns. The moon is also very big and round. We would go outside and look at the lanterns and the moon. We would all talk and laugh together and be very happy.",
+    "I love the Lantern Festival very much!"
+  ],
+  "english_full": "The Lantern Festival is a Chinese festival. It means that the Spring Festival is over and spring is coming.\n\nOn this day, families will eat Yuanxiao together. Yuanxiao is white, round, and very delicious. It's beautiful outside at night, and you can see many red lanterns. The moon is also very big and round. We would go outside and look at the lanterns and the moon. We would all talk and laugh together and be very happy.\n\nI love the Lantern Festival very much!",
+  "japanese_paragraphs": [
+    "元宵節は中国の祭りです。これは春節が終わり、春が来ることを意味します。",
+    "この日、家族は一緒に元宵を食べます。元宵は白くて丸く、とても美味しいです。夜になると外はとても美しく、たくさんの赤いランタンを見ることができます。月もとても大きくて丸いです。私たちは外に出て、ランタンや月を見ながら、みんなで話したり笑ったりして、とても楽しい時間を過ごします。",
+    "私は元宵節が大好きです！"
+  ],
+  "reading_paragraphs": [
+    "げんしょうせつはちゅうごくのまつりです。これはしゅんせつがおわり、はるがくることをいみします。",
+    "このひ、かぞくはいっしょにげんしょうをたべます。げんしょうはしろくてまるく、とてもおいしいです。よるになるとそとはとてもびじゅうで、たくさんのあかいランタンをみることができます。つきもとてもおおきくてまるいです。わたしたちはそとにでて、ランタンやつきをみながら、みんなではなしたりわらったりして、とてもたのしいじかんをすごします。",
+    "わたしはげんしょうせつがだいすきです！"
+  ],
+  "vocabulary": [
+    {
+      "word": "元宵",
+      "reading": "げんしょう",
+      "definition": "Yuanxiao (sweet rice dumplings)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "節",
+      "reading": "ぶし",
+      "definition": "occasion/time; section (of a literary work)/paragraph/verse/stanza/passage",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "中国",
+      "reading": "ちゅうごく",
+      "definition": "China",
+      "jlpt": "N5"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "祭り",
+      "reading": "まつり",
+      "definition": "festival",
+      "jlpt": "N5"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "これ",
+      "reading": "これ",
+      "definition": "this/this one; this person",
+      "jlpt": "-"
+    },
+    {
+      "word": "春節",
+      "reading": "しゅんせつ",
+      "definition": "Spring Festival",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "終わり",
+      "reading": "おわり",
+      "definition": "to end/to come to an end/to close/to finish (終わる)",
+      "jlpt": "N4"
+    },
+    {
+      "word": "春",
+      "reading": "はる",
+      "definition": "spring/springtime; New Year",
+      "jlpt": "N5"
+    },
+    {
+      "word": "来る",
+      "reading": "くる",
+      "definition": "to come (spatially or temporally)/to approach/to arrive; to come back/to do ... and c",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "意味",
+      "reading": "いみ",
+      "definition": "meaning/significance/sense",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "この",
+      "reading": "この",
+      "definition": "nine",
+      "jlpt": "-"
+    },
+    {
+      "word": "日",
+      "reading": "ひ",
+      "definition": "day / date",
+      "jlpt": "N5"
+    },
+    {
+      "word": "家族",
+      "reading": "かぞく",
+      "definition": "family",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一緒",
+      "reading": "いっしょ",
+      "definition": "together; at the same time",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "食べ",
+      "reading": "たべ",
+      "definition": "to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "白く",
+      "reading": "しろく",
+      "definition": "white (白い)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "丸く",
+      "reading": "まるく",
+      "definition": "round/circular/spherical; curved/smooth (丸い)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "とても",
+      "reading": "とても",
+      "definition": "very/awfully/exceedingly; (not) at all/by no means/simply (cannot)",
+      "jlpt": "-"
+    },
+    {
+      "word": "美味しい",
+      "reading": "おいしい",
+      "definition": "delicious/tasty/sweet; attractive/appealing/convenient/favorable/desirable/profitable",
+      "jlpt": "N5"
+    },
+    {
+      "word": "夜",
+      "reading": "よる",
+      "definition": "night",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なる",
+      "reading": "なる",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "外",
+      "reading": "そと",
+      "definition": "outside/exterior; the open (air)",
+      "jlpt": "-"
+    },
+    {
+      "word": "美しく",
+      "reading": "うつくしく",
+      "definition": "beautiful/pretty/lovely/sweet/pure (heart, friendship, etc.) (美しい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たくさん",
+      "reading": "たくさん",
+      "definition": "a lot/lots/plenty/many/a large number/much/a great deal/a good deal; enough/sufficien",
+      "jlpt": "-"
+    },
+    {
+      "word": "赤い",
+      "reading": "あかい",
+      "definition": "red/crimson/scarlet/vermilion/vermillion; Red/communist",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ランタン",
+      "reading": "ランタン",
+      "definition": "lantern",
+      "jlpt": "N5"
+    },
+    {
+      "word": "見る",
+      "reading": "みる",
+      "definition": "to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec",
+      "jlpt": "N5"
+    },
+    {
+      "word": "でき",
+      "reading": "でき",
+      "definition": "to be out of/to have no more at hand (できる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "月",
+      "reading": "つき",
+      "definition": "month",
+      "jlpt": "N5"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "大きく",
+      "reading": "おおきく",
+      "definition": "big/large/great; loud (大きい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "丸い",
+      "reading": "まるい",
+      "definition": "round/circular/spherical; curved/smooth",
+      "jlpt": "N5"
+    },
+    {
+      "word": "私",
+      "reading": "わたし",
+      "definition": "I/me",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たち",
+      "reading": "たち",
+      "definition": "plural suffix (group, e.g. 私たち: we)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "出",
+      "reading": "で",
+      "definition": "to leave/to exit/to go out/to come out/to get out; to leave (on a journey)/to depart/ (出る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "や",
+      "reading": "や",
+      "definition": "melting",
+      "jlpt": "-"
+    },
+    {
+      "word": "見",
+      "reading": "み",
+      "definition": "to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec (見る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ながら",
+      "reading": "ながら",
+      "definition": "while/during/as; while/although/though/despite/in spite of/notwithstanding",
+      "jlpt": "-"
+    },
+    {
+      "word": "みんな",
+      "reading": "みんな",
+      "definition": "everyone/everybody/all; everything/all",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "話し",
+      "reading": "はなし",
+      "definition": "to talk/to speak/to converse/to chat; to tell/to explain/to narrate/to mention/to des (話す)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たり",
+      "reading": "たり",
+      "definition": "-ing and -ing (e.g. \"coming and going\"); doing such things as...",
+      "jlpt": "-"
+    },
+    {
+      "word": "笑っ",
+      "reading": "わらっ",
+      "definition": "to laugh; to smile (笑う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "楽しい",
+      "reading": "たのしい",
+      "definition": "enjoyable/fun/pleasant/happy/delightful",
+      "jlpt": "N5"
+    },
+    {
+      "word": "時間",
+      "reading": "じかん",
+      "definition": "time; hour",
+      "jlpt": "N5"
+    },
+    {
+      "word": "過ごし",
+      "reading": "すごし",
+      "definition": "to pass (time)/to spend; to overdo (esp. of one's alcohol consumption)/to drink (alco (過ごす)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "大好き",
+      "reading": "だいすき",
+      "definition": "to love",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"Yuanxiao (sweet rice dumplings)\" data-hsk=\"JLPT N5\"><span class=\"si\">元宵</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶし\" data-defn=\"occasion/time; section (of a literary work)/paragraph/verse/stanza/passage\" data-hsk=\"\"><span class=\"si\">節</span><rt>ぶし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まつり\" data-defn=\"festival\" data-hsk=\"JLPT N5\"><span class=\"si\">祭り</span><rt>まつり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅんせつ\" data-defn=\"Spring Festival\" data-hsk=\"JLPT N5\"><span class=\"si\">春節</span><rt>しゅんせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわり\" data-defn=\"to end/to come to an end/to close/to finish (終わる)\" data-hsk=\"JLPT N4\"><span class=\"si\">終わり</span><rt>おわり</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"はる\" data-defn=\"spring/springtime; New Year\" data-hsk=\"JLPT N5\"><span class=\"si\">春</span><rt>はる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くる\" data-defn=\"to come (spatially or temporally)/to approach/to arrive; to come back/to do ... and c\" data-hsk=\"JLPT N5\"><span class=\"si\">来る</span><rt>くる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いみ\" data-defn=\"meaning/significance/sense\" data-hsk=\"\"><span class=\"si\">意味</span><rt>いみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かぞく\" data-defn=\"family\" data-hsk=\"JLPT N5\"><span class=\"si\">家族</span><rt>かぞく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together; at the same time\" data-hsk=\"\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"Yuanxiao (sweet rice dumplings)\" data-hsk=\"JLPT N5\"><span class=\"si\">元宵</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"Yuanxiao (sweet rice dumplings)\" data-hsk=\"JLPT N5\"><span class=\"si\">元宵</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しろく\" data-defn=\"white (白い)\" data-hsk=\"JLPT N5\"><span class=\"si\">白く</span><rt>しろく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まるく\" data-defn=\"round/circular/spherical; curved/smooth (丸い)\" data-hsk=\"JLPT N5\"><span class=\"si\">丸く</span><rt>まるく</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おいしい\" data-defn=\"delicious/tasty/sweet; attractive/appealing/convenient/favorable/desirable/profitable\" data-hsk=\"JLPT N5\"><span class=\"si\">美味しい</span><rt>おいしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"night\" data-hsk=\"JLPT N5\"><span class=\"si\">夜</span><rt>よる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be\" data-hsk=\"JLPT N5\"><span class=\"si\">なる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そと\" data-defn=\"outside/exterior; the open (air)\" data-hsk=\"\"><span class=\"si\">外</span><rt>そと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うつくしく\" data-defn=\"beautiful/pretty/lovely/sweet/pure (heart, friendship, etc.) (美しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">美しく</span><rt>うつくしく</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"たくさん\" data-defn=\"a lot/lots/plenty/many/a large number/much/a great deal/a good deal; enough/sufficien\" data-hsk=\"\"><span class=\"si\">たくさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あかい\" data-defn=\"red/crimson/scarlet/vermilion/vermillion; Red/communist\" data-hsk=\"JLPT N5\"><span class=\"si\">赤い</span><rt>あかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ランタン\" data-defn=\"lantern\" data-hsk=\"JLPT N5\"><span class=\"si\">ランタン</span><rt>ランタン</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みる\" data-defn=\"to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec\" data-hsk=\"JLPT N5\"><span class=\"si\">見る</span><rt>みる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"つき\" data-defn=\"month\" data-hsk=\"JLPT N5\"><span class=\"si\">月</span><rt>つき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおきく\" data-defn=\"big/large/great; loud (大きい)\" data-hsk=\"JLPT N5\"><span class=\"si\">大きく</span><rt>おおきく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まるい\" data-defn=\"round/circular/spherical; curved/smooth\" data-hsk=\"JLPT N5\"><span class=\"si\">丸い</span><rt>まるい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そと\" data-defn=\"outside/exterior; the open (air)\" data-hsk=\"\"><span class=\"si\">外</span><rt>そと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"to leave/to exit/to go out/to come out/to get out; to leave (on a journey)/to depart/ (出る)\" data-hsk=\"JLPT N5\"><span class=\"si\">出</span><rt>で</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ランタン\" data-defn=\"lantern\" data-hsk=\"JLPT N5\"><span class=\"si\">ランタン</span><rt>ランタン</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つき\" data-defn=\"month\" data-hsk=\"JLPT N5\"><span class=\"si\">月</span><rt>つき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"み\" data-defn=\"to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec (見る)\" data-hsk=\"JLPT N5\"><span class=\"si\">見</span><rt>み</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ながら\" data-defn=\"while/during/as; while/although/though/despite/in spite of/notwithstanding\" data-hsk=\"\"><span class=\"si\">ながら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みんな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">みんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はなし\" data-defn=\"to talk/to speak/to converse/to chat; to tell/to explain/to narrate/to mention/to des (話す)\" data-hsk=\"JLPT N5\"><span class=\"si\">話し</span><rt>はなし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わらっ\" data-defn=\"to laugh; to smile (笑う)\" data-hsk=\"JLPT N5\"><span class=\"si\">笑っ</span><rt>わらっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たのしい\" data-defn=\"enjoyable/fun/pleasant/happy/delightful\" data-hsk=\"JLPT N5\"><span class=\"si\">楽しい</span><rt>たのしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じかん\" data-defn=\"time; hour\" data-hsk=\"JLPT N5\"><span class=\"si\">時間</span><rt>じかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すごし\" data-defn=\"to pass (time)/to spend; to overdo (esp. of one&#x27;s alcohol consumption)/to drink (alco (過ごす)\" data-hsk=\"JLPT N5\"><span class=\"si\">過ごし</span><rt>すごし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"Yuanxiao (sweet rice dumplings)\" data-hsk=\"JLPT N5\"><span class=\"si\">元宵</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶし\" data-defn=\"occasion/time; section (of a literary work)/paragraph/verse/stanza/passage\" data-hsk=\"\"><span class=\"si\">節</span><rt>ぶし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だいすき\" data-defn=\"to love\" data-hsk=\"JLPT N5\"><span class=\"si\">大好き</span><rt>だいすき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>！"
+  ],
+  "chunks": [
+    {
+      "id": "story_21630_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "元宵節は中国の祭りです。",
+      "text_en": "The Lantern Festival is a Chinese festival.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"night of the 15th day of the first month in the lunar calendar\" data-hsk=\"\"><span class=\"si\">元宵</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶし\" data-defn=\"occasion/time; section (of a literary work)/paragraph/verse/stanza/passage\" data-hsk=\"\"><span class=\"si\">節</span><rt>ぶし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まつり\" data-defn=\"festival/feast; harassment by an Internet pitchfork mob/online shaming/flaming\" data-hsk=\"\"><span class=\"si\">祭り</span><rt>まつり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 3.722,
+      "duration": 3.622
+    },
+    {
+      "id": "story_21630_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "これは春節が終わり、春が来ることを意味します。",
+      "text_en": "It means that the Spring Festival is over and spring is coming.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅんせつ\" data-defn=\"Lunar New Year/Chinese New Year/Spring Festival\" data-hsk=\"\"><span class=\"si\">春節</span><rt>しゅんせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわり\" data-defn=\"to end/to come to an end/to close/to finish (終わる)\" data-hsk=\"JLPT N4\"><span class=\"si\">終わり</span><rt>おわり</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"はる\" data-defn=\"spring/springtime; New Year\" data-hsk=\"JLPT N5\"><span class=\"si\">春</span><rt>はる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くる\" data-defn=\"to come (spatially or temporally)/to approach/to arrive; to come back/to do ... and c\" data-hsk=\"JLPT N5\"><span class=\"si\">来る</span><rt>くる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いみ\" data-defn=\"meaning/significance/sense\" data-hsk=\"\"><span class=\"si\">意味</span><rt>いみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 3.672,
+      "end": 8.333,
+      "duration": 4.661
+    },
+    {
+      "id": "story_21630_p1_c0",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "この日、家族は一緒に元宵を食べます。",
+      "text_en": "On this day, families will eat Yuanxiao together.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かぞく\" data-defn=\"family/members of a family\" data-hsk=\"JLPT N5\"><span class=\"si\">家族</span><rt>かぞく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together; at the same time\" data-hsk=\"\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"night of the 15th day of the first month in the lunar calendar\" data-hsk=\"\"><span class=\"si\">元宵</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 8.333,
+      "end": 12.526,
+      "duration": 4.193
+    },
+    {
+      "id": "story_21630_p1_c1",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "元宵は白くて丸く、とても美味しいです。",
+      "text_en": "Yuanxiao is white, round, and very delicious.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"night of the 15th day of the first month in the lunar calendar\" data-hsk=\"\"><span class=\"si\">元宵</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しろく\" data-defn=\"white (白い)\" data-hsk=\"JLPT N5\"><span class=\"si\">白く</span><rt>しろく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まるく\" data-defn=\"round/circular/spherical; curved/smooth (丸い)\" data-hsk=\"JLPT N5\"><span class=\"si\">丸く</span><rt>まるく</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おいしい\" data-defn=\"delicious/tasty/sweet; attractive/appealing/convenient/favorable/desirable/profitable\" data-hsk=\"JLPT N5\"><span class=\"si\">美味しい</span><rt>おいしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 12.526,
+      "end": 16.862,
+      "duration": 4.336
+    },
+    {
+      "id": "story_21630_p1_c2",
+      "chunk_index": 4,
+      "paragraph_index": 1,
+      "sentence_index": 2,
+      "text": "夜になると外はとても美しく、たくさんの赤いランタンを見ることができます。",
+      "text_en": "It's beautiful outside at night, and you can see many red lanterns.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"evening/night; dinner\" data-hsk=\"JLPT N5\"><span class=\"si\">夜</span><rt>よる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be\" data-hsk=\"JLPT N5\"><span class=\"si\">なる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そと\" data-defn=\"outside/exterior; the open (air)\" data-hsk=\"\"><span class=\"si\">外</span><rt>そと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うつくしく\" data-defn=\"beautiful/pretty/lovely/sweet/pure (heart, friendship, etc.) (美しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">美しく</span><rt>うつくしく</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"たくさん\" data-defn=\"a lot/lots/plenty/many/a large number/much/a great deal/a good deal; enough/sufficien\" data-hsk=\"\"><span class=\"si\">たくさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あかい\" data-defn=\"red/crimson/scarlet/vermilion/vermillion; Red/communist\" data-hsk=\"JLPT N5\"><span class=\"si\">赤い</span><rt>あかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"らんたん\" data-defn=\"lanthanum (La); lantern\" data-hsk=\"\"><span class=\"si\">ランタン</span><rt>らんたん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みる\" data-defn=\"to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec\" data-hsk=\"JLPT N5\"><span class=\"si\">見る</span><rt>みる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 16.862,
+      "end": 23.555,
+      "duration": 6.693
+    },
+    {
+      "id": "story_21630_p1_c3",
+      "chunk_index": 5,
+      "paragraph_index": 1,
+      "sentence_index": 3,
+      "text": "月もとても大きくて丸いです。",
+      "text_en": "The moon is also very big and round.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"つき\" data-defn=\"month\" data-hsk=\"JLPT N5\"><span class=\"si\">月</span><rt>つき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおきく\" data-defn=\"big/large/great; loud (大きい)\" data-hsk=\"JLPT N5\"><span class=\"si\">大きく</span><rt>おおきく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まるい\" data-defn=\"round/circular/spherical; curved/smooth\" data-hsk=\"JLPT N5\"><span class=\"si\">丸い</span><rt>まるい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 23.555,
+      "end": 26.758,
+      "duration": 3.203
+    },
+    {
+      "id": "story_21630_p1_c4",
+      "chunk_index": 6,
+      "paragraph_index": 1,
+      "sentence_index": 4,
+      "text": "私たちは外に出て、ランタンや月を見ながら、みんなで話したり笑ったりして、とても楽しい時間を過ごします。",
+      "text_en": "We would go outside and look at the lanterns and the moon. We would all talk and laugh together and be very happy.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そと\" data-defn=\"outside/exterior; the open (air)\" data-hsk=\"\"><span class=\"si\">外</span><rt>そと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"to leave/to exit/to go out/to come out/to get out; to leave (on a journey)/to depart/ (出る)\" data-hsk=\"JLPT N5\"><span class=\"si\">出</span><rt>で</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"らんたん\" data-defn=\"lanthanum (La); lantern\" data-hsk=\"\"><span class=\"si\">ランタン</span><rt>らんたん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つき\" data-defn=\"month\" data-hsk=\"JLPT N5\"><span class=\"si\">月</span><rt>つき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"み\" data-defn=\"to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec (見る)\" data-hsk=\"JLPT N5\"><span class=\"si\">見</span><rt>み</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ながら\" data-defn=\"while/during/as; while/although/though/despite/in spite of/notwithstanding\" data-hsk=\"\"><span class=\"si\">ながら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みんな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">みんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はなし\" data-defn=\"to talk/to speak/to converse/to chat; to tell/to explain/to narrate/to mention/to des (話す)\" data-hsk=\"JLPT N5\"><span class=\"si\">話し</span><rt>はなし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わらっ\" data-defn=\"to laugh; to smile (笑う)\" data-hsk=\"JLPT N5\"><span class=\"si\">笑っ</span><rt>わらっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たのしい\" data-defn=\"enjoyable/fun/pleasant/happy/delightful\" data-hsk=\"JLPT N5\"><span class=\"si\">楽しい</span><rt>たのしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じかん\" data-defn=\"time; hour\" data-hsk=\"JLPT N5\"><span class=\"si\">時間</span><rt>じかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すごし\" data-defn=\"to pass (time)/to spend; to overdo (esp. of one&#x27;s alcohol consumption)/to drink (alco (過ごす)\" data-hsk=\"JLPT N5\"><span class=\"si\">過ごし</span><rt>すごし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 26.758,
+      "end": 36.146,
+      "duration": 9.388
+    },
+    {
+      "id": "story_21630_p2_c0",
+      "chunk_index": 7,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "私は元宵節が大好きです！",
+      "text_en": "I love the Lantern Festival very much!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"night of the 15th day of the first month in the lunar calendar\" data-hsk=\"\"><span class=\"si\">元宵</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶし\" data-defn=\"occasion/time; section (of a literary work)/paragraph/verse/stanza/passage\" data-hsk=\"\"><span class=\"si\">節</span><rt>ぶし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だいすき\" data-defn=\"loveable/very likeable/like very much\" data-hsk=\"JLPT N5\"><span class=\"si\">大好き</span><rt>だいすき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>！",
+      "start": 36.146,
+      "end": 39.479,
+      "duration": 3.333
+    }
+  ],
+  "total_chunks": 8,
+  "has_chunk_audio": true,
+  "audio_duration": 39.479
+}

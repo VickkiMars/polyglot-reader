@@ -1,0 +1,791 @@
+{
+  "id": 21746,
+  "title": "Autumn Outing",
+  "japanese_title": "秋の外出",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK3"
+  ],
+  "slug": "autumn-outing",
+  "audio_url": "/audio/japanese/21746_autumn-outing.mp3",
+  "english_paragraphs": [
+    "The weather in autumn is neither hot nor cold, and it is a good time to go out and play, but we must also pay attention to safety.",
+    "First of all, go to places that everyone knows. Don't go to places where no one goes, and don't climb mountains without roads. Check the weather before going out. If there is strong wind or rain, do not go out to play.",
+    "The weather is colder in the morning and evening. We can wear more clothes so that we can take them off when it gets hot. Also remember to bring hot water, food and some common medicines.",
+    "When visiting attractions, listen to the staff and don’t throw things around or play with fire. Finally, wear comfortable shoes, don’t be too tired when walking, and just do what you can do.",
+    "Hope everyone had fun!"
+  ],
+  "english_full": "The weather in autumn is neither hot nor cold, and it is a good time to go out and play, but we must also pay attention to safety.\n\nFirst of all, go to places that everyone knows. Don't go to places where no one goes, and don't climb mountains without roads. Check the weather before going out. If there is strong wind or rain, do not go out to play.\n\nThe weather is colder in the morning and evening. We can wear more clothes so that we can take them off when it gets hot. Also remember to bring hot water, food and some common medicines.\n\nWhen visiting attractions, listen to the staff and don’t throw things around or play with fire. Finally, wear comfortable shoes, don’t be too tired when walking, and just do what you can do.\n\nHope everyone had fun!",
+  "japanese_paragraphs": [
+    "秋の天気は暑くも寒くもなく、遊びに出かけるのに良い時期ですが、安全にも注意しなければなりません。",
+    "まず、みんなが知っている場所に行きましょう。誰も行かない場所には行かず、道のない山には登らないでください。出かける前に天気を確認しましょう。強風や雨がある場合は、外に出て遊ばない方がいいです。",
+    "朝晩は気温が低くなりますので、重ね着をして、暑くなったら脱げるようにしましょう。また、温かい水や食べ物、いくつかの常備薬も持っていくことを忘れないでください。",
+    "観光地を訪れる際は、スタッフの指示に従い、物を投げたり火遊びをしたりしないようにしましょう。最後に、快適な靴を履いて、歩くときに疲れすぎないようにし、自分ができることをしましょう。",
+    "皆さんが楽しい時間を過ごせたことを願っています！"
+  ],
+  "reading_paragraphs": [
+    "あきのてんきはあつくもさむくもなく、あそびにでかけるのによいじきですが、あんぜんにもちゅういしなければなりません。",
+    "まず、みんながしっているばしょにいきましょう。だれもいかないばしょにはいかず、みちのないやまにはのぼらないでください。でかけるまえにてんきをかくにんしましょう。きょうふうやあめがあるばあいは、そとにでてあそばないほうがいいです。",
+    "あさばんはきおんがひくくなりますので、かさねぎをして、あつくなったらぬげるようにしましょう。また、あたたかいみずやたべもの、いくつかのじょうびやくもっていくことをわすれないでください。",
+    "かんこうちをおとずれるさいは、スタッフのしじにしたがい、ものをなげたりひあそびをしたりしないようにしましょう。さいごに、かいてきなくつをはいて、あるくときにつかれすぎないようにし、じぶんができることをしましょう。",
+    "みなさんがたのしいじかんをすごせたことをねがっています！"
+  ],
+  "vocabulary": [
+    {
+      "word": "秋",
+      "reading": "あき",
+      "definition": "autumn",
+      "jlpt": "N5"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "天気",
+      "reading": "てんき",
+      "definition": "weather",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "暑く",
+      "reading": "あつく",
+      "definition": "hot/warm/sultry/heated; passionate/impassioned/burning (desire, etc.) (暑い)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "寒く",
+      "reading": "さむく",
+      "definition": "cold (e.g. weather); uninteresting (esp. joke)/lame/dull/weak/corny (寒い)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なく",
+      "reading": "なく",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "遊び",
+      "reading": "あそび",
+      "definition": "playing; play (margin between on and off, gap before pressing button or lever has an ",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "出かける",
+      "reading": "でかける",
+      "definition": "to go out (e.g. on an excursion or outing)/to leave/to depart/to start/to set out; to",
+      "jlpt": "N5"
+    },
+    {
+      "word": "良い",
+      "reading": "よい",
+      "definition": "good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared",
+      "jlpt": "N5"
+    },
+    {
+      "word": "時期",
+      "reading": "じき",
+      "definition": "time/season/period/phase/stage",
+      "jlpt": "-"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "安全",
+      "reading": "あんぜん",
+      "definition": "safety",
+      "jlpt": "N4"
+    },
+    {
+      "word": "注意",
+      "reading": "ちゅうい",
+      "definition": "caution/being careful/attention (heed)/warning/advice",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なけれ",
+      "reading": "なけれ",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ば",
+      "reading": "ば",
+      "definition": "if (conditional)",
+      "jlpt": "N4"
+    },
+    {
+      "word": "なり",
+      "reading": "なり",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "まず",
+      "reading": "まず",
+      "definition": "first (of all)/firstly/to begin with/before anything else; probably/most likely/almos",
+      "jlpt": "-"
+    },
+    {
+      "word": "みんな",
+      "reading": "みんな",
+      "definition": "everyone/everybody/all; everything/all",
+      "jlpt": "-"
+    },
+    {
+      "word": "知っ",
+      "reading": "しっ",
+      "definition": "to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "場所",
+      "reading": "ばしょ",
+      "definition": "place",
+      "jlpt": "N5"
+    },
+    {
+      "word": "行き",
+      "reading": "いき",
+      "definition": "to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ましょ",
+      "reading": "ましょ",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "う",
+      "reading": "う",
+      "definition": "cormorant (Phalacrocoracidae spp.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "誰",
+      "reading": "だれ",
+      "definition": "who",
+      "jlpt": "-"
+    },
+    {
+      "word": "行か",
+      "reading": "いか",
+      "definition": "to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ない",
+      "reading": "ない",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ず",
+      "reading": "ず",
+      "definition": "drawing/picture/diagram/figure/illustration/chart/graph; sight/scene",
+      "jlpt": "-"
+    },
+    {
+      "word": "道",
+      "reading": "みち",
+      "definition": "road/path/street/lane/passage; route/way",
+      "jlpt": "N5"
+    },
+    {
+      "word": "山",
+      "reading": "やま",
+      "definition": "mountain/hill; mine (e.g. coal mine)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "登ら",
+      "reading": "のぼら",
+      "definition": "to ascend/to go up/to climb; to ascend (as a natural process, e.g. the Sun)/to rise (登る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ください",
+      "reading": "ください",
+      "definition": "to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "前",
+      "reading": "まえ",
+      "definition": "point/tip/end/nozzle; head (of a line)/front",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "確認",
+      "reading": "かくにん",
+      "definition": "confirmation/verification/validation/review/check/affirmation/identification",
+      "jlpt": "-"
+    },
+    {
+      "word": "強風",
+      "reading": "きょうふう",
+      "definition": "strong wind/high wind/moderate gale",
+      "jlpt": "-"
+    },
+    {
+      "word": "や",
+      "reading": "や",
+      "definition": "melting",
+      "jlpt": "-"
+    },
+    {
+      "word": "雨",
+      "reading": "あめ",
+      "definition": "rain; rainy day/rainy weather",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "場合",
+      "reading": "ばあい",
+      "definition": "case/situation",
+      "jlpt": "-"
+    },
+    {
+      "word": "外",
+      "reading": "そと",
+      "definition": "outside/exterior; the open (air)",
+      "jlpt": "-"
+    },
+    {
+      "word": "出",
+      "reading": "で",
+      "definition": "to leave/to exit/to go out/to come out/to get out; to leave (on a journey)/to depart/ (出る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "遊ば",
+      "reading": "あそば",
+      "definition": "to play (games, sports)/to enjoy oneself/to have a good time; to mess about (with alc (遊ぶ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "方",
+      "reading": "ほう",
+      "definition": "direction/way; person/lady/gentleman",
+      "jlpt": "-"
+    },
+    {
+      "word": "いい",
+      "reading": "いい",
+      "definition": "good / nice / pleasant",
+      "jlpt": "N5"
+    },
+    {
+      "word": "朝晩",
+      "reading": "あさばん",
+      "definition": "morning and evening",
+      "jlpt": "-"
+    },
+    {
+      "word": "気温",
+      "reading": "きおん",
+      "definition": "air temperature",
+      "jlpt": "-"
+    },
+    {
+      "word": "低く",
+      "reading": "ひくく",
+      "definition": "low (rank, degree, value, content, quality, etc.); low (position)/close to the ground (低い)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ので",
+      "reading": "ので",
+      "definition": "that being the case/because of .../the reason is .../given that ...",
+      "jlpt": "-"
+    },
+    {
+      "word": "重ね",
+      "reading": "かさね",
+      "definition": "pile/heap/layers (e.g. of clothing)/set (e.g. of boxes)/course (e.g. of stones); coun",
+      "jlpt": "-"
+    },
+    {
+      "word": "着",
+      "reading": "ぎ",
+      "definition": "counter for suits of clothing; arriving at ...",
+      "jlpt": "-"
+    },
+    {
+      "word": "なっ",
+      "reading": "なっ",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たら",
+      "reading": "たら",
+      "definition": "if / when (conditional)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "脱げる",
+      "reading": "ぬげる",
+      "definition": "to come off/to slip down/to slip off",
+      "jlpt": "N5"
+    },
+    {
+      "word": "よう",
+      "reading": "よう",
+      "definition": "like / in the manner of",
+      "jlpt": "N4"
+    },
+    {
+      "word": "また",
+      "reading": "また",
+      "definition": "crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)",
+      "jlpt": "-"
+    },
+    {
+      "word": "温かい",
+      "reading": "あたたかい",
+      "definition": "warm/mild/(pleasantly) hot; considerate/kind/genial",
+      "jlpt": "N5"
+    },
+    {
+      "word": "水",
+      "reading": "みず",
+      "definition": "water (esp. cool, fresh water, e.g. drinking water); fluid (esp. in an animal tissue)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "食べ物",
+      "reading": "たべもの",
+      "definition": "food",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いくつ",
+      "reading": "いくつ",
+      "definition": "how many?; how old?",
+      "jlpt": "-"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "常備薬",
+      "reading": "じょうびやく",
+      "definition": "household medicine",
+      "jlpt": "-"
+    },
+    {
+      "word": "持っ",
+      "reading": "もっ",
+      "definition": "to hold (in one's hand)/to take/to carry; to possess/to have/to own (持つ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いく",
+      "reading": "いく",
+      "definition": "reverence/awe/fear",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "忘れ",
+      "reading": "わすれ",
+      "definition": "to forget/to leave carelessly/to be forgetful of/to forget about/to forget (an articl (忘れる)",
+      "jlpt": "N4"
+    },
+    {
+      "word": "観光",
+      "reading": "かんこう",
+      "definition": "sightseeing/tourism",
+      "jlpt": "-"
+    },
+    {
+      "word": "地",
+      "reading": "ち",
+      "definition": "earth/ground/land/soil; place",
+      "jlpt": "-"
+    },
+    {
+      "word": "訪れる",
+      "reading": "おとずれる",
+      "definition": "to visit/to call on; to arrive (season, time, situation, etc.)/to come/to appear",
+      "jlpt": "N5"
+    },
+    {
+      "word": "際",
+      "reading": "さい",
+      "definition": "edge/brink/verge/side; time/moment of",
+      "jlpt": "-"
+    },
+    {
+      "word": "スタッフ",
+      "reading": "すたっふ",
+      "definition": "staff; stuff/stuffing/filling",
+      "jlpt": "-"
+    },
+    {
+      "word": "指示",
+      "reading": "しじ",
+      "definition": "instruction",
+      "jlpt": "N2"
+    },
+    {
+      "word": "に従い",
+      "reading": "にしたがい",
+      "definition": "in accordance with/according to",
+      "jlpt": "-"
+    },
+    {
+      "word": "物",
+      "reading": "もの",
+      "definition": "thing/object/article/stuff/substance; one's things/possessions/property/belongings",
+      "jlpt": "-"
+    },
+    {
+      "word": "投げ",
+      "reading": "なげ",
+      "definition": "to throw/to hurl/to fling/to toss/to cast; to give up/to abandon/to throw away (投げる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たり",
+      "reading": "たり",
+      "definition": "-ing and -ing (e.g. \"coming and going\"); doing such things as...",
+      "jlpt": "-"
+    },
+    {
+      "word": "火遊び",
+      "reading": "ひあそび",
+      "definition": "playing with fire; playing with something dangerous/dangerous act",
+      "jlpt": "-"
+    },
+    {
+      "word": "最後",
+      "reading": "さいご",
+      "definition": "end/conclusion; last/final/latest/most recent",
+      "jlpt": "-"
+    },
+    {
+      "word": "快適",
+      "reading": "かいてき",
+      "definition": "pleasant/agreeable/comfortable",
+      "jlpt": "-"
+    },
+    {
+      "word": "な",
+      "reading": "な",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "靴",
+      "reading": "くつ",
+      "definition": "shoes",
+      "jlpt": "N5"
+    },
+    {
+      "word": "履い",
+      "reading": "はい",
+      "definition": "to put on (lower-body clothing, e.g. pants, skirt, footwear)/to wear; to affix (a swo (履く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "歩く",
+      "reading": "あるく",
+      "definition": "to walk",
+      "jlpt": "N5"
+    },
+    {
+      "word": "とき",
+      "reading": "とき",
+      "definition": "regular (stops at every station) Jouetsu-line Shinkansen",
+      "jlpt": "-"
+    },
+    {
+      "word": "疲れ",
+      "reading": "つかれ",
+      "definition": "to get tired/to tire/to get fatigued/to become exhausted/to grow weary; to become wor (疲れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "すぎ",
+      "reading": "すぎ",
+      "definition": "to pass through/to pass by/to go beyond; to pass (of time)/to elapse (すぎる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "自分",
+      "reading": "じぶん",
+      "definition": "myself/yourself/oneself/himself/herself; I/me",
+      "jlpt": "N4"
+    },
+    {
+      "word": "できる",
+      "reading": "できる",
+      "definition": "to be out of/to have no more at hand",
+      "jlpt": "N5"
+    },
+    {
+      "word": "皆さん",
+      "reading": "みなさん",
+      "definition": "all/everyone/everybody",
+      "jlpt": "-"
+    },
+    {
+      "word": "楽しい",
+      "reading": "たのしい",
+      "definition": "enjoyable/fun/pleasant/happy/delightful",
+      "jlpt": "N5"
+    },
+    {
+      "word": "時間",
+      "reading": "じかん",
+      "definition": "time; hour",
+      "jlpt": "N5"
+    },
+    {
+      "word": "過ごせ",
+      "reading": "すごせ",
+      "definition": "すごせ (word)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "願っ",
+      "reading": "ねがっ",
+      "definition": "to desire/to wish/to hope; to beg/to request/to implore/to pray (願う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"あき\" data-defn=\"autumn\" data-hsk=\"JLPT N5\"><span class=\"si\">秋</span><rt>あき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てんき\" data-defn=\"weather\" data-hsk=\"JLPT N5\"><span class=\"si\">天気</span><rt>てんき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あつく\" data-defn=\"hot/warm/sultry/heated; passionate/impassioned/burning (desire, etc.) (暑い)\" data-hsk=\"JLPT N5\"><span class=\"si\">暑く</span><rt>あつく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さむく\" data-defn=\"cold (e.g. weather); uninteresting (esp. joke)/lame/dull/weak/corny (寒い)\" data-hsk=\"JLPT N5\"><span class=\"si\">寒く</span><rt>さむく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なく\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なく</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あそび\" data-defn=\"playing; play (margin between on and off, gap before pressing button or lever has an \" data-hsk=\"\"><span class=\"si\">遊び</span><rt>あそび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でかける\" data-defn=\"to go out (e.g. on an excursion or outing)/to leave/to depart/to start/to set out; to\" data-hsk=\"JLPT N5\"><span class=\"si\">出かける</span><rt>でかける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じき\" data-defn=\"time/season/period/phase/stage\" data-hsk=\"\"><span class=\"si\">時期</span><rt>じき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あんぜん\" data-defn=\"safety\" data-hsk=\"JLPT N4\"><span class=\"si\">安全</span><rt>あんぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうい\" data-defn=\"caution/being careful/attention (heed)/warning/advice\" data-hsk=\"\"><span class=\"si\">注意</span><rt>ちゅうい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なけれ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なけれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ば\" data-defn=\"if (conditional)\" data-hsk=\"JLPT N4\"><span class=\"si\">ば</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"まず\" data-defn=\"first (of all)/firstly/to begin with/before anything else; probably/most likely/almos\" data-hsk=\"\"><span class=\"si\">まず</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みんな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">みんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しっ\" data-defn=\"to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)\" data-hsk=\"JLPT N5\"><span class=\"si\">知っ</span><rt>しっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばしょ\" data-defn=\"place\" data-hsk=\"JLPT N5\"><span class=\"si\">場所</span><rt>ばしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"だれ\" data-defn=\"who\" data-hsk=\"\"><span class=\"si\">誰</span><rt>だれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いか\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行か</span><rt>いか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばしょ\" data-defn=\"place\" data-hsk=\"JLPT N5\"><span class=\"si\">場所</span><rt>ばしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いか\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行か</span><rt>いか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ず\" data-defn=\"drawing/picture/diagram/figure/illustration/chart/graph; sight/scene\" data-hsk=\"\"><span class=\"si\">ず</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みち\" data-defn=\"road/path/street/lane/passage; route/way\" data-hsk=\"JLPT N5\"><span class=\"si\">道</span><rt>みち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やま\" data-defn=\"mountain/hill; mine (e.g. coal mine)\" data-hsk=\"JLPT N5\"><span class=\"si\">山</span><rt>やま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のぼら\" data-defn=\"to ascend/to go up/to climb; to ascend (as a natural process, e.g. the Sun)/to rise (登る)\" data-hsk=\"JLPT N5\"><span class=\"si\">登ら</span><rt>のぼら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"でかける\" data-defn=\"to go out (e.g. on an excursion or outing)/to leave/to depart/to start/to set out; to\" data-hsk=\"JLPT N5\"><span class=\"si\">出かける</span><rt>でかける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まえ\" data-defn=\"point/tip/end/nozzle; head (of a line)/front\" data-hsk=\"\"><span class=\"si\">前</span><rt>まえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てんき\" data-defn=\"weather\" data-hsk=\"JLPT N5\"><span class=\"si\">天気</span><rt>てんき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくにん\" data-defn=\"confirmation/verification/validation/review/check/affirmation/identification\" data-hsk=\"\"><span class=\"si\">確認</span><rt>かくにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"きょうふう\" data-defn=\"strong wind/high wind/moderate gale\" data-hsk=\"\"><span class=\"si\">強風</span><rt>きょうふう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あめ\" data-defn=\"rain; rainy day/rainy weather\" data-hsk=\"JLPT N5\"><span class=\"si\">雨</span><rt>あめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばあい\" data-defn=\"case/situation\" data-hsk=\"\"><span class=\"si\">場合</span><rt>ばあい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そと\" data-defn=\"outside/exterior; the open (air)\" data-hsk=\"\"><span class=\"si\">外</span><rt>そと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"to leave/to exit/to go out/to come out/to get out; to leave (on a journey)/to depart/ (出る)\" data-hsk=\"JLPT N5\"><span class=\"si\">出</span><rt>で</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あそば\" data-defn=\"to play (games, sports)/to enjoy oneself/to have a good time; to mess about (with alc (遊ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">遊ば</span><rt>あそば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"good / nice / pleasant\" data-hsk=\"JLPT N5\"><span class=\"si\">いい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"あさばん\" data-defn=\"morning and evening\" data-hsk=\"\"><span class=\"si\">朝晩</span><rt>あさばん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きおん\" data-defn=\"air temperature\" data-hsk=\"\"><span class=\"si\">気温</span><rt>きおん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひくく\" data-defn=\"low (rank, degree, value, content, quality, etc.); low (position)/close to the ground (低い)\" data-hsk=\"JLPT N5\"><span class=\"si\">低く</span><rt>ひくく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かさね\" data-defn=\"pile/heap/layers (e.g. of clothing)/set (e.g. of boxes)/course (e.g. of stones); coun\" data-hsk=\"\"><span class=\"si\">重ね</span><rt>かさね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぎ\" data-defn=\"counter for suits of clothing; arriving at ...\" data-hsk=\"\"><span class=\"si\">着</span><rt>ぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あつく\" data-defn=\"hot/warm/sultry/heated; passionate/impassioned/burning (desire, etc.) (暑い)\" data-hsk=\"JLPT N5\"><span class=\"si\">暑く</span><rt>あつく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たら\" data-defn=\"if / when (conditional)\" data-hsk=\"JLPT N5\"><span class=\"si\">たら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぬげる\" data-defn=\"to come off/to slip down/to slip off\" data-hsk=\"JLPT N5\"><span class=\"si\">脱げる</span><rt>ぬげる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"また\" data-defn=\"crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)\" data-hsk=\"\"><span class=\"si\">また</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あたたかい\" data-defn=\"warm/mild/(pleasantly) hot; considerate/kind/genial\" data-hsk=\"JLPT N5\"><span class=\"si\">温かい</span><rt>あたたかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みず\" data-defn=\"water (esp. cool, fresh water, e.g. drinking water); fluid (esp. in an animal tissue)\" data-hsk=\"JLPT N5\"><span class=\"si\">水</span><rt>みず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべもの\" data-defn=\"food\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ物</span><rt>たべもの</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いくつ\" data-defn=\"how many?; how old?\" data-hsk=\"\"><span class=\"si\">いくつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょうびやく\" data-defn=\"household medicine\" data-hsk=\"\"><span class=\"si\">常備薬</span><rt>じょうびやく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"reverence/awe/fear\" data-hsk=\"JLPT N5\"><span class=\"si\">いく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わすれ\" data-defn=\"to forget/to leave carelessly/to be forgetful of/to forget about/to forget (an articl (忘れる)\" data-hsk=\"JLPT N4\"><span class=\"si\">忘れ</span><rt>わすれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"かんこう\" data-defn=\"sightseeing/tourism\" data-hsk=\"\"><span class=\"si\">観光</span><rt>かんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ち\" data-defn=\"earth/ground/land/soil; place\" data-hsk=\"\"><span class=\"si\">地</span><rt>ち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとずれる\" data-defn=\"to visit/to call on; to arrive (season, time, situation, etc.)/to come/to appear\" data-hsk=\"JLPT N5\"><span class=\"si\">訪れる</span><rt>おとずれる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さい\" data-defn=\"edge/brink/verge/side; time/moment of\" data-hsk=\"\"><span class=\"si\">際</span><rt>さい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"すたっふ\" data-defn=\"staff; stuff/stuffing/filling\" data-hsk=\"\"><span class=\"si\">スタッフ</span><rt>すたっふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しじ\" data-defn=\"instruction\" data-hsk=\"JLPT N2\"><span class=\"si\">指示</span><rt>しじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にしたがい\" data-defn=\"in accordance with/according to\" data-hsk=\"\"><span class=\"si\">に従い</span><rt>にしたがい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing/object/article/stuff/substance; one&#x27;s things/possessions/property/belongings\" data-hsk=\"\"><span class=\"si\">物</span><rt>もの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なげ\" data-defn=\"to throw/to hurl/to fling/to toss/to cast; to give up/to abandon/to throw away (投げる)\" data-hsk=\"JLPT N5\"><span class=\"si\">投げ</span><rt>なげ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひあそび\" data-defn=\"playing with fire; playing with something dangerous/dangerous act\" data-hsk=\"\"><span class=\"si\">火遊び</span><rt>ひあそび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"さいご\" data-defn=\"end/conclusion; last/final/latest/most recent\" data-hsk=\"\"><span class=\"si\">最後</span><rt>さいご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かいてき\" data-defn=\"pleasant/agreeable/comfortable\" data-hsk=\"\"><span class=\"si\">快適</span><rt>かいてき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くつ\" data-defn=\"shoes\" data-hsk=\"JLPT N5\"><span class=\"si\">靴</span><rt>くつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"to put on (lower-body clothing, e.g. pants, skirt, footwear)/to wear; to affix (a swo (履く)\" data-hsk=\"JLPT N5\"><span class=\"si\">履い</span><rt>はい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あるく\" data-defn=\"to walk\" data-hsk=\"JLPT N5\"><span class=\"si\">歩く</span><rt>あるく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とき\" data-defn=\"regular (stops at every station) Jouetsu-line Shinkansen\" data-hsk=\"\"><span class=\"si\">とき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかれ\" data-defn=\"to get tired/to tire/to get fatigued/to become exhausted/to grow weary; to become wor (疲れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">疲れ</span><rt>つかれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すぎ\" data-defn=\"to pass through/to pass by/to go beyond; to pass (of time)/to elapse (すぎる)\" data-hsk=\"JLPT N5\"><span class=\"si\">すぎ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"できる\" data-defn=\"to be out of/to have no more at hand\" data-hsk=\"JLPT N5\"><span class=\"si\">できる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"みなさん\" data-defn=\"all/everyone/everybody\" data-hsk=\"\"><span class=\"si\">皆さん</span><rt>みなさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たのしい\" data-defn=\"enjoyable/fun/pleasant/happy/delightful\" data-hsk=\"JLPT N5\"><span class=\"si\">楽しい</span><rt>たのしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じかん\" data-defn=\"time; hour\" data-hsk=\"JLPT N5\"><span class=\"si\">時間</span><rt>じかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すごせ\" data-defn=\"すごせ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">過ごせ</span><rt>すごせ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねがっ\" data-defn=\"to desire/to wish/to hope; to beg/to request/to implore/to pray (願う)\" data-hsk=\"JLPT N5\"><span class=\"si\">願っ</span><rt>ねがっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>！"
+  ],
+  "chunks": [
+    {
+      "id": "story_21746_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "秋の天気は暑くも寒くもなく、遊びに出かけるのに良い時期ですが、安全にも注意しなければなりません。",
+      "text_en": "The weather in autumn is neither hot nor cold, and it is a good time to go out and play, but we must also pay attention to safety.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あき\" data-defn=\"time/hour/moment; occasion/case\" data-hsk=\"JLPT N5\"><span class=\"si\">秋</span><rt>あき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てんき\" data-defn=\"weather/the elements; fair weather/fine weather\" data-hsk=\"JLPT N5\"><span class=\"si\">天気</span><rt>てんき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あつく\" data-defn=\"hot/warm/sultry/heated; passionate/impassioned/burning (desire, etc.) (暑い)\" data-hsk=\"JLPT N5\"><span class=\"si\">暑く</span><rt>あつく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さむく\" data-defn=\"cold (e.g. weather); uninteresting (esp. joke)/lame/dull/weak/corny (寒い)\" data-hsk=\"JLPT N5\"><span class=\"si\">寒く</span><rt>さむく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なく\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なく</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あそび\" data-defn=\"playing; play (margin between on and off, gap before pressing button or lever has an \" data-hsk=\"\"><span class=\"si\">遊び</span><rt>あそび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でかける\" data-defn=\"to go out (e.g. on an excursion or outing)/to leave/to depart/to start/to set out; to\" data-hsk=\"JLPT N5\"><span class=\"si\">出かける</span><rt>でかける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じき\" data-defn=\"time/season/period/phase/stage\" data-hsk=\"\"><span class=\"si\">時期</span><rt>じき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あんぜん\" data-defn=\"safety/security\" data-hsk=\"\"><span class=\"si\">安全</span><rt>あんぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうい\" data-defn=\"caution/being careful/attention (heed)/warning/advice\" data-hsk=\"\"><span class=\"si\">注意</span><rt>ちゅうい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なけれ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なけれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ば\" data-defn=\"if (conditional)\" data-hsk=\"JLPT N4\"><span class=\"si\">ば</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 9.023,
+      "duration": 8.923
+    },
+    {
+      "id": "story_21746_p1_c0",
+      "chunk_index": 1,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "まず、みんなが知っている場所に行きましょう。",
+      "text_en": "First of all, go to places that everyone knows.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"まず\" data-defn=\"first (of all)/firstly/to begin with/before anything else; probably/most likely/almos\" data-hsk=\"\"><span class=\"si\">まず</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みんな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">みんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しっ\" data-defn=\"to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)\" data-hsk=\"JLPT N5\"><span class=\"si\">知っ</span><rt>しっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばしょ\" data-defn=\"place/location/spot/position; room/space\" data-hsk=\"\"><span class=\"si\">場所</span><rt>ばしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+      "start": 9.023,
+      "end": 12.878,
+      "duration": 3.854
+    },
+    {
+      "id": "story_21746_p1_c1",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "誰も行かない場所には行かず、道のない山には登らないでください。",
+      "text_en": "Don't go to places where no one goes, and don't climb mountains without roads.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"だれ\" data-defn=\"who\" data-hsk=\"\"><span class=\"si\">誰</span><rt>だれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いか\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行か</span><rt>いか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばしょ\" data-defn=\"place/location/spot/position; room/space\" data-hsk=\"\"><span class=\"si\">場所</span><rt>ばしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いか\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行か</span><rt>いか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ず\" data-defn=\"drawing/picture/diagram/figure/illustration/chart/graph; sight/scene\" data-hsk=\"\"><span class=\"si\">ず</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みち\" data-defn=\"road/path/street/lane/passage; route/way\" data-hsk=\"JLPT N5\"><span class=\"si\">道</span><rt>みち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やま\" data-defn=\"mountain/hill; mine (e.g. coal mine)\" data-hsk=\"JLPT N5\"><span class=\"si\">山</span><rt>やま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のぼら\" data-defn=\"to ascend/to go up/to climb; to ascend (as a natural process, e.g. the Sun)/to rise (登る)\" data-hsk=\"JLPT N5\"><span class=\"si\">登ら</span><rt>のぼら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
+      "start": 12.878,
+      "end": 18.529,
+      "duration": 5.651
+    },
+    {
+      "id": "story_21746_p1_c2",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 2,
+      "text": "出かける前に天気を確認しましょう。",
+      "text_en": "Check the weather before going out.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"でかける\" data-defn=\"to go out (e.g. on an excursion or outing)/to leave/to depart/to start/to set out; to\" data-hsk=\"JLPT N5\"><span class=\"si\">出かける</span><rt>でかける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まえ\" data-defn=\"point/tip/end/nozzle; head (of a line)/front\" data-hsk=\"\"><span class=\"si\">前</span><rt>まえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てんき\" data-defn=\"weather/the elements; fair weather/fine weather\" data-hsk=\"JLPT N5\"><span class=\"si\">天気</span><rt>てんき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくにん\" data-defn=\"confirmation/verification/validation/review/check/affirmation/identification\" data-hsk=\"\"><span class=\"si\">確認</span><rt>かくにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+      "start": 18.529,
+      "end": 22.279,
+      "duration": 3.75
+    },
+    {
+      "id": "story_21746_p1_c3",
+      "chunk_index": 4,
+      "paragraph_index": 1,
+      "sentence_index": 3,
+      "text": "強風や雨がある場合は、外に出て遊ばない方がいいです。",
+      "text_en": "If there is strong wind or rain, do not go out to play.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きょうふう\" data-defn=\"strong wind/high wind/moderate gale\" data-hsk=\"\"><span class=\"si\">強風</span><rt>きょうふう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あめ\" data-defn=\"rain; rainy day/rainy weather\" data-hsk=\"JLPT N5\"><span class=\"si\">雨</span><rt>あめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばあい\" data-defn=\"case/situation\" data-hsk=\"\"><span class=\"si\">場合</span><rt>ばあい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そと\" data-defn=\"outside/exterior; the open (air)\" data-hsk=\"\"><span class=\"si\">外</span><rt>そと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"to leave/to exit/to go out/to come out/to get out; to leave (on a journey)/to depart/ (出る)\" data-hsk=\"JLPT N5\"><span class=\"si\">出</span><rt>で</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あそば\" data-defn=\"to play (games, sports)/to enjoy oneself/to have a good time; to mess about (with alc (遊ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">遊ば</span><rt>あそば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"good / nice / pleasant\" data-hsk=\"JLPT N5\"><span class=\"si\">いい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 22.279,
+      "end": 27.982,
+      "duration": 5.703
+    },
+    {
+      "id": "story_21746_p2_c0",
+      "chunk_index": 5,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "朝晩は気温が低くなりますので、重ね着をして、暑くなったら脱げるようにしましょう。",
+      "text_en": "The weather is colder in the morning and evening.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あさばん\" data-defn=\"morning and evening\" data-hsk=\"\"><span class=\"si\">朝晩</span><rt>あさばん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きおん\" data-defn=\"air temperature\" data-hsk=\"\"><span class=\"si\">気温</span><rt>きおん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひくく\" data-defn=\"low (rank, degree, value, content, quality, etc.); low (position)/close to the ground (低い)\" data-hsk=\"JLPT N5\"><span class=\"si\">低く</span><rt>ひくく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かさね\" data-defn=\"pile/heap/layers (e.g. of clothing)/set (e.g. of boxes)/course (e.g. of stones); coun\" data-hsk=\"\"><span class=\"si\">重ね</span><rt>かさね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぎ\" data-defn=\"counter for suits of clothing; arriving at ...\" data-hsk=\"\"><span class=\"si\">着</span><rt>ぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あつく\" data-defn=\"hot/warm/sultry/heated; passionate/impassioned/burning (desire, etc.) (暑い)\" data-hsk=\"JLPT N5\"><span class=\"si\">暑く</span><rt>あつく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たら\" data-defn=\"if / when (conditional)\" data-hsk=\"JLPT N5\"><span class=\"si\">たら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぬげる\" data-defn=\"to come off/to slip down/to slip off\" data-hsk=\"JLPT N5\"><span class=\"si\">脱げる</span><rt>ぬげる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+      "start": 27.982,
+      "end": 35.326,
+      "duration": 7.344
+    },
+    {
+      "id": "story_21746_p2_c1",
+      "chunk_index": 6,
+      "paragraph_index": 2,
+      "sentence_index": 1,
+      "text": "また、温かい水や食べ物、いくつかの常備薬も持っていくことを忘れないでください。",
+      "text_en": "We can wear more clothes so that we can take them off when it gets hot. Also remember to bring hot water, food and some common medicines.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"また\" data-defn=\"crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)\" data-hsk=\"\"><span class=\"si\">また</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あたたかい\" data-defn=\"warm/mild/(pleasantly) hot; considerate/kind/genial\" data-hsk=\"JLPT N5\"><span class=\"si\">温かい</span><rt>あたたかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みず\" data-defn=\"water (esp. cool, fresh water, e.g. drinking water); fluid (esp. in an animal tissue)\" data-hsk=\"JLPT N5\"><span class=\"si\">水</span><rt>みず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべもの\" data-defn=\"food\" data-hsk=\"\"><span class=\"si\">食べ物</span><rt>たべもの</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いくつ\" data-defn=\"how many?; how old?\" data-hsk=\"\"><span class=\"si\">いくつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょうびやく\" data-defn=\"household medicine\" data-hsk=\"\"><span class=\"si\">常備薬</span><rt>じょうびやく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"reverence/awe/fear\" data-hsk=\"JLPT N5\"><span class=\"si\">いく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わすれ\" data-defn=\"to forget/to leave carelessly/to be forgetful of/to forget about/to forget (an articl (忘れる)\" data-hsk=\"JLPT N4\"><span class=\"si\">忘れ</span><rt>わすれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
+      "start": 35.326,
+      "end": 42.773,
+      "duration": 7.448
+    },
+    {
+      "id": "story_21746_p3_c0",
+      "chunk_index": 7,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "観光地を訪れる際は、スタッフの指示に従い、物を投げたり火遊びをしたりしないようにしましょう。",
+      "text_en": "When visiting attractions, listen to the staff and don’t throw things around or play with fire.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かんこう\" data-defn=\"sightseeing/tourism\" data-hsk=\"\"><span class=\"si\">観光</span><rt>かんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ち\" data-defn=\"earth/ground/land/soil; place\" data-hsk=\"\"><span class=\"si\">地</span><rt>ち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとずれる\" data-defn=\"to visit/to call on; to arrive (season, time, situation, etc.)/to come/to appear\" data-hsk=\"JLPT N5\"><span class=\"si\">訪れる</span><rt>おとずれる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さい\" data-defn=\"edge/brink/verge/side; time/moment of\" data-hsk=\"\"><span class=\"si\">際</span><rt>さい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"すたっふ\" data-defn=\"staff; stuff/stuffing/filling\" data-hsk=\"\"><span class=\"si\">スタッフ</span><rt>すたっふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しじ\" data-defn=\"indication/denotation/designation; instructions/directions\" data-hsk=\"\"><span class=\"si\">指示</span><rt>しじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にしたがい\" data-defn=\"in accordance with/according to\" data-hsk=\"\"><span class=\"si\">に従い</span><rt>にしたがい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing/object/article/stuff/substance; one&#x27;s things/possessions/property/belongings\" data-hsk=\"\"><span class=\"si\">物</span><rt>もの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なげ\" data-defn=\"to throw/to hurl/to fling/to toss/to cast; to give up/to abandon/to throw away (投げる)\" data-hsk=\"JLPT N5\"><span class=\"si\">投げ</span><rt>なげ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひあそび\" data-defn=\"playing with fire; playing with something dangerous/dangerous act\" data-hsk=\"\"><span class=\"si\">火遊び</span><rt>ひあそび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+      "start": 42.773,
+      "end": 51.263,
+      "duration": 8.49
+    },
+    {
+      "id": "story_21746_p3_c1",
+      "chunk_index": 8,
+      "paragraph_index": 3,
+      "sentence_index": 1,
+      "text": "最後に、快適な靴を履いて、歩くときに疲れすぎないようにし、自分ができることをしましょう。",
+      "text_en": "Finally, wear comfortable shoes, don’t be too tired when walking, and just do what you can do.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"さいご\" data-defn=\"end/conclusion; last/final/latest/most recent\" data-hsk=\"\"><span class=\"si\">最後</span><rt>さいご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かいてき\" data-defn=\"pleasant/agreeable/comfortable\" data-hsk=\"\"><span class=\"si\">快適</span><rt>かいてき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くつ\" data-defn=\"shoe/shoes/boots/footwear/footgear\" data-hsk=\"\"><span class=\"si\">靴</span><rt>くつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"to put on (lower-body clothing, e.g. pants, skirt, footwear)/to wear; to affix (a swo (履く)\" data-hsk=\"JLPT N5\"><span class=\"si\">履い</span><rt>はい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あるく\" data-defn=\"to walk\" data-hsk=\"JLPT N5\"><span class=\"si\">歩く</span><rt>あるく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とき\" data-defn=\"regular (stops at every station) Jouetsu-line Shinkansen\" data-hsk=\"\"><span class=\"si\">とき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかれ\" data-defn=\"to get tired/to tire/to get fatigued/to become exhausted/to grow weary; to become wor (疲れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">疲れ</span><rt>つかれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すぎ\" data-defn=\"to pass through/to pass by/to go beyond; to pass (of time)/to elapse (すぎる)\" data-hsk=\"JLPT N5\"><span class=\"si\">すぎ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"できる\" data-defn=\"to be out of/to have no more at hand\" data-hsk=\"JLPT N5\"><span class=\"si\">できる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+      "start": 51.263,
+      "end": 59.74,
+      "duration": 8.477
+    },
+    {
+      "id": "story_21746_p4_c0",
+      "chunk_index": 9,
+      "paragraph_index": 4,
+      "sentence_index": 0,
+      "text": "皆さんが楽しい時間を過ごせたことを願っています！",
+      "text_en": "Hope everyone had fun!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"みなさん\" data-defn=\"all/everyone/everybody\" data-hsk=\"\"><span class=\"si\">皆さん</span><rt>みなさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たのしい\" data-defn=\"enjoyable/fun/pleasant/happy/delightful\" data-hsk=\"JLPT N5\"><span class=\"si\">楽しい</span><rt>たのしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じかん\" data-defn=\"time; hour\" data-hsk=\"JLPT N5\"><span class=\"si\">時間</span><rt>じかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すごせ\" data-defn=\"すごせ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">過ごせ</span><rt>すごせ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねがっ\" data-defn=\"to desire/to wish/to hope; to beg/to request/to implore/to pray (願う)\" data-hsk=\"JLPT N5\"><span class=\"si\">願っ</span><rt>ねがっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>！",
+      "start": 59.74,
+      "end": 64.193,
+      "duration": 4.453
+    }
+  ],
+  "total_chunks": 10,
+  "has_chunk_audio": true,
+  "audio_duration": 64.193
+}

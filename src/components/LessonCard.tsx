@@ -1,19 +1,28 @@
 "use client";
 
 import React from "react";
-import { Headphones, BookOpen } from "lucide-react";
-import { StoryCatalogItem, Language } from "@/types";
+import { Headphones, BookOpen, Check, Clock } from "lucide-react";
+import { StoryCatalogItem, StoryProgressRecord, Language } from "@/types";
 
 interface LessonCardProps {
   story: StoryCatalogItem;
   language: Language;
   onSelect: (story: StoryCatalogItem) => void;
+  progress?: StoryProgressRecord;
 }
 
-export default function LessonCard({ story, language, onSelect }: LessonCardProps) {
+export default function LessonCard({ story, language, onSelect, progress }: LessonCardProps) {
   const isMandarin = language === "mandarin";
   const isJapanese = language === "japanese";
   const isRussian = language === "russian";
+
+  const isCompleted = progress?.status === "completed";
+  const isInProgress = progress?.status === "in_progress";
+  const completionPct = isCompleted
+    ? 100
+    : isInProgress
+    ? Math.min(99, Math.max(5, progress?.completionPercentage || 5))
+    : 0;
 
   const displayTitle = isMandarin
     ? story.title
@@ -77,12 +86,38 @@ export default function LessonCard({ story, language, onSelect }: LessonCardProp
           <span className="text-[10px] sm:text-[11px]">Audio</span>
         </div>
 
-        {/* Level Tag (Top Left) */}
-        <div className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3">
+        {/* Level Tag & Reading Progress Badge (Top Left) */}
+        <div className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 flex items-center gap-1.5 flex-wrap">
           <span className="inline-flex items-center px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-[var(--md-sys-color-primary-container)] text-[var(--md-sys-color-on-primary-container)] shadow-xs">
             {levelBadge}
           </span>
+          {isCompleted && (
+            <span className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs">
+              <Check className="w-3 h-3" />
+              <span>Completed</span>
+            </span>
+          )}
+          {isInProgress && (
+            <span className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-xs">
+              <Clock className="w-3 h-3" />
+              <span>In Progress · {completionPct}%</span>
+            </span>
+          )}
         </div>
+
+        {/* Bottom Progress Bar Indicator */}
+        {(isCompleted || isInProgress) && (
+          <div className="absolute bottom-0 left-0 right-0 h-1.5 bg-[var(--md-sys-color-surface-container-highest)] overflow-hidden">
+            <div
+              className={`h-full transition-all duration-300 ${
+                isCompleted
+                  ? "bg-[var(--md-sys-color-secondary)]"
+                  : "bg-[var(--md-sys-color-primary)]"
+              }`}
+              style={{ width: `${completionPct}%` }}
+            />
+          </div>
+        )}
       </div>
 
       {/* Card Content */}
@@ -118,16 +153,32 @@ export default function LessonCard({ story, language, onSelect }: LessonCardProp
             </span>
           </div>
 
-          {/* Read & Listen Button */}
+          {/* Read / Continue / Review Button */}
           <button
+            type="button"
             onClick={(e) => {
               e.stopPropagation();
               onSelect(story);
             }}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-primary)] hover:bg-[var(--md-sys-color-primary)] hover:text-[var(--md-sys-color-on-primary)] transition-all cursor-pointer min-h-[36px]"
+            className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all cursor-pointer min-h-[36px] border-none ${
+              isCompleted
+                ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] hover:opacity-95 shadow-2xs"
+                : isInProgress
+                ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] hover:opacity-95 shadow-2xs"
+                : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-primary)] hover:bg-[var(--md-sys-color-primary)] hover:text-[var(--md-sys-color-on-primary)]"
+            }`}
           >
-            <BookOpen className="w-3.5 h-3.5" />
-            <span>Read</span>
+            {isCompleted ? (
+              <>
+                <Check className="w-3.5 h-3.5" />
+                <span>Review</span>
+              </>
+            ) : (
+              <>
+                <BookOpen className="w-3.5 h-3.5" />
+                <span>{isInProgress ? "Continue" : "Read"}</span>
+              </>
+            )}
           </button>
         </div>
       </div>

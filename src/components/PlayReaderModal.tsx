@@ -20,10 +20,12 @@ import {
   SkipForward,
   SkipBack,
   Clock,
-  Info
+  Info,
+  Check
 } from "lucide-react";
 import { PlayMetadata, PlayScene, PlayChunk, PlayCatalogItem } from "@/types";
 import { convertRubyHtmlToRomaji } from "@/lib/japaneseRomaji";
+import { progressManager, useProgressStore } from "@/lib/progressManager";
 
 interface PlayReaderModalProps {
   play: PlayMetadata;
@@ -64,6 +66,14 @@ export default function PlayReaderModal({
   const [duration, setDuration] = useState(currentScene?.duration || 0);
   const [playbackSpeed, setPlaybackSpeed] = useState(1.0);
   const [isMuted, setIsMuted] = useState(false);
+
+  // Play Rehearsal Progress State
+  const progressStore = useProgressStore();
+  const playProgress = progressStore.plays[play.id];
+  const isCurrentSceneCompleted = Boolean(
+    playProgress?.completedScenes?.includes(currentScene.scene_number)
+  );
+  const lastRehearsalTickRef = useRef<number | null>(null);
 
   // Display Settings
   const [showEnglish, setShowEnglish] = useState(true);
@@ -126,11 +136,43 @@ export default function PlayReaderModal({
     const curr = audioRef.current.currentTime;
     setCurrentTime(curr);
 
+    if (!audioRef.current.paused) {
+      const now = performance.now();
+      if (lastRehearsalTickRef.current !== null) {
+        const deltaSec = (now - lastRehearsalTickRef.current) / 1000;
+        if (deltaSec >= 1.0) {
+          const isFinalChunkDone =
+            activeChunkIndex === currentScene.chunks.length - 1 &&
+            curr >= activeChunk.end - 0.3;
+          progressManager.recordPlayProgress(
+            play.id,
+            play.total_scenes,
+            currentScene.scene_number,
+            Math.min(deltaSec, 5),
+            isFinalChunkDone
+          );
+          lastRehearsalTickRef.current = now;
+        }
+      } else {
+        lastRehearsalTickRef.current = now;
+      }
+    }
+
     if (mode === "chunk") {
       // Clamped playback: pause as soon as active chunk ends
       if (curr >= activeChunk.end) {
         audioRef.current.pause();
         setIsPlaying(false);
+        lastRehearsalTickRef.current = null;
+        if (activeChunkIndex === currentScene.chunks.length - 1) {
+          progressManager.recordPlayProgress(
+            play.id,
+            play.total_scenes,
+            currentScene.scene_number,
+            0,
+            true
+          );
+        }
         // Optional auto-advance with shadowing pause
         if (shadowingPause > 0 && activeChunkIndex < currentScene.chunks.length - 1) {
           // trigger timeout for next chunk
@@ -141,6 +183,7 @@ export default function PlayReaderModal({
       if (curr >= activeChunk.end) {
         audioRef.current.pause();
         setIsPlaying(false);
+        lastRehearsalTickRef.current = null;
 
         // Check if NEXT chunk is the user's role
         const nextIdx = activeChunkIndex + 1;
@@ -153,6 +196,14 @@ export default function PlayReaderModal({
             setActiveChunkIndex(nextIdx);
             setIsWaitingForUserSpeech(false);
           }
+        } else {
+          progressManager.recordPlayProgress(
+            play.id,
+            play.total_scenes,
+            currentScene.scene_number,
+            0,
+            true
+          );
         }
       }
     } else if (mode === "continuous") {
@@ -304,9 +355,25 @@ export default function PlayReaderModal({
           ref={audioRef}
           src={currentScene.audio_url}
           preload="auto"
+          onPlay={() => {
+            lastRehearsalTickRef.current = performance.now();
+          }}
+          onPause={() => {
+            lastRehearsalTickRef.current = null;
+          }}
           onTimeUpdate={handleTimeUpdate}
           onLoadedMetadata={() => setDuration(audioRef.current?.duration || currentScene.duration)}
-          onEnded={() => setIsPlaying(false)}
+          onEnded={() => {
+            setIsPlaying(false);
+            lastRehearsalTickRef.current = null;
+            progressManager.recordPlayProgress(
+              play.id,
+              play.total_scenes,
+              currentScene.scene_number,
+              0,
+              true
+            );
+          }}
         />
 
         {/* 1. Modal Top Bar: Play Identity (Level 4: Play) */}
@@ -396,16 +463,22 @@ export default function PlayReaderModal({
           <div className="flex items-center gap-2 shrink-0">
             {play.scenes.map((scene, idx) => {
               const isSelected = idx === activeSceneIndex;
+              const isSceneDone = Boolean(
+                playProgress?.completedScenes?.includes(scene.scene_number)
+              );
               return (
                 <button
                   key={scene.id}
                   onClick={() => setActiveSceneIndex(idx)}
-                  className={`px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium transition-all flex items-center gap-1.5 whitespace-nowrap cursor-pointer ${
+                  className={`px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium transition-all flex items-center gap-1.5 whitespace-nowrap cursor-pointer border-none ${
                     isSelected
                       ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-sm font-semibold"
+                      : isSceneDone
+                      ? "bg-[var(--md-sys-color-secondary-container)] text-[var(--md-sys-color-on-secondary-container)] font-semibold"
                       : "bg-[var(--md-sys-color-surface-container)] text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
                   }`}
                 >
+                  {isSceneDone && <Check className="w-3.5 h-3.5" />}
                   <span>第{scene.scene_number}場</span>
                   <span className="opacity-80 hidden md:inline text-xs font-normal">
                     {scene.title_en.split(":")[1] || scene.title_en}
@@ -770,8 +843,30 @@ export default function PlayReaderModal({
             </button>
           </div>
 
-          {/* Right: Audio Speed Selector */}
+          {/* Right: Scene Rehearsal Completion Toggle & Audio Speed Selector */}
           <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() =>
+                progressManager.togglePlaySceneCompleted(
+                  play.id,
+                  play.total_scenes,
+                  currentScene.scene_number
+                )
+              }
+              className={`px-3 py-1.5 rounded-full text-xs font-semibold transition-all cursor-pointer flex items-center gap-1.5 min-h-[36px] border-none ${
+                isCurrentSceneCompleted
+                  ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-2xs"
+                  : "bg-[var(--md-sys-color-surface-container-highest)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-secondary)] hover:text-[var(--md-sys-color-on-secondary)]"
+              }`}
+              title="Mark this scene as rehearsed"
+            >
+              <Check className="w-3.5 h-3.5" />
+              <span className="hidden md:inline">
+                {isCurrentSceneCompleted ? "Scene Rehearsed" : "Mark Rehearsed"}
+              </span>
+            </button>
+
             <select
               value={playbackSpeed}
               onChange={(e) => {

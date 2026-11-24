@@ -14,11 +14,16 @@ import lionData from "@/data/plays/lion.json";
 import hansuuData from "@/data/plays/hansuu.json";
 import nemurenaiData from "@/data/plays/nemurenai.json";
 import { StoryCatalogItem, FilterState, PlayMetadata, PlayCatalogItem, Language } from "@/types";
-import { Theater, Users, Play as PlayIcon, Sparkles, BookOpen, Layers, Clock } from "lucide-react";
+import { useProgressStore } from "@/lib/progressManager";
+import { Theater, Users, Play as PlayIcon, Sparkles, BookOpen, Layers, Clock, Check } from "lucide-react";
 
 interface LessonGridProps {
   initialStories: StoryCatalogItem[];
   language: Language;
+  externalSelectedStory?: StoryCatalogItem | null;
+  onExternalStoryHandled?: () => void;
+  externalSelectedPlayId?: string | null;
+  onExternalPlayHandled?: () => void;
 }
 
 const ITEMS_PER_PAGE = 9;
@@ -34,7 +39,14 @@ const PLAYS_MAP: Record<string, PlayMetadata> = {
 
 const playsCatalog = playsCatalogData as unknown as PlayCatalogItem[];
 
-export default function LessonGrid({ initialStories, language }: LessonGridProps) {
+export default function LessonGrid({
+  initialStories,
+  language,
+  externalSelectedStory,
+  onExternalStoryHandled,
+  externalSelectedPlayId,
+  onExternalPlayHandled,
+}: LessonGridProps) {
   const [filters, setFilters] = useState<FilterState>({
     search: "",
     level: "all",
@@ -43,6 +55,7 @@ export default function LessonGrid({ initialStories, language }: LessonGridProps
     selectedJlpt: [],
     selectedTorfl: [],
     audioOnly: false,
+    progressStatus: "all",
   });
 
   const [currentPage, setCurrentPage] = useState(1);
@@ -50,7 +63,39 @@ export default function LessonGrid({ initialStories, language }: LessonGridProps
   const [activePlayId, setActivePlayId] = useState<string>("kamifusen");
   const [isPlayModalOpen, setIsPlayModalOpen] = useState(false);
 
+  React.useEffect(() => {
+    if (externalSelectedStory) {
+      setSelectedStory(externalSelectedStory);
+      onExternalStoryHandled?.();
+    }
+  }, [externalSelectedStory, onExternalStoryHandled]);
+
+  React.useEffect(() => {
+    if (externalSelectedPlayId) {
+      setActivePlayId(externalSelectedPlayId);
+      setIsPlayModalOpen(true);
+      onExternalPlayHandled?.();
+    }
+  }, [externalSelectedPlayId, onExternalPlayHandled]);
+
   const activePlay = PLAYS_MAP[activePlayId] || PLAYS_MAP["kamifusen"];
+  const progressStore = useProgressStore();
+
+  // Compute progress status counts for active language
+  const progressCounts = useMemo(() => {
+    let completed = 0;
+    let in_progress = 0;
+    for (const s of initialStories) {
+      const rec = progressStore.stories[`${language}:${s.id}`];
+      if (rec?.status === "completed") completed += 1;
+      else if (rec?.status === "in_progress") in_progress += 1;
+    }
+    return {
+      completed,
+      in_progress,
+      unread: Math.max(0, initialStories.length - completed - in_progress),
+    };
+  }, [initialStories, progressStore.stories, language]);
 
   // Sync language prop into filters
   React.useEffect(() => {
@@ -138,9 +183,16 @@ export default function LessonGrid({ initialStories, language }: LessonGridProps
         if (!hasAudio) return false;
       }
 
+      // 7. Reading Progress Status Filter
+      if (filters.progressStatus && filters.progressStatus !== "all") {
+        const rec = progressStore.stories[`${language}:${story.id}`];
+        const status = rec?.status || "unread";
+        if (status !== filters.progressStatus) return false;
+      }
+
       return true;
     });
-  }, [initialStories, filters, language]);
+  }, [initialStories, filters, language, progressStore.stories]);
 
   // Pagination calculation
   const totalPages = Math.ceil(filteredStories.length / ITEMS_PER_PAGE) || 1;
@@ -156,6 +208,7 @@ export default function LessonGrid({ initialStories, language }: LessonGridProps
       selectedJlpt: [],
       selectedTorfl: [],
       audioOnly: false,
+      progressStatus: "all",
     });
     setCurrentPage(1);
   };
@@ -176,6 +229,7 @@ export default function LessonGrid({ initialStories, language }: LessonGridProps
         }}
         onClear={handleClearFilters}
         counts={levelCounts}
+        progressCounts={progressCounts}
       />
 
       {/* Featured Japanese Plays Rehearsal Showcase (when Japanese track is active) */}
@@ -253,14 +307,18 @@ export default function LessonGrid({ initialStories, language }: LessonGridProps
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
               {playsCatalog.map((p) => {
                 const isSelected = p.id === activePlayId;
+                const playRec = progressStore.plays[p.id];
+                const completedScenesCount = playRec?.completedScenes?.length || 0;
+                const isPlayDone = p.scene_count > 0 && completedScenesCount >= p.scene_count;
                 return (
                   <button
                     key={p.id}
+                    type="button"
                     onClick={() => {
                       setActivePlayId(p.id);
                       setIsPlayModalOpen(true);
                     }}
-                    className={`p-2.5 rounded-xl text-left transition-all cursor-pointer flex flex-col justify-between ${
+                    className={`p-2.5 rounded-xl text-left transition-all cursor-pointer flex flex-col justify-between border-none ${
                       isSelected
                         ? "bg-[var(--md-sys-color-primary-container)] text-[var(--md-sys-color-on-primary-container)] shadow-sm scale-[1.02]"
                         : "bg-[var(--md-sys-color-surface-container)] hover:bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]"
@@ -271,9 +329,24 @@ export default function LessonGrid({ initialStories, language }: LessonGridProps
                         <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-[var(--md-sys-color-primary-container)] text-[var(--md-sys-color-on-primary-container)]">
                           {p.jlpt_level}
                         </span>
-                        <span className="text-[10px] text-[var(--md-sys-color-on-surface-variant)]">
-                          {p.scene_count}場
-                        </span>
+                        {completedScenesCount > 0 ? (
+                          <span
+                            className={`text-[10px] font-semibold px-1.5 py-0.2 rounded-full flex items-center gap-0.5 ${
+                              isPlayDone
+                                ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)]"
+                                : "bg-[var(--md-sys-color-surface-container-highest)] text-[var(--md-sys-color-on-surface)]"
+                            }`}
+                          >
+                            {isPlayDone && <Check className="w-2.5 h-2.5" />}
+                            <span>
+                              {completedScenesCount}/{p.scene_count}場
+                            </span>
+                          </span>
+                        ) : (
+                          <span className="text-[10px] text-[var(--md-sys-color-on-surface-variant)]">
+                            {p.scene_count}場
+                          </span>
+                        )}
                       </div>
                       <div className="font-bold text-xs line-clamp-1" title={p.title_ja}>
                         {p.title_ja}
@@ -311,6 +384,7 @@ export default function LessonGrid({ initialStories, language }: LessonGridProps
               story={story}
               language={language}
               onSelect={setSelectedStory}
+              progress={progressStore.stories[`${language}:${story.id}`]}
             />
           ))}
         </div>

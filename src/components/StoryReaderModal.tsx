@@ -16,9 +16,11 @@ import {
   Loader2,
   AlignLeft,
   Layers,
+  Sparkles,
 } from "lucide-react";
 import { StoryCatalogItem, StoryDetail, VocabularyItem, Language } from "@/types";
 import { kanaToRomaji, convertRubyHtmlToRomaji } from "@/lib/japaneseRomaji";
+import { progressManager, useProgressStore } from "@/lib/progressManager";
 
 interface StoryReaderModalProps {
   story: StoryCatalogItem | null;
@@ -46,6 +48,13 @@ export default function StoryReaderModal({
   const [duration, setDuration] = useState(0);
   const [playbackSpeed, setPlaybackSpeed] = useState(1.0);
   const [isMuted, setIsMuted] = useState(false);
+
+  // Progress & listening time tracking refs
+  const progressStore = useProgressStore();
+  const storyProgress = story ? progressStore.stories[`${language}:${story.id}`] : undefined;
+  const isStoryCompleted = storyProgress?.status === "completed";
+  const pendingResumeTimeRef = useRef<number>(0);
+  const lastPlaybackTickRef = useRef<number | null>(null);
 
   // Reader settings
   const [showReading, setShowReading] = useState(true); // Pinyin / Reading
@@ -137,6 +146,13 @@ export default function StoryReaderModal({
   // Fetch full story details & reset audio state on story/language change
   useEffect(() => {
     if (!story) return;
+
+    const initialRec = progressManager.markStoryOpened(language, story.id);
+    pendingResumeTimeRef.current =
+      initialRec.status === "in_progress" && initialRec.lastAudioPosition > 3
+        ? initialRec.lastAudioPosition
+        : 0;
+    lastPlaybackTickRef.current = null;
 
     if (audioRef.current) {
       audioRef.current.pause();
@@ -256,7 +272,27 @@ export default function StoryReaderModal({
   const handleTimeUpdate = () => {
     if (!audioRef.current) return;
     const curr = audioRef.current.currentTime;
+    const dur = audioRef.current.duration || duration;
     setCurrentTime(curr);
+
+    if (story && !audioRef.current.paused) {
+      const now = performance.now();
+      if (lastPlaybackTickRef.current !== null) {
+        const deltaSec = (now - lastPlaybackTickRef.current) / 1000;
+        if (deltaSec >= 1.0) {
+          progressManager.updateAudioProgress(
+            language,
+            story.id,
+            curr,
+            dur,
+            Math.min(deltaSec, 5)
+          );
+          lastPlaybackTickRef.current = now;
+        }
+      } else {
+        lastPlaybackTickRef.current = now;
+      }
+    }
 
     if (hasChunks && detail?.chunks) {
       if (playbackMode === "chunk") {
@@ -278,7 +314,17 @@ export default function StoryReaderModal({
 
   const handleLoadedMetadata = () => {
     if (audioRef.current) {
-      setDuration(audioRef.current.duration);
+      const dur = audioRef.current.duration;
+      setDuration(dur);
+      if (
+        pendingResumeTimeRef.current > 3 &&
+        Number.isFinite(dur) &&
+        pendingResumeTimeRef.current < dur - 2
+      ) {
+        audioRef.current.currentTime = pendingResumeTimeRef.current;
+        setCurrentTime(pendingResumeTimeRef.current);
+      }
+      pendingResumeTimeRef.current = 0;
     }
   };
 
@@ -287,6 +333,15 @@ export default function StoryReaderModal({
     setCurrentTime(time);
     if (audioRef.current) {
       audioRef.current.currentTime = time;
+      if (story) {
+        progressManager.updateAudioProgress(
+          language,
+          story.id,
+          time,
+          audioRef.current.duration || duration,
+          0
+        );
+      }
     }
   };
 
@@ -365,6 +420,25 @@ export default function StoryReaderModal({
       return;
     }
 
+    // Automatically log vocabulary lookup when inspecting a word
+    if (story && (e.type === "click" || tooltip.targetWord !== wordText)) {
+      const targetWordKey = (reading || wordText).trim();
+      if (targetWordKey) {
+        progressManager.recordVocabLookup(
+          language,
+          {
+            word: targetWordKey,
+            pinyin,
+            reading: targetWordKey,
+            translation,
+            level,
+          },
+          story.id,
+          story.title
+        );
+      }
+    }
+
     const rect = ruby.getBoundingClientRect();
     const vw = typeof window !== "undefined" ? window.innerWidth : 375;
     const vh = typeof window !== "undefined" ? window.innerHeight : 667;
@@ -379,7 +453,7 @@ export default function StoryReaderModal({
     const arrowX = Math.max(16, Math.min(tooltipWidth - 16, targetX - clampedLeft));
 
     // Vertical collision detection: flip to bottom if character is near header/top of viewport
-    const estimatedHeight = 100;
+    const estimatedHeight = 135;
     let placement: "top" | "bottom" = "top";
     let y = rect.top - 10;
 
@@ -475,13 +549,31 @@ export default function StoryReaderModal({
             </div>
           </div>
 
-          <button
-            onClick={onClose}
-            className="p-2 text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container)] rounded-full transition-colors cursor-pointer min-w-[40px] min-h-[40px] flex items-center justify-center shrink-0"
-            aria-label="Close reader"
-          >
-            <X className="w-5 h-5" />
-          </button>
+          <div className="flex items-center gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={() => progressManager.toggleStoryCompleted(language, story.id)}
+              className={`px-3 py-1.5 rounded-full text-xs font-semibold transition-all cursor-pointer min-h-[36px] flex items-center gap-1.5 border-none ${
+                isStoryCompleted
+                  ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
+                  : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-secondary)] hover:text-[var(--md-sys-color-on-secondary)]"
+              }`}
+              title={isStoryCompleted ? "Story completed (click to mark in progress)" : "Mark this story as completed"}
+            >
+              <Check className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">
+                {isStoryCompleted ? "Completed" : "Mark Complete"}
+              </span>
+            </button>
+
+            <button
+              onClick={onClose}
+              className="p-2 text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container)] rounded-full transition-colors cursor-pointer min-w-[40px] min-h-[40px] flex items-center justify-center shrink-0"
+              aria-label="Close reader"
+            >
+              <X className="w-5 h-5" />
+            </button>
+          </div>
         </div>
 
         {/* Embedded Neural Audio Player Bar */}
@@ -490,10 +582,28 @@ export default function StoryReaderModal({
             ref={audioRef}
             src={audioSrc}
             preload="auto"
-            onPlay={() => setIsPlaying(true)}
-            onPause={() => setIsPlaying(false)}
+            onPlay={() => {
+              setIsPlaying(true);
+              lastPlaybackTickRef.current = performance.now();
+            }}
+            onPause={() => {
+              setIsPlaying(false);
+              lastPlaybackTickRef.current = null;
+              if (audioRef.current) {
+                progressManager.updateAudioProgress(
+                  language,
+                  story.id,
+                  audioRef.current.currentTime,
+                  audioRef.current.duration || duration,
+                  0
+                );
+              }
+            }}
             onWaiting={() => setIsAudioBuffering(true)}
-            onPlaying={() => setIsAudioBuffering(false)}
+            onPlaying={() => {
+              setIsAudioBuffering(false);
+              lastPlaybackTickRef.current = performance.now();
+            }}
             onTimeUpdate={handleTimeUpdate}
             onLoadedMetadata={handleLoadedMetadata}
             onCanPlay={() => {
@@ -505,6 +615,9 @@ export default function StoryReaderModal({
             onEnded={() => {
               setIsPlaying(false);
               setIsAudioBuffering(false);
+              lastPlaybackTickRef.current = null;
+              const finalDur = audioRef.current?.duration || duration || 100;
+              progressManager.updateAudioProgress(language, story.id, finalDur, finalDur, 0);
             }}
             onError={() => {
               setIsAudioBuffering(false);
@@ -1119,43 +1232,139 @@ export default function StoryReaderModal({
             </div>
           ) : (
             // Vocabulary View: Responsive Card List on Mobile, Table on Tablet/Desktop
-            <div>
+            <div className="space-y-4">
+              {/* Vocabulary Mastery Header Bar */}
+              {(detail?.vocabulary || []).length > 0 && (
+                <div className="p-3 sm:p-3.5 rounded-2xl bg-[var(--md-sys-color-surface-container-low)] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+                  <div className="text-xs text-[var(--md-sys-color-on-surface-variant)]">
+                    <span className="font-semibold text-[var(--md-sys-color-on-surface)]">
+                      Story Lexicon Mastery:
+                    </span>{" "}
+                    Save unfamiliar words to your learning bank or mark words you know as Mastered.
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      progressManager.markStoryVocabMastered(
+                        language,
+                        detail?.vocabulary || [],
+                        story.id,
+                        story.title
+                      )
+                    }
+                    className="self-start sm:self-auto px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] hover:opacity-95 transition-opacity cursor-pointer flex items-center gap-1.5 min-h-[34px] shadow-2xs border-none shrink-0"
+                  >
+                    <Check className="w-3.5 h-3.5" />
+                    <span>Mark All Mastered</span>
+                  </button>
+                </div>
+              )}
+
               {/* Mobile View (< sm): Touch-Friendly Cards */}
               <div className="sm:hidden space-y-2.5">
-                {(detail?.vocabulary || []).map((item, idx) => (
-                  <div
-                    key={idx}
-                    className="p-3 rounded-2xl bg-[var(--md-sys-color-surface-container-low)] border border-[var(--md-sys-color-outline-variant)]/40 flex flex-col gap-1.5 shadow-2xs"
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <div className="flex items-baseline gap-2">
-                        <span className={`font-bold text-lg text-[var(--md-sys-color-on-surface)] ${isRussian ? 'font-montserrat' : 'font-cjk'}`}>
-                          {item.word || (item as any).word_simplified || "—"}
-                        </span>
-                        {isMandarin && (item as any).word_traditional && (item as any).word_traditional !== item.word && (
-                          <span className="font-cjk text-xs text-[var(--md-sys-color-on-surface-variant)]">
-                            ({(item as any).word_traditional})
+                {(detail?.vocabulary || []).map((item, idx) => {
+                  const wordKey = (item.word || (item as unknown as { word_simplified?: string }).word_simplified || "").trim();
+                  const savedItem = wordKey ? progressStore.vocabulary[`${language}:${wordKey}`] : undefined;
+                  const isMastered = savedItem?.status === "mastered";
+                  const isLearning = savedItem?.status === "learning";
+                  const itemLevel = isRussian
+                    ? item.torfl
+                      ? `ТРКИ ${item.torfl}`
+                      : item.hsk
+                      ? `ТРКИ ${item.hsk}`
+                      : ""
+                    : isJapanese
+                    ? item.jlpt
+                      ? `JLPT ${item.jlpt}`
+                      : ""
+                    : item.hsk || "";
+
+                  return (
+                    <div
+                      key={idx}
+                      className="p-3 rounded-2xl bg-[var(--md-sys-color-surface-container-low)] border border-[var(--md-sys-color-outline-variant)]/40 flex flex-col gap-2 shadow-2xs"
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="flex items-baseline gap-2 flex-wrap">
+                          <span className={`font-bold text-lg text-[var(--md-sys-color-on-surface)] ${isRussian ? 'font-montserrat' : 'font-cjk'}`}>
+                            {wordKey || "—"}
                           </span>
-                        )}
-                        <span className="font-mono text-xs font-semibold text-[var(--md-sys-color-primary)]">
-                          {isJapanese && japaneseReadingMode === "romaji"
-                            ? kanaToRomaji(item.pinyin || item.reading || item.word, item.translation, item.word)
-                            : item.pinyin || item.reading || "—"}
+                          {isMandarin && (item as unknown as { word_traditional?: string }).word_traditional && (item as unknown as { word_traditional?: string }).word_traditional !== item.word && (
+                            <span className="font-cjk text-xs text-[var(--md-sys-color-on-surface-variant)]">
+                              ({(item as unknown as { word_traditional?: string }).word_traditional})
+                            </span>
+                          )}
+                          <span className="font-mono text-xs font-semibold text-[var(--md-sys-color-primary)]">
+                            {isJapanese && japaneseReadingMode === "romaji"
+                              ? kanaToRomaji(item.pinyin || item.reading || item.word, item.translation, item.word)
+                              : item.pinyin || item.reading || "—"}
+                          </span>
+                        </div>
+                        <span className="inline-block px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[var(--md-sys-color-primary-container)] text-[var(--md-sys-color-on-primary-container)] shrink-0">
+                          {itemLevel || "—"}
                         </span>
                       </div>
-                      <span className="inline-block px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[var(--md-sys-color-primary-container)] text-[var(--md-sys-color-on-primary-container)] shrink-0">
-                        {isRussian
-                          ? (item.torfl ? `ТРКИ ${item.torfl}` : item.hsk ? `ТРКИ ${item.hsk}` : "—")
-                          : isJapanese
-                          ? (item.jlpt ? `JLPT ${item.jlpt}` : "—")
-                          : (item.hsk || "—")}
-                      </span>
+                      <p className="text-xs text-[var(--md-sys-color-on-surface-variant)] leading-relaxed">
+                        {item.translation}
+                      </p>
+                      {wordKey && (
+                        <div className="pt-1 flex items-center justify-end gap-1.5">
+                          <button
+                            type="button"
+                            onClick={() =>
+                              progressManager.setVocabMastery(
+                                language,
+                                {
+                                  word: wordKey,
+                                  pinyin: item.pinyin || item.reading,
+                                  reading: item.reading || item.pinyin,
+                                  translation: item.translation,
+                                  level: itemLevel,
+                                },
+                                isLearning ? null : "learning",
+                                story.id,
+                                story.title
+                              )
+                            }
+                            className={`px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all cursor-pointer border-none ${
+                              isLearning
+                                ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
+                                : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]"
+                            }`}
+                          >
+                            {isLearning ? "Learning" : "Save"}
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              progressManager.setVocabMastery(
+                                language,
+                                {
+                                  word: wordKey,
+                                  pinyin: item.pinyin || item.reading,
+                                  reading: item.reading || item.pinyin,
+                                  translation: item.translation,
+                                  level: itemLevel,
+                                },
+                                isMastered ? "learning" : "mastered",
+                                story.id,
+                                story.title
+                              )
+                            }
+                            className={`px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all cursor-pointer flex items-center gap-1 border-none ${
+                              isMastered
+                                ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-2xs"
+                                : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]"
+                            }`}
+                          >
+                            {isMastered && <Check className="w-3 h-3" />}
+                            <span>Mastered</span>
+                          </button>
+                        </div>
+                      )}
                     </div>
-                    <p className="text-xs text-[var(--md-sys-color-on-surface-variant)] leading-relaxed">
-                      {item.translation}
-                    </p>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
 
               {/* Tablet & Desktop View (sm+): Semantic Table */}
@@ -1168,41 +1377,113 @@ export default function StoryReaderModal({
                       <th className="py-3 px-4 font-semibold">{isMandarin ? "Pinyin" : isJapanese ? "Reading" : "Transliteration"}</th>
                       <th className="py-3 px-4 font-semibold">English Meaning</th>
                       <th className="py-3 px-4 font-semibold">Level</th>
+                      <th className="py-3 px-4 font-semibold text-right">Mastery</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-[var(--md-sys-color-outline-variant)]/40 font-roboto">
-                    {(detail?.vocabulary || []).map((item, idx) => (
-                      <tr
-                        key={idx}
-                        className="hover:bg-[var(--md-sys-color-surface-container)] transition-colors"
-                      >
-                        <td className={`py-3 px-4 font-semibold text-base text-[var(--md-sys-color-on-surface)] ${isRussian ? 'font-montserrat' : 'font-cjk'}`}>
-                          {item.word || (item as any).word_simplified || "—"}
-                        </td>
-                        {isMandarin && (
-                          <td className="py-3 px-4 font-cjk font-semibold text-base text-[var(--md-sys-color-on-surface)]">
-                            {(item as any).word_traditional || item.word || "—"}
+                    {(detail?.vocabulary || []).map((item, idx) => {
+                      const wordKey = (item.word || (item as unknown as { word_simplified?: string }).word_simplified || "").trim();
+                      const savedItem = wordKey ? progressStore.vocabulary[`${language}:${wordKey}`] : undefined;
+                      const isMastered = savedItem?.status === "mastered";
+                      const isLearning = savedItem?.status === "learning";
+                      const itemLevel = isRussian
+                        ? item.torfl
+                          ? `ТРКИ ${item.torfl}`
+                          : item.hsk
+                          ? `ТРКИ ${item.hsk}`
+                          : ""
+                        : isJapanese
+                        ? item.jlpt
+                          ? `JLPT ${item.jlpt}`
+                          : ""
+                        : item.hsk || "";
+
+                      return (
+                        <tr
+                          key={idx}
+                          className="hover:bg-[var(--md-sys-color-surface-container)] transition-colors"
+                        >
+                          <td className={`py-3 px-4 font-semibold text-base text-[var(--md-sys-color-on-surface)] ${isRussian ? 'font-montserrat' : 'font-cjk'}`}>
+                            {wordKey || "—"}
                           </td>
-                        )}
-                        <td className="py-3 px-4 font-mono text-xs text-[var(--md-sys-color-primary)] font-semibold">
-                          {isJapanese && japaneseReadingMode === "romaji"
-                            ? kanaToRomaji(item.pinyin || item.reading || item.word, item.translation, item.word)
-                            : item.pinyin || item.reading || "—"}
-                        </td>
-                        <td className="py-3 px-4 text-xs sm:text-sm text-[var(--md-sys-color-on-surface-variant)]">
-                          {item.translation}
-                        </td>
-                        <td className="py-3 px-4">
-                          <span className="inline-block px-2 py-0.5 rounded-full text-[11px] font-semibold bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]">
-                            {isRussian
-                              ? (item.torfl ? `ТРКИ ${item.torfl}` : item.hsk ? `ТРКИ ${item.hsk}` : "—")
-                              : isJapanese
-                              ? (item.jlpt ? `JLPT ${item.jlpt}` : "—")
-                              : (item.hsk || "—")}
-                          </span>
-                        </td>
-                      </tr>
-                    ))}
+                          {isMandarin && (
+                            <td className="py-3 px-4 font-cjk font-semibold text-base text-[var(--md-sys-color-on-surface)]">
+                              {(item as unknown as { word_traditional?: string }).word_traditional || item.word || "—"}
+                            </td>
+                          )}
+                          <td className="py-3 px-4 font-mono text-xs text-[var(--md-sys-color-primary)] font-semibold">
+                            {isJapanese && japaneseReadingMode === "romaji"
+                              ? kanaToRomaji(item.pinyin || item.reading || item.word, item.translation, item.word)
+                              : item.pinyin || item.reading || "—"}
+                          </td>
+                          <td className="py-3 px-4 text-xs sm:text-sm text-[var(--md-sys-color-on-surface-variant)]">
+                            {item.translation}
+                          </td>
+                          <td className="py-3 px-4">
+                            <span className="inline-block px-2 py-0.5 rounded-full text-[11px] font-semibold bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]">
+                              {itemLevel || "—"}
+                            </span>
+                          </td>
+                          <td className="py-3 px-4 text-right">
+                            {wordKey && (
+                              <div className="inline-flex items-center gap-1.5">
+                                <button
+                                  type="button"
+                                  onClick={() =>
+                                    progressManager.setVocabMastery(
+                                      language,
+                                      {
+                                        word: wordKey,
+                                        pinyin: item.pinyin || item.reading,
+                                        reading: item.reading || item.pinyin,
+                                        translation: item.translation,
+                                        level: itemLevel,
+                                      },
+                                      isLearning ? null : "learning",
+                                      story.id,
+                                      story.title
+                                    )
+                                  }
+                                  className={`px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all cursor-pointer border-none ${
+                                    isLearning
+                                      ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
+                                      : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
+                                  }`}
+                                >
+                                  {isLearning ? "Learning" : "Save"}
+                                </button>
+                                <button
+                                  type="button"
+                                  onClick={() =>
+                                    progressManager.setVocabMastery(
+                                      language,
+                                      {
+                                        word: wordKey,
+                                        pinyin: item.pinyin || item.reading,
+                                        reading: item.reading || item.pinyin,
+                                        translation: item.translation,
+                                        level: itemLevel,
+                                      },
+                                      isMastered ? "learning" : "mastered",
+                                      story.id,
+                                      story.title
+                                    )
+                                  }
+                                  className={`px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all cursor-pointer inline-flex items-center gap-1 border-none ${
+                                    isMastered
+                                      ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-2xs"
+                                      : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-secondary)] hover:text-[var(--md-sys-color-on-secondary)]"
+                                  }`}
+                                >
+                                  {isMastered && <Check className="w-3 h-3" />}
+                                  <span>Mastered</span>
+                                </button>
+                              </div>
+                            )}
+                          </td>
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>
@@ -1268,6 +1549,74 @@ export default function StoryReaderModal({
             <div className="mt-1 text-[var(--md-sys-color-on-surface-variant)] leading-snug font-roboto text-[11px] sm:text-xs relative z-10">
               {tooltip.translation}
             </div>
+
+            {/* Interactive Vocabulary Mastery Bar inside Tooltip */}
+            {(tooltip.reading || tooltip.targetWord) && (() => {
+              const wKey = (tooltip.reading || tooltip.targetWord || "").trim();
+              const savedVocab = wKey ? progressStore.vocabulary[`${language}:${wKey}`] : undefined;
+              const isMastered = savedVocab?.status === "mastered";
+              const isLearning = savedVocab?.status === "learning";
+              return (
+                <div className="mt-2 pt-2 border-t border-[var(--md-sys-color-outline-variant)]/40 flex items-center justify-between gap-1.5 relative z-10">
+                  <span className="text-[10px] text-[var(--md-sys-color-on-surface-variant)] font-medium">
+                    {isMastered ? "In Mastered Bank" : isLearning ? "Saved as Learning" : "Word Status:"}
+                  </span>
+                  <div className="flex items-center gap-1">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        progressManager.setVocabMastery(
+                          language,
+                          {
+                            word: wKey,
+                            pinyin: tooltip.pinyin,
+                            reading: wKey,
+                            translation: tooltip.translation,
+                            level: tooltip.level,
+                          },
+                          "learning",
+                          story.id,
+                          story.title
+                        )
+                      }
+                      className={`px-2 py-0.5 rounded-full text-[10px] font-semibold transition-all cursor-pointer border-none ${
+                        isLearning
+                          ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)]"
+                          : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]"
+                      }`}
+                    >
+                      Learning
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        progressManager.setVocabMastery(
+                          language,
+                          {
+                            word: wKey,
+                            pinyin: tooltip.pinyin,
+                            reading: wKey,
+                            translation: tooltip.translation,
+                            level: tooltip.level,
+                          },
+                          isMastered ? "learning" : "mastered",
+                          story.id,
+                          story.title
+                        )
+                      }
+                      className={`px-2 py-0.5 rounded-full text-[10px] font-semibold transition-all cursor-pointer flex items-center gap-0.5 border-none ${
+                        isMastered
+                          ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)]"
+                          : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-secondary)] hover:text-[var(--md-sys-color-on-secondary)]"
+                      }`}
+                    >
+                      {isMastered && <Check className="w-2.5 h-2.5" />}
+                      <span>Mastered</span>
+                    </button>
+                  </div>
+                </div>
+              );
+            })()}
           </div>
         )}
       </div>

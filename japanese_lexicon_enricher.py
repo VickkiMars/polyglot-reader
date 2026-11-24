@@ -19,6 +19,7 @@ import csv
 import time
 import html
 import re
+import threading
 from janome.tokenizer import Tokenizer
 import pykakasi
 from jamdict import Jamdict
@@ -33,8 +34,18 @@ JAPANESE_JS = "/home/kami/Desktop/codebase/language/stories_japanese.js"
 # Initialize tools
 tokenizer = Tokenizer()
 kakasi = pykakasi.kakasi()
-jmd = Jamdict()
+_local_thread = threading.local()
+
+def get_jmd():
+    if not hasattr(_local_thread, 'jmd'):
+        _local_thread.jmd = Jamdict()
+    return _local_thread.jmd
+
 dict_cache = {}
+
+def kata_to_hira(text: str) -> str:
+    """Convert Katakana string to Hiragana."""
+    return ''.join(chr(ord(c) - 0x60) if 0x30A1 <= ord(c) <= 0x30F6 else c for c in text)
 
 READING_OVERRIDES = {
     '一時': 'いちじ', '二時': 'にじ', '三時': 'さんじ', '四時': 'よじ', '五時': 'ごじ',
@@ -184,7 +195,7 @@ def get_jamdict_info(word):
         return dict_cache[word]
     res = {'defn': '', 'reading': '', 'jlpt': '-'}
     try:
-        r = jmd.lookup(word)
+        r = get_jmd().lookup(word)
         if r.entries:
             e = r.entries[0]
             res['reading'] = e.kana_forms[0].text if e.kana_forms else ''
@@ -242,12 +253,16 @@ def build_name_map(m_story):
     })
     return names
 
-def get_hira(surface):
+def get_hira(surface, token_reading=None):
     if surface in READING_OVERRIDES:
         return READING_OVERRIDES[surface]
+    if token_reading and token_reading.strip():
+        return token_reading.strip()
     res = kakasi.convert(surface)
     if res:
-        return ''.join(c.get('hira', '') for c in res)
+        hira = ''.join(c.get('hira', '') for c in res)
+        # Avoid pykakasi doubling sokuon (e.g. いっっ -> いっ)
+        return re.sub(r'っ+', 'っ', hira)
     return surface
 
 def merge_tokens(raw_tokens):
@@ -259,33 +274,37 @@ def merge_tokens(raw_tokens):
     while i < n:
         tok = raw_tokens[i]
         s = tok.surface
+        tok_reading = kata_to_hira(tok.reading) if getattr(tok, 'reading', '*') != '*' else ''
         
         # Check 2-token merges
         if i + 1 < n:
             next_tok = raw_tokens[i + 1]
             ns = next_tok.surface
             pair = s + ns
+            next_reading = kata_to_hira(next_tok.reading) if getattr(next_tok, 'reading', '*') != '*' else ''
+            pair_reading = (tok_reading + next_reading) if (tok_reading and next_reading) else ''
             
             # 1. Auxiliary verb mergers (ました, ません, でした)
             if (s == 'まし' and ns == 'た') or (s == 'ませ' and ns == 'ん') or (s == 'でし' and ns == 'た'):
-                merged.append({'surface': pair, 'base_form': pair, 'pos': '助動詞'})
+                merged.append({'surface': pair, 'base_form': pair, 'pos': '助動詞', 'reading': pair_reading or pair})
                 i += 2
                 continue
             # 2. Known compound words
             elif pair in ('ショッピングモール', '中国料理', '中国茶', '二人', '一人', '肉まん', '餃子'):
-                merged.append({'surface': pair, 'base_form': pair, 'pos': '名詞'})
+                merged.append({'surface': pair, 'base_form': pair, 'pos': '名詞', 'reading': READING_OVERRIDES.get(pair, pair_reading)})
                 i += 2
                 continue
             # 3. Number + counter (e.g. 十時, 3日, 二人)
             elif (tok.part_of_speech.startswith('名詞,数') or re.match(r'^[0-9０-９一二三四五六七八九十百千万]+$', s)) and ns in ('時', '分', '日', '月', '年', '人', '回', '個', '本', '歳', '才', 'つ'):
-                merged.append({'surface': pair, 'base_form': pair, 'pos': '名詞'})
+                merged.append({'surface': pair, 'base_form': pair, 'pos': '名詞', 'reading': READING_OVERRIDES.get(pair, pair_reading)})
                 i += 2
                 continue
                 
         merged.append({
             'surface': s,
             'base_form': tok.base_form if tok.base_form != '*' else s,
-            'pos': tok.part_of_speech.split(',')[0]
+            'pos': tok.part_of_speech.split(',')[0],
+            'reading': tok_reading
         })
         i += 1
         
@@ -318,7 +337,7 @@ def process_story(j_story, m_story):
             is_katakana = any('\u30a0' <= char <= '\u30ff' for char in surface)
             
             word = surface
-            reading = get_hira(surface)
+            reading = get_hira(surface, tok.get('reading'))
             defn = ''
             jlpt = '-'
             

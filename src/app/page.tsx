@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Header from "@/components/Header";
 import AudioUpdateBanner from "@/components/AudioUpdateBanner";
 import Hero from "@/components/Hero";
@@ -22,6 +22,8 @@ export default function HomePage() {
   });
   const [externalOpenModal, setExternalOpenModal] = useState(false);
   const [targetModalLang, setTargetModalLang] = useState<Language>("japanese");
+  const [externalSelectedStory, setExternalSelectedStory] = useState<StoryCatalogItem | null>(null);
+  const [externalSelectedPlayId, setExternalSelectedPlayId] = useState<string | null>(null);
 
   const handleLanguageChange = (lang: Language) => {
     setCurrentLanguage(lang);
@@ -31,6 +33,37 @@ export default function HomePage() {
       } catch {}
     }
   };
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const langParam = params.get("lang") as Language | null;
+    if (langParam === "mandarin" || langParam === "japanese" || langParam === "russian") {
+      setCurrentLanguage(langParam);
+      try {
+        localStorage.setItem("polyglot_preferred_lang", langParam);
+      } catch {}
+    }
+
+    const storyParam = params.get("story");
+    if (storyParam) {
+      const targetId = Number(storyParam);
+      const found = stories.find((s) => s.id === targetId);
+      if (found) {
+        setExternalSelectedStory(found);
+      }
+    }
+
+    const playParam = params.get("play");
+    if (playParam) {
+      setCurrentLanguage("japanese");
+      setExternalSelectedPlayId(playParam);
+    }
+
+    if (langParam || storyParam || playParam) {
+      window.history.replaceState({}, "", "/");
+    }
+  }, [stories]);
 
   const handleOpenUpdateModal = (lang: Language) => {
     setTargetModalLang(lang);
@@ -58,6 +91,10 @@ export default function HomePage() {
         <LessonGrid
           initialStories={stories}
           language={currentLanguage}
+          externalSelectedStory={externalSelectedStory}
+          onExternalStoryHandled={() => setExternalSelectedStory(null)}
+          externalSelectedPlayId={externalSelectedPlayId}
+          onExternalPlayHandled={() => setExternalSelectedPlayId(null)}
         />
       </main>
       <Footer />

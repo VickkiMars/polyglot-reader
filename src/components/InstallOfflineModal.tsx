@@ -308,7 +308,7 @@ export default function InstallOfflineModal({
                     : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                 }`}
               >
-                <span className="text-sm shrink-0">🇨🇳</span>
+                <span className="font-cjk font-black text-xs shrink-0">漢</span>
                 <span className="hidden sm:inline">Mandarin (HSK)</span>
                 <span className="sm:hidden">Mandarin (HSK)</span>
               </button>
@@ -324,7 +324,7 @@ export default function InstallOfflineModal({
                     : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                 }`}
               >
-                <span className="text-sm shrink-0">🇯🇵</span>
+                <span className="font-cjk font-black text-xs shrink-0">日</span>
                 <span className="hidden sm:inline">Japanese (JLPT)</span>
                 <span className="sm:hidden">Japanese (JLPT)</span>
               </button>
@@ -340,7 +340,7 @@ export default function InstallOfflineModal({
                     : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                 }`}
               >
-                <span className="text-sm shrink-0">🇷🇺</span>
+                <span className="font-montserrat font-black text-xs shrink-0">РУ</span>
                 <span className="hidden sm:inline">Russian (ТРКИ)</span>
                 <span className="sm:hidden">Russian (ТРКИ)</span>
               </button>

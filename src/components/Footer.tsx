@@ -48,8 +48,8 @@ export default function Footer() {
 
           {/* Mandarin Track Column */}
           <div className="space-y-2.5">
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-[var(--md-sys-color-primary)]">
-              🇨🇳 Mandarin Track
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[var(--md-sys-color-primary)]">
+              漢 · Mandarin Track
             </h4>
             <ul className="space-y-2 text-sm text-[var(--md-sys-color-on-surface-variant)]">
               <li>
@@ -77,8 +77,8 @@ export default function Footer() {
 
           {/* Japanese Track Column */}
           <div className="space-y-2.5">
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-[var(--md-sys-color-primary)]">
-              🇯🇵 Japanese Track
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[var(--md-sys-color-primary)]">
+              日 · Japanese Track
             </h4>
             <ul className="space-y-2 text-sm text-[var(--md-sys-color-on-surface-variant)]">
               <li>
@@ -106,8 +106,8 @@ export default function Footer() {
 
           {/* Russian Track Column */}
           <div className="space-y-2.5">
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-[var(--md-sys-color-primary)]">
-              🇷🇺 Russian Track
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[var(--md-sys-color-primary)]">
+              РУ · Russian Track
             </h4>
             <ul className="space-y-2 text-sm text-[var(--md-sys-color-on-surface-variant)]">
               <li>

@@ -95,6 +95,8 @@ export interface StoryDetail {
   vocabulary: VocabularyItem[];
 }
 
+export type ProgressFilterStatus = "all" | "unread" | "in_progress" | "completed";
+
 export interface FilterState {
   search: string;
   level: string;
@@ -103,6 +105,7 @@ export interface FilterState {
   selectedJlpt: string[];
   selectedTorfl: string[];
   audioOnly: boolean;
+  progressStatus?: ProgressFilterStatus;
 }
 
 export interface PlayChunk {
@@ -182,4 +185,64 @@ export interface PlayCatalogItem {
   cover_image: string;
   summary: string;
 }
+
+export type StoryProgressStatus = "unread" | "in_progress" | "completed";
+
+export interface StoryProgressRecord {
+  storyId: number;
+  language: Language;
+  status: StoryProgressStatus;
+  lastAudioPosition: number;
+  audioDuration: number;
+  completionPercentage: number;
+  listenedSeconds: number;
+  timesCompleted: number;
+  firstOpenedAt: string;
+  lastAccessedAt: string;
+  completedAt?: string;
+}
+
+export interface PlayProgressRecord {
+  playId: string;
+  completedScenes: number[];
+  totalScenes: number;
+  listenedSeconds: number;
+  lastSceneIndex: number;
+  lastAccessedAt: string;
+}
+
+export type VocabMasteryStatus = "learning" | "mastered";
+
+export interface SavedVocabItem {
+  key: string;
+  word: string;
+  language: Language;
+  pinyin?: string;
+  reading?: string;
+  translation: string;
+  level?: string;
+  status: VocabMasteryStatus;
+  lookupCount: number;
+  storyId?: number;
+  storyTitle?: string;
+  firstSeenAt: string;
+  lastReviewedAt: string;
+}
+
+export interface DailyActivityRecord {
+  date: string;
+  secondsListened: number;
+  storiesCompleted: number;
+  storiesOpened: number;
+  vocabInteracted: number;
+}
+
+export interface UserProgressStore {
+  version: number;
+  stories: Record<string, StoryProgressRecord>;
+  plays: Record<string, PlayProgressRecord>;
+  vocabulary: Record<string, SavedVocabItem>;
+  dailyActivity: Record<string, DailyActivityRecord>;
+}
+
 

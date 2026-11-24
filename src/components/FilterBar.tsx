@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import { Search, X, Headphones, SlidersHorizontal, RotateCcw } from "lucide-react";
-import { FilterState } from "@/types";
+import { Search, X, Headphones, RotateCcw, Check, Clock, BookOpen } from "lucide-react";
+import { FilterState, ProgressFilterStatus } from "@/types";
 
 interface FilterBarProps {
   filters: FilterState;
@@ -13,6 +13,11 @@ interface FilterBarProps {
     beginner: number;
     intermediate: number;
     advanced: number;
+  };
+  progressCounts?: {
+    unread: number;
+    in_progress: number;
+    completed: number;
   };
 }
 
@@ -25,6 +30,7 @@ export default function FilterBar({
   onFilterChange,
   onClear,
   counts,
+  progressCounts,
 }: FilterBarProps) {
   const isMandarin = filters.language === "mandarin";
   const isJapanese = filters.language === "japanese";
@@ -74,11 +80,21 @@ export default function FilterBar({
     onFilterChange({ ...filters, audioOnly: !filters.audioOnly });
   };
 
+  const activeProgressStatus: ProgressFilterStatus = filters.progressStatus || "all";
+
+  const handleProgressStatusSelect = (status: ProgressFilterStatus) => {
+    onFilterChange({
+      ...filters,
+      progressStatus: activeProgressStatus === status && status !== "all" ? "all" : status,
+    });
+  };
+
   const hasActiveFilters =
     Boolean(filters.search) ||
     filters.level !== "all" ||
     selectedLevels.length > 0 ||
-    filters.audioOnly;
+    filters.audioOnly ||
+    activeProgressStatus !== "all";
 
   return (
     <div className="bg-[var(--md-sys-color-surface-container)] rounded-2xl p-3 sm:p-5 mb-6 sm:mb-8 border border-[var(--md-sys-color-outline-variant)]/60 shadow-xs transition-colors duration-200 min-w-0 max-w-full overflow-hidden">
@@ -190,14 +206,62 @@ export default function FilterBar({
         {/* Clear Filters Button */}
         {hasActiveFilters && (
           <button
+            type="button"
             onClick={onClear}
-            className="self-start sm:self-auto inline-flex items-center gap-1 px-3 py-1.5 text-xs font-semibold text-[var(--md-sys-color-primary)] hover:bg-[var(--md-sys-color-primary-container)]/50 rounded-full transition-colors cursor-pointer min-h-[36px]"
+            className="self-start sm:self-auto inline-flex items-center gap-1 px-3 py-1.5 text-xs font-semibold text-[var(--md-sys-color-primary)] hover:bg-[var(--md-sys-color-primary-container)]/50 rounded-full transition-colors cursor-pointer min-h-[36px] border-none"
           >
             <RotateCcw className="w-3 h-3" />
             Reset filters
           </button>
         )}
       </div>
+
+      {/* Reading Progress Status Filter Row */}
+      {progressCounts && (
+        <div className="mt-3 pt-3 border-t border-[var(--md-sys-color-outline-variant)]/40 flex flex-wrap items-center gap-1.5 sm:gap-2">
+          <span className="text-xs font-semibold text-[var(--md-sys-color-on-surface-variant)] uppercase tracking-wider mr-1">
+            My Status:
+          </span>
+          {(
+            [
+              { id: "all", label: "All Stories", count: counts.all },
+              { id: "unread", label: "Unread", count: progressCounts.unread, icon: BookOpen },
+              { id: "in_progress", label: "In Progress", count: progressCounts.in_progress, icon: Clock },
+              { id: "completed", label: "Completed", count: progressCounts.completed, icon: Check },
+            ] as const
+          ).map((chip) => {
+            const active = activeProgressStatus === chip.id;
+            const Icon = "icon" in chip ? chip.icon : null;
+            return (
+              <button
+                key={chip.id}
+                type="button"
+                onClick={() => handleProgressStatusSelect(chip.id)}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold cursor-pointer transition-all duration-150 min-h-[34px] border-none ${
+                  active
+                    ? chip.id === "completed"
+                      ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
+                      : "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-xs"
+                    : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
+                }`}
+                aria-pressed={active}
+              >
+                {Icon && <Icon className="w-3.5 h-3.5" />}
+                <span>{chip.label}</span>
+                <span
+                  className={`text-[10px] px-1.5 py-0.2 rounded-full ${
+                    active
+                      ? "bg-black/15 text-current"
+                      : "bg-[var(--md-sys-color-surface-container)] text-[var(--md-sys-color-on-surface-variant)]"
+                  }`}
+                >
+                  {chip.count}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      )}
     </div>
   );
 }

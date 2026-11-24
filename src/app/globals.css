@@ -247,3 +247,42 @@ input[type="range"] {
 .safe-top {
   padding-top: env(safe-area-inset-top, 0px);
 }
+
+/* Orchestrated Data Visualization & Chart Motion Grammar */
+@keyframes chart-reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-ring-subtle {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.22;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.42;
+  }
+}
+
+.animate-chart-reveal {
+  animation: chart-reveal-up 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring-subtle 3.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-chart-reveal,
+  .animate-pulse-ring {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,10 +1,12 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import Link from "next/link";
-import { Download, Check } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { Download, Check, BarChart3, Flame, BookOpen } from "lucide-react";
 import InstallOfflineModal from "./InstallOfflineModal";
 import { offlineDownloadManager, DownloadProgress, PackStatus } from "@/lib/offlineDownloadManager";
+import { progressManager, useProgressStore } from "@/lib/progressManager";
 import { Language } from "@/types";
 
 interface HeaderProps {
@@ -27,12 +29,33 @@ export default function Header({
   onExternalModalHandled,
   targetModalLang,
 }: HeaderProps) {
+  const pathname = usePathname();
+  const isOnProgressPage = pathname?.startsWith("/progress");
+
   const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [isInstalled, setIsInstalled] = useState(false);
   const [showInstallModal, setShowInstallModal] = useState(false);
   const [packStatus, setPackStatus] = useState<PackStatus | null>(null);
   const [japaneseHasUpdate, setJapaneseHasUpdate] = useState(false);
   const [activeProgress, setActiveProgress] = useState<DownloadProgress | null>(null);
+
+  const progressStore = useProgressStore();
+  const { completedForLang, currentStreak, hasAnyActivity } = useMemo(() => {
+    const storiesForLang = Object.values(progressStore.stories).filter(
+      (s) => s.language === currentLanguage
+    );
+    const completed = storiesForLang.filter((s) => s.status === "completed").length;
+    const inProg = storiesForLang.filter((s) => s.status === "in_progress").length;
+    const vocabCount = Object.values(progressStore.vocabulary).filter(
+      (v) => v.language === currentLanguage
+    ).length;
+    const streak = progressManager.getStreakMetrics().currentStreak;
+    return {
+      completedForLang: completed,
+      currentStreak: streak,
+      hasAnyActivity: completed > 0 || inProg > 0 || vocabCount > 0 || streak > 0,
+    };
+  }, [progressStore, currentLanguage]);
 
   useEffect(() => {
     if (externalOpenModal) {
@@ -45,9 +68,7 @@ export default function Header({
   }, [externalOpenModal, targetModalLang, onLanguageChange, onExternalModalHandled]);
 
   useEffect(() => {
-    // Register service worker for offline support & installability
     if (typeof window !== "undefined" && "serviceWorker" in navigator) {
-      // Purge legacy app shell caches from previous builds
       if ("caches" in window) {
         caches.delete("polyglot-reader-v4").catch(() => {});
         caches.delete("polyglot-reader-v3").catch(() => {});
@@ -69,7 +90,6 @@ export default function Header({
       });
     }
 
-    // Check if already in standalone display mode
     if (typeof window !== "undefined") {
       const isStandalone =
         window.matchMedia("(display-mode: standalone)").matches ||
@@ -98,7 +118,6 @@ export default function Header({
     };
   }, []);
 
-  // Check language pack status on mount and when language changes
   useEffect(() => {
     let mounted = true;
     offlineDownloadManager
@@ -139,7 +158,9 @@ export default function Header({
   };
 
   const isDownloading = activeProgress && activeProgress.stage === "downloading";
-  const hasAudioUpdate = Boolean(packStatus?.hasAudioUpdate || (currentLanguage === "japanese" && japaneseHasUpdate));
+  const hasAudioUpdate = Boolean(
+    packStatus?.hasAudioUpdate || (currentLanguage === "japanese" && japaneseHasUpdate)
+  );
   const isOfflineReady = packStatus?.isTextComplete && packStatus?.isAudioComplete && !hasAudioUpdate;
 
   return (
@@ -163,56 +184,99 @@ export default function Header({
             </Link>
           </div>
 
-          {/* Right Header Actions */}
-          <div className="flex items-center gap-1 sm:gap-3 shrink-0">
-            {/* MD3 Language Segmented Switcher */}
+          {/* Right Header Actions & Navigation */}
+          <div className="flex items-center gap-1 sm:gap-2.5 shrink-0">
+            {/* MD3 Language Segmented Switcher (Typographic Monograms, Zero Emojis) */}
             <div className="flex items-center bg-[var(--md-sys-color-surface-container-high)] p-0.5 sm:p-1 rounded-full shadow-xs">
               <button
+                type="button"
                 onClick={() => onLanguageChange("mandarin")}
-                className={`flex items-center gap-1 sm:gap-1.5 px-2 sm:px-4 py-1 sm:py-1.5 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer min-h-[32px] sm:min-h-[36px] ${
+                className={`flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-xs font-bold transition-all duration-200 cursor-pointer min-h-[32px] sm:min-h-[36px] border-none ${
                   currentLanguage === "mandarin"
                     ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-xs"
                     : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                 }`}
                 aria-pressed={currentLanguage === "mandarin"}
               >
-                <span>🇨🇳</span>
+                <span className="font-cjk font-black text-[11px] tracking-tighter">漢</span>
                 <span className="hidden sm:inline">Mandarin (HSK)</span>
                 <span className="hidden min-[360px]:inline sm:hidden text-[11px]">HSK</span>
               </button>
               <button
+                type="button"
                 onClick={() => onLanguageChange("japanese")}
-                className={`flex items-center gap-1 sm:gap-1.5 px-2 sm:px-4 py-1 sm:py-1.5 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer min-h-[32px] sm:min-h-[36px] ${
+                className={`flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-xs font-bold transition-all duration-200 cursor-pointer min-h-[32px] sm:min-h-[36px] border-none ${
                   currentLanguage === "japanese"
                     ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-xs"
                     : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                 }`}
                 aria-pressed={currentLanguage === "japanese"}
               >
-                <span>🇯🇵</span>
+                <span className="font-cjk font-black text-[11px] tracking-tighter">日</span>
                 <span className="hidden sm:inline">Japanese (JLPT)</span>
                 <span className="hidden min-[360px]:inline sm:hidden text-[11px]">JLPT</span>
               </button>
               <button
+                type="button"
                 onClick={() => onLanguageChange("russian")}
-                className={`flex items-center gap-1 sm:gap-1.5 px-2 sm:px-4 py-1 sm:py-1.5 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer min-h-[32px] sm:min-h-[36px] ${
+                className={`flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-xs font-bold transition-all duration-200 cursor-pointer min-h-[32px] sm:min-h-[36px] border-none ${
                   currentLanguage === "russian"
                     ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-xs"
                     : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                 }`}
                 aria-pressed={currentLanguage === "russian"}
               >
-                <span>🇷🇺</span>
+                <span className="font-montserrat font-black text-[10px] tracking-tighter">РУ</span>
                 <span className="hidden sm:inline">Russian (ТРКИ)</span>
                 <span className="hidden min-[360px]:inline sm:hidden text-[11px]">ТРКИ</span>
               </button>
             </div>
 
+            {/* Primary Navigation Link: Progress Page vs Library */}
+            {isOnProgressPage && (
+              <Link
+                href="/"
+                className="flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-xs font-bold tracking-tight transition-all duration-200 cursor-pointer min-h-[32px] sm:min-h-[36px] shadow-xs bg-[var(--md-sys-color-surface-container-high)] hover:bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-surface)] hover:text-[var(--md-sys-color-on-primary)]"
+                aria-label="Return to Story Library"
+              >
+                <BookOpen className="w-3.5 h-3.5 shrink-0" />
+                <span className="hidden md:inline">Library</span>
+              </Link>
+            )}
+
+            <Link
+              href="/progress"
+              className={`flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-xs font-bold tracking-tight transition-all duration-200 cursor-pointer min-h-[32px] sm:min-h-[36px] shadow-xs active:scale-95 ${
+                isOnProgressPage
+                  ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)]"
+                  : hasAnyActivity
+                  ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] hover:opacity-95"
+                  : "bg-[var(--md-sys-color-surface-container-high)] hover:bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-surface)] hover:text-[var(--md-sys-color-on-secondary)]"
+              }`}
+              aria-label="Navigate to Growth and Progress Page"
+              aria-current={isOnProgressPage ? "page" : undefined}
+              title="Observe your reading growth, charts, and vocabulary mastery"
+            >
+              {currentStreak > 0 ? (
+                <Flame className="w-3.5 h-3.5 shrink-0" />
+              ) : (
+                <BarChart3 className="w-3.5 h-3.5 shrink-0" />
+              )}
+              <span className="hidden md:inline">Progress</span>
+              {hasAnyActivity ? (
+                <span className="text-[11px] font-mono font-bold tabular-nums px-1.5 py-0.2 rounded-full bg-black/15">
+                  {currentStreak > 0 ? `${currentStreak}D` : `${completedForLang}`}
+                </span>
+              ) : (
+                <span className="hidden min-[360px]:inline md:hidden text-[11px]">Progress</span>
+              )}
+            </Link>
+
             {/* Install & Offline Pack Button */}
             <button
               type="button"
               onClick={handleInstallClick}
-              className={`flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-xs font-semibold tracking-tight transition-all duration-200 cursor-pointer min-h-[32px] sm:min-h-[36px] shadow-xs active:scale-95 ${
+              className={`flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-xs font-bold tracking-tight transition-all duration-200 cursor-pointer min-h-[32px] sm:min-h-[36px] shadow-xs active:scale-95 border-none ${
                 isDownloading || isOfflineReady || isInstalled
                   ? "bg-[var(--md-sys-color-primary-container)] text-[var(--md-sys-color-on-primary-container)]"
                   : "bg-[var(--md-sys-color-surface-container-high)] hover:bg-[var(--md-sys-color-primary-container)] text-[var(--md-sys-color-on-surface)] hover:text-[var(--md-sys-color-on-primary-container)]"
@@ -223,20 +287,20 @@ export default function Header({
               {isDownloading ? (
                 <>
                   <span className="w-2.5 h-2.5 rounded-full bg-[var(--md-sys-color-primary)] animate-ping shrink-0" />
-                  <span className="hidden min-[360px]:inline text-[11px]">
+                  <span className="hidden min-[360px]:inline text-[11px] tabular-nums">
                     {activeProgress ? `${activeProgress.percentage.toFixed(0)}%` : "Downloading"}
                   </span>
                 </>
               ) : isOfflineReady ? (
                 <>
                   <Check className="w-3.5 h-3.5 text-[var(--md-sys-color-primary)] shrink-0" />
-                  <span className="hidden sm:inline font-medium">Offline Ready</span>
+                  <span className="hidden sm:inline font-bold">Offline Ready</span>
                   <span className="hidden min-[360px]:inline sm:hidden text-[11px]">Ready</span>
                 </>
               ) : isInstalled ? (
                 <>
                   <Check className="w-3.5 h-3.5 text-[var(--md-sys-color-primary)] shrink-0" />
-                  <span className="hidden sm:inline font-medium">Installed</span>
+                  <span className="hidden sm:inline font-bold">Installed</span>
                   <span className="hidden min-[360px]:inline sm:hidden text-[11px]">App</span>
                 </>
               ) : (
@@ -251,7 +315,6 @@ export default function Header({
         </div>
       </header>
 
-      {/* Comprehensive Install & Offline Audio Management Modal */}
       <InstallOfflineModal
         isOpen={showInstallModal}
         onClose={() => setShowInstallModal(false)}

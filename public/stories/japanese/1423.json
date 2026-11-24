@@ -602,93 +602,93 @@
       "text": "ある男が友達に言いました。",
       "text_en": "A man said to his friend, “This company treats me badly!",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとこ\" data-defn=\"おとこ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">男</span><rt>おとこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend/companion\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 0.0,
-      "end": 3.02,
-      "duration": 3.02
+      "start": 0.1,
+      "end": 3.201,
+      "duration": 3.101
     },
     {
       "id": "story_1423_p0_c1",
       "chunk_index": 1,
       "paragraph_index": 0,
       "sentence_index": 1,
-      "text": "「この会社は私を悪く扱います！私は辞めるつもりです。",
-      "text_en": "I’m going to quit.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きゅう\" data-defn=\"きゅう (word)\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいしゃ\" data-defn=\"かいしゃ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">会社</span><rt>かいしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わるく\" data-defn=\"bad/poor/undesirable; poor (quality)/inferior/insufficient (悪い)\" data-hsk=\"JLPT N5\"><span class=\"si\">悪く</span><rt>わるく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あつかい\" data-defn=\"to deal with (a person)/to treat/to handle/to take care of/to entertain; to deal with (扱う)\" data-hsk=\"JLPT N5\"><span class=\"si\">扱い</span><rt>あつかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やめる\" data-defn=\"to resign/to retire/to quit/to leave (one&#x27;s job, etc.)\" data-hsk=\"JLPT N5\"><span class=\"si\">辞める</span><rt>やめる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つもり\" data-defn=\"つもり (word)\" data-hsk=\"\"><span class=\"si\">つもり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 3.37,
-      "end": 9.29,
-      "duration": 5.92
+      "text": "「この会社は私を悪く扱います！",
+      "text_en": "A man said to his friend, “This company treats me badly!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいしゃ\" data-defn=\"company/corporation; workplace\" data-hsk=\"JLPT N5\"><span class=\"si\">会社</span><rt>かいしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わるく\" data-defn=\"bad/poor/undesirable; poor (quality)/inferior/insufficient (悪い)\" data-hsk=\"JLPT N5\"><span class=\"si\">悪く</span><rt>わるく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あつかい\" data-defn=\"to deal with (a person)/to treat/to handle/to take care of/to entertain; to deal with (扱う)\" data-hsk=\"JLPT N5\"><span class=\"si\">扱い</span><rt>あつかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>！",
+      "start": 3.151,
+      "end": 6.745,
+      "duration": 3.594
     },
     {
       "id": "story_1423_p0_c2",
       "chunk_index": 2,
       "paragraph_index": 0,
       "sentence_index": 2,
+      "text": "私は辞めるつもりです。",
+      "text_en": "I’m going to quit.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やめる\" data-defn=\"to resign/to retire/to quit/to leave (one&#x27;s job, etc.)\" data-hsk=\"JLPT N5\"><span class=\"si\">辞める</span><rt>やめる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つもり\" data-defn=\"intention/plan; conviction/belief\" data-hsk=\"\"><span class=\"si\">つもり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 6.745,
+      "end": 9.492,
+      "duration": 2.747
+    },
+    {
+      "id": "story_1423_p0_c3",
+      "chunk_index": 3,
+      "paragraph_index": 0,
+      "sentence_index": 3,
       "text": "彼らに復讐したい！」",
       "text_en": "I want to get back at them!”",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かれら\" data-defn=\"they/them\" data-hsk=\"\"><span class=\"si\">彼ら</span><rt>かれら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふくしゅう\" data-defn=\"revenge\" data-hsk=\"\"><span class=\"si\">復讐</span><rt>ふくしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たい\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たい</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
-      "start": 9.64,
-      "end": 11.99,
-      "duration": 2.35
+      "start": 9.492,
+      "end": 11.953,
+      "duration": 2.461
     },
     {
       "id": "story_1423_p1_c0",
-      "chunk_index": 3,
+      "chunk_index": 4,
       "paragraph_index": 1,
       "sentence_index": 0,
       "text": "友達は言いました。",
       "text_en": "His friend said, “I agree.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend/companion\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 12.59,
-      "end": 14.97,
-      "duration": 2.38
+      "start": 11.953,
+      "end": 14.245,
+      "duration": 2.292
     },
     {
       "id": "story_1423_p1_c1",
-      "chunk_index": 4,
+      "chunk_index": 5,
       "paragraph_index": 1,
       "sentence_index": 1,
       "text": "「私は賛成です。",
-      "text_en": "But quitting now isn’t a good idea, because the company won’t lose anything.”",
+      "text_en": "His friend said, “I agree.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さんせい\" data-defn=\"approval/agreement/support/favour/favor\" data-hsk=\"\"><span class=\"si\">賛成</span><rt>さんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 15.32,
-      "end": 17.77,
-      "duration": 2.45
+      "start": 14.245,
+      "end": 16.68,
+      "duration": 2.435
     },
     {
       "id": "story_1423_p1_c2",
-      "chunk_index": 5,
+      "chunk_index": 6,
       "paragraph_index": 1,
       "sentence_index": 2,
       "text": "でも、今辞めるのは良いアイデアではありません。",
       "text_en": "But quitting now isn’t a good idea, because the company won’t lose anything.”",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"でも\" data-defn=\"even / or something / but\" data-hsk=\"JLPT N5\"><span class=\"si\">でも</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いま\" data-defn=\"now / at present\" data-hsk=\"JLPT N5\"><span class=\"si\">今</span><rt>いま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やめる\" data-defn=\"to resign/to retire/to quit/to leave (one&#x27;s job, etc.)\" data-hsk=\"JLPT N5\"><span class=\"si\">辞める</span><rt>やめる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あいであ\" data-defn=\"idea\" data-hsk=\"\"><span class=\"si\">アイデア</span><rt>あいであ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
-      "start": 18.12,
-      "end": 22.15,
-      "duration": 4.03
+      "start": 16.68,
+      "end": 21.042,
+      "duration": 4.362
     },
     {
       "id": "story_1423_p1_c3",
-      "chunk_index": 6,
-      "paragraph_index": 1,
-      "sentence_index": 3,
-      "text": "なぜなら、その会社は何も失わないからです。",
-      "text_en": "But quitting now isn’t a good idea, because the company won’t lose anything.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"なぜなら\" data-defn=\"because/the reason is/if you want to know why\" data-hsk=\"\"><span class=\"si\">なぜなら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"その (word)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいしゃ\" data-defn=\"かいしゃ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">会社</span><rt>かいしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"なに (word)\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うしなわ\" data-defn=\"to lose; to miss (a change, opportunity) (失う)\" data-hsk=\"JLPT N5\"><span class=\"si\">失わ</span><rt>うしなわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 22.5,
-      "end": 26.88,
-      "duration": 4.38
-    },
-    {
-      "id": "story_1423_p1_c4",
       "chunk_index": 7,
       "paragraph_index": 1,
-      "sentence_index": 4,
-      "text": "」",
+      "sentence_index": 3,
+      "text": "なぜなら、その会社は何も失わないからです。」",
       "text_en": "But quitting now isn’t a good idea, because the company won’t lose anything.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
-      "start": 27.23,
-      "end": 27.68,
-      "duration": 0.45
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"なぜなら\" data-defn=\"because/the reason is/if you want to know why\" data-hsk=\"\"><span class=\"si\">なぜなら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいしゃ\" data-defn=\"company/corporation; workplace\" data-hsk=\"JLPT N5\"><span class=\"si\">会社</span><rt>かいしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うしなわ\" data-defn=\"to lose; to miss (a change, opportunity) (失う)\" data-hsk=\"JLPT N5\"><span class=\"si\">失わ</span><rt>うしなわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 21.042,
+      "end": 25.534,
+      "duration": 4.492
     },
     {
       "id": "story_1423_p2_c0",
@@ -698,9 +698,9 @@
       "text": "男は尋ねました。",
       "text_en": "The man asked, “Then what should I do?”",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おとこ\" data-defn=\"おとこ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">男</span><rt>おとこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 28.28,
-      "end": 30.7,
-      "duration": 2.42
+      "start": 25.534,
+      "end": 27.93,
+      "duration": 2.396
     },
     {
       "id": "story_1423_p2_c1",
@@ -710,9 +710,9 @@
       "text": "「では、私は何をすべきですか？」",
       "text_en": "The man asked, “Then what should I do?”",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"では\" data-defn=\"then/well/so/well then; if not .../unless ...\" data-hsk=\"\"><span class=\"si\">では</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"なに (word)\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"す\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">す</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"べき\" data-defn=\"should/must/that one ought to/to be done; -able\" data-hsk=\"\"><span class=\"si\">べき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
-      "start": 31.05,
-      "end": 34.4,
-      "duration": 3.35
+      "start": 27.93,
+      "end": 31.563,
+      "duration": 3.633
     },
     {
       "id": "story_1423_p3_c0",
@@ -722,9 +722,9 @@
       "text": "友達は言いました。",
       "text_en": "His friend said, “I think you should work hard and build up a lot of clients first.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend/companion\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 35.0,
-      "end": 37.38,
-      "duration": 2.38
+      "start": 31.563,
+      "end": 33.854,
+      "duration": 2.292
     },
     {
       "id": "story_1423_p3_c1",
@@ -732,158 +732,134 @@
       "paragraph_index": 3,
       "sentence_index": 1,
       "text": "「私はあなたがまずたくさんの顧客を得るために一生懸命働くべきだと思います。",
-      "text_en": "Then quit and take those clients with you.”",
+      "text_en": "His friend said, “I think you should work hard and build up a lot of clients first.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まず\" data-defn=\"first (of all)/firstly/to begin with/before anything else; probably/most likely/almos\" data-hsk=\"\"><span class=\"si\">まず</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たくさん\" data-defn=\"たくさん (word)\" data-hsk=\"\"><span class=\"si\">たくさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こきゃく\" data-defn=\"こきゃく (word)\" data-hsk=\"JLPT N2\"><span class=\"si\">顧客</span><rt>こきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"える\" data-defn=\"to be able to .../can ...; to get/to acquire/to obtain/to procure/to earn/to win/to g\" data-hsk=\"JLPT N5\"><span class=\"si\">得る</span><rt>える</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょうけんめい\" data-defn=\"いっしょうけんめい (word)\" data-hsk=\"\"><span class=\"si\">一生懸命</span><rt>いっしょうけんめい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はたらく\" data-defn=\"to work/to labor/to labour; to function/to operate/to be effective/to work (i.e. ... \" data-hsk=\"JLPT N5\"><span class=\"si\">働く</span><rt>はたらく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"べき\" data-defn=\"should/must/that one ought to/to be done; -able\" data-hsk=\"\"><span class=\"si\">べき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもい\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do) (思う)\" data-hsk=\"JLPT N5\"><span class=\"si\">思い</span><rt>おもい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 37.73,
-      "end": 45.01,
-      "duration": 7.28
+      "start": 33.854,
+      "end": 40.82,
+      "duration": 6.966
     },
     {
       "id": "story_1423_p3_c2",
       "chunk_index": 12,
       "paragraph_index": 3,
       "sentence_index": 2,
-      "text": "それから辞めて、その顧客を連れて行きなさい。",
+      "text": "それから辞めて、その顧客を連れて行きなさい。」",
       "text_en": "Then quit and take those clients with you.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"それから\" data-defn=\"それから (word)\" data-hsk=\"\"><span class=\"si\">それから</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やめ\" data-defn=\"to resign/to retire/to quit/to leave (one&#x27;s job, etc.) (辞める)\" data-hsk=\"JLPT N5\"><span class=\"si\">辞め</span><rt>やめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"その (word)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こきゃく\" data-defn=\"こきゃく (word)\" data-hsk=\"JLPT N2\"><span class=\"si\">顧客</span><rt>こきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つれ\" data-defn=\"to take (someone) with one/to bring along/to go with/to be accompanied by (連れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">連れ</span><rt>つれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なさい\" data-defn=\"to do (なさる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なさい</span><rt></rt></ruby>。",
-      "start": 45.36,
-      "end": 49.56,
-      "duration": 4.2
-    },
-    {
-      "id": "story_1423_p3_c3",
-      "chunk_index": 13,
-      "paragraph_index": 3,
-      "sentence_index": 3,
-      "text": "」",
-      "text_en": "Then quit and take those clients with you.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
-      "start": 49.91,
-      "end": 50.36,
-      "duration": 0.45
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"それから\" data-defn=\"and then/after that\" data-hsk=\"\"><span class=\"si\">それから</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やめ\" data-defn=\"to resign/to retire/to quit/to leave (one&#x27;s job, etc.) (辞める)\" data-hsk=\"JLPT N5\"><span class=\"si\">辞め</span><rt>やめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こきゃく\" data-defn=\"customer/client/patron\" data-hsk=\"\"><span class=\"si\">顧客</span><rt>こきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つれ\" data-defn=\"to take (someone) with one/to bring along/to go with/to be accompanied by (連れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">連れ</span><rt>つれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なさい\" data-defn=\"to do (なさる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なさい</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 40.82,
+      "end": 45.26,
+      "duration": 4.44
     },
     {
       "id": "story_1423_p4_c0",
-      "chunk_index": 14,
+      "chunk_index": 13,
       "paragraph_index": 4,
       "sentence_index": 0,
       "text": "男は友達の言っていることが正しいと思いました。",
       "text_en": "The man thought his friend was right, so he worked hard.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おとこ\" data-defn=\"おとこ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">男</span><rt>おとこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend/companion\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっっ\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言っ</span><rt>いっっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ただしい\" data-defn=\"right/correct; proper/righteous/just/honest/truthful/lawful\" data-hsk=\"JLPT N5\"><span class=\"si\">正しい</span><rt>ただしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもい\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do) (思う)\" data-hsk=\"JLPT N5\"><span class=\"si\">思い</span><rt>おもい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 50.96,
-      "end": 55.66,
-      "duration": 4.7
+      "start": 45.26,
+      "end": 49.909,
+      "duration": 4.648
     },
     {
       "id": "story_1423_p4_c1",
-      "chunk_index": 15,
+      "chunk_index": 14,
       "paragraph_index": 4,
       "sentence_index": 1,
       "text": "だから、彼は一生懸命働きました。",
-      "text_en": "A year later, he had a lot of clients.",
+      "text_en": "The man thought his friend was right, so he worked hard.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"だから\" data-defn=\"so/therefore/accordingly/consequently/on those grounds/that is why/for that reason; l\" data-hsk=\"\"><span class=\"si\">だから</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あれ\" data-defn=\"あれ (word)\" data-hsk=\"\"><span class=\"si\">彼</span><rt>あれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょうけんめい\" data-defn=\"いっしょうけんめい (word)\" data-hsk=\"\"><span class=\"si\">一生懸命</span><rt>いっしょうけんめい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はたらき\" data-defn=\"to work/to labor/to labour; to function/to operate/to be effective/to work (i.e. ...  (働く)\" data-hsk=\"JLPT N5\"><span class=\"si\">働き</span><rt>はたらき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 56.01,
-      "end": 59.68,
-      "duration": 3.67
+      "start": 49.909,
+      "end": 54.049,
+      "duration": 4.141
     },
     {
       "id": "story_1423_p4_c2",
-      "chunk_index": 16,
+      "chunk_index": 15,
       "paragraph_index": 4,
       "sentence_index": 2,
       "text": "一年後、彼はたくさんの顧客を持っていました。",
       "text_en": "A year later, he had a lot of clients.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"いちねん\" data-defn=\"いちねん (word)\" data-hsk=\"\"><span class=\"si\">一年</span><rt>いちねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のち\" data-defn=\"のち (word)\" data-hsk=\"\"><span class=\"si\">後</span><rt>のち</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あれ\" data-defn=\"あれ (word)\" data-hsk=\"\"><span class=\"si\">彼</span><rt>あれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たくさん\" data-defn=\"たくさん (word)\" data-hsk=\"\"><span class=\"si\">たくさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こきゃく\" data-defn=\"こきゃく (word)\" data-hsk=\"JLPT N2\"><span class=\"si\">顧客</span><rt>こきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 60.03,
-      "end": 64.41,
-      "duration": 4.38
+      "start": 54.049,
+      "end": 58.724,
+      "duration": 4.674
     },
     {
       "id": "story_1423_p5_c0",
-      "chunk_index": 17,
+      "chunk_index": 16,
       "paragraph_index": 5,
       "sentence_index": 0,
       "text": "次に彼らが会ったとき、友達は言いました。",
       "text_en": "The next time they met, his friend said, “Now’s the perfect time to get back at the company.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"つぎに\" data-defn=\"つぎに (word)\" data-hsk=\"\"><span class=\"si\">次に</span><rt>つぎに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれら\" data-defn=\"they/them\" data-hsk=\"\"><span class=\"si\">彼ら</span><rt>かれら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あっ\" data-defn=\"to meet/to encounter/to see; to have an accident/to have a bad experience (会う)\" data-hsk=\"JLPT N5\"><span class=\"si\">会っ</span><rt>あっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とき\" data-defn=\"とき (word)\" data-hsk=\"\"><span class=\"si\">とき</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend/companion\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 65.01,
-      "end": 69.13,
-      "duration": 4.12
+      "start": 58.724,
+      "end": 63.06,
+      "duration": 4.336
     },
     {
       "id": "story_1423_p5_c1",
-      "chunk_index": 18,
+      "chunk_index": 17,
       "paragraph_index": 5,
       "sentence_index": 1,
       "text": "「今がその会社に復讐する完璧な時期です。",
-      "text_en": "Quit right away!”",
+      "text_en": "The next time they met, his friend said, “Now’s the perfect time to get back at the company.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いま\" data-defn=\"now / at present\" data-hsk=\"JLPT N5\"><span class=\"si\">今</span><rt>いま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"その (word)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいしゃ\" data-defn=\"かいしゃ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">会社</span><rt>かいしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふくしゅう\" data-defn=\"revenge\" data-hsk=\"\"><span class=\"si\">復讐</span><rt>ふくしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんぺき\" data-defn=\"perfect/complete/flawless\" data-hsk=\"\"><span class=\"si\">完璧</span><rt>かんぺき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じき\" data-defn=\"time/season/period/phase/stage\" data-hsk=\"\"><span class=\"si\">時期</span><rt>じき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 69.48,
-      "end": 73.76,
-      "duration": 4.28
+      "start": 63.06,
+      "end": 67.396,
+      "duration": 4.336
     },
     {
       "id": "story_1423_p5_c2",
-      "chunk_index": 19,
+      "chunk_index": 18,
       "paragraph_index": 5,
       "sentence_index": 2,
       "text": "すぐに辞めなさい！」",
       "text_en": "Quit right away!”",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すぐ\" data-defn=\"すぐ (word)\" data-hsk=\"\"><span class=\"si\">すぐ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やめ\" data-defn=\"to resign/to retire/to quit/to leave (one&#x27;s job, etc.) (辞める)\" data-hsk=\"JLPT N5\"><span class=\"si\">辞め</span><rt>やめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なさい\" data-defn=\"to do (なさる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なさい</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
-      "start": 74.11,
-      "end": 76.28,
-      "duration": 2.17
+      "start": 67.396,
+      "end": 69.57,
+      "duration": 2.174
     },
     {
       "id": "story_1423_p6_c0",
-      "chunk_index": 20,
+      "chunk_index": 19,
       "paragraph_index": 6,
       "sentence_index": 0,
       "text": "男は微笑んで言いました。",
       "text_en": "The man smiled and said, “The manager told me he’s planning to make me his assistant.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おとこ\" data-defn=\"おとこ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">男</span><rt>おとこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほほえん\" data-defn=\"to smile (微笑む)\" data-hsk=\"JLPT N5\"><span class=\"si\">微笑ん</span><rt>ほほえん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 76.88,
-      "end": 79.68,
-      "duration": 2.8
+      "start": 69.57,
+      "end": 72.409,
+      "duration": 2.839
     },
     {
       "id": "story_1423_p6_c1",
-      "chunk_index": 21,
+      "chunk_index": 20,
       "paragraph_index": 6,
       "sentence_index": 1,
       "text": "「マネージャーは私を助手にしようとしていると教えてくれました。",
-      "text_en": "I don’t want to quit anymore.”",
+      "text_en": "The man smiled and said, “The manager told me he’s planning to make me his assistant.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まねーじゃー\" data-defn=\"manager (e.g. of a business, an idol, etc.); in a sports team (esp. at school) someon\" data-hsk=\"\"><span class=\"si\">マネージャー</span><rt>まねーじゃー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょしゅ\" data-defn=\"assistant/helper; assistant (to a professor)\" data-hsk=\"\"><span class=\"si\">助手</span><rt>じょしゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しよ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">しよ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おしえ\" data-defn=\"to teach/to instruct; to tell/to inform (教える)\" data-hsk=\"JLPT N5\"><span class=\"si\">教え</span><rt>おしえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くれ\" data-defn=\"to give/to let (one) have; to give (くれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">くれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 80.03,
-      "end": 85.28,
-      "duration": 5.25
+      "start": 72.409,
+      "end": 77.656,
+      "duration": 5.247
     },
     {
       "id": "story_1423_p6_c2",
-      "chunk_index": 22,
+      "chunk_index": 21,
       "paragraph_index": 6,
       "sentence_index": 2,
-      "text": "もう辞めたくありません。",
+      "text": "もう辞めたくありません。」",
       "text_en": "I don’t want to quit anymore.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"もう\" data-defn=\"もう (word)\" data-hsk=\"\"><span class=\"si\">もう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やめ\" data-defn=\"to resign/to retire/to quit/to leave (one&#x27;s job, etc.) (辞める)\" data-hsk=\"JLPT N5\"><span class=\"si\">辞め</span><rt>やめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たく\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
-      "start": 85.63,
-      "end": 88.11,
-      "duration": 2.48
-    },
-    {
-      "id": "story_1423_p6_c3",
-      "chunk_index": 23,
-      "paragraph_index": 6,
-      "sentence_index": 3,
-      "text": "」",
-      "text_en": "I don’t want to quit anymore.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
-      "start": 88.46,
-      "end": 88.91,
-      "duration": 0.45
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"もう\" data-defn=\"now/soon/shortly/before long/presently; already/yet/by now/(not) anymore\" data-hsk=\"\"><span class=\"si\">もう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やめ\" data-defn=\"to resign/to retire/to quit/to leave (one&#x27;s job, etc.) (辞める)\" data-hsk=\"JLPT N5\"><span class=\"si\">辞め</span><rt>やめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たく\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 77.656,
+      "end": 80.156,
+      "duration": 2.5
     }
   ],
-  "total_chunks": 24,
+  "total_chunks": 22,
   "audio_duration": 89.16,
   "has_chunk_audio": true
 }

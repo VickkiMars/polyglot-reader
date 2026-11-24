@@ -332,9 +332,9 @@
       "text": "明日は私の母の誕生日です。",
       "text_en": "Tomorrow is my mother's birthday.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あした\" data-defn=\"あした (word)\" data-hsk=\"\"><span class=\"si\">明日</span><rt>あした</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はは\" data-defn=\"はは (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">母</span><rt>はは</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たんじょう\" data-defn=\"たんじょう (word)\" data-hsk=\"\"><span class=\"si\">誕生</span><rt>たんじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にち\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 0.0,
-      "end": 3.48,
-      "duration": 3.48
+      "start": 0.1,
+      "end": 3.644,
+      "duration": 3.544
     },
     {
       "id": "story_1448_p0_c1",
@@ -344,9 +344,9 @@
       "text": "彼女は55歳になります。",
       "text_en": "She is turning 55.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"55とし\" data-defn=\"55歳 (number / counter)\" data-hsk=\"\"><span class=\"si\">55歳</span><rt>55とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 3.83,
-      "end": 6.93,
-      "duration": 3.1
+      "start": 3.594,
+      "end": 6.693,
+      "duration": 3.099
     },
     {
       "id": "story_1448_p0_c2",
@@ -356,9 +356,9 @@
       "text": "彼女には姉が一人と弟が二人います。",
       "text_en": "She has an older sister and two younger brothers.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あね\" data-defn=\"あね (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">姉</span><rt>あね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとり\" data-defn=\"one person / alone\" data-hsk=\"JLPT N5\"><span class=\"si\">一人</span><rt>ひとり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとうと\" data-defn=\"おとうと (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">弟</span><rt>おとうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふたり\" data-defn=\"two people / pair / both\" data-hsk=\"JLPT N5\"><span class=\"si\">二人</span><rt>ふたり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 7.28,
-      "end": 11.28,
-      "duration": 4.0
+      "start": 6.693,
+      "end": 11.055,
+      "duration": 4.362
     },
     {
       "id": "story_1448_p0_c3",
@@ -368,9 +368,9 @@
       "text": "彼女はコーヒーが好きではありませんが、果物が大好きです。",
       "text_en": "She doesn't like coffee, but she loves fruit.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"コーヒー\" data-defn=\"コーヒー (loanword / name)\" data-hsk=\"\"><span class=\"si\">コーヒー</span><rt>コーヒー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"すき (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"くだもの\" data-defn=\"くだもの (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">果物</span><rt>くだもの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だいすき\" data-defn=\"だいすき (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">大好き</span><rt>だいすき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 11.63,
-      "end": 16.83,
-      "duration": 5.2
+      "start": 11.055,
+      "end": 16.354,
+      "duration": 5.299
     },
     {
       "id": "story_1448_p0_c4",
@@ -380,9 +380,9 @@
       "text": "彼女は病院で医者として働いています。",
       "text_en": "She works at a hospital as a doctor.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"びょういん\" data-defn=\"びょういん (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">病院</span><rt>びょういん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いしゃ\" data-defn=\"いしゃ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">医者</span><rt>いしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"として\" data-defn=\"として (word)\" data-hsk=\"\"><span class=\"si\">として</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はたらい\" data-defn=\"to work/to labor/to labour; to function/to operate/to be effective/to work (i.e. ...  (働く)\" data-hsk=\"JLPT N5\"><span class=\"si\">働い</span><rt>はたらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 17.18,
-      "end": 21.06,
-      "duration": 3.88
+      "start": 16.354,
+      "end": 20.286,
+      "duration": 3.932
     },
     {
       "id": "story_1448_p0_c5",
@@ -392,9 +392,9 @@
       "text": "彼女は毎日忙しく、長い時間働いています。",
       "text_en": "She is busy every day and works long hours.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まいにち\" data-defn=\"まいにち (word)\" data-hsk=\"\"><span class=\"si\">毎日</span><rt>まいにち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いそがしく\" data-defn=\"busy/occupied/hectic; restless/hurried/fidgety (忙しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">忙しく</span><rt>いそがしく</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ながい\" data-defn=\"long (distance, length); long (time)/protracted/prolonged\" data-hsk=\"JLPT N5\"><span class=\"si\">長い</span><rt>ながい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じかん\" data-defn=\"じかん (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">時間</span><rt>じかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はたらい\" data-defn=\"to work/to labor/to labour; to function/to operate/to be effective/to work (i.e. ...  (働く)\" data-hsk=\"JLPT N5\"><span class=\"si\">働い</span><rt>はたらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 21.41,
-      "end": 26.24,
-      "duration": 4.83
+      "start": 20.286,
+      "end": 25.26,
+      "duration": 4.974
     },
     {
       "id": "story_1448_p0_c6",
@@ -404,9 +404,9 @@
       "text": "時々、彼女は午後6時に仕事が終わりますが、時には午後10時まで終わりません。",
       "text_en": "Sometimes she gets off work at 6 p.m., and sometimes not until 10 p.m.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ときどき\" data-defn=\"sometimes/occasionally/at times/from time to time/now and then/once in a while/at int\" data-hsk=\"\"><span class=\"si\">時々</span><rt>ときどき</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごご\" data-defn=\"ごご (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">午後</span><rt>ごご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"6とき\" data-defn=\"6時 (number / counter)\" data-hsk=\"\"><span class=\"si\">6時</span><rt>6とき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"しごと (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわり\" data-defn=\"to end/to come to an end/to close/to finish (終わる)\" data-hsk=\"JLPT N4\"><span class=\"si\">終わり</span><rt>おわり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ときには\" data-defn=\"at times/occasionally\" data-hsk=\"\"><span class=\"si\">時には</span><rt>ときには</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごご\" data-defn=\"ごご (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">午後</span><rt>ごご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"10とき\" data-defn=\"10時 (number / counter)\" data-hsk=\"\"><span class=\"si\">10時</span><rt>10とき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まで\" data-defn=\"until / as far as\" data-hsk=\"JLPT N5\"><span class=\"si\">まで</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわり\" data-defn=\"to end/to come to an end/to close/to finish (終わる)\" data-hsk=\"JLPT N4\"><span class=\"si\">終わり</span><rt>おわり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
-      "start": 26.59,
-      "end": 34.19,
-      "duration": 7.6
+      "start": 25.26,
+      "end": 32.617,
+      "duration": 7.357
     },
     {
       "id": "story_1448_p0_c7",
@@ -416,9 +416,9 @@
       "text": "彼女は買い物も好きなので、店に行くのが大好きです。",
       "text_en": "She also likes shopping, so she loves going to stores.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいもの\" data-defn=\"かいもの (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">買い物</span><rt>かいもの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"すき (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"ので (word)\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みせ\" data-defn=\"みせ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">店</span><rt>みせ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だいすき\" data-defn=\"だいすき (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">大好き</span><rt>だいすき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 34.54,
-      "end": 39.57,
-      "duration": 5.03
+      "start": 32.617,
+      "end": 37.578,
+      "duration": 4.961
     }
   ],
   "total_chunks": 8,

@@ -315,84 +315,84 @@
       "chunk_index": 0,
       "paragraph_index": 0,
       "sentence_index": 0,
-      "text": "A: もしもし？あんたはどこにいるの？君は本を持ってこなかった！",
+      "text": "A: もしもし？",
       "text_en": "A: Hello?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ゆう\" data-defn=\"ゆう (word)\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"もしもし\" data-defn=\"もしもし (word)\" data-hsk=\"\"><span class=\"si\">もしもし</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"あんた\" data-defn=\"you\" data-hsk=\"\"><span class=\"si\">あんた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どこ\" data-defn=\"どこ (word)\" data-hsk=\"\"><span class=\"si\">どこ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"くん\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>くん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほん\" data-defn=\"counter for long cylindrical items\" data-hsk=\"JLPT N5\"><span class=\"si\">本</span><rt>ほん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こ\" data-defn=\"to reel/to wind/to spin (thread); to turn (pages)/to flip through (a book)/to leaf th (くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">こ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なかっ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>！",
-      "start": 0.0,
-      "end": 5.55,
-      "duration": 5.55
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"もしもし\" data-defn=\"hello (e.g. on phone); excuse me! (when calling out to someone)\" data-hsk=\"\"><span class=\"si\">もしもし</span><rt></rt></ruby>？",
+      "start": 0.1,
+      "end": 2.237,
+      "duration": 2.138
     },
     {
       "id": "story_2287_p0_c1",
       "chunk_index": 1,
       "paragraph_index": 0,
       "sentence_index": 1,
-      "text": "A: もしもし？あんたはどこにいるの？君は本を持ってこなかった！",
+      "text": "あんたはどこにいるの？",
       "text_en": "Where are you?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"もしもし\" data-defn=\"hello (e.g. on phone); excuse me! (when calling out to someone)\" data-hsk=\"\"><span class=\"si\">もしもし</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"あんた\" data-defn=\"you\" data-hsk=\"\"><span class=\"si\">あんた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どこ\" data-defn=\"where/what place; how much (long, far)/what extent\" data-hsk=\"\"><span class=\"si\">どこ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"くん\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>くん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほん\" data-defn=\"counter for long cylindrical items\" data-hsk=\"JLPT N5\"><span class=\"si\">本</span><rt>ほん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こ\" data-defn=\"to reel/to wind/to spin (thread); to turn (pages)/to flip through (a book)/to leaf th (くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">こ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なかっ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>！",
-      "start": 5.9,
-      "end": 11.45,
-      "duration": 5.55
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あんた\" data-defn=\"you\" data-hsk=\"\"><span class=\"si\">あんた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どこ\" data-defn=\"where/what place; how much (long, far)/what extent\" data-hsk=\"\"><span class=\"si\">どこ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？",
+      "start": 2.188,
+      "end": 4.557,
+      "duration": 2.37
     },
     {
       "id": "story_2287_p0_c2",
       "chunk_index": 2,
       "paragraph_index": 0,
       "sentence_index": 2,
-      "text": "A: もしもし？あんたはどこにいるの？君は本を持ってこなかった！",
+      "text": "君は本を持ってこなかった！",
       "text_en": "You didn't bring your books!",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"もしもし\" data-defn=\"hello (e.g. on phone); excuse me! (when calling out to someone)\" data-hsk=\"\"><span class=\"si\">もしもし</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"あんた\" data-defn=\"you\" data-hsk=\"\"><span class=\"si\">あんた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どこ\" data-defn=\"where/what place; how much (long, far)/what extent\" data-hsk=\"\"><span class=\"si\">どこ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"くん\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>くん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほん\" data-defn=\"counter for long cylindrical items\" data-hsk=\"JLPT N5\"><span class=\"si\">本</span><rt>ほん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こ\" data-defn=\"to reel/to wind/to spin (thread); to turn (pages)/to flip through (a book)/to leaf th (くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">こ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なかっ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>！",
-      "start": 11.8,
-      "end": 17.35,
-      "duration": 5.55
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"くん\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>くん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほん\" data-defn=\"counter for long cylindrical items\" data-hsk=\"JLPT N5\"><span class=\"si\">本</span><rt>ほん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こ\" data-defn=\"to reel/to wind/to spin (thread); to turn (pages)/to flip through (a book)/to leaf th (くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">こ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なかっ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>！",
+      "start": 4.557,
+      "end": 7.448,
+      "duration": 2.891
     },
     {
       "id": "story_2287_p1_c0",
       "chunk_index": 3,
       "paragraph_index": 1,
       "sentence_index": 0,
-      "text": "B: 何？これは誰？",
+      "text": "B: 何？",
       "text_en": "B: What?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ベル\" data-defn=\"ベル (word)\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"なに (word)\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だれ\" data-defn=\"だれ (word)\" data-hsk=\"\"><span class=\"si\">誰</span><rt>だれ</rt></ruby>？",
-      "start": 17.95,
-      "end": 20.03,
-      "duration": 2.08
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby>？",
+      "start": 7.448,
+      "end": 9.362,
+      "duration": 1.914
     },
     {
       "id": "story_2287_p1_c1",
       "chunk_index": 4,
       "paragraph_index": 1,
       "sentence_index": 1,
-      "text": "B: 何？これは誰？",
+      "text": "これは誰？",
       "text_en": "Who is this?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だれ\" data-defn=\"who\" data-hsk=\"\"><span class=\"si\">誰</span><rt>だれ</rt></ruby>？",
-      "start": 20.38,
-      "end": 22.46,
-      "duration": 2.08
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だれ\" data-defn=\"who\" data-hsk=\"\"><span class=\"si\">誰</span><rt>だれ</rt></ruby>？",
+      "start": 9.362,
+      "end": 11.146,
+      "duration": 1.784
     },
     {
       "id": "story_2287_p2_c0",
       "chunk_index": 5,
       "paragraph_index": 2,
       "sentence_index": 0,
-      "text": "A: 君のママよ！私には君の本が家に見える。",
+      "text": "A: 君のママよ！",
       "text_en": "A: It's your mom!",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ゆう\" data-defn=\"ゆう (word)\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"くん\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>くん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まま\" data-defn=\"mama/mamma/mom/mommy/mum/mummy/mother; female proprietress (of a bar, etc.)\" data-hsk=\"\"><span class=\"si\">ママ</span><rt>まま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くん\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>くん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほん\" data-defn=\"counter for long cylindrical items\" data-hsk=\"JLPT N5\"><span class=\"si\">本</span><rt>ほん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"いえ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みえる\" data-defn=\"to be seen/to be in sight; to look/to seem/to appear\" data-hsk=\"JLPT N5\"><span class=\"si\">見える</span><rt>みえる</rt></ruby>。",
-      "start": 23.06,
-      "end": 28.06,
-      "duration": 5.0
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"くん\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>くん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まま\" data-defn=\"mama/mamma/mom/mommy/mum/mummy/mother; female proprietress (of a bar, etc.)\" data-hsk=\"\"><span class=\"si\">ママ</span><rt>まま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>！",
+      "start": 11.146,
+      "end": 13.555,
+      "duration": 2.409
     },
     {
       "id": "story_2287_p2_c1",
       "chunk_index": 6,
       "paragraph_index": 2,
       "sentence_index": 1,
-      "text": "君はそれらを忘れたんでしょ？",
+      "text": "私には君の本が家に見える。",
       "text_en": "I can see your books at home.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"くん\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>くん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"それら\" data-defn=\"those (near the second person)\" data-hsk=\"\"><span class=\"si\">それら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わすれ\" data-defn=\"to forget/to leave carelessly/to be forgetful of/to forget about/to forget (an articl (忘れる)\" data-hsk=\"JLPT N4\"><span class=\"si\">忘れ</span><rt>わすれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でしょ\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でしょ</span><rt></rt></ruby>？",
-      "start": 28.41,
-      "end": 31.43,
-      "duration": 3.02
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くん\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>くん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほん\" data-defn=\"counter for long cylindrical items\" data-hsk=\"JLPT N5\"><span class=\"si\">本</span><rt>ほん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みえる\" data-defn=\"to be seen/to be in sight; to look/to seem/to appear\" data-hsk=\"JLPT N5\"><span class=\"si\">見える</span><rt>みえる</rt></ruby>。",
+      "start": 13.555,
+      "end": 16.979,
+      "duration": 3.424
     },
     {
       "id": "story_2287_p2_c2",
@@ -402,33 +402,33 @@
       "text": "君はそれらを忘れたんでしょ？",
       "text_en": "You forgot them, didn't you?",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"くん\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>くん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"それら\" data-defn=\"those (near the second person)\" data-hsk=\"\"><span class=\"si\">それら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わすれ\" data-defn=\"to forget/to leave carelessly/to be forgetful of/to forget about/to forget (an articl (忘れる)\" data-hsk=\"JLPT N4\"><span class=\"si\">忘れ</span><rt>わすれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でしょ\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でしょ</span><rt></rt></ruby>？",
-      "start": 31.78,
-      "end": 34.8,
-      "duration": 3.02
+      "start": 16.979,
+      "end": 20.052,
+      "duration": 3.073
     },
     {
       "id": "story_2287_p3_c0",
       "chunk_index": 8,
       "paragraph_index": 3,
       "sentence_index": 0,
-      "text": "B: ママ！はい、私の本は家にある。",
+      "text": "B: ママ！",
       "text_en": "B: Mom!",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ベル\" data-defn=\"ベル (word)\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"まま\" data-defn=\"mama/mamma/mom/mommy/mum/mummy/mother; female proprietress (of a bar, etc.)\" data-hsk=\"\"><span class=\"si\">ママ</span><rt>まま</rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほん\" data-defn=\"counter for long cylindrical items\" data-hsk=\"JLPT N5\"><span class=\"si\">本</span><rt>ほん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"いえ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby>。",
-      "start": 35.4,
-      "end": 38.85,
-      "duration": 3.45
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"まま\" data-defn=\"mama/mamma/mom/mommy/mum/mummy/mother; female proprietress (of a bar, etc.)\" data-hsk=\"\"><span class=\"si\">ママ</span><rt>まま</rt></ruby>！",
+      "start": 20.052,
+      "end": 21.784,
+      "duration": 1.732
     },
     {
       "id": "story_2287_p3_c1",
       "chunk_index": 9,
       "paragraph_index": 3,
       "sentence_index": 1,
-      "text": "今日はそれらを持ってくる必要はない。",
+      "text": "はい、私の本は家にある。",
       "text_en": "Yes, my books are at home.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"きょう (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"それら\" data-defn=\"those (near the second person)\" data-hsk=\"\"><span class=\"si\">それら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くる\" data-defn=\"to reel/to wind/to spin (thread); to turn (pages)/to flip through (a book)/to leaf th\" data-hsk=\"JLPT N5\"><span class=\"si\">くる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひつよう\" data-defn=\"necessary/needed/essential/indispensable; necessity/need/requirement\" data-hsk=\"\"><span class=\"si\">必要</span><rt>ひつよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby>。",
-      "start": 39.2,
-      "end": 42.68,
-      "duration": 3.48
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほん\" data-defn=\"counter for long cylindrical items\" data-hsk=\"JLPT N5\"><span class=\"si\">本</span><rt>ほん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby>。",
+      "start": 21.784,
+      "end": 25.078,
+      "duration": 3.294
     },
     {
       "id": "story_2287_p3_c2",
@@ -438,9 +438,9 @@
       "text": "今日はそれらを持ってくる必要はない。",
       "text_en": "I don't need to bring them today.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"それら\" data-defn=\"those (near the second person)\" data-hsk=\"\"><span class=\"si\">それら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くる\" data-defn=\"to reel/to wind/to spin (thread); to turn (pages)/to flip through (a book)/to leaf th\" data-hsk=\"JLPT N5\"><span class=\"si\">くる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひつよう\" data-defn=\"necessary/needed/essential/indispensable; necessity/need/requirement\" data-hsk=\"\"><span class=\"si\">必要</span><rt>ひつよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby>。",
-      "start": 43.03,
-      "end": 46.51,
-      "duration": 3.48
+      "start": 25.078,
+      "end": 28.607,
+      "duration": 3.529
     },
     {
       "id": "story_2287_p4_c0",
@@ -450,9 +450,9 @@
       "text": "A: わかった。",
       "text_en": "A: Okay, got it.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ゆう\" data-defn=\"ゆう (word)\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"わかっ\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>。",
-      "start": 47.11,
-      "end": 48.79,
-      "duration": 1.68
+      "start": 28.607,
+      "end": 30.547,
+      "duration": 1.94
     },
     {
       "id": "story_2287_p4_c1",
@@ -462,9 +462,9 @@
       "text": "今日は何を食べたいの？",
       "text_en": "What do you want to eat today?",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"きょう (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"なに (word)\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たい\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？",
-      "start": 49.14,
-      "end": 51.66,
-      "duration": 2.52
+      "start": 30.547,
+      "end": 33.164,
+      "duration": 2.617
     },
     {
       "id": "story_2287_p5_c0",
@@ -474,9 +474,9 @@
       "text": "B: 米が食べたい。",
       "text_en": "B: I want rice.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ベル\" data-defn=\"ベル (word)\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"こめ\" data-defn=\"metre/meter; meter/gauge\" data-hsk=\"\"><span class=\"si\">米</span><rt>こめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たい\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たい</span><rt></rt></ruby>。",
-      "start": 52.26,
-      "end": 54.36,
-      "duration": 2.1
+      "start": 33.164,
+      "end": 35.625,
+      "duration": 2.461
     },
     {
       "id": "story_2287_p6_c0",
@@ -486,9 +486,9 @@
       "text": "A: わかった、米ね。",
       "text_en": "A: Okay, rice it is.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ゆう\" data-defn=\"ゆう (word)\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"わかっ\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こめ\" data-defn=\"metre/meter; meter/gauge\" data-hsk=\"\"><span class=\"si\">米</span><rt>こめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
-      "start": 54.96,
-      "end": 57.11,
-      "duration": 2.15
+      "start": 35.625,
+      "end": 38.333,
+      "duration": 2.708
     },
     {
       "id": "story_2287_p6_c1",
@@ -498,9 +498,9 @@
       "text": "じゃあね。",
       "text_en": "Bye.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"じゃあ\" data-defn=\"じゃあ (word)\" data-hsk=\"\"><span class=\"si\">じゃあ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
-      "start": 57.46,
-      "end": 58.86,
-      "duration": 1.4
+      "start": 38.333,
+      "end": 39.87,
+      "duration": 1.536
     },
     {
       "id": "story_2287_p7_c0",
@@ -510,9 +510,9 @@
       "text": "B: じゃあね！",
       "text_en": "B: Bye!",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ベル\" data-defn=\"ベル (word)\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"じゃあ\" data-defn=\"じゃあ (word)\" data-hsk=\"\"><span class=\"si\">じゃあ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>！",
-      "start": 59.46,
-      "end": 60.73,
-      "duration": 1.27
+      "start": 39.87,
+      "end": 41.823,
+      "duration": 1.953
     }
   ],
   "total_chunks": 17,

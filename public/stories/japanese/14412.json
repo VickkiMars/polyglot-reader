@@ -443,48 +443,48 @@
       "chunk_index": 0,
       "paragraph_index": 0,
       "sentence_index": 0,
-      "text": "A: おはよう！朝食は食べましたか？",
+      "text": "A: おはよう！",
       "text_en": "A: Morning!",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"おはよう\" data-defn=\"good morning\" data-hsk=\"\"><span class=\"si\">おはよう</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"ちょうしょく\" data-defn=\"breakfast\" data-hsk=\"\"><span class=\"si\">朝食</span><rt>ちょうしょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 0.0,
-      "end": 3.23,
-      "duration": 3.23
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"おはよう\" data-defn=\"good morning\" data-hsk=\"\"><span class=\"si\">おはよう</span><rt></rt></ruby>！",
+      "start": 0.1,
+      "end": 2.042,
+      "duration": 1.942
     },
     {
       "id": "story_14412_p0_c1",
       "chunk_index": 1,
       "paragraph_index": 0,
       "sentence_index": 1,
-      "text": "A: おはよう！朝食は食べましたか？",
+      "text": "朝食は食べましたか？",
       "text_en": "Have you had breakfast?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"おはよう\" data-defn=\"good morning\" data-hsk=\"\"><span class=\"si\">おはよう</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"ちょうしょく\" data-defn=\"breakfast\" data-hsk=\"\"><span class=\"si\">朝食</span><rt>ちょうしょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 3.58,
-      "end": 6.81,
-      "duration": 3.23
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ちょうしょく\" data-defn=\"breakfast\" data-hsk=\"\"><span class=\"si\">朝食</span><rt>ちょうしょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 1.992,
+      "end": 4.557,
+      "duration": 2.565
     },
     {
       "id": "story_14412_p1_c0",
       "chunk_index": 2,
       "paragraph_index": 1,
       "sentence_index": 0,
-      "text": "B: おはよう！食べました。",
+      "text": "B: おはよう！",
       "text_en": "B: Morning!",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"おはよう\" data-defn=\"good morning\" data-hsk=\"\"><span class=\"si\">おはよう</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 7.41,
-      "end": 9.74,
-      "duration": 2.33
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"おはよう\" data-defn=\"good morning\" data-hsk=\"\"><span class=\"si\">おはよう</span><rt></rt></ruby>！",
+      "start": 4.557,
+      "end": 6.589,
+      "duration": 2.031
     },
     {
       "id": "story_14412_p1_c1",
       "chunk_index": 3,
       "paragraph_index": 1,
       "sentence_index": 1,
-      "text": "あなたは仕事に行きますか？",
+      "text": "食べました。",
       "text_en": "have eaten.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"work/job/labor/labour/business/task/assignment/occupation/employment; work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 10.09,
-      "end": 12.97,
-      "duration": 2.88
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 6.589,
+      "end": 8.294,
+      "duration": 1.706
     },
     {
       "id": "story_14412_p1_c2",
@@ -494,9 +494,9 @@
       "text": "あなたは仕事に行きますか？",
       "text_en": "Are you going to work?",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"work/job/labor/labour/business/task/assignment/occupation/employment; work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 13.32,
-      "end": 16.2,
-      "duration": 2.88
+      "start": 8.294,
+      "end": 11.107,
+      "duration": 2.812
     },
     {
       "id": "story_14412_p2_c0",
@@ -506,33 +506,33 @@
       "text": "A: 今日は土曜日なので、私は仕事がありません。",
       "text_en": "A: Today is Saturday, so I don’t work.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どようび\" data-defn=\"Saturday\" data-hsk=\"JLPT N5\"><span class=\"si\">土曜日</span><rt>どようび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"work/job/labor/labour/business/task/assignment/occupation/employment; work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
-      "start": 16.8,
-      "end": 21.75,
-      "duration": 4.95
+      "start": 11.107,
+      "end": 16.016,
+      "duration": 4.909
     },
     {
       "id": "story_14412_p3_c0",
       "chunk_index": 6,
       "paragraph_index": 3,
       "sentence_index": 0,
-      "text": "B: はい、今日は土曜日です！とても早いですね、どこに行くのですか？",
+      "text": "B: はい、今日は土曜日です！",
       "text_en": "B: Yes, today is Saturday!",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どようび\" data-defn=\"Saturday\" data-hsk=\"JLPT N5\"><span class=\"si\">土曜日</span><rt>どようび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はやい\" data-defn=\"fast/quick/hasty/brisk; early (in the day, etc.)/premature\" data-hsk=\"JLPT N5\"><span class=\"si\">早い</span><rt>はやい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"どこ\" data-defn=\"where/what place; how much (long, far)/what extent\" data-hsk=\"\"><span class=\"si\">どこ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 22.35,
-      "end": 28.0,
-      "duration": 5.65
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どようび\" data-defn=\"Saturday\" data-hsk=\"JLPT N5\"><span class=\"si\">土曜日</span><rt>どようび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>！",
+      "start": 16.016,
+      "end": 19.414,
+      "duration": 3.398
     },
     {
       "id": "story_14412_p3_c1",
       "chunk_index": 7,
       "paragraph_index": 3,
       "sentence_index": 1,
-      "text": "B: はい、今日は土曜日です！とても早いですね、どこに行くのですか？",
+      "text": "とても早いですね、どこに行くのですか？",
       "text_en": "It's so early, where are you going?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どようび\" data-defn=\"Saturday\" data-hsk=\"JLPT N5\"><span class=\"si\">土曜日</span><rt>どようび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はやい\" data-defn=\"fast/quick/hasty/brisk; early (in the day, etc.)/premature\" data-hsk=\"JLPT N5\"><span class=\"si\">早い</span><rt>はやい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"どこ\" data-defn=\"where/what place; how much (long, far)/what extent\" data-hsk=\"\"><span class=\"si\">どこ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 28.35,
-      "end": 34.0,
-      "duration": 5.65
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はやい\" data-defn=\"fast/quick/hasty/brisk; early (in the day, etc.)/premature\" data-hsk=\"JLPT N5\"><span class=\"si\">早い</span><rt>はやい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"どこ\" data-defn=\"where/what place; how much (long, far)/what extent\" data-hsk=\"\"><span class=\"si\">どこ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 19.414,
+      "end": 23.281,
+      "duration": 3.867
     },
     {
       "id": "story_14412_p4_c0",
@@ -542,9 +542,9 @@
       "text": "A: 図書館に行きます。",
       "text_en": "A: I'm going to the library.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"としょかん\" data-defn=\"library\" data-hsk=\"\"><span class=\"si\">図書館</span><rt>としょかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 34.6,
-      "end": 37.0,
-      "duration": 2.4
+      "start": 23.281,
+      "end": 26.146,
+      "duration": 2.865
     },
     {
       "id": "story_14412_p4_c1",
@@ -554,9 +554,9 @@
       "text": "私は長い間本を読んでいません。",
       "text_en": "I haven't read a book in a long time.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ながい\" data-defn=\"long (distance, length); long (time)/protracted/prolonged\" data-hsk=\"JLPT N5\"><span class=\"si\">長い</span><rt>ながい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かん\" data-defn=\"space (between)/gap/interval/distance/stretch; period of time (during, while)/duratio\" data-hsk=\"\"><span class=\"si\">間</span><rt>かん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほん\" data-defn=\"counter for long cylindrical items\" data-hsk=\"JLPT N5\"><span class=\"si\">本</span><rt>ほん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よん\" data-defn=\"to read; to count (読む)\" data-hsk=\"JLPT N5\"><span class=\"si\">読ん</span><rt>よん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
-      "start": 37.35,
-      "end": 40.97,
-      "duration": 3.62
+      "start": 26.146,
+      "end": 29.753,
+      "duration": 3.607
     },
     {
       "id": "story_14412_p5_c0",
@@ -566,9 +566,9 @@
       "text": "B: その時、今日は見ることができませんね。",
       "text_en": "B: Then you can’t watch it today.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とき\" data-defn=\"time / hour / o&#x27;clock\" data-hsk=\"JLPT N5\"><span class=\"si\">時</span><rt>とき</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みる\" data-defn=\"to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec\" data-hsk=\"JLPT N5\"><span class=\"si\">見る</span><rt>みる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
-      "start": 41.57,
-      "end": 45.45,
-      "duration": 3.88
+      "start": 29.753,
+      "end": 34.245,
+      "duration": 4.492
     },
     {
       "id": "story_14412_p6_c0",
@@ -578,9 +578,9 @@
       "text": "A: どうして？",
       "text_en": "A: Why?",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"どうして\" data-defn=\"how/in what way/by what means; why/for what reason/for what purpose/what for\" data-hsk=\"\"><span class=\"si\">どうして</span><rt></rt></ruby>？",
-      "start": 46.05,
-      "end": 47.8,
-      "duration": 1.75
+      "start": 34.245,
+      "end": 36.302,
+      "duration": 2.057
     },
     {
       "id": "story_14412_p7_c0",
@@ -590,45 +590,45 @@
       "text": "B: 図書館では今日と明日、活動がありますので、学生たちはそこに行けます。",
       "text_en": "B: There are activities in the library today and tomorrow, so students can go there.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"としょかん\" data-defn=\"library\" data-hsk=\"\"><span class=\"si\">図書館</span><rt>としょかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あした\" data-defn=\"tomorrow; near future\" data-hsk=\"\"><span class=\"si\">明日</span><rt>あした</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かつどう\" data-defn=\"activity (of a person, organization, animal, volcano, etc.)/action; movie (esp. durin\" data-hsk=\"\"><span class=\"si\">活動</span><rt>かつどう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"がくせい\" data-defn=\"student (esp. a university student)\" data-hsk=\"JLPT N5\"><span class=\"si\">学生</span><rt>がくせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そこ\" data-defn=\"there (place relatively near listener); there (place just mentioned)/that place\" data-hsk=\"\"><span class=\"si\">そこ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いけ\" data-defn=\"いけ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">行け</span><rt>いけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 48.4,
-      "end": 55.2,
-      "duration": 6.8
+      "start": 36.302,
+      "end": 43.594,
+      "duration": 7.292
     },
     {
       "id": "story_14412_p8_c0",
       "chunk_index": 13,
       "paragraph_index": 8,
       "sentence_index": 0,
-      "text": "A: 本当に？私は全く知らなかった！それなら、公園で走ってきます。",
+      "text": "A: 本当に？",
       "text_en": "A: Really?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"ほんとうに\" data-defn=\"really/truly\" data-hsk=\"\"><span class=\"si\">本当に</span><rt>ほんとうに</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まったく\" data-defn=\"really/truly/entirely/completely/wholly/perfectly; indeed\" data-hsk=\"\"><span class=\"si\">全く</span><rt>まったく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しら\" data-defn=\"to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)\" data-hsk=\"JLPT N5\"><span class=\"si\">知ら</span><rt>しら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なかっ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"それなら\" data-defn=\"if that&#x27;s the case .../if so .../that being the case ...\" data-hsk=\"\"><span class=\"si\">それなら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こうえん\" data-defn=\"(public) park\" data-hsk=\"JLPT N5\"><span class=\"si\">公園</span><rt>こうえん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はしっ\" data-defn=\"to run; to run (of a vehicle)/to drive/to travel/to move/to sail (走る)\" data-hsk=\"JLPT N5\"><span class=\"si\">走っ</span><rt>はしっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (stem of くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">き</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 55.8,
-      "end": 62.42,
-      "duration": 6.62
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"ほんとうに\" data-defn=\"really/truly\" data-hsk=\"\"><span class=\"si\">本当に</span><rt>ほんとうに</rt></ruby>？",
+      "start": 43.594,
+      "end": 45.703,
+      "duration": 2.109
     },
     {
       "id": "story_14412_p8_c1",
       "chunk_index": 14,
       "paragraph_index": 8,
       "sentence_index": 1,
-      "text": "ありがとう。",
+      "text": "私は全く知らなかった！",
       "text_en": "I have no idea!",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ありがとう\" data-defn=\"thank you/thanks\" data-hsk=\"\"><span class=\"si\">ありがとう</span><rt></rt></ruby>。",
-      "start": 62.77,
-      "end": 64.57,
-      "duration": 1.8
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まったく\" data-defn=\"really/truly/entirely/completely/wholly/perfectly; indeed\" data-hsk=\"\"><span class=\"si\">全く</span><rt>まったく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しら\" data-defn=\"to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)\" data-hsk=\"JLPT N5\"><span class=\"si\">知ら</span><rt>しら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なかっ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>！",
+      "start": 45.703,
+      "end": 48.594,
+      "duration": 2.891
     },
     {
       "id": "story_14412_p8_c2",
       "chunk_index": 15,
       "paragraph_index": 8,
       "sentence_index": 2,
-      "text": "ありがとう。",
+      "text": "それなら、公園で走ってきます。",
       "text_en": "Then I'll go for a run in the park.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ありがとう\" data-defn=\"thank you/thanks\" data-hsk=\"\"><span class=\"si\">ありがとう</span><rt></rt></ruby>。",
-      "start": 64.92,
-      "end": 66.72,
-      "duration": 1.8
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"それなら\" data-defn=\"if that&#x27;s the case .../if so .../that being the case ...\" data-hsk=\"\"><span class=\"si\">それなら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こうえん\" data-defn=\"(public) park\" data-hsk=\"JLPT N5\"><span class=\"si\">公園</span><rt>こうえん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はしっ\" data-defn=\"to run; to run (of a vehicle)/to drive/to travel/to move/to sail (走る)\" data-hsk=\"JLPT N5\"><span class=\"si\">走っ</span><rt>はしっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (stem of くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">き</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 48.594,
+      "end": 52.096,
+      "duration": 3.503
     },
     {
       "id": "story_14412_p8_c3",
@@ -638,9 +638,9 @@
       "text": "ありがとう。",
       "text_en": "Thank you.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ありがとう\" data-defn=\"thank you/thanks\" data-hsk=\"\"><span class=\"si\">ありがとう</span><rt></rt></ruby>。",
-      "start": 67.07,
-      "end": 68.87,
-      "duration": 1.8
+      "start": 52.096,
+      "end": 53.828,
+      "duration": 1.732
     },
     {
       "id": "story_14412_p9_c0",
@@ -650,9 +650,9 @@
       "text": "B: どういたしまして。",
       "text_en": "B: You're welcome.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\":\" data-defn=\": (word)\" data-hsk=\"\"><span class=\"si\">:</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"どういたしまして\" data-defn=\"you&#x27;re welcome/don&#x27;t mention it/not at all/my pleasure\" data-hsk=\"\"><span class=\"si\">どういたしまして</span><rt></rt></ruby>。",
-      "start": 69.47,
-      "end": 71.64,
-      "duration": 2.17
+      "start": 53.828,
+      "end": 56.38,
+      "duration": 2.552
     }
   ],
   "total_chunks": 18,

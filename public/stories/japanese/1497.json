@@ -350,9 +350,9 @@
       "text": "私は1992年2月29日に生まれました。",
       "text_en": "I was born on February 29, 1992, so that’s my birthday.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"わたし (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"1992\" data-defn=\"1992年 (number / counter)\" data-hsk=\"\"><span class=\"si\">1992年</span><rt>1992</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"2\" data-defn=\"2月 (number / counter)\" data-hsk=\"\"><span class=\"si\">2月</span><rt>2</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"29\" data-defn=\"29日 (number / counter)\" data-hsk=\"\"><span class=\"si\">29日</span><rt>29</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うまれ\" data-defn=\"to be born (生まれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">生まれ</span><rt>うまれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 0.0,
-      "end": 5.65,
-      "duration": 5.65
+      "start": 0.1,
+      "end": 5.675,
+      "duration": 5.575
     },
     {
       "id": "story_1497_p0_c1",
@@ -360,11 +360,11 @@
       "paragraph_index": 0,
       "sentence_index": 1,
       "text": "だから、それが私の誕生日です。",
-      "text_en": "I don’t like this date because it’s so unusual.",
+      "text_en": "I was born on February 29, 1992, so that’s my birthday.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"だから\" data-defn=\"だから (word)\" data-hsk=\"\"><span class=\"si\">だから</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"わたし (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たんじょう\" data-defn=\"たんじょう (word)\" data-hsk=\"\"><span class=\"si\">誕生</span><rt>たんじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にち\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 6.0,
-      "end": 9.52,
-      "duration": 3.52
+      "start": 5.625,
+      "end": 9.362,
+      "duration": 3.737
     },
     {
       "id": "story_1497_p0_c2",
@@ -372,11 +372,11 @@
       "paragraph_index": 0,
       "sentence_index": 2,
       "text": "この日付は普通でないので、好きではありません。",
-      "text_en": "There were 366 days in 1992, not 365.",
+      "text_en": "I don’t like this date because it’s so unusual.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きゅう\" data-defn=\"きゅう (word)\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひづけ\" data-defn=\"date/dating\" data-hsk=\"\"><span class=\"si\">日付</span><rt>ひづけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふつう\" data-defn=\"normal/ordinary/regular/usual/common/average; normally/ordinarily/usually/generally/c\" data-hsk=\"\"><span class=\"si\">普通</span><rt>ふつう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"ので (word)\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"すき (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
-      "start": 9.87,
-      "end": 14.17,
-      "duration": 4.3
+      "start": 9.362,
+      "end": 13.659,
+      "duration": 4.297
     },
     {
       "id": "story_1497_p0_c3",
@@ -384,11 +384,11 @@
       "paragraph_index": 0,
       "sentence_index": 3,
       "text": "1992年は366日あり、365日ではありませんでした。",
-      "text_en": "The extra day was February 29.",
+      "text_en": "There were 366 days in 1992, not 365.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"1992\" data-defn=\"1992年 (number / counter)\" data-hsk=\"\"><span class=\"si\">1992年</span><rt>1992</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"366\" data-defn=\"366日 (number / counter)\" data-hsk=\"\"><span class=\"si\">366日</span><rt>366</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"365\" data-defn=\"365日 (number / counter)\" data-hsk=\"\"><span class=\"si\">365日</span><rt>365</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でした\" data-defn=\"was / were (past polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でした</span><rt></rt></ruby>。",
-      "start": 14.52,
-      "end": 23.42,
-      "duration": 8.9
+      "start": 13.659,
+      "end": 21.576,
+      "duration": 7.917
     },
     {
       "id": "story_1497_p0_c4",
@@ -396,11 +396,11 @@
       "paragraph_index": 0,
       "sentence_index": 4,
       "text": "余分の日は2月29日でした。",
-      "text_en": "A year like that is called a “leap year.” Did you know that?",
+      "text_en": "The extra day was February 29.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"よぶん\" data-defn=\"extra/excess/surplus\" data-hsk=\"\"><span class=\"si\">余分</span><rt>よぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にち\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"2\" data-defn=\"2月 (number / counter)\" data-hsk=\"\"><span class=\"si\">2月</span><rt>2</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"29\" data-defn=\"29日 (number / counter)\" data-hsk=\"\"><span class=\"si\">29日</span><rt>29</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でした\" data-defn=\"was / were (past polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でした</span><rt></rt></ruby>。",
-      "start": 23.77,
-      "end": 27.35,
-      "duration": 3.58
+      "start": 21.576,
+      "end": 25.195,
+      "duration": 3.62
     },
     {
       "id": "story_1497_p0_c5",
@@ -408,26 +408,38 @@
       "paragraph_index": 0,
       "sentence_index": 5,
       "text": "そのような年は「うるう年」と呼ばれます。",
-      "text_en": "You can celebrate your birthday every year, but I can only celebrate mine once every four years.",
+      "text_en": "The extra day was February 29.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねん\" data-defn=\"year\" data-hsk=\"JLPT N5\"><span class=\"si\">年</span><rt>ねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うるう\" data-defn=\"うるう (word)\" data-hsk=\"\"><span class=\"si\">うるう年</span><rt>うるう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よば\" data-defn=\"to call out (to)/to call/to invoke; to summon (a doctor, etc.) (呼ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">呼ば</span><rt>よば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 27.7,
-      "end": 31.3,
-      "duration": 3.6
+      "start": 25.195,
+      "end": 29.245,
+      "duration": 4.049
     },
     {
       "id": "story_1497_p0_c6",
       "chunk_index": 6,
       "paragraph_index": 0,
       "sentence_index": 6,
-      "text": "それを知っていましたか？あなたは毎年自分の誕生日を祝うことができますが、私は4年に1回しか祝うことができません。",
+      "text": "それを知っていましたか？",
+      "text_en": "A year like that is called a “leap year.” Did you know that?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しっ\" data-defn=\"to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)\" data-hsk=\"JLPT N5\"><span class=\"si\">知っ</span><rt>しっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 29.245,
+      "end": 31.732,
+      "duration": 2.487
+    },
+    {
+      "id": "story_1497_p0_c7",
+      "chunk_index": 7,
+      "paragraph_index": 0,
+      "sentence_index": 7,
+      "text": "あなたは毎年自分の誕生日を祝うことができますが、私は4年に1回しか祝うことができません。",
       "text_en": "You can celebrate your birthday every year, but I can only celebrate mine once every four years.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しっ\" data-defn=\"to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)\" data-hsk=\"JLPT N5\"><span class=\"si\">知っ</span><rt>しっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まいとし\" data-defn=\"まいとし (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">毎年</span><rt>まいとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たんじょう\" data-defn=\"たんじょう (word)\" data-hsk=\"\"><span class=\"si\">誕生</span><rt>たんじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にち\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いわう\" data-defn=\"to celebrate/to congratulate/to observe (a festival); to present (a gift) in celebrat\" data-hsk=\"JLPT N5\"><span class=\"si\">祝う</span><rt>いわう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"わたし (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"4\" data-defn=\"4年 (number / counter)\" data-hsk=\"\"><span class=\"si\">4年</span><rt>4</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"1かい\" data-defn=\"1回 (number / counter)\" data-hsk=\"\"><span class=\"si\">1回</span><rt>1かい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しか\" data-defn=\"しか (word)\" data-hsk=\"\"><span class=\"si\">しか</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いわう\" data-defn=\"to celebrate/to congratulate/to observe (a festival); to present (a gift) in celebrat\" data-hsk=\"JLPT N5\"><span class=\"si\">祝う</span><rt>いわう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
-      "start": 31.65,
-      "end": 42.8,
-      "duration": 11.15
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まいとし\" data-defn=\"every year/yearly/annually\" data-hsk=\"\"><span class=\"si\">毎年</span><rt>まいとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たんじょう\" data-defn=\"birth/creation/formation\" data-hsk=\"\"><span class=\"si\">誕生</span><rt>たんじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にち\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いわう\" data-defn=\"to celebrate/to congratulate/to observe (a festival); to present (a gift) in celebrat\" data-hsk=\"JLPT N5\"><span class=\"si\">祝う</span><rt>いわう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"4ねん\" data-defn=\"4年 (number / counter)\" data-hsk=\"\"><span class=\"si\">4年</span><rt>4ねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"1かい\" data-defn=\"1回 (number / counter)\" data-hsk=\"\"><span class=\"si\">1回</span><rt>1かい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しか\" data-defn=\"only/nothing but\" data-hsk=\"\"><span class=\"si\">しか</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いわう\" data-defn=\"to celebrate/to congratulate/to observe (a festival); to present (a gift) in celebrat\" data-hsk=\"JLPT N5\"><span class=\"si\">祝う</span><rt>いわう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 31.732,
+      "end": 40.169,
+      "duration": 8.438
     }
   ],
-  "total_chunks": 7,
+  "total_chunks": 8,
   "audio_duration": 43.05,
   "has_chunk_audio": true
 }

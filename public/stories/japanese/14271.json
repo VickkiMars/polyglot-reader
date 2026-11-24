@@ -813,48 +813,48 @@
       "chunk_index": 0,
       "paragraph_index": 0,
       "sentence_index": 0,
-      "text": "ウェイター：こんにちは、何を飲みたいですか？こちらがメニューです。",
+      "text": "ウェイター：こんにちは、何を飲みたいですか？",
       "text_en": "Waiter: Hello, what would you like to drink?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こんにちは\" data-defn=\"こんにちは (word)\" data-hsk=\"\"><span class=\"si\">こんにちは</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"なに (word)\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のみ\" data-defn=\"to drink/to gulp/to swallow/to take (medicine); to smoke (tobacco) (飲む)\" data-hsk=\"JLPT N5\"><span class=\"si\">飲み</span><rt>のみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たい\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"こちら\" data-defn=\"こちら (word)\" data-hsk=\"\"><span class=\"si\">こちら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"メニュー\" data-defn=\"メニュー (loanword / name)\" data-hsk=\"\"><span class=\"si\">メニュー</span><rt>メニュー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 0.0,
-      "end": 5.15,
-      "duration": 5.15
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こんにちは\" data-defn=\"hello/good day/good afternoon\" data-hsk=\"\"><span class=\"si\">こんにちは</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のみ\" data-defn=\"to drink/to gulp/to swallow/to take (medicine); to smoke (tobacco) (飲む)\" data-hsk=\"JLPT N5\"><span class=\"si\">飲み</span><rt>のみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たい\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 0.1,
+      "end": 4.047,
+      "duration": 3.947
     },
     {
       "id": "story_14271_p0_c1",
       "chunk_index": 1,
       "paragraph_index": 0,
       "sentence_index": 1,
-      "text": "ウェイター：こんにちは、何を飲みたいですか？こちらがメニューです。",
+      "text": "こちらがメニューです。",
       "text_en": "This is the menu.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こんにちは\" data-defn=\"hello/good day/good afternoon\" data-hsk=\"\"><span class=\"si\">こんにちは</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のみ\" data-defn=\"to drink/to gulp/to swallow/to take (medicine); to smoke (tobacco) (飲む)\" data-hsk=\"JLPT N5\"><span class=\"si\">飲み</span><rt>のみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たい\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"こちら\" data-defn=\"this way/this direction; here\" data-hsk=\"\"><span class=\"si\">こちら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"めにゅー\" data-defn=\"menu; schedule/program/programme\" data-hsk=\"\"><span class=\"si\">メニュー</span><rt>めにゅー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 5.5,
-      "end": 10.65,
-      "duration": 5.15
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"こちら\" data-defn=\"this way/this direction; here\" data-hsk=\"\"><span class=\"si\">こちら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"めにゅー\" data-defn=\"menu; schedule/program/programme\" data-hsk=\"\"><span class=\"si\">メニュー</span><rt>めにゅー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 3.997,
+      "end": 6.237,
+      "duration": 2.24
     },
     {
       "id": "story_14271_p1_c0",
       "chunk_index": 2,
       "paragraph_index": 1,
       "sentence_index": 0,
-      "text": "お客：あなたの家で最も人気のあるものは何ですか？何かおすすめはありますか？",
+      "text": "お客：あなたの家で最も人気のあるものは何ですか？",
       "text_en": "Customer: What is the most popular thing in your home?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっとも\" data-defn=\"most/extremely\" data-hsk=\"\"><span class=\"si\">最も</span><rt>もっとも</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんき\" data-defn=\"にんき (word)\" data-hsk=\"\"><span class=\"si\">人気</span><rt>にんき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"なに (word)\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"なに (word)\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おすすめ\" data-defn=\"おすすめ (word)\" data-hsk=\"\"><span class=\"si\">おすすめ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 11.25,
-      "end": 18.5,
-      "duration": 7.25
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっとも\" data-defn=\"most/extremely\" data-hsk=\"\"><span class=\"si\">最も</span><rt>もっとも</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんき\" data-defn=\"popularity/public favor; condition (e.g. market)/tone/character/nature\" data-hsk=\"\"><span class=\"si\">人気</span><rt>にんき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 6.237,
+      "end": 11.055,
+      "duration": 4.818
     },
     {
       "id": "story_14271_p1_c1",
       "chunk_index": 3,
       "paragraph_index": 1,
       "sentence_index": 1,
-      "text": "お客：あなたの家で最も人気のあるものは何ですか？何かおすすめはありますか？",
+      "text": "何かおすすめはありますか？",
       "text_en": "Any recommendations?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっとも\" data-defn=\"most/extremely\" data-hsk=\"\"><span class=\"si\">最も</span><rt>もっとも</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんき\" data-defn=\"popularity/public favor; condition (e.g. market)/tone/character/nature\" data-hsk=\"\"><span class=\"si\">人気</span><rt>にんき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おすすめ\" data-defn=\"recommendation/advice/suggestion/encouragement\" data-hsk=\"\"><span class=\"si\">おすすめ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 18.85,
-      "end": 26.1,
-      "duration": 7.25
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おすすめ\" data-defn=\"recommendation/advice/suggestion/encouragement\" data-hsk=\"\"><span class=\"si\">おすすめ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 11.055,
+      "end": 13.88,
+      "duration": 2.826
     },
     {
       "id": "story_14271_p2_c0",
@@ -864,9 +864,9 @@
       "text": "ウェイター：こちらが私たちの特別な飲み物です。",
       "text_en": "Waiter: These are our special drinks, you can take a look.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こちら\" data-defn=\"こちら (word)\" data-hsk=\"\"><span class=\"si\">こちら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"わたし (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とくべつ\" data-defn=\"special/particular/extraordinary/exceptional/especial\" data-hsk=\"\"><span class=\"si\">特別</span><rt>とくべつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のみもの\" data-defn=\"のみもの (word)\" data-hsk=\"\"><span class=\"si\">飲み物</span><rt>のみもの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 26.7,
-      "end": 31.28,
-      "duration": 4.58
+      "start": 13.88,
+      "end": 18.503,
+      "duration": 4.622
     },
     {
       "id": "story_14271_p2_c1",
@@ -876,9 +876,9 @@
       "text": "ぜひご覧ください。",
       "text_en": "Waiter: These are our special drinks, you can take a look.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ぜひ\" data-defn=\"certainly/without fail; right and wrong/pros and cons\" data-hsk=\"\"><span class=\"si\">ぜひ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"ご (word)\" data-hsk=\"\"><span class=\"si\">ご覧</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
-      "start": 31.63,
-      "end": 33.93,
-      "duration": 2.3
+      "start": 18.503,
+      "end": 20.781,
+      "duration": 2.279
     },
     {
       "id": "story_14271_p3_c0",
@@ -888,9 +888,9 @@
       "text": "お客：オリジナルのミルクティーを一杯ください。",
       "text_en": "Customer: I want a cup of original milk tea.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おりじなる\" data-defn=\"original; unique (e.g. product)/signature/exclusive/one-of-a-kind/custom\" data-hsk=\"\"><span class=\"si\">オリジナル</span><rt>おりじなる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みるく\" data-defn=\"ミルク (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミルク</span><rt>みるく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てぃー\" data-defn=\"ティー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ティー</span><rt>てぃー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっぱい\" data-defn=\"いっぱい (word)\" data-hsk=\"\"><span class=\"si\">一杯</span><rt>いっぱい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
-      "start": 34.53,
-      "end": 38.81,
-      "duration": 4.28
+      "start": 20.781,
+      "end": 25.221,
+      "duration": 4.44
     },
     {
       "id": "story_14271_p4_c0",
@@ -900,9 +900,9 @@
       "text": "ウェイター：わかりました。",
       "text_en": "Waiter: OK.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかり\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 39.41,
-      "end": 41.74,
-      "duration": 2.33
+      "start": 25.221,
+      "end": 27.63,
+      "duration": 2.409
     },
     {
       "id": "story_14271_p4_c1",
@@ -912,9 +912,9 @@
       "text": "熱いのがいいですか、それともアイスですか？",
       "text_en": "Want it hot or iced?",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あつい\" data-defn=\"hot (thing); passionate (feelings, etc.)/ardent/hot (e.g. gaze)\" data-hsk=\"JLPT N5\"><span class=\"si\">熱い</span><rt>あつい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"good / nice / pleasant\" data-hsk=\"JLPT N5\"><span class=\"si\">いい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それとも\" data-defn=\"or/or else\" data-hsk=\"\"><span class=\"si\">それとも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あいす\" data-defn=\"ice; ice cream/icecream\" data-hsk=\"\"><span class=\"si\">アイス</span><rt>あいす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 42.09,
-      "end": 45.92,
-      "duration": 3.83
+      "start": 27.63,
+      "end": 31.706,
+      "duration": 4.076
     },
     {
       "id": "story_14271_p5_c0",
@@ -924,9 +924,9 @@
       "text": "お客：アイスです。",
       "text_en": "Customer: It’s iced.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あいす\" data-defn=\"ice; ice cream/icecream\" data-hsk=\"\"><span class=\"si\">アイス</span><rt>あいす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 46.52,
-      "end": 48.62,
-      "duration": 2.1
+      "start": 31.706,
+      "end": 34.141,
+      "duration": 2.435
     },
     {
       "id": "story_14271_p5_c1",
@@ -936,33 +936,33 @@
       "text": "氷を取り除いてください。",
       "text_en": "Remove the ice.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"こおり\" data-defn=\"こおり (word)\" data-hsk=\"JLPT N4\"><span class=\"si\">氷</span><rt>こおり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とりのぞい\" data-defn=\"to remove/to deinstall/to take away/to set apart (取り除く)\" data-hsk=\"JLPT N5\"><span class=\"si\">取り除い</span><rt>とりのぞい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
-      "start": 48.97,
-      "end": 51.8,
-      "duration": 2.83
+      "start": 34.141,
+      "end": 36.888,
+      "duration": 2.747
     },
     {
       "id": "story_14271_p6_c0",
       "chunk_index": 11,
       "paragraph_index": 6,
       "sentence_index": 0,
-      "text": "ウェイター：甘さについて特別な要望はありますか？全糖、半糖、少糖、無糖があります。",
+      "text": "ウェイター：甘さについて特別な要望はありますか？",
       "text_en": "Waiter: Do you have any special requirements for sweetness?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かん\" data-defn=\"sweet-tasting/sweet/sugary/sugared; fragrant (smelling)/sweet (music) (甘い)\" data-hsk=\"JLPT N5\"><span class=\"si\">甘</span><rt>かん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"さ (word)\" data-hsk=\"\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"について\" data-defn=\"concerning/regarding; per (e.g. 100 yen per person)/for every\" data-hsk=\"\"><span class=\"si\">について</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とくべつ\" data-defn=\"special/particular/extraordinary/exceptional/especial\" data-hsk=\"\"><span class=\"si\">特別</span><rt>とくべつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ようぼう\" data-defn=\"demand for/request\" data-hsk=\"\"><span class=\"si\">要望</span><rt>ようぼう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"ぜん\" data-defn=\"all/whole/entire/complete/total/pan-; complete (set)/in total\" data-hsk=\"\"><span class=\"si\">全</span><rt>ぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"はん\" data-defn=\"half/semi-; half-past\" data-hsk=\"\"><span class=\"si\">半</span><rt>はん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"small/little/few\" data-hsk=\"\"><span class=\"si\">少</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"む\" data-defn=\"nothing/naught/nought/nil/zero; un-/non-\" data-hsk=\"\"><span class=\"si\">無</span><rt>む</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 52.4,
-      "end": 60.15,
-      "duration": 7.75
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かん\" data-defn=\"sweet-tasting/sweet/sugary/sugared; fragrant (smelling)/sweet (music) (甘い)\" data-hsk=\"JLPT N5\"><span class=\"si\">甘</span><rt>かん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"difference/variation; difference\" data-hsk=\"\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"について\" data-defn=\"concerning/regarding; per (e.g. 100 yen per person)/for every\" data-hsk=\"\"><span class=\"si\">について</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とくべつ\" data-defn=\"special/particular/extraordinary/exceptional/especial\" data-hsk=\"\"><span class=\"si\">特別</span><rt>とくべつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ようぼう\" data-defn=\"demand for/request\" data-hsk=\"\"><span class=\"si\">要望</span><rt>ようぼう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 36.888,
+      "end": 41.484,
+      "duration": 4.596
     },
     {
       "id": "story_14271_p6_c1",
       "chunk_index": 12,
       "paragraph_index": 6,
       "sentence_index": 1,
-      "text": "ウェイター：甘さについて特別な要望はありますか？全糖、半糖、少糖、無糖があります。",
+      "text": "全糖、半糖、少糖、無糖があります。",
       "text_en": "We have full sugar, half sugar, less sugar, and no sugar.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かん\" data-defn=\"sweet-tasting/sweet/sugary/sugared; fragrant (smelling)/sweet (music) (甘い)\" data-hsk=\"JLPT N5\"><span class=\"si\">甘</span><rt>かん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"difference/variation; difference\" data-hsk=\"\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"について\" data-defn=\"concerning/regarding; per (e.g. 100 yen per person)/for every\" data-hsk=\"\"><span class=\"si\">について</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とくべつ\" data-defn=\"special/particular/extraordinary/exceptional/especial\" data-hsk=\"\"><span class=\"si\">特別</span><rt>とくべつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ようぼう\" data-defn=\"demand for/request\" data-hsk=\"\"><span class=\"si\">要望</span><rt>ようぼう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"ぜん\" data-defn=\"all/whole/entire/complete/total/pan-; complete (set)/in total\" data-hsk=\"\"><span class=\"si\">全</span><rt>ぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"はん\" data-defn=\"half/semi-; half-past\" data-hsk=\"\"><span class=\"si\">半</span><rt>はん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"small/little/few\" data-hsk=\"\"><span class=\"si\">少</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"む\" data-defn=\"nothing/naught/nought/nil/zero; un-/non-\" data-hsk=\"\"><span class=\"si\">無</span><rt>む</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 60.5,
-      "end": 68.25,
-      "duration": 7.75
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ぜん\" data-defn=\"all/whole/entire/complete/total/pan-; complete (set)/in total\" data-hsk=\"\"><span class=\"si\">全</span><rt>ぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"はん\" data-defn=\"half/semi-; half-past\" data-hsk=\"\"><span class=\"si\">半</span><rt>はん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"small/little/few\" data-hsk=\"\"><span class=\"si\">少</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"む\" data-defn=\"nothing/naught/nought/nil/zero; un-/non-\" data-hsk=\"\"><span class=\"si\">無</span><rt>む</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 41.484,
+      "end": 46.029,
+      "duration": 4.544
     },
     {
       "id": "story_14271_p7_c0",
@@ -972,9 +972,9 @@
       "text": "お客：少糖にしてください。",
       "text_en": "Customer: Less sugar.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"small/little/few\" data-hsk=\"\"><span class=\"si\">少</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
-      "start": 68.85,
-      "end": 71.85,
-      "duration": 3.0
+      "start": 46.029,
+      "end": 49.154,
+      "duration": 3.125
     },
     {
       "id": "story_14271_p8_c0",
@@ -984,9 +984,9 @@
       "text": "ウェイター：わかりました。",
       "text_en": "Waiter: OK.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかり\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 72.45,
-      "end": 74.78,
-      "duration": 2.33
+      "start": 49.154,
+      "end": 51.563,
+      "duration": 2.409
     },
     {
       "id": "story_14271_p8_c1",
@@ -996,9 +996,9 @@
       "text": "他に何か追加しますか？",
       "text_en": "Want to add something else?",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ほか\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>ほか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"なに (word)\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ついか\" data-defn=\"ついか (word)\" data-hsk=\"\"><span class=\"si\">追加</span><rt>ついか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 75.13,
-      "end": 77.93,
-      "duration": 2.8
+      "start": 51.563,
+      "end": 54.427,
+      "duration": 2.865
     },
     {
       "id": "story_14271_p9_c0",
@@ -1008,9 +1008,9 @@
       "text": "お客：必要ありません。",
       "text_en": "Customer: No need.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひつよう\" data-defn=\"necessary/needed/essential/indispensable; necessity/need/requirement\" data-hsk=\"\"><span class=\"si\">必要</span><rt>ひつよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
-      "start": 78.53,
-      "end": 81.08,
-      "duration": 2.55
+      "start": 54.427,
+      "end": 57.135,
+      "duration": 2.708
     },
     {
       "id": "story_14271_p10_c0",
@@ -1020,9 +1020,9 @@
       "text": "ウェイター：私たちのメンバーシップカードはお持ちですか？",
       "text_en": "Waiter: Do you have our membership card?",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"わたし (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"めんばーしっぷかーど\" data-defn=\"メンバーシップカード (loanword / name)\" data-hsk=\"\"><span class=\"si\">メンバーシップカード</span><rt>めんばーしっぷかーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"お (word)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もち\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持ち</span><rt>もち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 81.68,
-      "end": 86.51,
-      "duration": 4.83
+      "start": 57.135,
+      "end": 61.784,
+      "duration": 4.648
     },
     {
       "id": "story_14271_p11_c0",
@@ -1032,9 +1032,9 @@
       "text": "お客：いいえ。",
       "text_en": "Customer: No.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"いいえ (word)\" data-hsk=\"\"><span class=\"si\">いいえ</span><rt></rt></ruby>。",
-      "start": 87.11,
-      "end": 89.04,
-      "duration": 1.93
+      "start": 61.784,
+      "end": 63.919,
+      "duration": 2.135
     },
     {
       "id": "story_14271_p12_c0",
@@ -1044,33 +1044,33 @@
       "text": "ウェイター：会員は毎週水曜日に最初のミルクティーが半額の割引になります。",
       "text_en": "Waiter: Members enjoy half-price discount on their first cup of milk tea every Wednesday.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいいん\" data-defn=\"かいいん (word)\" data-hsk=\"\"><span class=\"si\">会員</span><rt>かいいん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まいしゅう\" data-defn=\"まいしゅう (word)\" data-hsk=\"\"><span class=\"si\">毎週</span><rt>まいしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すいようび\" data-defn=\"すいようび (word)\" data-hsk=\"\"><span class=\"si\">水曜日</span><rt>すいようび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さいしょ\" data-defn=\"beginning/outset/first/onset\" data-hsk=\"\"><span class=\"si\">最初</span><rt>さいしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みるく\" data-defn=\"ミルク (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミルク</span><rt>みるく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てぃー\" data-defn=\"ティー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ティー</span><rt>てぃー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんがく\" data-defn=\"はんがく (word)\" data-hsk=\"JLPT N3\"><span class=\"si\">半額</span><rt>はんがく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わりびき\" data-defn=\"discount/reduction/rebate; tenths discounted/tenths reduced\" data-hsk=\"\"><span class=\"si\">割引</span><rt>わりびき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
-      "start": 89.64,
-      "end": 96.52,
-      "duration": 6.88
+      "start": 63.919,
+      "end": 70.938,
+      "duration": 7.018
     },
     {
       "id": "story_14271_p12_c1",
       "chunk_index": 20,
       "paragraph_index": 12,
       "sentence_index": 1,
-      "text": "メンバーシップカードを申し込まれますか？これは無料ですので、考えてみてください。",
+      "text": "メンバーシップカードを申し込まれますか？",
       "text_en": "Do you want to apply for a membership card?",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"めんばーしっぷかーど\" data-defn=\"メンバーシップカード (loanword / name)\" data-hsk=\"\"><span class=\"si\">メンバーシップカード</span><rt>めんばーしっぷかーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もうしこま\" data-defn=\"to apply for/to make an application/to propose (marriage)/to offer (mediation)/to mak (申し込む)\" data-hsk=\"JLPT N5\"><span class=\"si\">申し込ま</span><rt>もうしこま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むりょう\" data-defn=\"むりょう (word)\" data-hsk=\"JLPT N3\"><span class=\"si\">無料</span><rt>むりょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"ので (word)\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"み\" data-defn=\"to look after (often medically)/to take care of (みる)\" data-hsk=\"JLPT N5\"><span class=\"si\">み</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
-      "start": 96.87,
-      "end": 103.9,
-      "duration": 7.03
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"めんばーしっぷかーど\" data-defn=\"メンバーシップカード (loanword / name)\" data-hsk=\"\"><span class=\"si\">メンバーシップカード</span><rt>めんばーしっぷかーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もうしこま\" data-defn=\"to apply for/to make an application/to propose (marriage)/to offer (mediation)/to mak (申し込む)\" data-hsk=\"JLPT N5\"><span class=\"si\">申し込ま</span><rt>もうしこま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 70.938,
+      "end": 74.466,
+      "duration": 3.529
     },
     {
       "id": "story_14271_p12_c2",
       "chunk_index": 21,
       "paragraph_index": 12,
       "sentence_index": 2,
-      "text": "メンバーシップカードを申し込まれますか？これは無料ですので、考えてみてください。",
+      "text": "これは無料ですので、考えてみてください。",
       "text_en": "It's free, you can consider it.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"めんばーしっぷかーど\" data-defn=\"メンバーシップカード (loanword / name)\" data-hsk=\"\"><span class=\"si\">メンバーシップカード</span><rt>めんばーしっぷかーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もうしこま\" data-defn=\"to apply for/to make an application/to propose (marriage)/to offer (mediation)/to mak (申し込む)\" data-hsk=\"JLPT N5\"><span class=\"si\">申し込ま</span><rt>もうしこま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むりょう\" data-defn=\"free (of charge)/gratuitous\" data-hsk=\"\"><span class=\"si\">無料</span><rt>むりょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"み\" data-defn=\"to look after (often medically)/to take care of (みる)\" data-hsk=\"JLPT N5\"><span class=\"si\">み</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
-      "start": 104.25,
-      "end": 111.28,
-      "duration": 7.03
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むりょう\" data-defn=\"free (of charge)/gratuitous\" data-hsk=\"\"><span class=\"si\">無料</span><rt>むりょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"み\" data-defn=\"to look after (often medically)/to take care of (みる)\" data-hsk=\"JLPT N5\"><span class=\"si\">み</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
+      "start": 74.466,
+      "end": 78.503,
+      "duration": 4.036
     },
     {
       "id": "story_14271_p13_c0",
@@ -1080,9 +1080,9 @@
       "text": "お客：いいえ、結構です。",
       "text_en": "Customer: No, thank you.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"いいえ (word)\" data-hsk=\"\"><span class=\"si\">いいえ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"けっこう\" data-defn=\"けっこう (word)\" data-hsk=\"\"><span class=\"si\">結構</span><rt>けっこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 111.88,
-      "end": 114.48,
-      "duration": 2.6
+      "start": 78.503,
+      "end": 81.641,
+      "duration": 3.138
     },
     {
       "id": "story_14271_p14_c0",
@@ -1092,9 +1092,9 @@
       "text": "ウェイター：わかりました、それで大丈夫です。",
       "text_en": "Waiter: Okay, that's okay.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかり\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それで\" data-defn=\"and/thereupon/because of that\" data-hsk=\"\"><span class=\"si\">それで</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だいじょうぶ\" data-defn=\"だいじょうぶ (word)\" data-hsk=\"\"><span class=\"si\">大丈夫</span><rt>だいじょうぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 115.08,
-      "end": 118.73,
-      "duration": 3.65
+      "start": 81.641,
+      "end": 85.599,
+      "duration": 3.958
     },
     {
       "id": "story_14271_p14_c1",
@@ -1104,9 +1104,9 @@
       "text": "氷なしで少糖のオリジナルアイスミルクティーは全部で10元です。",
       "text_en": "A cup of original iced milk tea, with no ice and less sugar, costs ten yuan in total.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"こおり\" data-defn=\"こおり (word)\" data-hsk=\"JLPT N4\"><span class=\"si\">氷</span><rt>こおり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なし\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なし</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"small/little/few\" data-hsk=\"\"><span class=\"si\">少</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とう\" data-defn=\"sugar\" data-hsk=\"\"><span class=\"si\">糖</span><rt>とう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おりじなるあいすみるくてぃー\" data-defn=\"オリジナルアイスミルクティー (loanword / name)\" data-hsk=\"\"><span class=\"si\">オリジナルアイスミルクティー</span><rt>おりじなるあいすみるくてぃー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぜんぶ\" data-defn=\"all/entire/whole/altogether\" data-hsk=\"\"><span class=\"si\">全部</span><rt>ぜんぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"10\" data-defn=\"10/ten\" data-hsk=\"\"><span class=\"si\">10</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もと\" data-defn=\"もと (word)\" data-hsk=\"\"><span class=\"si\">元</span><rt>もと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 119.08,
-      "end": 124.68,
-      "duration": 5.6
+      "start": 85.599,
+      "end": 91.315,
+      "duration": 5.716
     },
     {
       "id": "story_14271_p15_c0",
@@ -1116,9 +1116,9 @@
       "text": "お客：WeChatで支払うことは可能ですか？",
       "text_en": "Customer: Is it possible to pay via WeChat?",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"WeChat\" data-defn=\"WeChat (word)\" data-hsk=\"\"><span class=\"si\">WeChat</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しはらう\" data-defn=\"to pay\" data-hsk=\"JLPT N5\"><span class=\"si\">支払う</span><rt>しはらう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かのう\" data-defn=\"possible/potential/practicable/feasible\" data-hsk=\"\"><span class=\"si\">可能</span><rt>かのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
-      "start": 125.28,
-      "end": 129.23,
-      "duration": 3.95
+      "start": 91.315,
+      "end": 95.417,
+      "duration": 4.102
     },
     {
       "id": "story_14271_p16_c0",
@@ -1128,9 +1128,9 @@
       "text": "ウェイター：はい、こちらがQRコードです。",
       "text_en": "Waiter: Yes, this is a QR code, please scan it here.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"はい (word)\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こちら\" data-defn=\"こちら (word)\" data-hsk=\"\"><span class=\"si\">こちら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"QR\" data-defn=\"QR (word)\" data-hsk=\"\"><span class=\"si\">QR</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"コード\" data-defn=\"コード (loanword / name)\" data-hsk=\"\"><span class=\"si\">コード</span><rt>コード</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 129.83,
-      "end": 132.93,
-      "duration": 3.1
+      "start": 95.417,
+      "end": 99.883,
+      "duration": 4.466
     },
     {
       "id": "story_14271_p16_c1",
@@ -1140,9 +1140,9 @@
       "text": "ここでスキャンしてください。",
       "text_en": "Waiter: Yes, this is a QR code, please scan it here.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ここ\" data-defn=\"here/this place; this point/here/now\" data-hsk=\"\"><span class=\"si\">ここ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すきゃん\" data-defn=\"scan\" data-hsk=\"\"><span class=\"si\">スキャン</span><rt>すきゃん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
-      "start": 133.28,
-      "end": 135.88,
-      "duration": 2.6
+      "start": 99.883,
+      "end": 102.448,
+      "duration": 2.565
     },
     {
       "id": "story_14271_p17_c0",
@@ -1152,9 +1152,9 @@
       "text": "お客：支払いました。",
       "text_en": "Customer: Paid.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しはらい\" data-defn=\"to pay (支払う)\" data-hsk=\"JLPT N5\"><span class=\"si\">支払い</span><rt>しはらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 136.48,
-      "end": 138.86,
-      "duration": 2.38
+      "start": 102.448,
+      "end": 104.987,
+      "duration": 2.539
     },
     {
       "id": "story_14271_p18_c0",
@@ -1164,9 +1164,9 @@
       "text": "ウェイター：はい、こちらが領収書です。",
       "text_en": "Waiter: OK, here is the receipt, please wait.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"はい (word)\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こちら\" data-defn=\"こちら (word)\" data-hsk=\"\"><span class=\"si\">こちら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りょうしゅう\" data-defn=\"receipt (of money)/receiving\" data-hsk=\"\"><span class=\"si\">領収</span><rt>りょうしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かき\" data-defn=\"letter/writings\" data-hsk=\"\"><span class=\"si\">書</span><rt>かき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 139.46,
-      "end": 142.76,
-      "duration": 3.3
+      "start": 104.987,
+      "end": 109.115,
+      "duration": 4.128
     },
     {
       "id": "story_14271_p18_c1",
@@ -1174,11 +1174,11 @@
       "paragraph_index": 18,
       "sentence_index": 1,
       "text": "少々お待ちください。",
-      "text_en": "(one minute later)",
+      "text_en": "Waiter: OK, here is the receipt, please wait.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"しょうしょう\" data-defn=\"しょうしょう (word)\" data-hsk=\"\"><span class=\"si\">少々</span><rt>しょうしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"お (word)\" data-hsk=\"\"><span class=\"si\">お待ち</span><rt>お</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
-      "start": 143.11,
-      "end": 145.56,
-      "duration": 2.45
+      "start": 109.115,
+      "end": 111.615,
+      "duration": 2.5
     },
     {
       "id": "story_14271_p18_c2",
@@ -1188,9 +1188,9 @@
       "text": "（1分後）",
       "text_en": "(one minute later)",
       "ruby": "（<ruby class=\"mb-tooltip\" data-py=\"1ふん\" data-defn=\"1分 (number / counter)\" data-hsk=\"\"><span class=\"si\">1分</span><rt>1ふん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あと\" data-defn=\"あと (word)\" data-hsk=\"\"><span class=\"si\">後</span><rt>あと</rt></ruby>）",
-      "start": 145.91,
-      "end": 147.66,
-      "duration": 1.75
+      "start": 111.615,
+      "end": 113.333,
+      "duration": 1.719
     },
     {
       "id": "story_14271_p19_c0",
@@ -1198,86 +1198,62 @@
       "paragraph_index": 19,
       "sentence_index": 0,
       "text": "ウェイター：オリジナルミルクティー番号23の準備ができました。",
-      "text_en": "Waiter: Original milk tea No.",
+      "text_en": "Waiter: Original milk tea No. 23 is ready.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おりじなるみるくてぃー\" data-defn=\"オリジナルミルクティー (loanword / name)\" data-hsk=\"\"><span class=\"si\">オリジナルミルクティー</span><rt>おりじなるみるくてぃー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number/series of digits\" data-hsk=\"\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"23\" data-defn=\"23 (number / counter)\" data-hsk=\"\"><span class=\"si\">23</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅんび\" data-defn=\"preparation/arrangements/getting ready/provision/setup/reserving\" data-hsk=\"\"><span class=\"si\">準備</span><rt>じゅんび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 148.26,
-      "end": 153.66,
-      "duration": 5.4
-    },
-    {
-      "id": "story_14271_p19_c1",
-      "chunk_index": 33,
-      "paragraph_index": 19,
-      "sentence_index": 1,
-      "text": "ウェイター：オリジナルミルクティー番号23の準備ができました。",
-      "text_en": "23 is ready.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おりじなるみるくてぃー\" data-defn=\"オリジナルミルクティー (loanword / name)\" data-hsk=\"\"><span class=\"si\">オリジナルミルクティー</span><rt>おりじなるみるくてぃー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number/series of digits\" data-hsk=\"\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"23\" data-defn=\"23 (number / counter)\" data-hsk=\"\"><span class=\"si\">23</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅんび\" data-defn=\"preparation/arrangements/getting ready/provision/setup/reserving\" data-hsk=\"\"><span class=\"si\">準備</span><rt>じゅんび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 154.01,
-      "end": 159.41,
-      "duration": 5.4
+      "start": 113.333,
+      "end": 118.698,
+      "duration": 5.365
     },
     {
       "id": "story_14271_p20_c0",
-      "chunk_index": 34,
+      "chunk_index": 33,
       "paragraph_index": 20,
       "sentence_index": 0,
       "text": "お客：私の名前は番号23です。",
-      "text_en": "Customer: My name is No.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"わたし (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なまえ\" data-defn=\"name; given name/first name\" data-hsk=\"JLPT N5\"><span class=\"si\">名前</span><rt>なまえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number/series of digits\" data-hsk=\"\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"23\" data-defn=\"23 (number / counter)\" data-hsk=\"\"><span class=\"si\">23</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 160.01,
-      "end": 164.18,
-      "duration": 4.17
-    },
-    {
-      "id": "story_14271_p20_c1",
-      "chunk_index": 35,
-      "paragraph_index": 20,
-      "sentence_index": 1,
-      "text": "お客：私の名前は番号23です。",
-      "text_en": "23.",
+      "text_en": "Customer: My name is No. 23.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なまえ\" data-defn=\"name; given name/first name\" data-hsk=\"JLPT N5\"><span class=\"si\">名前</span><rt>なまえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number/series of digits\" data-hsk=\"\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"23\" data-defn=\"23 (number / counter)\" data-hsk=\"\"><span class=\"si\">23</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 164.53,
-      "end": 168.7,
-      "duration": 4.17
+      "start": 118.698,
+      "end": 123.164,
+      "duration": 4.466
     },
     {
       "id": "story_14271_p21_c0",
-      "chunk_index": 36,
+      "chunk_index": 34,
       "paragraph_index": 21,
       "sentence_index": 0,
       "text": "ウェイター：どうぞお持ち帰りください。",
       "text_en": "Waiter: Please take it and go slowly.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どうぞ\" data-defn=\"どうぞ (word)\" data-hsk=\"\"><span class=\"si\">どうぞ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"お (word)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もちかえり\" data-defn=\"to bring back/to carry home/to take out (e.g. food) (持ち帰る)\" data-hsk=\"JLPT N5\"><span class=\"si\">持ち帰り</span><rt>もちかえり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
-      "start": 169.3,
-      "end": 172.47,
-      "duration": 3.17
+      "start": 123.164,
+      "end": 126.654,
+      "duration": 3.49
     },
     {
       "id": "story_14271_p21_c1",
-      "chunk_index": 37,
+      "chunk_index": 35,
       "paragraph_index": 21,
       "sentence_index": 1,
       "text": "ゆっくり行ってください。",
       "text_en": "Waiter: Please take it and go slowly.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ゆっくり\" data-defn=\"slowly/unhurriedly/without haste/leisurely/at one&#x27;s leisure; easily (e.g. in time)/we\" data-hsk=\"\"><span class=\"si\">ゆっくり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっ\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行っ</span><rt>いっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
-      "start": 172.82,
-      "end": 175.2,
-      "duration": 2.38
+      "start": 126.654,
+      "end": 129.036,
+      "duration": 2.383
     },
     {
       "id": "story_14271_p22_c0",
-      "chunk_index": 38,
+      "chunk_index": 36,
       "paragraph_index": 22,
       "sentence_index": 0,
       "text": "お客：ありがとうございます、さようなら。",
       "text_en": "Customer: Thank you, bye.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おきゃく\" data-defn=\"おきゃく (word)\" data-hsk=\"\"><span class=\"si\">お客</span><rt>おきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ありがとう\" data-defn=\"ありがとう (word)\" data-hsk=\"\"><span class=\"si\">ありがとう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ござい\" data-defn=\"ござい (word)\" data-hsk=\"\"><span class=\"si\">ござい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"さようなら\" data-defn=\"さようなら (word)\" data-hsk=\"\"><span class=\"si\">さようなら</span><rt></rt></ruby>。",
-      "start": 175.8,
-      "end": 179.38,
-      "duration": 3.58
+      "start": 129.036,
+      "end": 133.047,
+      "duration": 4.01
     }
   ],
-  "total_chunks": 39,
+  "total_chunks": 37,
   "audio_duration": 179.63,
   "has_chunk_audio": true
 }

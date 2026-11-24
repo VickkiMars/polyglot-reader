@@ -538,9 +538,9 @@
       "text": "ある日、ワンおばあちゃんは道ばたでリンゴを売っている人を見ました。",
       "text_en": "One day, Grandma Wang saw someone selling apples by the roadside.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にち\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>にち</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わん\" data-defn=\"one\" data-hsk=\"\"><span class=\"si\">ワン</span><rt>わん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"お (word)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばあちゃん\" data-defn=\"ばあちゃん (word)\" data-hsk=\"\"><span class=\"si\">ばあちゃん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みちばた\" data-defn=\"roadside/wayside\" data-hsk=\"\"><span class=\"si\">道ばた</span><rt>みちばた</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"リンゴ (loanword / name)\" data-hsk=\"\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うっ\" data-defn=\"to sell (売る)\" data-hsk=\"JLPT N5\"><span class=\"si\">売っ</span><rt>うっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にん\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>にん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"み\" data-defn=\"to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec (見る)\" data-hsk=\"JLPT N5\"><span class=\"si\">見</span><rt>み</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 0.0,
-      "end": 5.22,
-      "duration": 5.22
+      "start": 0.1,
+      "end": 5.558,
+      "duration": 5.458
     },
     {
       "id": "story_3391_p0_c1",
@@ -548,47 +548,47 @@
       "paragraph_index": 0,
       "sentence_index": 1,
       "text": "彼女はその行商人に尋ねました。",
-      "text_en": "She asked the vendor, “How much are the apples?” “Two yuan each,” he said.",
+      "text_en": "One day, Grandma Wang saw someone selling apples by the roadside.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"その (word)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぎょうしょう\" data-defn=\"monger/peddling\" data-hsk=\"\"><span class=\"si\">行商</span><rt>ぎょうしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にん\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>にん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 5.57,
-      "end": 9.37,
-      "duration": 3.8
+      "start": 5.508,
+      "end": 9.219,
+      "duration": 3.711
     },
     {
       "id": "story_3391_p0_c2",
       "chunk_index": 2,
       "paragraph_index": 0,
       "sentence_index": 2,
-      "text": "「リンゴはいくらですか？」彼は言いました。",
-      "text_en": "“Take your pick.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"リンゴ (loanword / name)\" data-hsk=\"\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いくら\" data-defn=\"いくら (word)\" data-hsk=\"\"><span class=\"si\">いくら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 9.72,
-      "end": 13.42,
-      "duration": 3.7
+      "text": "「リンゴはいくらですか？」",
+      "text_en": "She asked the vendor, “How much are the apples?” “Two yuan each,” he said.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"apple (fruit); apple tree (Malus pumila)\" data-hsk=\"\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いくら\" data-defn=\"how much; something over/and something/-odd\" data-hsk=\"\"><span class=\"si\">いくら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 9.219,
+      "end": 11.628,
+      "duration": 2.409
     },
     {
       "id": "story_3391_p0_c3",
       "chunk_index": 3,
       "paragraph_index": 0,
       "sentence_index": 3,
-      "text": "「一個二元です。",
-      "text_en": "“Take your pick.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっこ\" data-defn=\"いっこ (word)\" data-hsk=\"\"><span class=\"si\">一個</span><rt>いっこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"に (word)\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げん\" data-defn=\"げん (word)\" data-hsk=\"\"><span class=\"si\">元</span><rt>げん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 13.77,
-      "end": 15.92,
-      "duration": 2.15
+      "text": "彼は言いました。",
+      "text_en": "She asked the vendor, “How much are the apples?” “Two yuan each,” he said.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 11.628,
+      "end": 13.672,
+      "duration": 2.044
     },
     {
       "id": "story_3391_p0_c4",
       "chunk_index": 4,
       "paragraph_index": 0,
       "sentence_index": 4,
-      "text": "」",
+      "text": "「一個二元です。」",
       "text_en": "“Take your pick.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
-      "start": 16.27,
-      "end": 16.72,
-      "duration": 0.45
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっこ\" data-defn=\"piece/fragment/one (object)\" data-hsk=\"\"><span class=\"si\">一個</span><rt>いっこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もと\" data-defn=\"origin/source; base/basis/foundation/root\" data-hsk=\"\"><span class=\"si\">元</span><rt>もと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 13.672,
+      "end": 15.807,
+      "duration": 2.135
     },
     {
       "id": "story_3391_p1_c0",
@@ -598,9 +598,9 @@
       "text": "ワンおばあちゃんは注意深くいくつかのリンゴを選びました。",
       "text_en": "Grandma Wang carefully picked out some apples.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わん\" data-defn=\"one\" data-hsk=\"\"><span class=\"si\">ワン</span><rt>わん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"お (word)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばあちゃん\" data-defn=\"ばあちゃん (word)\" data-hsk=\"\"><span class=\"si\">ばあちゃん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅういぶかく\" data-defn=\"attentive/cautious/careful/watchful (注意深い)\" data-hsk=\"JLPT N5\"><span class=\"si\">注意深く</span><rt>ちゅういぶかく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いくつ\" data-defn=\"how many?; how old?\" data-hsk=\"\"><span class=\"si\">いくつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"リンゴ (loanword / name)\" data-hsk=\"\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えらび\" data-defn=\"to choose/to select (選ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">選び</span><rt>えらび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 17.32,
-      "end": 22.07,
-      "duration": 4.75
+      "start": 15.807,
+      "end": 20.964,
+      "duration": 5.156
     },
     {
       "id": "story_3391_p1_c1",
@@ -608,11 +608,11 @@
       "paragraph_index": 1,
       "sentence_index": 1,
       "text": "その時、ちょっとした男の子が駆け寄ってきて言いました。",
-      "text_en": "Just then, a little boy ran over and said, “Grandma, these apples are big and red.",
+      "text_en": "Grandma Wang carefully picked out some apples.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"その (word)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とき\" data-defn=\"time / hour / o&#x27;clock\" data-hsk=\"JLPT N5\"><span class=\"si\">時</span><rt>とき</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ちょっとした\" data-defn=\"slight/minor/trifling/trivial/petty; considerable/proper/decent/respectable/quite (a)\" data-hsk=\"\"><span class=\"si\">ちょっとした</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとこのこ\" data-defn=\"おとこのこ (word)\" data-hsk=\"\"><span class=\"si\">男の子</span><rt>おとこのこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かけよっ\" data-defn=\"to rush over/to run up to (駆け寄る)\" data-hsk=\"JLPT N5\"><span class=\"si\">駆け寄っ</span><rt>かけよっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (stem of くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">き</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 22.42,
-      "end": 27.12,
-      "duration": 4.7
+      "start": 20.964,
+      "end": 26.055,
+      "duration": 5.091
     },
     {
       "id": "story_3391_p1_c2",
@@ -620,107 +620,107 @@
       "paragraph_index": 1,
       "sentence_index": 2,
       "text": "「おばあちゃん、これらのリンゴは大きくて赤いです。",
-      "text_en": "You should buy a few more!” Grandma Wang smiled.",
+      "text_en": "Just then, a little boy ran over and said, “Grandma, these apples are big and red.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"お (word)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばあちゃん\" data-defn=\"ばあちゃん (word)\" data-hsk=\"\"><span class=\"si\">ばあちゃん</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"これら\" data-defn=\"these\" data-hsk=\"\"><span class=\"si\">これら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"リンゴ (loanword / name)\" data-hsk=\"\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおきく\" data-defn=\"big/large/great; loud (大きい)\" data-hsk=\"JLPT N5\"><span class=\"si\">大きく</span><rt>おおきく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あかい\" data-defn=\"red/crimson/scarlet/vermilion/vermillion; Red/communist\" data-hsk=\"JLPT N5\"><span class=\"si\">赤い</span><rt>あかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 27.47,
-      "end": 31.62,
-      "duration": 4.15
+      "start": 26.055,
+      "end": 30.443,
+      "duration": 4.388
     },
     {
       "id": "story_3391_p1_c3",
       "chunk_index": 8,
       "paragraph_index": 1,
       "sentence_index": 3,
-      "text": "もっといくつか買ったほうがいいよ！」ワンおばあちゃんは微笑みました。",
-      "text_en": "“All right, I’ll take your advice and buy a few more.” The boy grabbed an apple and ran off.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"もっと\" data-defn=\"(some) more/even more/longer/further\" data-hsk=\"\"><span class=\"si\">もっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いくつ\" data-defn=\"how many?; how old?\" data-hsk=\"\"><span class=\"si\">いくつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かっ\" data-defn=\"to buy/to purchase; to value/to have a high opinion (買う)\" data-hsk=\"JLPT N5\"><span class=\"si\">買っ</span><rt>かっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"ほう (word)\" data-hsk=\"\"><span class=\"si\">ほう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"good / nice / pleasant\" data-hsk=\"JLPT N5\"><span class=\"si\">いい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わん\" data-defn=\"one\" data-hsk=\"\"><span class=\"si\">ワン</span><rt>わん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"お (word)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばあちゃん\" data-defn=\"ばあちゃん (word)\" data-hsk=\"\"><span class=\"si\">ばあちゃん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほほえみ\" data-defn=\"to smile (微笑む)\" data-hsk=\"JLPT N5\"><span class=\"si\">微笑み</span><rt>ほほえみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 31.97,
-      "end": 37.52,
-      "duration": 5.55
+      "text": "もっといくつか買ったほうがいいよ！」",
+      "text_en": "Just then, a little boy ran over and said, “Grandma, these apples are big and red.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"もっと\" data-defn=\"(some) more/even more/longer/further\" data-hsk=\"\"><span class=\"si\">もっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いくつ\" data-defn=\"how many?; how old?\" data-hsk=\"\"><span class=\"si\">いくつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かっ\" data-defn=\"to buy/to purchase; to value/to have a high opinion (買う)\" data-hsk=\"JLPT N5\"><span class=\"si\">買っ</span><rt>かっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"salary\" data-hsk=\"\"><span class=\"si\">ほう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"good / nice / pleasant\" data-hsk=\"JLPT N5\"><span class=\"si\">いい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 30.443,
+      "end": 33.555,
+      "duration": 3.112
     },
     {
       "id": "story_3391_p1_c4",
       "chunk_index": 9,
       "paragraph_index": 1,
       "sentence_index": 4,
-      "text": "「わかった、あなたの助言に従ってもっと買うわ。",
-      "text_en": "After choosing eight apples, Grandma Wang gave the vendor sixteen yuan.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかっ\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"あなた (word)\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょげん\" data-defn=\"advice/counsel/suggestion/tip/hint\" data-hsk=\"\"><span class=\"si\">助言</span><rt>じょげん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にしたがって\" data-defn=\"in accordance with/according to/as X, then Y (e.g. as we age we gain wisdom, as wine \" data-hsk=\"\"><span class=\"si\">に従って</span><rt>にしたがって</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっと\" data-defn=\"(some) more/even more/longer/further\" data-hsk=\"\"><span class=\"si\">もっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かう\" data-defn=\"to buy/to purchase; to value/to have a high opinion\" data-hsk=\"JLPT N5\"><span class=\"si\">買う</span><rt>かう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わ\" data-defn=\"わ (word)\" data-hsk=\"\"><span class=\"si\">わ</span><rt></rt></ruby>。",
-      "start": 37.87,
-      "end": 42.15,
-      "duration": 4.28
+      "text": "ワンおばあちゃんは微笑みました。",
+      "text_en": "You should buy a few more!” Grandma Wang smiled.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わん\" data-defn=\"one\" data-hsk=\"\"><span class=\"si\">ワン</span><rt>わん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばあちゃん\" data-defn=\"granny/grandma/gran; old lady/old woman\" data-hsk=\"\"><span class=\"si\">ばあちゃん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほほえみ\" data-defn=\"to smile (微笑む)\" data-hsk=\"JLPT N5\"><span class=\"si\">微笑み</span><rt>ほほえみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 33.555,
+      "end": 36.602,
+      "duration": 3.047
     },
     {
       "id": "story_3391_p1_c5",
       "chunk_index": 10,
       "paragraph_index": 1,
       "sentence_index": 5,
-      "text": "」男の子はリンゴを一つつかんで走り去りました。",
-      "text_en": "To her surprise, he said, “Sorry, you still owe me two yuan.",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとこのこ\" data-defn=\"おとこのこ (word)\" data-hsk=\"\"><span class=\"si\">男の子</span><rt>おとこのこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"リンゴ (loanword / name)\" data-hsk=\"\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとつ\" data-defn=\"one; for one thing\" data-hsk=\"\"><span class=\"si\">一つ</span><rt>ひとつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかん\" data-defn=\"to seize/to catch/to grasp/to grip/to grab/to clutch/to hold/to catch hold of/to lay  (つかむ)\" data-hsk=\"JLPT N5\"><span class=\"si\">つかん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はしりさり\" data-defn=\"to run away/to run off (走り去る)\" data-hsk=\"JLPT N5\"><span class=\"si\">走り去り</span><rt>はしりさり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 42.5,
-      "end": 46.97,
-      "duration": 4.47
+      "text": "「わかった、あなたの助言に従ってもっと買うわ。」",
+      "text_en": "“All right, I’ll take your advice and buy a few more.” The boy grabbed an apple and ran off.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかっ\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょげん\" data-defn=\"advice/counsel/suggestion/tip/hint\" data-hsk=\"\"><span class=\"si\">助言</span><rt>じょげん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にしたがって\" data-defn=\"in accordance with/according to/as X, then Y (e.g. as we age we gain wisdom, as wine \" data-hsk=\"\"><span class=\"si\">に従って</span><rt>にしたがって</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっと\" data-defn=\"(some) more/even more/longer/further\" data-hsk=\"\"><span class=\"si\">もっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かう\" data-defn=\"to buy/to purchase; to value/to have a high opinion\" data-hsk=\"JLPT N5\"><span class=\"si\">買う</span><rt>かう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わ\" data-defn=\"I/me; oneself\" data-hsk=\"\"><span class=\"si\">わ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 36.602,
+      "end": 40.977,
+      "duration": 4.375
     },
     {
       "id": "story_3391_p1_c6",
       "chunk_index": 11,
       "paragraph_index": 1,
       "sentence_index": 6,
-      "text": "八個のリンゴを選んだ後、ワンおばあちゃんは行商人に十六元を渡しました。",
-      "text_en": "Your grandson took an apple too.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"はち\" data-defn=\"はち (word)\" data-hsk=\"\"><span class=\"si\">八個</span><rt>はち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"リンゴ (loanword / name)\" data-hsk=\"\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えらん\" data-defn=\"to choose/to select (選ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">選ん</span><rt>えらん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のち\" data-defn=\"behind/rear; after/later\" data-hsk=\"\"><span class=\"si\">後</span><rt>のち</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わん\" data-defn=\"one\" data-hsk=\"\"><span class=\"si\">ワン</span><rt>わん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"お (word)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばあちゃん\" data-defn=\"ばあちゃん (word)\" data-hsk=\"\"><span class=\"si\">ばあちゃん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぎょうしょう\" data-defn=\"monger/peddling\" data-hsk=\"\"><span class=\"si\">行商</span><rt>ぎょうしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にん\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>にん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"じゅう (word)\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろく\" data-defn=\"ろく (word)\" data-hsk=\"\"><span class=\"si\">六</span><rt>ろく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げん\" data-defn=\"げん (word)\" data-hsk=\"\"><span class=\"si\">元</span><rt>げん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"to ferry across (e.g. a river)/to carry across/to traverse; to lay across/to build ac (渡す)\" data-hsk=\"JLPT N5\"><span class=\"si\">渡し</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 47.32,
-      "end": 54.6,
-      "duration": 7.28
+      "text": "男の子はリンゴを一つつかんで走り去りました。",
+      "text_en": "“All right, I’ll take your advice and buy a few more.” The boy grabbed an apple and ran off.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おとこのこ\" data-defn=\"boy/son/baby boy; young man\" data-hsk=\"\"><span class=\"si\">男の子</span><rt>おとこのこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"apple (fruit); apple tree (Malus pumila)\" data-hsk=\"\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとつ\" data-defn=\"one; for one thing\" data-hsk=\"\"><span class=\"si\">一つ</span><rt>ひとつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかん\" data-defn=\"to seize/to catch/to grasp/to grip/to grab/to clutch/to hold/to catch hold of/to lay  (つかむ)\" data-hsk=\"JLPT N5\"><span class=\"si\">つかん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はしりさり\" data-defn=\"to run away/to run off (走り去る)\" data-hsk=\"JLPT N5\"><span class=\"si\">走り去り</span><rt>はしりさり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 40.977,
+      "end": 45.456,
+      "duration": 4.479
     },
     {
       "id": "story_3391_p1_c7",
       "chunk_index": 12,
       "paragraph_index": 1,
       "sentence_index": 7,
-      "text": "驚いたことに、彼は言いました。",
-      "text_en": "Your grandson took an apple too.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おどろい\" data-defn=\"to be surprised/to be astonished (驚く)\" data-hsk=\"JLPT N5\"><span class=\"si\">驚い</span><rt>おどろい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 54.95,
-      "end": 58.1,
-      "duration": 3.15
+      "text": "八個のリンゴを選んだ後、ワンおばあちゃんは行商人に十六元を渡しました。",
+      "text_en": "After choosing eight apples, Grandma Wang gave the vendor sixteen yuan.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"はち\" data-defn=\"はち (word)\" data-hsk=\"\"><span class=\"si\">八個</span><rt>はち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"リンゴ (loanword / name)\" data-hsk=\"\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えらん\" data-defn=\"to choose/to select (選ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">選ん</span><rt>えらん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のち\" data-defn=\"behind/rear; after/later\" data-hsk=\"\"><span class=\"si\">後</span><rt>のち</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わん\" data-defn=\"one\" data-hsk=\"\"><span class=\"si\">ワン</span><rt>わん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"お (word)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばあちゃん\" data-defn=\"ばあちゃん (word)\" data-hsk=\"\"><span class=\"si\">ばあちゃん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぎょうしょう\" data-defn=\"monger/peddling\" data-hsk=\"\"><span class=\"si\">行商</span><rt>ぎょうしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にん\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>にん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"じゅう (word)\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろく\" data-defn=\"ろく (word)\" data-hsk=\"\"><span class=\"si\">六</span><rt>ろく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げん\" data-defn=\"げん (word)\" data-hsk=\"\"><span class=\"si\">元</span><rt>げん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"to ferry across (e.g. a river)/to carry across/to traverse; to lay across/to build ac (渡す)\" data-hsk=\"JLPT N5\"><span class=\"si\">渡し</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 45.456,
+      "end": 52.552,
+      "duration": 7.096
     },
     {
       "id": "story_3391_p1_c8",
       "chunk_index": 13,
       "paragraph_index": 1,
       "sentence_index": 8,
-      "text": "「すみません、まだ二元足りません。",
-      "text_en": "Your grandson took an apple too.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すみません\" data-defn=\"すみません (word)\" data-hsk=\"\"><span class=\"si\">すみません</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"まだ\" data-defn=\"still/as yet/only; (not) yet\" data-hsk=\"\"><span class=\"si\">まだ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"に (word)\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げん\" data-defn=\"げん (word)\" data-hsk=\"\"><span class=\"si\">元</span><rt>げん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"to be sufficient/to be enough; to be worth doing/to be worthy of/to deserve (足りる)\" data-hsk=\"JLPT N5\"><span class=\"si\">足り</span><rt>たり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
-      "start": 58.45,
-      "end": 61.47,
-      "duration": 3.02
+      "text": "驚いたことに、彼は言いました。",
+      "text_en": "To her surprise, he said, “Sorry, you still owe me two yuan.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おどろい\" data-defn=\"to be surprised/to be astonished (驚く)\" data-hsk=\"JLPT N5\"><span class=\"si\">驚い</span><rt>おどろい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 52.552,
+      "end": 56.003,
+      "duration": 3.451
     },
     {
       "id": "story_3391_p1_c9",
       "chunk_index": 14,
       "paragraph_index": 1,
       "sentence_index": 9,
-      "text": "あなたの孫がリンゴを一つ持って行きました。",
-      "text_en": "Your grandson took an apple too.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"あなた (word)\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まご\" data-defn=\"まご (word)\" data-hsk=\"JLPT N4\"><span class=\"si\">孫</span><rt>まご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"リンゴ (loanword / name)\" data-hsk=\"\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとつ\" data-defn=\"one; for one thing\" data-hsk=\"\"><span class=\"si\">一つ</span><rt>ひとつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 61.82,
-      "end": 65.7,
-      "duration": 3.88
+      "text": "「すみません、まだ二元足りません。",
+      "text_en": "To her surprise, he said, “Sorry, you still owe me two yuan.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すみません\" data-defn=\"すみません (word)\" data-hsk=\"\"><span class=\"si\">すみません</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"まだ\" data-defn=\"still/as yet/only; (not) yet\" data-hsk=\"\"><span class=\"si\">まだ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"に (word)\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げん\" data-defn=\"げん (word)\" data-hsk=\"\"><span class=\"si\">元</span><rt>げん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"to be sufficient/to be enough; to be worth doing/to be worthy of/to deserve (足りる)\" data-hsk=\"JLPT N5\"><span class=\"si\">足り</span><rt>たり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 56.003,
+      "end": 59.31,
+      "duration": 3.307
     },
     {
       "id": "story_3391_p1_c10",
       "chunk_index": 15,
       "paragraph_index": 1,
       "sentence_index": 10,
-      "text": "」",
+      "text": "あなたの孫がリンゴを一つ持って行きました。」",
       "text_en": "Your grandson took an apple too.”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
-      "start": 66.05,
-      "end": 66.5,
-      "duration": 0.45
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まご\" data-defn=\"grandchild\" data-hsk=\"\"><span class=\"si\">孫</span><rt>まご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"apple (fruit); apple tree (Malus pumila)\" data-hsk=\"\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとつ\" data-defn=\"one; for one thing\" data-hsk=\"\"><span class=\"si\">一つ</span><rt>ひとつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 59.31,
+      "end": 63.086,
+      "duration": 3.776
     },
     {
       "id": "story_3391_p2_c0",
@@ -730,24 +730,36 @@
       "text": "ワンおばあちゃんは驚いて言いました。",
       "text_en": "Grandma Wang said in surprise, “I don’t have a grandson… Oh, I see!",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わん\" data-defn=\"one\" data-hsk=\"\"><span class=\"si\">ワン</span><rt>わん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"お (word)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばあちゃん\" data-defn=\"ばあちゃん (word)\" data-hsk=\"\"><span class=\"si\">ばあちゃん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おどろい\" data-defn=\"to be surprised/to be astonished (驚く)\" data-hsk=\"JLPT N5\"><span class=\"si\">驚い</span><rt>おどろい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 67.1,
-      "end": 70.35,
-      "duration": 3.25
+      "start": 63.086,
+      "end": 66.602,
+      "duration": 3.516
     },
     {
       "id": "story_3391_p2_c1",
       "chunk_index": 17,
       "paragraph_index": 2,
       "sentence_index": 1,
-      "text": "「孫はいないのに…ああ、わかった！その男の子はあなたの息子ではないのですね！」",
+      "text": "「孫はいないのに…ああ、わかった！",
+      "text_en": "Grandma Wang said in surprise, “I don’t have a grandson… Oh, I see!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まご\" data-defn=\"grandchild\" data-hsk=\"\"><span class=\"si\">孫</span><rt>まご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のに\" data-defn=\"although/despite/even though/and yet; whereas/while\" data-hsk=\"\"><span class=\"si\">のに</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"…\" data-defn=\"… (word)\" data-hsk=\"\"><span class=\"si\">…</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ああ\" data-defn=\"ah!/oh!/alas!; yes/indeed/that is correct\" data-hsk=\"\"><span class=\"si\">ああ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わかっ\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>！",
+      "start": 66.602,
+      "end": 70.208,
+      "duration": 3.607
+    },
+    {
+      "id": "story_3391_p2_c2",
+      "chunk_index": 18,
+      "paragraph_index": 2,
+      "sentence_index": 2,
+      "text": "その男の子はあなたの息子ではないのですね！」",
       "text_en": "So that boy isn’t your son!”",
-      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まご\" data-defn=\"まご (word)\" data-hsk=\"JLPT N4\"><span class=\"si\">孫</span><rt>まご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のに\" data-defn=\"although/despite/even though/and yet; whereas/while\" data-hsk=\"\"><span class=\"si\">のに</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"…\" data-defn=\"… (word)\" data-hsk=\"\"><span class=\"si\">…</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ああ\" data-defn=\"ああ (word)\" data-hsk=\"\"><span class=\"si\">ああ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わかっ\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"その (word)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとこのこ\" data-defn=\"おとこのこ (word)\" data-hsk=\"\"><span class=\"si\">男の子</span><rt>おとこのこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"あなた (word)\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"むすこ (word)\" data-hsk=\"JLPT N4\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
-      "start": 70.7,
-      "end": 77.8,
-      "duration": 7.1
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとこのこ\" data-defn=\"boy/son/baby boy; young man\" data-hsk=\"\"><span class=\"si\">男の子</span><rt>おとこのこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 70.208,
+      "end": 74.544,
+      "duration": 4.336
     }
   ],
-  "total_chunks": 18,
+  "total_chunks": 19,
   "audio_duration": 78.05,
   "has_chunk_audio": true
 }

@@ -298,9 +298,9 @@
       "text": "小さい女の子が二つのリンゴを持っていました。",
       "text_en": "A little girl had two apples.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ちーさい\" data-defn=\"small/little/tiny; slight/below average (in degree, amount, etc.)/minor/small\" data-hsk=\"JLPT N5\"><span class=\"si\">小さい</span><rt>ちーさい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おんなのこ\" data-defn=\"おんなのこ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">女の子</span><rt>おんなのこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふたつ\" data-defn=\"ふたつ (word)\" data-hsk=\"\"><span class=\"si\">二つ</span><rt>ふたつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"リンゴ (loanword / name)\" data-hsk=\"JLPT N5\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 0.0,
-      "end": 4.15,
-      "duration": 4.15
+      "start": 0.1,
+      "end": 4.269,
+      "duration": 4.169
     },
     {
       "id": "story_1733_p0_c1",
@@ -310,9 +310,9 @@
       "text": "彼女の母は「一つを私にくれますか？」と尋ねました。",
       "text_en": "Her mother asked, “Can you give me one?”",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はは\" data-defn=\"mother\" data-hsk=\"JLPT N5\"><span class=\"si\">母</span><rt>はは</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとつ\" data-defn=\"ひとつ (word)\" data-hsk=\"\"><span class=\"si\">一つ</span><rt>ひとつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くれ\" data-defn=\"to give/to let (one) have; to give (くれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">くれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 4.5,
-      "end": 10.0,
-      "duration": 5.5
+      "start": 4.219,
+      "end": 9.701,
+      "duration": 5.482
     },
     {
       "id": "story_1733_p1_c0",
@@ -322,9 +322,9 @@
       "text": "女の子は母を見て、各リンゴを一口かじりました。",
       "text_en": "The girl looked at her mother and took a bite out of each apple.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おんなのこ\" data-defn=\"おんなのこ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">女の子</span><rt>おんなのこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はは\" data-defn=\"mother\" data-hsk=\"JLPT N5\"><span class=\"si\">母</span><rt>はは</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"み\" data-defn=\"to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec (見る)\" data-hsk=\"JLPT N5\"><span class=\"si\">見</span><rt>み</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かく\" data-defn=\"each/every/all\" data-hsk=\"\"><span class=\"si\">各</span><rt>かく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りんご\" data-defn=\"リンゴ (loanword / name)\" data-hsk=\"JLPT N5\"><span class=\"si\">リンゴ</span><rt>りんご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"いち (word)\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くち\" data-defn=\"くち (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">口</span><rt>くち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かじり\" data-defn=\"to gnaw/to nibble/to bite/to munch/to crunch; to dabble in/to have a smattering of (かじる)\" data-hsk=\"JLPT N5\"><span class=\"si\">かじり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 10.6,
-      "end": 15.77,
-      "duration": 5.17
+      "start": 9.701,
+      "end": 14.961,
+      "duration": 5.26
     },
     {
       "id": "story_1733_p1_c1",
@@ -334,9 +334,9 @@
       "text": "彼女の母は悲しく感じました。",
       "text_en": "Her mother felt sad.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はは\" data-defn=\"mother\" data-hsk=\"JLPT N5\"><span class=\"si\">母</span><rt>はは</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かなしく\" data-defn=\"sad/miserable/unhappy/sorrowful; sad/lamentable/deplorable/grievous (悲しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">悲しく</span><rt>かなしく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんじ\" data-defn=\"to feel/to sense/to experience (感じる)\" data-hsk=\"JLPT N5\"><span class=\"si\">感じ</span><rt>かんじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 16.12,
-      "end": 19.5,
-      "duration": 3.38
+      "start": 14.961,
+      "end": 18.372,
+      "duration": 3.411
     },
     {
       "id": "story_1733_p2_c0",
@@ -346,9 +346,9 @@
       "text": "しかし、それらを味わった後、女の子は「こっちは甘いです。",
       "text_en": "But after tasting them, the girl said, “This one is sweet.",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"しかし\" data-defn=\"however/but\" data-hsk=\"\"><span class=\"si\">しかし</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それら\" data-defn=\"those (near the second person)\" data-hsk=\"\"><span class=\"si\">それら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あじわっ\" data-defn=\"to taste/to savor/to savour/to relish; to appreciate/to enjoy/to relish/to digest (味わう)\" data-hsk=\"JLPT N5\"><span class=\"si\">味わっ</span><rt>あじわっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のち\" data-defn=\"behind/rear; after/later\" data-hsk=\"\"><span class=\"si\">後</span><rt>のち</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おんなのこ\" data-defn=\"おんなのこ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">女の子</span><rt>おんなのこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こっち\" data-defn=\"こっち (word)\" data-hsk=\"\"><span class=\"si\">こっち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あまい\" data-defn=\"sweet-tasting/sweet/sugary/sugared; fragrant (smelling)/sweet (music)\" data-hsk=\"JLPT N5\"><span class=\"si\">甘い</span><rt>あまい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
-      "start": 20.1,
-      "end": 25.38,
-      "duration": 5.28
+      "start": 18.372,
+      "end": 24.453,
+      "duration": 6.081
     },
     {
       "id": "story_1733_p2_c1",
@@ -358,9 +358,9 @@
       "text": "これはあなたに、ママ！」と言いました。",
       "text_en": "It’s for you, Mom!”",
       "ruby": "<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"まま\" data-defn=\"mama/mamma/mom/mommy/mum/mummy/mother; female proprietress (of a bar, etc.)\" data-hsk=\"\"><span class=\"si\">ママ</span><rt>まま</rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
-      "start": 25.73,
-      "end": 29.03,
-      "duration": 3.3
+      "start": 24.453,
+      "end": 27.917,
+      "duration": 3.464
     }
   ],
   "total_chunks": 6,

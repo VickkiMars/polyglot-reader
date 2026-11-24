@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { S3Client, PutObjectCommand } from "@aws-sdk/client-s3";
+import { S3Client, PutObjectCommand, ListObjectsV2Command } from "@aws-sdk/client-s3";
 
 // Helper to load .env / .env.local without external dependencies
 function loadEnvFile(filePath) {
@@ -177,12 +177,36 @@ async function uploadFile(item, index, total) {
 
 async function main() {
   console.log(`\n🚀 Uploading audio to Cloudflare R2 bucket: "${bucketName}" (endpoint: https://${accountId}.r2.cloudflarestorage.com)...`);
-  const files = await collectFiles();
-  console.log(`Found ${files.length} total audio files to upload.\n`);
+  const allFiles = await collectFiles();
+  console.log(`Found ${allFiles.length} total local audio files.`);
+
+  // 1. Fetch existing objects from R2 to skip duplicates
+  const existingKeys = new Set();
+  let continuationToken = undefined;
+  try {
+    do {
+      const listRes = await s3.send(
+        new ListObjectsV2Command({
+          Bucket: bucketName,
+          ContinuationToken: continuationToken,
+        })
+      );
+      for (const obj of listRes.Contents || []) {
+        if (obj.Key) existingKeys.add(obj.Key);
+      }
+      continuationToken = listRes.NextContinuationToken;
+    } while (continuationToken);
+    console.log(`Bucket already contains ${existingKeys.size} objects.`);
+  } catch (err) {
+    console.warn(`Could not list R2 bucket objects (${err.message}). Uploading all.`);
+  }
+
+  const files = allFiles.filter((f) => !existingKeys.has(f.key));
+  console.log(`Need to upload ${files.length} new files (${allFiles.length - files.length} already exist in R2).\n`);
 
   if (files.length === 0) {
-    console.error("❌ No audio files found to upload.");
-    process.exit(1);
+    console.log("✓ All audio files are already synchronized to Cloudflare R2!\n");
+    return;
   }
 
   const CONCURRENCY = 3;
@@ -212,7 +236,6 @@ async function main() {
   if (failed > 0) {
     console.log(`  ⚠ Failed: ${failed}`);
   }
-  console.log(`\nNext step: ensure your bucket has Public Access enabled, then set NEXT_PUBLIC_AUDIO_BASE_URL to your public R2 URL!\n`);
 }
 
 main().catch(console.error);

@@ -1038,6 +1038,39 @@ class PolyglotPipeline:
         log.info("✓ Cloudflare R2 Upload Complete.")
 
     # -----------------------------------------------------------------------
+    # Continuous Auto-Batch Runner (Until All 902 Stories Complete)
+    # -----------------------------------------------------------------------
+    def run_continuous(self, batch_size: int = 50, upload_r2: bool = True):
+        log.info("=== STARTING CONTINUOUS PIPELINE UNTIL ALL 902 STORIES ARE COMPLETE ===")
+        iteration = 1
+        while True:
+            m_stories = load_json(INGEST_CACHE_FILE, {})
+            jp_stories = load_json(TRANSLATE_CACHE_FILE, {})
+
+            needed_sids = [sid for sid in m_stories if sid not in jp_stories or not jp_stories[sid].get("has_chunk_audio")]
+            if not needed_sids:
+                log.info("🎉 ALL 902 STORIES FULLY COMPLETED!")
+                self.run_sync()
+                if upload_r2:
+                    self.run_upload_r2()
+                self.print_status()
+                break
+
+            log.info("\n>>> ITERATION %d: %d stories remaining to complete. Running batch of %d... <<<",
+                     iteration, len(needed_sids), batch_size)
+            self.run_translate(limit=batch_size)
+            self.run_chunking()
+            self.run_audio_ja(limit=batch_size)
+            self.run_sync()
+            if upload_r2:
+                try:
+                    self.run_upload_r2()
+                except Exception as exc:
+                    log.warning("R2 upload warning: %s", exc)
+            self.print_status()
+            iteration += 1
+
+    # -----------------------------------------------------------------------
     # Status Reporter
     # -----------------------------------------------------------------------
     def print_status(self):
@@ -1068,7 +1101,7 @@ class PolyglotPipeline:
 # ---------------------------------------------------------------------------
 def main():
     parser = argparse.ArgumentParser(description="Polyglot Unified Production Pipeline")
-    parser.add_argument("--stage", choices=["all", "ingest", "translate", "chunk", "audio_ja", "audio_zh", "sync", "r2", "status"],
+    parser.add_argument("--stage", choices=["all", "continuous", "ingest", "translate", "chunk", "audio_ja", "audio_zh", "sync", "r2", "status"],
                         default="status", help="Pipeline stage to execute")
     parser.add_argument("--limit", type=int, default=None, help="Limit number of stories to process")
     parser.add_argument("--workers", type=int, default=2, help="Number of concurrent workers (max: 2)")
@@ -1080,6 +1113,8 @@ def main():
 
     if args.stage == "status":
         pipeline.print_status()
+    elif args.stage == "continuous":
+        pipeline.run_continuous(batch_size=args.limit or 50, upload_r2=args.upload_r2)
     elif args.stage == "ingest":
         pipeline.run_ingest(limit=args.limit)
         pipeline.print_status()

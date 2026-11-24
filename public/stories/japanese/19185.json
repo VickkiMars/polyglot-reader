@@ -1,0 +1,1281 @@
+{
+  "id": 19185,
+  "title": "What is your hobby?",
+  "japanese_title": "あなたの趣味は何ですか？",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK3"
+  ],
+  "slug": "what-is-your-hobby",
+  "audio_url": "/audio/japanese/19185_what-is-your-hobby.mp3",
+  "english_paragraphs": [
+    "Suzumi: What are you going to do on the weekend?",
+    "Wu Xiaoyu: I plan to sing on the weekend.",
+    "Suzumi: Do you like singing?",
+    "Wu Xiaoyu: I really like singing, but I can’t sing well. Do you like singing?",
+    "Suzumi: I don’t like singing, but I like listening to music.",
+    "Wu Xiaoyu: Do you have any other hobbies?",
+    "Suzumi: Yes. I also like swimming, watching movies, playing tennis and traveling.",
+    "Wu Xiaoyu: You have so many hobbies!",
+    "Suzumi: What about you? What sports do you like?",
+    "Wu Xiaoyu: I also like swimming.",
+    "Suzumi: How is your swimming?",
+    "Wu Xiaoyu: I can swim well. We can go swimming together next time.",
+    "Suzumi: Okay! I also recently applied for a gym card.",
+    "Wu Xiaoyu: Have you found a personal fitness trainer?",
+    "Suzumi: No, I'm practicing yoga.",
+    "Wu Xiaoyu: Yoga? Yoga seems difficult. How is your yoga practice?",
+    "Suzumi: It might be a little difficult if you practice by yourself, but it’s much easier if you practice with a teacher. I'm practicing pretty well now. What kind of sports do you usually like to do?",
+    "Wu Xiaoyu: Sometimes I go to the park with my grandfather to do Tai Chi in the morning. By the way, I heard that you can play the piano?",
+    "Suzumi: Yes, I have been playing piano since I was 7 years old.",
+    "Wu Xiaoyu: In addition to the piano, do you also play other musical instruments?",
+    "Suzumi: No, I can only play the piano. And you? What musical instruments have you learned?",
+    "Wu Xiaoyu: I have never learned any musical instruments, but I am learning photography.",
+    "Suzumi: Really? Let's go out and take pictures next weekend. The weather has been nice recently. How about it?",
+    "Wu Xiaoyu: OK, no problem."
+  ],
+  "english_full": "Suzumi: What are you going to do on the weekend?\n\nWu Xiaoyu: I plan to sing on the weekend.\n\nSuzumi: Do you like singing?\n\nWu Xiaoyu: I really like singing, but I can’t sing well. Do you like singing?\n\nSuzumi: I don’t like singing, but I like listening to music.\n\nWu Xiaoyu: Do you have any other hobbies?\n\nSuzumi: Yes. I also like swimming, watching movies, playing tennis and traveling.\n\nWu Xiaoyu: You have so many hobbies!\n\nSuzumi: What about you? What sports do you like?\n\nWu Xiaoyu: I also like swimming.\n\nSuzumi: How is your swimming?\n\nWu Xiaoyu: I can swim well. We can go swimming together next time.\n\nSuzumi: Okay! I also recently applied for a gym card.\n\nWu Xiaoyu: Have you found a personal fitness trainer?\n\nSuzumi: No, I'm practicing yoga.\n\nWu Xiaoyu: Yoga? Yoga seems difficult. How is your yoga practice?\n\nSuzumi: It might be a little difficult if you practice by yourself, but it’s much easier if you practice with a teacher. I'm practicing pretty well now. What kind of sports do you usually like to do?\n\nWu Xiaoyu: Sometimes I go to the park with my grandfather to do Tai Chi in the morning. By the way, I heard that you can play the piano?\n\nSuzumi: Yes, I have been playing piano since I was 7 years old.\n\nWu Xiaoyu: In addition to the piano, do you also play other musical instruments?\n\nSuzumi: No, I can only play the piano. And you? What musical instruments have you learned?\n\nWu Xiaoyu: I have never learned any musical instruments, but I am learning photography.\n\nSuzumi: Really? Let's go out and take pictures next weekend. The weather has been nice recently. How about it?\n\nWu Xiaoyu: OK, no problem.",
+  "japanese_paragraphs": [
+    "鈴美：週末は何をする予定ですか？",
+    "呉小宇：週末は歌を歌うつもりです。",
+    "鈴美：歌うのが好きですか？",
+    "呉小宇：とても好きですが、上手には歌えません。鈴美さんは歌うのが好きですか？",
+    "鈴美：歌うのは好きではありませんが、音楽を聴くのは好きです。",
+    "呉小宇：他に趣味はありますか？",
+    "鈴美：はい。水泳、映画鑑賞、テニス、旅行も好きです。",
+    "呉小宇：趣味がたくさんありますね！",
+    "鈴美：あなたはどうですか？どんなスポーツが好きですか？",
+    "呉小宇：私も水泳が好きです。",
+    "鈴美：水泳はどうですか？",
+    "呉小宇：まあまあ泳げます。次回、一緒に泳ぎに行きましょう。",
+    "鈴美：いいですね！最近、ジムのカードも作りました。",
+    "呉小宇：パーソナルトレーナーは見つかりましたか？",
+    "鈴美：いいえ、ヨガを練習しています。",
+    "呉小宇：ヨガ？ヨガは難しそうですね。ヨガの練習はどうですか？",
+    "鈴美：一人で練習すると少し難しいかもしれませんが、先生と一緒に練習するとずっと楽になります。今はかなりうまく練習できています。普段はどんなスポーツをしていますか？",
+    "呉小宇：時々、朝に祖父と公園で太極拳をします。そういえば、ピアノが弾けると聞きましたが？",
+    "鈴美：はい、7歳からピアノを弾いています。",
+    "呉小宇：ピアノの他に、他の楽器も弾けますか？",
+    "鈴美：いいえ、ピアノだけです。あなたは？何か楽器を習ったことがありますか？",
+    "呉小宇：楽器は何も習ったことがありませんが、写真を学んでいます。",
+    "鈴美：本当ですか？じゃあ、来週末に一緒に写真を撮りに行きましょう。最近、天気が良いですね。どうですか？",
+    "呉小宇：はい、問題ありません。"
+  ],
+  "reading_paragraphs": [
+    "すずみ：しゅうまつはなにをするよていですか？",
+    "ごしょうゆ：しゅうまつはうたをうたうつもりです。",
+    "すずみ：うたうのがすきですか？",
+    "ごしょうゆ：とてもすきですが、じょうずにはうたえません。すずみさんはうたうのがすきですか？",
+    "すずみ：うたうのはすきではありませんが、おんがくをきくのはすきです。",
+    "ごしょうゆ：ほかにしゅみはありますか？",
+    "すずみ：はい。すいえい、えいがかんしょう、てにす、りょこうもすきです。",
+    "ごしょうゆ：しゅみがたくさんありますね！",
+    "すずみ：あなたはどうですか？どんなスポーツがすきですか？",
+    "ごしょうゆ：わたしもすいえいがすきです。",
+    "すずみ：すいえいはどうですか？",
+    "ごしょうゆ：まあまあおよげます。じかい、いっしょにおよぎにいきましょう。",
+    "すずみ：いいですね！さいきん、ジムのカードもつくりました。",
+    "ごしょうゆ：パーソナルトレーナーはみつかりましたか？",
+    "すずみ：いいえ、ヨガをれんしゅうしています。",
+    "ごしょうゆ：ヨガ？ヨガはむずかしそうですね。ヨガのれんしゅうはどうですか？",
+    "すずみ：ひとりでれんしゅうするとすこしむずかしいかもしれませんが、せんせいといっしょにれんしゅうするとずっとらくになります。いまはかなりうまくれんしゅうできています。ふだんはどんなスポーツをしていますか？",
+    "ごしょうゆ：ときどき、あさにそふとこうえんでたいきょくけんをします。そういえば、ぴあのがひけるとききましたが？",
+    "すずみ：はい、7さいからぴあのをひいています。",
+    "ごしょうゆ：ぴあののほかに、ほかのがっきをひけますか？",
+    "すずみ：いいえ、ぴあのだけです。あなたは？なにかがっきをならったことがありますか？",
+    "ごしょうゆ：がっきはなにもならったことがありませんが、しゃしんをまなっています。",
+    "すずみ：ほんとうですか？じゃあ、らいしゅうまつにいっしょにしゃしんをとりにいきましょう。さいきん、てんきがいいですね。どうですか？",
+    "ごしょうゆ：はい、もんだいありません。"
+  ],
+  "vocabulary": [
+    {
+      "word": "鈴美",
+      "reading": "すずみ",
+      "definition": "すずみ (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "：",
+      "reading": "：",
+      "definition": "： (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "週末",
+      "reading": "しゅうまつ",
+      "definition": "weekend",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "何",
+      "reading": "なに",
+      "definition": "what; you-know-what/that thing",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "する",
+      "reading": "する",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "予定",
+      "reading": "よてい",
+      "definition": "plans/arrangement/schedule/program/programme/expectation/estimate",
+      "jlpt": "-"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "呉",
+      "reading": "ご",
+      "definition": "go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)",
+      "jlpt": "-"
+    },
+    {
+      "word": "小",
+      "reading": "しょう",
+      "definition": "smallness/small item; short month (i.e. having fewer than 31 days)",
+      "jlpt": "-"
+    },
+    {
+      "word": "宇",
+      "reading": "う",
+      "definition": "eaves; narrow aisle surrounding the core of a temple building",
+      "jlpt": "-"
+    },
+    {
+      "word": "歌",
+      "reading": "うた",
+      "definition": "song; classical Japanese poetry (esp. tanka)",
+      "jlpt": "-"
+    },
+    {
+      "word": "歌う",
+      "reading": "うたう",
+      "definition": "to sing; to sing (one's praises in a poem, etc.)/to compose a poem/to recite a poem",
+      "jlpt": "N5"
+    },
+    {
+      "word": "つもり",
+      "reading": "つもり",
+      "definition": "intention/plan; conviction/belief",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "好き",
+      "reading": "すき",
+      "definition": "like",
+      "jlpt": "N5"
+    },
+    {
+      "word": "とても",
+      "reading": "とても",
+      "definition": "very/awfully/exceedingly; (not) at all/by no means/simply (cannot)",
+      "jlpt": "-"
+    },
+    {
+      "word": "上手",
+      "reading": "じょうず",
+      "definition": "skillful/skilled/proficient/good (at)/adept/clever; flattery",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "歌え",
+      "reading": "うたえ",
+      "definition": "うたえ (word)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "さん",
+      "reading": "さん",
+      "definition": "Mr./Mrs./Miss/Ms./-san; politeness marker",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "音楽",
+      "reading": "おんがく",
+      "definition": "music",
+      "jlpt": "-"
+    },
+    {
+      "word": "聴く",
+      "reading": "きく",
+      "definition": "to hear; to listen (e.g. to music)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "他",
+      "reading": "た",
+      "definition": "other (place, thing, person)/the rest; outside/beyond",
+      "jlpt": "-"
+    },
+    {
+      "word": "趣味",
+      "reading": "しゅみ",
+      "definition": "hobby",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "はい",
+      "reading": "はい",
+      "definition": "yes/that is correct; understood/I see/OK/okay",
+      "jlpt": "-"
+    },
+    {
+      "word": "水泳",
+      "reading": "すいえい",
+      "definition": "swimming",
+      "jlpt": "N5"
+    },
+    {
+      "word": "映画",
+      "reading": "えいが",
+      "definition": "movie",
+      "jlpt": "N5"
+    },
+    {
+      "word": "鑑賞",
+      "reading": "かんしょう",
+      "definition": "appreciation (of art, music, poetry, etc.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "テニス",
+      "reading": "てにす",
+      "definition": "tennis",
+      "jlpt": "-"
+    },
+    {
+      "word": "旅行",
+      "reading": "りょこう",
+      "definition": "travel/trip/journey/excursion/tour",
+      "jlpt": "N5"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たくさん",
+      "reading": "たくさん",
+      "definition": "a lot/lots/plenty/many/a large number/much/a great deal/a good deal; enough/sufficien",
+      "jlpt": "-"
+    },
+    {
+      "word": "ね",
+      "reading": "ね",
+      "definition": "sentence-ending particle (isn't it? / right?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あなた",
+      "reading": "あなた",
+      "definition": "you; dear/honey",
+      "jlpt": "-"
+    },
+    {
+      "word": "どう",
+      "reading": "どう",
+      "definition": "how/in what way/how about",
+      "jlpt": "-"
+    },
+    {
+      "word": "どんな",
+      "reading": "どんな",
+      "definition": "what kind of/what sort of/what; no matter what (kind of)/whatever/any/all",
+      "jlpt": "-"
+    },
+    {
+      "word": "スポーツ",
+      "reading": "すぽーつ",
+      "definition": "sport/sports",
+      "jlpt": "-"
+    },
+    {
+      "word": "私",
+      "reading": "わたし",
+      "definition": "I/me",
+      "jlpt": "N5"
+    },
+    {
+      "word": "まあ",
+      "reading": "まあ",
+      "definition": "just (e.g. \"just wait here\")/come now/now, now; tolerably/passably/moderately/reasona",
+      "jlpt": "-"
+    },
+    {
+      "word": "泳げ",
+      "reading": "およげ",
+      "definition": "およげ (word)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "次回",
+      "reading": "じかい",
+      "definition": "next time (occasion)",
+      "jlpt": "-"
+    },
+    {
+      "word": "一緒",
+      "reading": "いっしょ",
+      "definition": "together",
+      "jlpt": "N5"
+    },
+    {
+      "word": "泳ぎ",
+      "reading": "およぎ",
+      "definition": "swimming",
+      "jlpt": "-"
+    },
+    {
+      "word": "行き",
+      "reading": "いき",
+      "definition": "to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ましょ",
+      "reading": "ましょ",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "う",
+      "reading": "う",
+      "definition": "cormorant (Phalacrocoracidae spp.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "いい",
+      "reading": "いい",
+      "definition": "good / nice / pleasant",
+      "jlpt": "N5"
+    },
+    {
+      "word": "最近",
+      "reading": "さいきん",
+      "definition": "recently/lately/these days/nowadays/right now; nearest/closest",
+      "jlpt": "-"
+    },
+    {
+      "word": "ジム",
+      "reading": "じむ",
+      "definition": "gym/gymnasium",
+      "jlpt": "-"
+    },
+    {
+      "word": "カード",
+      "reading": "かーど",
+      "definition": "card (information, filing, etc.); card (greetings, congratulations, etc.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "作り",
+      "reading": "つくり",
+      "definition": "to make/to produce/to manufacture/to build/to construct; to prepare (food)/to brew (a (作る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "パーソナル",
+      "reading": "ぱーそなる",
+      "definition": "personal",
+      "jlpt": "-"
+    },
+    {
+      "word": "トレーナー",
+      "reading": "とれーなー",
+      "definition": "trainer (someone who works with sports athletes); sweatshirt",
+      "jlpt": "-"
+    },
+    {
+      "word": "見つかり",
+      "reading": "みつかり",
+      "definition": "to be found/to be discovered (見つかる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いいえ",
+      "reading": "いいえ",
+      "definition": "no/nay; well/er/why",
+      "jlpt": "-"
+    },
+    {
+      "word": "ヨガ",
+      "reading": "よが",
+      "definition": "yoga",
+      "jlpt": "-"
+    },
+    {
+      "word": "練習",
+      "reading": "れんしゅう",
+      "definition": "practice",
+      "jlpt": "N4"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "難し",
+      "reading": "むずかし",
+      "definition": "difficult/hard/troublesome/complicated/serious (disease, problem, etc.); impossible/u (難しい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "そう",
+      "reading": "そう",
+      "definition": "appearing that/seeming that/looking like/having the appearance of",
+      "jlpt": "-"
+    },
+    {
+      "word": "一人",
+      "reading": "ひとり",
+      "definition": "one person / alone",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "少し",
+      "reading": "すこし",
+      "definition": "small quantity/little/few/something; little while",
+      "jlpt": "-"
+    },
+    {
+      "word": "難しい",
+      "reading": "むずかしい",
+      "definition": "difficult/hard/troublesome/complicated/serious (disease, problem, etc.); impossible/u",
+      "jlpt": "N5"
+    },
+    {
+      "word": "かも",
+      "reading": "かも",
+      "definition": "duck; easy mark/sucker/sitting duck",
+      "jlpt": "-"
+    },
+    {
+      "word": "しれ",
+      "reading": "しれ",
+      "definition": "to become known/to come to light/to be discovered; to be known/to be understood (しれる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "先生",
+      "reading": "せんせい",
+      "definition": "teacher/instructor/master; sensei/title or form of address for a teacher, master, doc",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ずっと",
+      "reading": "ずっと",
+      "definition": "continuously in some state (for a long time, distance)/throughout/all along/the whole",
+      "jlpt": "-"
+    },
+    {
+      "word": "楽",
+      "reading": "らく",
+      "definition": "comfort/ease/relief/(at) peace/relaxation; easy/simple/without trouble/without hardsh",
+      "jlpt": "-"
+    },
+    {
+      "word": "なり",
+      "reading": "なり",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "今",
+      "reading": "いま",
+      "definition": "now / at present",
+      "jlpt": "N5"
+    },
+    {
+      "word": "かなり",
+      "reading": "かなり",
+      "definition": "considerably/fairly/quite",
+      "jlpt": "-"
+    },
+    {
+      "word": "うまく",
+      "reading": "うまく",
+      "definition": "skillful/skilful/clever/expert/wise/successful; delicious/appetizing/appetising/tasty (うまい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "でき",
+      "reading": "でき",
+      "definition": "to be out of/to have no more at hand (できる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "普段",
+      "reading": "ふだん",
+      "definition": "usual/normal/everyday/habitual/ordinary; usually/normally/generally/habitually/always",
+      "jlpt": "-"
+    },
+    {
+      "word": "時々",
+      "reading": "ときどき",
+      "definition": "sometimes/occasionally/at times/from time to time/now and then/once in a while/at int",
+      "jlpt": "-"
+    },
+    {
+      "word": "朝",
+      "reading": "あさ",
+      "definition": "morning; breakfast",
+      "jlpt": "N5"
+    },
+    {
+      "word": "祖父",
+      "reading": "そふ",
+      "definition": "grandfather; old man",
+      "jlpt": "-"
+    },
+    {
+      "word": "公園",
+      "reading": "こうえん",
+      "definition": "(public) park",
+      "jlpt": "N5"
+    },
+    {
+      "word": "太極拳",
+      "reading": "たいきょくけん",
+      "definition": "grand ultimate fist/Tai Chi Chuan",
+      "jlpt": "-"
+    },
+    {
+      "word": "いえ",
+      "reading": "いえ",
+      "definition": "to do up (hair)/to dress/to arrange; to tie/to bind/to fasten/to make (a fence) (いう)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ば",
+      "reading": "ば",
+      "definition": "if (conditional)",
+      "jlpt": "N4"
+    },
+    {
+      "word": "ピアノ",
+      "reading": "ぴあの",
+      "definition": "piano",
+      "jlpt": "N5"
+    },
+    {
+      "word": "弾ける",
+      "reading": "はじける",
+      "definition": "to burst open/to split open/to pop; to be bursting with (e.g. youth, laughter, flavor",
+      "jlpt": "N5"
+    },
+    {
+      "word": "聞き",
+      "reading": "きき",
+      "definition": "to hear; to listen (e.g. to music) (聞く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "7歳",
+      "reading": "7とし",
+      "definition": "7歳 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    },
+    {
+      "word": "弾い",
+      "reading": "ひい",
+      "definition": "to flip/to snap/to flick; to repel (弾く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "楽器",
+      "reading": "がっき",
+      "definition": "musical instrument",
+      "jlpt": "N4"
+    },
+    {
+      "word": "弾け",
+      "reading": "ひけ",
+      "definition": "to burst open/to split open/to pop; to be bursting with (e.g. youth, laughter, flavor (弾ける)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だけ",
+      "reading": "だけ",
+      "definition": "only/just/merely/simply/no more than/nothing but/alone; as much as/to the extent of/e",
+      "jlpt": "-"
+    },
+    {
+      "word": "習っ",
+      "reading": "ならっ",
+      "definition": "to take lessons in/to be taught/to learn (from a teacher)/to study (under a teacher)/ (習う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "写真",
+      "reading": "しゃしん",
+      "definition": "photography",
+      "jlpt": "N5"
+    },
+    {
+      "word": "学ん",
+      "reading": "まなん",
+      "definition": "to study (in depth)/to learn/to take lessons in (学ぶ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "本当",
+      "reading": "ほんとう",
+      "definition": "truth/reality/actuality/fact; proper/right/correct/official",
+      "jlpt": "-"
+    },
+    {
+      "word": "じゃあ",
+      "reading": "じゃあ",
+      "definition": "then/well/so/well then; be/is",
+      "jlpt": "-"
+    },
+    {
+      "word": "来週",
+      "reading": "らいしゅう",
+      "definition": "next week",
+      "jlpt": "-"
+    },
+    {
+      "word": "末",
+      "reading": "まつ",
+      "definition": "top end/tip",
+      "jlpt": "-"
+    },
+    {
+      "word": "撮り",
+      "reading": "とり",
+      "definition": "to take (a photo); to record (video, audio, etc.)/to make (a film) (撮る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "天気",
+      "reading": "てんき",
+      "definition": "weather",
+      "jlpt": "N5"
+    },
+    {
+      "word": "良い",
+      "reading": "よい",
+      "definition": "good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared",
+      "jlpt": "N5"
+    },
+    {
+      "word": "問題",
+      "reading": "もんだい",
+      "definition": "problem",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅうまつ\" data-defn=\"weekend\" data-hsk=\"JLPT N5\"><span class=\"si\">週末</span><rt>しゅうまつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よてい\" data-defn=\"plans/arrangement/schedule/program/programme/expectation/estimate\" data-hsk=\"\"><span class=\"si\">予定</span><rt>よてい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅうまつ\" data-defn=\"weekend\" data-hsk=\"JLPT N5\"><span class=\"si\">週末</span><rt>しゅうまつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うた\" data-defn=\"song; classical Japanese poetry (esp. tanka)\" data-hsk=\"\"><span class=\"si\">歌</span><rt>うた</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたう\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem\" data-hsk=\"JLPT N5\"><span class=\"si\">歌う</span><rt>うたう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つもり\" data-defn=\"intention/plan; conviction/belief\" data-hsk=\"\"><span class=\"si\">つもり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたう\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem\" data-hsk=\"JLPT N5\"><span class=\"si\">歌う</span><rt>うたう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"like\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"like\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じょうず\" data-defn=\"skillful/skilled/proficient/good (at)/adept/clever; flattery\" data-hsk=\"\"><span class=\"si\">上手</span><rt>じょうず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたえ\" data-defn=\"うたえ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">歌え</span><rt>うたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さん\" data-defn=\"Mr./Mrs./Miss/Ms./-san; politeness marker\" data-hsk=\"\"><span class=\"si\">さん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたう\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem\" data-hsk=\"JLPT N5\"><span class=\"si\">歌う</span><rt>うたう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"like\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたう\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem\" data-hsk=\"JLPT N5\"><span class=\"si\">歌う</span><rt>うたう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"like\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おんがく\" data-defn=\"music\" data-hsk=\"\"><span class=\"si\">音楽</span><rt>おんがく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きく\" data-defn=\"to hear; to listen (e.g. to music)\" data-hsk=\"JLPT N5\"><span class=\"si\">聴く</span><rt>きく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"like\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>た</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅみ\" data-defn=\"hobby\" data-hsk=\"JLPT N5\"><span class=\"si\">趣味</span><rt>しゅみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"すいえい\" data-defn=\"swimming\" data-hsk=\"JLPT N5\"><span class=\"si\">水泳</span><rt>すいえい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"えいが\" data-defn=\"movie\" data-hsk=\"JLPT N5\"><span class=\"si\">映画</span><rt>えいが</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんしょう\" data-defn=\"appreciation (of art, music, poetry, etc.)\" data-hsk=\"\"><span class=\"si\">鑑賞</span><rt>かんしょう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"てにす\" data-defn=\"tennis\" data-hsk=\"\"><span class=\"si\">テニス</span><rt>てにす</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"りょこう\" data-defn=\"travel/trip/journey/excursion/tour\" data-hsk=\"JLPT N5\"><span class=\"si\">旅行</span><rt>りょこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"like\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅみ\" data-defn=\"hobby\" data-hsk=\"JLPT N5\"><span class=\"si\">趣味</span><rt>しゅみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たくさん\" data-defn=\"a lot/lots/plenty/many/a large number/much/a great deal/a good deal; enough/sufficien\" data-hsk=\"\"><span class=\"si\">たくさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>！",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"どんな\" data-defn=\"what kind of/what sort of/what; no matter what (kind of)/whatever/any/all\" data-hsk=\"\"><span class=\"si\">どんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すぽーつ\" data-defn=\"sport/sports\" data-hsk=\"\"><span class=\"si\">スポーツ</span><rt>すぽーつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"like\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すいえい\" data-defn=\"swimming\" data-hsk=\"JLPT N5\"><span class=\"si\">水泳</span><rt>すいえい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"like\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すいえい\" data-defn=\"swimming\" data-hsk=\"JLPT N5\"><span class=\"si\">水泳</span><rt>すいえい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まあ\" data-defn=\"just (e.g. &quot;just wait here&quot;)/come now/now, now; tolerably/passably/moderately/reasona\" data-hsk=\"\"><span class=\"si\">まあ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まあ\" data-defn=\"just (e.g. &quot;just wait here&quot;)/come now/now, now; tolerably/passably/moderately/reasona\" data-hsk=\"\"><span class=\"si\">まあ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"およげ\" data-defn=\"およげ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">泳げ</span><rt>およげ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"じかい\" data-defn=\"next time (occasion)\" data-hsk=\"\"><span class=\"si\">次回</span><rt>じかい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together\" data-hsk=\"JLPT N5\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"およぎ\" data-defn=\"swimming\" data-hsk=\"\"><span class=\"si\">泳ぎ</span><rt>およぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"good / nice / pleasant\" data-hsk=\"JLPT N5\"><span class=\"si\">いい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"さいきん\" data-defn=\"recently/lately/these days/nowadays/right now; nearest/closest\" data-hsk=\"\"><span class=\"si\">最近</span><rt>さいきん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じむ\" data-defn=\"gym/gymnasium\" data-hsk=\"\"><span class=\"si\">ジム</span><rt>じむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かーど\" data-defn=\"card (information, filing, etc.); card (greetings, congratulations, etc.)\" data-hsk=\"\"><span class=\"si\">カード</span><rt>かーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つくり\" data-defn=\"to make/to produce/to manufacture/to build/to construct; to prepare (food)/to brew (a (作る)\" data-hsk=\"JLPT N5\"><span class=\"si\">作り</span><rt>つくり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぱーそなる\" data-defn=\"personal\" data-hsk=\"\"><span class=\"si\">パーソナル</span><rt>ぱーそなる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とれーなー\" data-defn=\"trainer (someone who works with sports athletes); sweatshirt\" data-hsk=\"\"><span class=\"si\">トレーナー</span><rt>とれーなー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みつかり\" data-defn=\"to be found/to be discovered (見つかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">見つかり</span><rt>みつかり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no/nay; well/er/why\" data-hsk=\"\"><span class=\"si\">いいえ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"よが\" data-defn=\"yoga\" data-hsk=\"\"><span class=\"si\">ヨガ</span><rt>よが</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんしゅう\" data-defn=\"practice\" data-hsk=\"JLPT N4\"><span class=\"si\">練習</span><rt>れんしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よが\" data-defn=\"yoga\" data-hsk=\"\"><span class=\"si\">ヨガ</span><rt>よが</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"よが\" data-defn=\"yoga\" data-hsk=\"\"><span class=\"si\">ヨガ</span><rt>よが</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むずかし\" data-defn=\"difficult/hard/troublesome/complicated/serious (disease, problem, etc.); impossible/u (難しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">難し</span><rt>むずかし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"よが\" data-defn=\"yoga\" data-hsk=\"\"><span class=\"si\">ヨガ</span><rt>よが</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんしゅう\" data-defn=\"practice\" data-hsk=\"JLPT N4\"><span class=\"si\">練習</span><rt>れんしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとり\" data-defn=\"one person / alone\" data-hsk=\"JLPT N5\"><span class=\"si\">一人</span><rt>ひとり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんしゅう\" data-defn=\"practice\" data-hsk=\"JLPT N4\"><span class=\"si\">練習</span><rt>れんしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すこし\" data-defn=\"small quantity/little/few/something; little while\" data-hsk=\"\"><span class=\"si\">少し</span><rt>すこし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むずかしい\" data-defn=\"difficult/hard/troublesome/complicated/serious (disease, problem, etc.); impossible/u\" data-hsk=\"JLPT N5\"><span class=\"si\">難しい</span><rt>むずかしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かも\" data-defn=\"duck; easy mark/sucker/sitting duck\" data-hsk=\"\"><span class=\"si\">かも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しれ\" data-defn=\"to become known/to come to light/to be discovered; to be known/to be understood (しれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">しれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"せんせい\" data-defn=\"teacher/instructor/master; sensei/title or form of address for a teacher, master, doc\" data-hsk=\"JLPT N5\"><span class=\"si\">先生</span><rt>せんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together\" data-hsk=\"JLPT N5\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんしゅう\" data-defn=\"practice\" data-hsk=\"JLPT N4\"><span class=\"si\">練習</span><rt>れんしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ずっと\" data-defn=\"continuously in some state (for a long time, distance)/throughout/all along/the whole\" data-hsk=\"\"><span class=\"si\">ずっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"らく\" data-defn=\"comfort/ease/relief/(at) peace/relaxation; easy/simple/without trouble/without hardsh\" data-hsk=\"\"><span class=\"si\">楽</span><rt>らく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"いま\" data-defn=\"now / at present\" data-hsk=\"JLPT N5\"><span class=\"si\">今</span><rt>いま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かなり\" data-defn=\"considerably/fairly/quite\" data-hsk=\"\"><span class=\"si\">かなり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うまく\" data-defn=\"skillful/skilful/clever/expert/wise/successful; delicious/appetizing/appetising/tasty (うまい)\" data-hsk=\"JLPT N5\"><span class=\"si\">うまく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんしゅう\" data-defn=\"practice\" data-hsk=\"JLPT N4\"><span class=\"si\">練習</span><rt>れんしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"ふだん\" data-defn=\"usual/normal/everyday/habitual/ordinary; usually/normally/generally/habitually/always\" data-hsk=\"\"><span class=\"si\">普段</span><rt>ふだん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どんな\" data-defn=\"what kind of/what sort of/what; no matter what (kind of)/whatever/any/all\" data-hsk=\"\"><span class=\"si\">どんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すぽーつ\" data-defn=\"sport/sports\" data-hsk=\"\"><span class=\"si\">スポーツ</span><rt>すぽーつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ときどき\" data-defn=\"sometimes/occasionally/at times/from time to time/now and then/once in a while/at int\" data-hsk=\"\"><span class=\"si\">時々</span><rt>ときどき</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あさ\" data-defn=\"morning; breakfast\" data-hsk=\"JLPT N5\"><span class=\"si\">朝</span><rt>あさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そふ\" data-defn=\"grandfather; old man\" data-hsk=\"\"><span class=\"si\">祖父</span><rt>そふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうえん\" data-defn=\"(public) park\" data-hsk=\"JLPT N5\"><span class=\"si\">公園</span><rt>こうえん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいきょくけん\" data-defn=\"grand ultimate fist/Tai Chi Chuan\" data-hsk=\"\"><span class=\"si\">太極拳</span><rt>たいきょくけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"to do up (hair)/to dress/to arrange; to tie/to bind/to fasten/to make (a fence) (いう)\" data-hsk=\"JLPT N5\"><span class=\"si\">いえ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ば\" data-defn=\"if (conditional)\" data-hsk=\"JLPT N4\"><span class=\"si\">ば</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ぴあの\" data-defn=\"piano\" data-hsk=\"JLPT N5\"><span class=\"si\">ピアノ</span><rt>ぴあの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじける\" data-defn=\"to burst open/to split open/to pop; to be bursting with (e.g. youth, laughter, flavor\" data-hsk=\"JLPT N5\"><span class=\"si\">弾ける</span><rt>はじける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きき\" data-defn=\"to hear; to listen (e.g. to music) (聞く)\" data-hsk=\"JLPT N5\"><span class=\"si\">聞き</span><rt>きき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"7とし\" data-defn=\"7歳 (number / counter)\" data-hsk=\"\"><span class=\"si\">7歳</span><rt>7とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぴあの\" data-defn=\"piano\" data-hsk=\"JLPT N5\"><span class=\"si\">ピアノ</span><rt>ぴあの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひい\" data-defn=\"to flip/to snap/to flick; to repel (弾く)\" data-hsk=\"JLPT N5\"><span class=\"si\">弾い</span><rt>ひい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぴあの\" data-defn=\"piano\" data-hsk=\"JLPT N5\"><span class=\"si\">ピアノ</span><rt>ぴあの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほか\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>ほか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>た</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"がっき\" data-defn=\"musical instrument\" data-hsk=\"JLPT N4\"><span class=\"si\">楽器</span><rt>がっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひけ\" data-defn=\"to burst open/to split open/to pop; to be bursting with (e.g. youth, laughter, flavor (弾ける)\" data-hsk=\"JLPT N5\"><span class=\"si\">弾け</span><rt>ひけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no/nay; well/er/why\" data-hsk=\"\"><span class=\"si\">いいえ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ぴあの\" data-defn=\"piano\" data-hsk=\"JLPT N5\"><span class=\"si\">ピアノ</span><rt>ぴあの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だけ\" data-defn=\"only/just/merely/simply/no more than/nothing but/alone; as much as/to the extent of/e\" data-hsk=\"\"><span class=\"si\">だけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"がっき\" data-defn=\"musical instrument\" data-hsk=\"JLPT N4\"><span class=\"si\">楽器</span><rt>がっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ならっ\" data-defn=\"to take lessons in/to be taught/to learn (from a teacher)/to study (under a teacher)/ (習う)\" data-hsk=\"JLPT N5\"><span class=\"si\">習っ</span><rt>ならっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"がっき\" data-defn=\"musical instrument\" data-hsk=\"JLPT N4\"><span class=\"si\">楽器</span><rt>がっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ならっ\" data-defn=\"to take lessons in/to be taught/to learn (from a teacher)/to study (under a teacher)/ (習う)\" data-hsk=\"JLPT N5\"><span class=\"si\">習っ</span><rt>ならっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しゃしん\" data-defn=\"photography\" data-hsk=\"JLPT N5\"><span class=\"si\">写真</span><rt>しゃしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まなん\" data-defn=\"to study (in depth)/to learn/to take lessons in (学ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">学ん</span><rt>まなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほんとう\" data-defn=\"truth/reality/actuality/fact; proper/right/correct/official\" data-hsk=\"\"><span class=\"si\">本当</span><rt>ほんとう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"じゃあ\" data-defn=\"then/well/so/well then; be/is\" data-hsk=\"\"><span class=\"si\">じゃあ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"らいしゅう\" data-defn=\"next week\" data-hsk=\"\"><span class=\"si\">来週</span><rt>らいしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まつ\" data-defn=\"top end/tip\" data-hsk=\"\"><span class=\"si\">末</span><rt>まつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together\" data-hsk=\"JLPT N5\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃしん\" data-defn=\"photography\" data-hsk=\"JLPT N5\"><span class=\"si\">写真</span><rt>しゃしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とり\" data-defn=\"to take (a photo); to record (video, audio, etc.)/to make (a film) (撮る)\" data-hsk=\"JLPT N5\"><span class=\"si\">撮り</span><rt>とり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"さいきん\" data-defn=\"recently/lately/these days/nowadays/right now; nearest/closest\" data-hsk=\"\"><span class=\"si\">最近</span><rt>さいきん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"てんき\" data-defn=\"weather\" data-hsk=\"JLPT N5\"><span class=\"si\">天気</span><rt>てんき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"problem\" data-hsk=\"JLPT N5\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_19185_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "鈴美：週末は何をする予定ですか？",
+      "text_en": "Suzumi: What are you going to do on the weekend?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅうまつ\" data-defn=\"weekend\" data-hsk=\"\"><span class=\"si\">週末</span><rt>しゅうまつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よてい\" data-defn=\"plans/arrangement/schedule/program/programme/expectation/estimate\" data-hsk=\"\"><span class=\"si\">予定</span><rt>よてい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 0.1,
+      "end": 3.995,
+      "duration": 3.895
+    },
+    {
+      "id": "story_19185_p1_c0",
+      "chunk_index": 1,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "呉小宇：週末は歌を歌うつもりです。",
+      "text_en": "Wu Xiaoyu: I plan to sing on the weekend.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅうまつ\" data-defn=\"weekend\" data-hsk=\"\"><span class=\"si\">週末</span><rt>しゅうまつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うた\" data-defn=\"song; classical Japanese poetry (esp. tanka)\" data-hsk=\"\"><span class=\"si\">歌</span><rt>うた</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたう\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem\" data-hsk=\"JLPT N5\"><span class=\"si\">歌う</span><rt>うたう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つもり\" data-defn=\"intention/plan; conviction/belief\" data-hsk=\"\"><span class=\"si\">つもり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 3.945,
+      "end": 8.229,
+      "duration": 4.284
+    },
+    {
+      "id": "story_19185_p2_c0",
+      "chunk_index": 2,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "鈴美：歌うのが好きですか？",
+      "text_en": "Suzumi: Do you like singing?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたう\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem\" data-hsk=\"JLPT N5\"><span class=\"si\">歌う</span><rt>うたう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"liked/well-liked/favourite/favorite; in love (with)/loved/romantically interested (in\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 8.229,
+      "end": 11.107,
+      "duration": 2.878
+    },
+    {
+      "id": "story_19185_p3_c0",
+      "chunk_index": 3,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "呉小宇：とても好きですが、上手には歌えません。",
+      "text_en": "Wu Xiaoyu: I really like singing, but I can’t sing well.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"liked/well-liked/favourite/favorite; in love (with)/loved/romantically interested (in\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じょうず\" data-defn=\"skillful/skilled/proficient/good (at)/adept/clever; flattery\" data-hsk=\"\"><span class=\"si\">上手</span><rt>じょうず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたえ\" data-defn=\"うたえ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">歌え</span><rt>うたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 11.107,
+      "end": 15.924,
+      "duration": 4.818
+    },
+    {
+      "id": "story_19185_p3_c1",
+      "chunk_index": 4,
+      "paragraph_index": 3,
+      "sentence_index": 1,
+      "text": "鈴美さんは歌うのが好きですか？",
+      "text_en": "Do you like singing?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さん\" data-defn=\"Mr./Mrs./Miss/Ms./-san; politeness marker\" data-hsk=\"\"><span class=\"si\">さん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたう\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem\" data-hsk=\"JLPT N5\"><span class=\"si\">歌う</span><rt>うたう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"liked/well-liked/favourite/favorite; in love (with)/loved/romantically interested (in\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 15.924,
+      "end": 19.102,
+      "duration": 3.177
+    },
+    {
+      "id": "story_19185_p4_c0",
+      "chunk_index": 5,
+      "paragraph_index": 4,
+      "sentence_index": 0,
+      "text": "鈴美：歌うのは好きではありませんが、音楽を聴くのは好きです。",
+      "text_en": "Suzumi: I don’t like singing, but I like listening to music.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたう\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem\" data-hsk=\"JLPT N5\"><span class=\"si\">歌う</span><rt>うたう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"liked/well-liked/favourite/favorite; in love (with)/loved/romantically interested (in\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おんがく\" data-defn=\"music\" data-hsk=\"\"><span class=\"si\">音楽</span><rt>おんがく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きく\" data-defn=\"to hear; to listen (e.g. to music)\" data-hsk=\"JLPT N5\"><span class=\"si\">聴く</span><rt>きく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"liked/well-liked/favourite/favorite; in love (with)/loved/romantically interested (in\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 19.102,
+      "end": 24.596,
+      "duration": 5.495
+    },
+    {
+      "id": "story_19185_p5_c0",
+      "chunk_index": 6,
+      "paragraph_index": 5,
+      "sentence_index": 0,
+      "text": "呉小宇：他に趣味はありますか？",
+      "text_en": "Wu Xiaoyu: Do you have any other hobbies?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>た</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅみ\" data-defn=\"hobby/pastime; tastes/preference/liking\" data-hsk=\"\"><span class=\"si\">趣味</span><rt>しゅみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 24.596,
+      "end": 28.112,
+      "duration": 3.516
+    },
+    {
+      "id": "story_19185_p6_c0",
+      "chunk_index": 7,
+      "paragraph_index": 6,
+      "sentence_index": 0,
+      "text": "鈴美：はい。",
+      "text_en": "Suzumi: Yes.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>。",
+      "start": 28.112,
+      "end": 30.052,
+      "duration": 1.94
+    },
+    {
+      "id": "story_19185_p6_c1",
+      "chunk_index": 8,
+      "paragraph_index": 6,
+      "sentence_index": 1,
+      "text": "水泳、映画鑑賞、テニス、旅行も好きです。",
+      "text_en": "I also like swimming, watching movies, playing tennis and traveling.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すいえい\" data-defn=\"swimming\" data-hsk=\"\"><span class=\"si\">水泳</span><rt>すいえい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"えいが\" data-defn=\"movie/film\" data-hsk=\"JLPT N5\"><span class=\"si\">映画</span><rt>えいが</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんしょう\" data-defn=\"appreciation (of art, music, poetry, etc.)\" data-hsk=\"\"><span class=\"si\">鑑賞</span><rt>かんしょう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"てにす\" data-defn=\"tennis\" data-hsk=\"\"><span class=\"si\">テニス</span><rt>てにす</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"りょこう\" data-defn=\"travel/trip/journey/excursion/tour\" data-hsk=\"JLPT N5\"><span class=\"si\">旅行</span><rt>りょこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"liked/well-liked/favourite/favorite; in love (with)/loved/romantically interested (in\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 30.052,
+      "end": 34.805,
+      "duration": 4.753
+    },
+    {
+      "id": "story_19185_p7_c0",
+      "chunk_index": 9,
+      "paragraph_index": 7,
+      "sentence_index": 0,
+      "text": "呉小宇：趣味がたくさんありますね！",
+      "text_en": "Wu Xiaoyu: You have so many hobbies!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅみ\" data-defn=\"hobby/pastime; tastes/preference/liking\" data-hsk=\"\"><span class=\"si\">趣味</span><rt>しゅみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たくさん\" data-defn=\"a lot/lots/plenty/many/a large number/much/a great deal/a good deal; enough/sufficien\" data-hsk=\"\"><span class=\"si\">たくさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>！",
+      "start": 34.805,
+      "end": 38.424,
+      "duration": 3.62
+    },
+    {
+      "id": "story_19185_p8_c0",
+      "chunk_index": 10,
+      "paragraph_index": 8,
+      "sentence_index": 0,
+      "text": "鈴美：あなたはどうですか？",
+      "text_en": "Suzumi: What about you?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 38.424,
+      "end": 41.406,
+      "duration": 2.982
+    },
+    {
+      "id": "story_19185_p8_c1",
+      "chunk_index": 11,
+      "paragraph_index": 8,
+      "sentence_index": 1,
+      "text": "どんなスポーツが好きですか？",
+      "text_en": "What sports do you like?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"どんな\" data-defn=\"what kind of/what sort of/what; no matter what (kind of)/whatever/any/all\" data-hsk=\"\"><span class=\"si\">どんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すぽーつ\" data-defn=\"sport/sports\" data-hsk=\"\"><span class=\"si\">スポーツ</span><rt>すぽーつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"liked/well-liked/favourite/favorite; in love (with)/loved/romantically interested (in\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 41.406,
+      "end": 44.18,
+      "duration": 2.773
+    },
+    {
+      "id": "story_19185_p9_c0",
+      "chunk_index": 12,
+      "paragraph_index": 9,
+      "sentence_index": 0,
+      "text": "呉小宇：私も水泳が好きです。",
+      "text_en": "Wu Xiaoyu: I also like swimming.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すいえい\" data-defn=\"swimming\" data-hsk=\"\"><span class=\"si\">水泳</span><rt>すいえい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すき\" data-defn=\"liked/well-liked/favourite/favorite; in love (with)/loved/romantically interested (in\" data-hsk=\"JLPT N5\"><span class=\"si\">好き</span><rt>すき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 44.18,
+      "end": 47.708,
+      "duration": 3.529
+    },
+    {
+      "id": "story_19185_p10_c0",
+      "chunk_index": 13,
+      "paragraph_index": 10,
+      "sentence_index": 0,
+      "text": "鈴美：水泳はどうですか？",
+      "text_en": "Suzumi: How is your swimming?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すいえい\" data-defn=\"swimming\" data-hsk=\"\"><span class=\"si\">水泳</span><rt>すいえい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 47.708,
+      "end": 50.651,
+      "duration": 2.943
+    },
+    {
+      "id": "story_19185_p11_c0",
+      "chunk_index": 14,
+      "paragraph_index": 11,
+      "sentence_index": 0,
+      "text": "呉小宇：まあまあ泳げます。",
+      "text_en": "Wu Xiaoyu: I can swim well.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まあ\" data-defn=\"just (e.g. &quot;just wait here&quot;)/come now/now, now; tolerably/passably/moderately/reasona\" data-hsk=\"\"><span class=\"si\">まあ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まあ\" data-defn=\"just (e.g. &quot;just wait here&quot;)/come now/now, now; tolerably/passably/moderately/reasona\" data-hsk=\"\"><span class=\"si\">まあ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"およげ\" data-defn=\"およげ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">泳げ</span><rt>およげ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 50.651,
+      "end": 53.906,
+      "duration": 3.255
+    },
+    {
+      "id": "story_19185_p11_c1",
+      "chunk_index": 15,
+      "paragraph_index": 11,
+      "sentence_index": 1,
+      "text": "次回、一緒に泳ぎに行きましょう。",
+      "text_en": "We can go swimming together next time.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"じかい\" data-defn=\"next time (occasion)\" data-hsk=\"\"><span class=\"si\">次回</span><rt>じかい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together; at the same time\" data-hsk=\"\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"およぎ\" data-defn=\"swimming\" data-hsk=\"\"><span class=\"si\">泳ぎ</span><rt>およぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+      "start": 53.906,
+      "end": 57.5,
+      "duration": 3.594
+    },
+    {
+      "id": "story_19185_p12_c0",
+      "chunk_index": 16,
+      "paragraph_index": 12,
+      "sentence_index": 0,
+      "text": "鈴美：いいですね！",
+      "text_en": "Suzumi: Okay!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"good / nice / pleasant\" data-hsk=\"JLPT N5\"><span class=\"si\">いい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>！",
+      "start": 57.5,
+      "end": 59.779,
+      "duration": 2.279
+    },
+    {
+      "id": "story_19185_p12_c1",
+      "chunk_index": 17,
+      "paragraph_index": 12,
+      "sentence_index": 1,
+      "text": "最近、ジムのカードも作りました。",
+      "text_en": "I also recently applied for a gym card.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"さいきん\" data-defn=\"recently/lately/these days/nowadays/right now; nearest/closest\" data-hsk=\"\"><span class=\"si\">最近</span><rt>さいきん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じむ\" data-defn=\"gym/gymnasium\" data-hsk=\"\"><span class=\"si\">ジム</span><rt>じむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かーど\" data-defn=\"card (information, filing, etc.); card (greetings, congratulations, etc.)\" data-hsk=\"\"><span class=\"si\">カード</span><rt>かーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つくり\" data-defn=\"to make/to produce/to manufacture/to build/to construct; to prepare (food)/to brew (a (作る)\" data-hsk=\"JLPT N5\"><span class=\"si\">作り</span><rt>つくり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 59.779,
+      "end": 63.424,
+      "duration": 3.646
+    },
+    {
+      "id": "story_19185_p13_c0",
+      "chunk_index": 18,
+      "paragraph_index": 13,
+      "sentence_index": 0,
+      "text": "呉小宇：パーソナルトレーナーは見つかりましたか？",
+      "text_en": "Wu Xiaoyu: Have you found a personal fitness trainer?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぱーそなる\" data-defn=\"personal\" data-hsk=\"\"><span class=\"si\">パーソナル</span><rt>ぱーそなる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とれーなー\" data-defn=\"trainer (someone who works with sports athletes); sweatshirt\" data-hsk=\"\"><span class=\"si\">トレーナー</span><rt>とれーなー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みつかり\" data-defn=\"to be found/to be discovered (見つかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">見つかり</span><rt>みつかり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 63.424,
+      "end": 67.76,
+      "duration": 4.336
+    },
+    {
+      "id": "story_19185_p14_c0",
+      "chunk_index": 19,
+      "paragraph_index": 14,
+      "sentence_index": 0,
+      "text": "鈴美：いいえ、ヨガを練習しています。",
+      "text_en": "Suzumi: No, I'm practicing yoga.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no/nay; well/er/why\" data-hsk=\"\"><span class=\"si\">いいえ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"よが\" data-defn=\"yoga\" data-hsk=\"\"><span class=\"si\">ヨガ</span><rt>よが</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんしゅう\" data-defn=\"practice/training/drill/(an) exercise/workout\" data-hsk=\"\"><span class=\"si\">練習</span><rt>れんしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 67.76,
+      "end": 71.628,
+      "duration": 3.867
+    },
+    {
+      "id": "story_19185_p15_c0",
+      "chunk_index": 20,
+      "paragraph_index": 15,
+      "sentence_index": 0,
+      "text": "呉小宇：ヨガ？",
+      "text_en": "Wu Xiaoyu: Yoga?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よが\" data-defn=\"yoga\" data-hsk=\"\"><span class=\"si\">ヨガ</span><rt>よが</rt></ruby>？",
+      "start": 71.628,
+      "end": 73.815,
+      "duration": 2.188
+    },
+    {
+      "id": "story_19185_p15_c1",
+      "chunk_index": 21,
+      "paragraph_index": 15,
+      "sentence_index": 1,
+      "text": "ヨガは難しそうですね。",
+      "text_en": "Yoga seems difficult.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"よが\" data-defn=\"yoga\" data-hsk=\"\"><span class=\"si\">ヨガ</span><rt>よが</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むずかし\" data-defn=\"difficult/hard/troublesome/complicated/serious (disease, problem, etc.); impossible/u (難しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">難し</span><rt>むずかし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
+      "start": 73.815,
+      "end": 76.536,
+      "duration": 2.721
+    },
+    {
+      "id": "story_19185_p15_c2",
+      "chunk_index": 22,
+      "paragraph_index": 15,
+      "sentence_index": 2,
+      "text": "ヨガの練習はどうですか？",
+      "text_en": "How is your yoga practice?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"よが\" data-defn=\"yoga\" data-hsk=\"\"><span class=\"si\">ヨガ</span><rt>よが</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんしゅう\" data-defn=\"practice/training/drill/(an) exercise/workout\" data-hsk=\"\"><span class=\"si\">練習</span><rt>れんしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 76.536,
+      "end": 79.323,
+      "duration": 2.786
+    },
+    {
+      "id": "story_19185_p16_c0",
+      "chunk_index": 23,
+      "paragraph_index": 16,
+      "sentence_index": 0,
+      "text": "鈴美：一人で練習すると少し難しいかもしれませんが、先生と一緒に練習するとずっと楽になります。",
+      "text_en": "Suzumi: It might be a little difficult if you practice by yourself, but it’s much easier if you practice with a teacher.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとり\" data-defn=\"one person / alone\" data-hsk=\"JLPT N5\"><span class=\"si\">一人</span><rt>ひとり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんしゅう\" data-defn=\"practice/training/drill/(an) exercise/workout\" data-hsk=\"\"><span class=\"si\">練習</span><rt>れんしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すこし\" data-defn=\"small quantity/little/few/something; little while\" data-hsk=\"\"><span class=\"si\">少し</span><rt>すこし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むずかしい\" data-defn=\"difficult/hard/troublesome/complicated/serious (disease, problem, etc.); impossible/u\" data-hsk=\"JLPT N5\"><span class=\"si\">難しい</span><rt>むずかしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かも\" data-defn=\"duck; easy mark/sucker/sitting duck\" data-hsk=\"\"><span class=\"si\">かも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しれ\" data-defn=\"to become known/to come to light/to be discovered; to be known/to be understood (しれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">しれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"せんせい\" data-defn=\"teacher/instructor/master; sensei/title or form of address for a teacher, master, doc\" data-hsk=\"JLPT N5\"><span class=\"si\">先生</span><rt>せんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together; at the same time\" data-hsk=\"\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんしゅう\" data-defn=\"practice/training/drill/(an) exercise/workout\" data-hsk=\"\"><span class=\"si\">練習</span><rt>れんしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ずっと\" data-defn=\"continuously in some state (for a long time, distance)/throughout/all along/the whole\" data-hsk=\"\"><span class=\"si\">ずっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"らく\" data-defn=\"comfort/ease/relief/(at) peace/relaxation; easy/simple/without trouble/without hardsh\" data-hsk=\"\"><span class=\"si\">楽</span><rt>らく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 79.323,
+      "end": 88.477,
+      "duration": 9.154
+    },
+    {
+      "id": "story_19185_p16_c1",
+      "chunk_index": 24,
+      "paragraph_index": 16,
+      "sentence_index": 1,
+      "text": "今はかなりうまく練習できています。",
+      "text_en": "I'm practicing pretty well now.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"いま\" data-defn=\"now / at present\" data-hsk=\"JLPT N5\"><span class=\"si\">今</span><rt>いま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かなり\" data-defn=\"considerably/fairly/quite\" data-hsk=\"\"><span class=\"si\">かなり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うまく\" data-defn=\"skillful/skilful/clever/expert/wise/successful; delicious/appetizing/appetising/tasty (うまい)\" data-hsk=\"JLPT N5\"><span class=\"si\">うまく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんしゅう\" data-defn=\"practice/training/drill/(an) exercise/workout\" data-hsk=\"\"><span class=\"si\">練習</span><rt>れんしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 88.477,
+      "end": 92.083,
+      "duration": 3.607
+    },
+    {
+      "id": "story_19185_p16_c2",
+      "chunk_index": 25,
+      "paragraph_index": 16,
+      "sentence_index": 2,
+      "text": "普段はどんなスポーツをしていますか？",
+      "text_en": "What kind of sports do you usually like to do?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ふだん\" data-defn=\"usual/normal/everyday/habitual/ordinary; usually/normally/generally/habitually/always\" data-hsk=\"\"><span class=\"si\">普段</span><rt>ふだん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どんな\" data-defn=\"what kind of/what sort of/what; no matter what (kind of)/whatever/any/all\" data-hsk=\"\"><span class=\"si\">どんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すぽーつ\" data-defn=\"sport/sports\" data-hsk=\"\"><span class=\"si\">スポーツ</span><rt>すぽーつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 92.083,
+      "end": 95.43,
+      "duration": 3.346
+    },
+    {
+      "id": "story_19185_p17_c0",
+      "chunk_index": 26,
+      "paragraph_index": 17,
+      "sentence_index": 0,
+      "text": "呉小宇：時々、朝に祖父と公園で太極拳をします。",
+      "text_en": "Wu Xiaoyu: Sometimes I go to the park with my grandfather to do Tai Chi in the morning.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ときどき\" data-defn=\"sometimes/occasionally/at times/from time to time/now and then/once in a while/at int\" data-hsk=\"\"><span class=\"si\">時々</span><rt>ときどき</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あさ\" data-defn=\"morning; breakfast\" data-hsk=\"JLPT N5\"><span class=\"si\">朝</span><rt>あさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そふ\" data-defn=\"grandfather; old man\" data-hsk=\"\"><span class=\"si\">祖父</span><rt>そふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうえん\" data-defn=\"(public) park\" data-hsk=\"JLPT N5\"><span class=\"si\">公園</span><rt>こうえん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいきょくけん\" data-defn=\"grand ultimate fist/Tai Chi Chuan\" data-hsk=\"\"><span class=\"si\">太極拳</span><rt>たいきょくけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 95.43,
+      "end": 101.055,
+      "duration": 5.625
+    },
+    {
+      "id": "story_19185_p17_c1",
+      "chunk_index": 27,
+      "paragraph_index": 17,
+      "sentence_index": 1,
+      "text": "そういえば、ピアノが弾けると聞きましたが？",
+      "text_en": "By the way, I heard that you can play the piano?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"to do up (hair)/to dress/to arrange; to tie/to bind/to fasten/to make (a fence) (いう)\" data-hsk=\"JLPT N5\"><span class=\"si\">いえ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ば\" data-defn=\"if (conditional)\" data-hsk=\"JLPT N4\"><span class=\"si\">ば</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ぴあの\" data-defn=\"piano\" data-hsk=\"\"><span class=\"si\">ピアノ</span><rt>ぴあの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじける\" data-defn=\"to burst open/to split open/to pop; to be bursting with (e.g. youth, laughter, flavor\" data-hsk=\"JLPT N5\"><span class=\"si\">弾ける</span><rt>はじける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きき\" data-defn=\"to hear; to listen (e.g. to music) (聞く)\" data-hsk=\"JLPT N5\"><span class=\"si\">聞き</span><rt>きき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>？",
+      "start": 101.055,
+      "end": 105.039,
+      "duration": 3.984
+    },
+    {
+      "id": "story_19185_p18_c0",
+      "chunk_index": 28,
+      "paragraph_index": 18,
+      "sentence_index": 0,
+      "text": "鈴美：はい、7歳からピアノを弾いています。",
+      "text_en": "Suzumi: Yes, I have been playing piano since I was 7 years old.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"7とし\" data-defn=\"7歳 (number / counter)\" data-hsk=\"\"><span class=\"si\">7歳</span><rt>7とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぴあの\" data-defn=\"piano\" data-hsk=\"\"><span class=\"si\">ピアノ</span><rt>ぴあの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひい\" data-defn=\"to flip/to snap/to flick; to repel (弾く)\" data-hsk=\"JLPT N5\"><span class=\"si\">弾い</span><rt>ひい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 105.039,
+      "end": 109.466,
+      "duration": 4.427
+    },
+    {
+      "id": "story_19185_p19_c0",
+      "chunk_index": 29,
+      "paragraph_index": 19,
+      "sentence_index": 0,
+      "text": "呉小宇：ピアノの他に、他の楽器も弾けますか？",
+      "text_en": "Wu Xiaoyu: In addition to the piano, do you also play other musical instruments?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぴあの\" data-defn=\"piano\" data-hsk=\"\"><span class=\"si\">ピアノ</span><rt>ぴあの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほか\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>ほか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>た</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"がっき\" data-defn=\"musical instrument\" data-hsk=\"\"><span class=\"si\">楽器</span><rt>がっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひけ\" data-defn=\"to burst open/to split open/to pop; to be bursting with (e.g. youth, laughter, flavor (弾ける)\" data-hsk=\"JLPT N5\"><span class=\"si\">弾け</span><rt>ひけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 109.466,
+      "end": 114.219,
+      "duration": 4.753
+    },
+    {
+      "id": "story_19185_p20_c0",
+      "chunk_index": 30,
+      "paragraph_index": 20,
+      "sentence_index": 0,
+      "text": "鈴美：いいえ、ピアノだけです。",
+      "text_en": "Suzumi: No, I can only play the piano.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no/nay; well/er/why\" data-hsk=\"\"><span class=\"si\">いいえ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ぴあの\" data-defn=\"piano\" data-hsk=\"\"><span class=\"si\">ピアノ</span><rt>ぴあの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だけ\" data-defn=\"only/just/merely/simply/no more than/nothing but/alone; as much as/to the extent of/e\" data-hsk=\"\"><span class=\"si\">だけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 114.219,
+      "end": 117.513,
+      "duration": 3.294
+    },
+    {
+      "id": "story_19185_p20_c1",
+      "chunk_index": 31,
+      "paragraph_index": 20,
+      "sentence_index": 1,
+      "text": "あなたは？",
+      "text_en": "And you?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>？",
+      "start": 117.513,
+      "end": 119.167,
+      "duration": 1.654
+    },
+    {
+      "id": "story_19185_p20_c2",
+      "chunk_index": 32,
+      "paragraph_index": 20,
+      "sentence_index": 2,
+      "text": "何か楽器を習ったことがありますか？",
+      "text_en": "What musical instruments have you learned?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"がっき\" data-defn=\"musical instrument\" data-hsk=\"\"><span class=\"si\">楽器</span><rt>がっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ならっ\" data-defn=\"to take lessons in/to be taught/to learn (from a teacher)/to study (under a teacher)/ (習う)\" data-hsk=\"JLPT N5\"><span class=\"si\">習っ</span><rt>ならっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 119.167,
+      "end": 122.669,
+      "duration": 3.503
+    },
+    {
+      "id": "story_19185_p21_c0",
+      "chunk_index": 33,
+      "paragraph_index": 21,
+      "sentence_index": 0,
+      "text": "呉小宇：楽器は何も習ったことがありませんが、写真を学んでいます。",
+      "text_en": "Wu Xiaoyu: I have never learned any musical instruments, but I am learning photography.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"がっき\" data-defn=\"musical instrument\" data-hsk=\"\"><span class=\"si\">楽器</span><rt>がっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ならっ\" data-defn=\"to take lessons in/to be taught/to learn (from a teacher)/to study (under a teacher)/ (習う)\" data-hsk=\"JLPT N5\"><span class=\"si\">習っ</span><rt>ならっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しゃしん\" data-defn=\"photograph/photo/picture/snapshot/snap; moving picture/movie\" data-hsk=\"JLPT N5\"><span class=\"si\">写真</span><rt>しゃしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まなん\" data-defn=\"to study (in depth)/to learn/to take lessons in (学ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">学ん</span><rt>まなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 122.669,
+      "end": 128.919,
+      "duration": 6.25
+    },
+    {
+      "id": "story_19185_p22_c0",
+      "chunk_index": 34,
+      "paragraph_index": 22,
+      "sentence_index": 0,
+      "text": "鈴美：本当ですか？",
+      "text_en": "Suzumi: Really?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほんとう\" data-defn=\"truth/reality/actuality/fact; proper/right/correct/official\" data-hsk=\"\"><span class=\"si\">本当</span><rt>ほんとう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 128.919,
+      "end": 131.589,
+      "duration": 2.669
+    },
+    {
+      "id": "story_19185_p22_c1",
+      "chunk_index": 35,
+      "paragraph_index": 22,
+      "sentence_index": 1,
+      "text": "じゃあ、来週末に一緒に写真を撮りに行きましょう。",
+      "text_en": "Let's go out and take pictures next weekend.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"じゃあ\" data-defn=\"then/well/so/well then; be/is\" data-hsk=\"\"><span class=\"si\">じゃあ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"らいしゅう\" data-defn=\"next week\" data-hsk=\"\"><span class=\"si\">来週</span><rt>らいしゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まつ\" data-defn=\"top end/tip\" data-hsk=\"\"><span class=\"si\">末</span><rt>まつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together; at the same time\" data-hsk=\"\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃしん\" data-defn=\"photograph/photo/picture/snapshot/snap; moving picture/movie\" data-hsk=\"JLPT N5\"><span class=\"si\">写真</span><rt>しゃしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とり\" data-defn=\"to take (a photo); to record (video, audio, etc.)/to make (a film) (撮る)\" data-hsk=\"JLPT N5\"><span class=\"si\">撮り</span><rt>とり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+      "start": 131.589,
+      "end": 136.289,
+      "duration": 4.701
+    },
+    {
+      "id": "story_19185_p22_c2",
+      "chunk_index": 36,
+      "paragraph_index": 22,
+      "sentence_index": 2,
+      "text": "最近、天気が良いですね。",
+      "text_en": "The weather has been nice recently.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"さいきん\" data-defn=\"recently/lately/these days/nowadays/right now; nearest/closest\" data-hsk=\"\"><span class=\"si\">最近</span><rt>さいきん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"てんき\" data-defn=\"weather/the elements; fair weather/fine weather\" data-hsk=\"JLPT N5\"><span class=\"si\">天気</span><rt>てんき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
+      "start": 136.289,
+      "end": 139.414,
+      "duration": 3.125
+    },
+    {
+      "id": "story_19185_p22_c3",
+      "chunk_index": 37,
+      "paragraph_index": 22,
+      "sentence_index": 3,
+      "text": "どうですか？",
+      "text_en": "How about it?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 139.414,
+      "end": 141.12,
+      "duration": 1.706
+    },
+    {
+      "id": "story_19185_p23_c0",
+      "chunk_index": 38,
+      "paragraph_index": 23,
+      "sentence_index": 0,
+      "text": "呉小宇：はい、問題ありません。",
+      "text_en": "Wu Xiaoyu: OK, no problem.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"eaves; narrow aisle surrounding the core of a temple building\" data-hsk=\"\"><span class=\"si\">宇</span><rt>う</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"question (e.g. on a test)/problem; problem (e.g. societal, political)/question/issue/\" data-hsk=\"\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 141.12,
+      "end": 144.557,
+      "duration": 3.438
+    }
+  ],
+  "total_chunks": 39,
+  "has_chunk_audio": true,
+  "audio_duration": 144.557
+}

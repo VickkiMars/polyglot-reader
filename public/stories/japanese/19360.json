@@ -1,0 +1,835 @@
+{
+  "id": 19360,
+  "title": "What time do you finish class today?",
+  "japanese_title": "今日は何時に授業が終わりますか？",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK3"
+  ],
+  "slug": "what-time-do-you-finish-class-today",
+  "audio_url": "/audio/japanese/19360_what-time-do-you-finish-class-today.mp3",
+  "english_paragraphs": [
+    "Wu Xiaomi: Xiaoyu, when will you finish class today?",
+    "Wu Xiaoyu: Four twenty in the afternoon. Sister, what about you?",
+    "Wu Xiaomi: I will finish class at 3:30 in the afternoon. I will wait for you at school.",
+    "Ma Fang: You go home first after class. Your father and I will wait for you at home, and then we will go to the restaurant together.",
+    "Wu Xiaomi: What time does brother get off work? Does he want to go home first too?",
+    "Ma Fang: He gets off work at five o'clock and goes directly to the restaurant.",
+    "Wu Xiaomi: Then Xiaoyu and I will go directly to the restaurant. We passed by the school and arrived at about a quarter past five.",
+    "David Wu: Okay then. Your mother and I went out at 4:30 and arrived around 10 after 5:00.",
+    "Wu Xiaomi: Okay, that’s it.",
+    "Wu Xiaoyu: What time is it now?",
+    "Ma Fang: It's a quarter to eight now.",
+    "Wu Xiaoyu: Oh, I have class at eight o'clock. I'm leaving first, I'm going to be late again.",
+    "Wu Xiaomi: I’m leaving too. I have to take the 8:05 bus."
+  ],
+  "english_full": "Wu Xiaomi: Xiaoyu, when will you finish class today?\n\nWu Xiaoyu: Four twenty in the afternoon. Sister, what about you?\n\nWu Xiaomi: I will finish class at 3:30 in the afternoon. I will wait for you at school.\n\nMa Fang: You go home first after class. Your father and I will wait for you at home, and then we will go to the restaurant together.\n\nWu Xiaomi: What time does brother get off work? Does he want to go home first too?\n\nMa Fang: He gets off work at five o'clock and goes directly to the restaurant.\n\nWu Xiaomi: Then Xiaoyu and I will go directly to the restaurant. We passed by the school and arrived at about a quarter past five.\n\nDavid Wu: Okay then. Your mother and I went out at 4:30 and arrived around 10 after 5:00.\n\nWu Xiaomi: Okay, that’s it.\n\nWu Xiaoyu: What time is it now?\n\nMa Fang: It's a quarter to eight now.\n\nWu Xiaoyu: Oh, I have class at eight o'clock. I'm leaving first, I'm going to be late again.\n\nWu Xiaomi: I’m leaving too. I have to take the 8:05 bus.",
+  "japanese_paragraphs": [
+    "ウー・シャオミー：シャオユー、今日は何時に授業が終わるの？",
+    "ウー・シャオユー：午後四時二十分だよ。お姉ちゃんは？",
+    "ウー・シャオミー：私は午後三時半に授業が終わるから、学校で待ってるね。",
+    "マー・ファン：授業が終わったら、先に帰っておいて。あなたのお父さんと私は家で待っているから、一緒にレストランに行きましょう。",
+    "ウー・シャオミー：お兄ちゃんは何時に仕事が終わるの？彼も先に帰るの？",
+    "マー・ファン：彼は五時に仕事が終わって、直接レストランに行くわ。",
+    "ウー・シャオミー：じゃあ、シャオユーと私は直接レストランに行くね。学校を通り過ぎて、だいたい五時十五分頃に着くよ。",
+    "デイビッド・ウー：わかった。それじゃあ、あなたのお母さんと私は四時半に出て、五時十分頃に着くよ。",
+    "ウー・シャオミー：うん、それで決まりだね。",
+    "ウー・シャオユー：今、何時？",
+    "マー・ファン：今は八時の十五分前よ。",
+    "ウー・シャオユー：ああ、八時に授業がある。先に行くね、また遅れちゃう。",
+    "ウー・シャオミー：私も行くよ。八時五分のバスに乗らなきゃ。"
+  ],
+  "reading_paragraphs": [
+    "うー・しゃおみー：しゃおゆー、きょうはなんじにじゅぎょうがおわるの？",
+    "うー・しゃおゆー：ごごよじにじゅっぷんだよ。おねえちゃんは？",
+    "うー・しゃおみー：わたしはごごさんじはんにじゅぎょうがおわるから、がっこうでまってるね。",
+    "まー・ふぁん：じゅぎょうがおわったら、さきにかえっておいて。あなたのおとうさんとわたしはうちでまっているから、いっしょにれすとらんにいきましょう。",
+    "うー・しゃおみー：おにいちゃんはなんじにしごとがおわるの？かれもさきにかえるの？",
+    "まー・ふぁん：かれはごじにしごとがおわって、ちょくせつれすとらんにいくわ。",
+    "うー・しゃおみー：じゃあ、しゃおゆーとわたしはちょくせつれすとらんにいくね。がっこうをとおりすぎて、だいたいごじじゅうごふんごろにちくよ。",
+    "でいびっど・うー：わかった。それじゃあ、あなたのおかあさんとわたしはよじはんにでて、ごじじゅっぷんごろにちくよ。",
+    "うー・しゃおみー：うん、それできまりだね。",
+    "うー・しゃおゆー：いま、なんじ？",
+    "まー・ふぁん：いまははちじのじゅうごふんまえよ。",
+    "うー・しゃおゆー：ああ、はちじにじゅぎょうがある。さきにいくね、またおくれちゃう。",
+    "うー・しゃおみー：わたしもいくよ。はちじごふんのばすにのらなきゃ。"
+  ],
+  "vocabulary": [
+    {
+      "word": "ウー・シャオミー",
+      "reading": "うー・しゃおみー",
+      "definition": "ウー・シャオミー (loanword / name)",
+      "jlpt": "-"
+    },
+    {
+      "word": "：",
+      "reading": "：",
+      "definition": "： (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "シャオユー",
+      "reading": "しゃおゆー",
+      "definition": "シャオユー (loanword / name)",
+      "jlpt": "-"
+    },
+    {
+      "word": "今日",
+      "reading": "きょう",
+      "definition": "today/this day; these days/recently/nowadays",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "何時",
+      "reading": "なんじ",
+      "definition": "what time",
+      "jlpt": "N5"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "授業",
+      "reading": "じゅぎょう",
+      "definition": "class, lesson",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "終わる",
+      "reading": "おわる",
+      "definition": "to end/to come to an end/to close/to finish",
+      "jlpt": "N4"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ウー・シャオユー",
+      "reading": "うー・しゃおゆー",
+      "definition": "ウー・シャオユー (loanword / name)",
+      "jlpt": "-"
+    },
+    {
+      "word": "午後",
+      "reading": "ごご",
+      "definition": "afternoon/p.m.",
+      "jlpt": "N5"
+    },
+    {
+      "word": "四時",
+      "reading": "よじ",
+      "definition": "four o'clock",
+      "jlpt": "-"
+    },
+    {
+      "word": "二",
+      "reading": "に",
+      "definition": "two",
+      "jlpt": "-"
+    },
+    {
+      "word": "十分",
+      "reading": "じゅうぶん",
+      "definition": "10 minutes",
+      "jlpt": "-"
+    },
+    {
+      "word": "だ",
+      "reading": "だ",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "よ",
+      "reading": "よ",
+      "definition": "sentence-ending particle (emphasis / you know)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "お",
+      "reading": "お",
+      "definition": "cord/strap/thong; string (of a musical instrument, bow, etc.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "姉ちゃん",
+      "reading": "ねえちゃん",
+      "definition": "(one's) older sister/(one's) elder sister; girl",
+      "jlpt": "-"
+    },
+    {
+      "word": "私",
+      "reading": "わたし",
+      "definition": "I/me",
+      "jlpt": "N5"
+    },
+    {
+      "word": "三",
+      "reading": "さん",
+      "definition": "three; tri-",
+      "jlpt": "-"
+    },
+    {
+      "word": "時半",
+      "reading": "じはん",
+      "definition": "half past (the hour)",
+      "jlpt": "-"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    },
+    {
+      "word": "学校",
+      "reading": "がっこう",
+      "definition": "school",
+      "jlpt": "N5"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "待っ",
+      "reading": "まっ",
+      "definition": "to wait; to await/to look forward to/to anticipate (待つ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "てる",
+      "reading": "てる",
+      "definition": "to shine; to look slightly upward (of a noh mask",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ね",
+      "reading": "ね",
+      "definition": "sentence-ending particle (isn't it? / right?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "マー・ファン",
+      "reading": "まー・ふぁん",
+      "definition": "マー・ファン (loanword / name)",
+      "jlpt": "-"
+    },
+    {
+      "word": "終わっ",
+      "reading": "おわっ",
+      "definition": "to end/to come to an end/to close/to finish (終わる)",
+      "jlpt": "N4"
+    },
+    {
+      "word": "たら",
+      "reading": "たら",
+      "definition": "if / when (conditional)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "先",
+      "reading": "さき",
+      "definition": "a short while ago/a moment ago/just now/some time ago",
+      "jlpt": "-"
+    },
+    {
+      "word": "帰っ",
+      "reading": "かえっ",
+      "definition": "to return/to come home/to go home/to go back; to leave (帰る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "おい",
+      "reading": "おい",
+      "definition": "inner part/inside/interior/depths (e.g. of a forest)/back (of a house, drawer, etc.)/ (おく)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あなた",
+      "reading": "あなた",
+      "definition": "you; dear/honey",
+      "jlpt": "-"
+    },
+    {
+      "word": "お父さん",
+      "reading": "おとうさん",
+      "definition": "father/dad/papa/pa/pop/daddy/dada; husband",
+      "jlpt": "-"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "家",
+      "reading": "いえ",
+      "definition": "home, house",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一緒",
+      "reading": "いっしょ",
+      "definition": "together; at the same time",
+      "jlpt": "-"
+    },
+    {
+      "word": "レストラン",
+      "reading": "れすとらん",
+      "definition": "restaurant",
+      "jlpt": "N5"
+    },
+    {
+      "word": "行き",
+      "reading": "いき",
+      "definition": "to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ましょ",
+      "reading": "ましょ",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "う",
+      "reading": "う",
+      "definition": "cormorant (Phalacrocoracidae spp.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "兄ちゃん",
+      "reading": "にいちゃん",
+      "definition": "(one's) older brother; young man/sonny/lad",
+      "jlpt": "-"
+    },
+    {
+      "word": "仕事",
+      "reading": "しごと",
+      "definition": "work, job",
+      "jlpt": "N5"
+    },
+    {
+      "word": "彼",
+      "reading": "かれ",
+      "definition": "that/that thing; that person",
+      "jlpt": "-"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "帰る",
+      "reading": "かえる",
+      "definition": "to return/to come home/to go home/to go back; to leave",
+      "jlpt": "N5"
+    },
+    {
+      "word": "五時",
+      "reading": "ごじ",
+      "definition": "five o'clock",
+      "jlpt": "-"
+    },
+    {
+      "word": "直接",
+      "reading": "ちょくせつ",
+      "definition": "directly",
+      "jlpt": "N3"
+    },
+    {
+      "word": "行く",
+      "reading": "いく",
+      "definition": "to go/to move (in a direction or towards a specific location)/to head (towards)/to be",
+      "jlpt": "N5"
+    },
+    {
+      "word": "わ",
+      "reading": "わ",
+      "definition": "I/me; oneself",
+      "jlpt": "-"
+    },
+    {
+      "word": "じゃあ",
+      "reading": "じゃあ",
+      "definition": "then/well/so/well then; be/is",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "通り過ぎ",
+      "reading": "とおりすぎ",
+      "definition": "to go past/to pass/to pass by (通り過ぎる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だいたい",
+      "reading": "だいたい",
+      "definition": "outline/main points/gist/substance/essence; generally/on the whole/mostly/almost/near",
+      "jlpt": "-"
+    },
+    {
+      "word": "十",
+      "reading": "じゅう",
+      "definition": "ten; ten years of age",
+      "jlpt": "-"
+    },
+    {
+      "word": "五分",
+      "reading": "ごふん",
+      "definition": "half/50%/tie/evenness; 5 parts/5%",
+      "jlpt": "-"
+    },
+    {
+      "word": "頃",
+      "reading": "ごろ",
+      "definition": "(approximate) time/around/about/toward; suitable time (or condition)",
+      "jlpt": "-"
+    },
+    {
+      "word": "着く",
+      "reading": "つく",
+      "definition": "to arrive at/to reach; to sit on/to sit at (e.g. the table)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "デイビッド・ウー",
+      "reading": "でいびっど・うー",
+      "definition": "デイビッド・ウー (loanword / name)",
+      "jlpt": "-"
+    },
+    {
+      "word": "わかっ",
+      "reading": "わかっ",
+      "definition": "to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "それ",
+      "reading": "それ",
+      "definition": "that/it; then/that point (in time)/that time",
+      "jlpt": "-"
+    },
+    {
+      "word": "お母さん",
+      "reading": "おかあさん",
+      "definition": "mother/mom/mum/ma; wife",
+      "jlpt": "-"
+    },
+    {
+      "word": "四",
+      "reading": "よん",
+      "definition": "four",
+      "jlpt": "-"
+    },
+    {
+      "word": "出",
+      "reading": "で",
+      "definition": "to leave/to exit/to go out/to come out/to get out; to leave (on a journey)/to depart/ (出る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "うん",
+      "reading": "うん",
+      "definition": "yes/yeah/uh huh; hum/hmmm/well/erm/huh?",
+      "jlpt": "-"
+    },
+    {
+      "word": "それで",
+      "reading": "それで",
+      "definition": "and/thereupon/because of that",
+      "jlpt": "-"
+    },
+    {
+      "word": "決まり",
+      "reading": "きまり",
+      "definition": "rule/regulation; settlement/conclusion/end/agreement/arrangement",
+      "jlpt": "-"
+    },
+    {
+      "word": "今",
+      "reading": "いま",
+      "definition": "now / at present",
+      "jlpt": "N5"
+    },
+    {
+      "word": "八時",
+      "reading": "はちじ",
+      "definition": "8 o'clock",
+      "jlpt": "N5"
+    },
+    {
+      "word": "前",
+      "reading": "まえ",
+      "definition": "point/tip/end/nozzle; head (of a line)/front",
+      "jlpt": "-"
+    },
+    {
+      "word": "ああ",
+      "reading": "ああ",
+      "definition": "ah!/oh!/alas!; yes/indeed/that is correct",
+      "jlpt": "-"
+    },
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "また",
+      "reading": "また",
+      "definition": "crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)",
+      "jlpt": "-"
+    },
+    {
+      "word": "遅れ",
+      "reading": "おくれ",
+      "definition": "to be late/to be delayed/to fall behind schedule/to be overdue; to fall behind (in a  (遅れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ちゃう",
+      "reading": "ちゃう",
+      "definition": "to do completely; to do accidentally/to do without meaning to/to happen to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "五",
+      "reading": "ご",
+      "definition": "five",
+      "jlpt": "-"
+    },
+    {
+      "word": "分の",
+      "reading": "ぶんの",
+      "definition": "-th (e.g. one fifth)",
+      "jlpt": "-"
+    },
+    {
+      "word": "バス",
+      "reading": "ばす",
+      "definition": "bus",
+      "jlpt": "N5"
+    },
+    {
+      "word": "乗ら",
+      "reading": "のら",
+      "definition": "to get on (train, plane, bus, ship, etc.)/to get in/to board/to take/to embark; to ge (乗る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なきゃ",
+      "reading": "なきゃ",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃおゆー\" data-defn=\"シャオユー (loanword / name)\" data-hsk=\"\"><span class=\"si\">シャオユー</span><rt>しゃおゆー</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なんじ\" data-defn=\"what time\" data-hsk=\"JLPT N5\"><span class=\"si\">何時</span><rt>なんじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅぎょう\" data-defn=\"class, lesson\" data-hsk=\"JLPT N5\"><span class=\"si\">授業</span><rt>じゅぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわる\" data-defn=\"to end/to come to an end/to close/to finish\" data-hsk=\"JLPT N4\"><span class=\"si\">終わる</span><rt>おわる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおゆー\" data-defn=\"ウー・シャオユー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオユー</span><rt>うー・しゃおゆー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごご\" data-defn=\"afternoon/p.m.\" data-hsk=\"JLPT N5\"><span class=\"si\">午後</span><rt>ごご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よじ\" data-defn=\"four o&#x27;clock\" data-hsk=\"\"><span class=\"si\">四時</span><rt>よじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうぶん\" data-defn=\"10 minutes\" data-hsk=\"\"><span class=\"si\">十分</span><rt>じゅうぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねえちゃん\" data-defn=\"(one&#x27;s) older sister/(one&#x27;s) elder sister; girl\" data-hsk=\"\"><span class=\"si\">姉ちゃん</span><rt>ねえちゃん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごご\" data-defn=\"afternoon/p.m.\" data-hsk=\"JLPT N5\"><span class=\"si\">午後</span><rt>ごご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さん\" data-defn=\"three; tri-\" data-hsk=\"\"><span class=\"si\">三</span><rt>さん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じはん\" data-defn=\"half past (the hour)\" data-hsk=\"\"><span class=\"si\">時半</span><rt>じはん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅぎょう\" data-defn=\"class, lesson\" data-hsk=\"JLPT N5\"><span class=\"si\">授業</span><rt>じゅぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわる\" data-defn=\"to end/to come to an end/to close/to finish\" data-hsk=\"JLPT N4\"><span class=\"si\">終わる</span><rt>おわる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"がっこう\" data-defn=\"school\" data-hsk=\"JLPT N5\"><span class=\"si\">学校</span><rt>がっこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まっ\" data-defn=\"to wait; to await/to look forward to/to anticipate (待つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">待っ</span><rt>まっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てる\" data-defn=\"to shine; to look slightly upward (of a noh mask\" data-hsk=\"JLPT N5\"><span class=\"si\">てる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"まー・ふぁん\" data-defn=\"マー・ファン (loanword / name)\" data-hsk=\"\"><span class=\"si\">マー・ファン</span><rt>まー・ふぁん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅぎょう\" data-defn=\"class, lesson\" data-hsk=\"JLPT N5\"><span class=\"si\">授業</span><rt>じゅぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわっ\" data-defn=\"to end/to come to an end/to close/to finish (終わる)\" data-hsk=\"JLPT N4\"><span class=\"si\">終わっ</span><rt>おわっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たら\" data-defn=\"if / when (conditional)\" data-hsk=\"JLPT N5\"><span class=\"si\">たら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"さき\" data-defn=\"a short while ago/a moment ago/just now/some time ago\" data-hsk=\"\"><span class=\"si\">先</span><rt>さき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえっ\" data-defn=\"to return/to come home/to go home/to go back; to leave (帰る)\" data-hsk=\"JLPT N5\"><span class=\"si\">帰っ</span><rt>かえっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おい\" data-defn=\"inner part/inside/interior/depths (e.g. of a forest)/back (of a house, drawer, etc.)/ (おく)\" data-hsk=\"JLPT N5\"><span class=\"si\">おい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"home, house\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まっ\" data-defn=\"to wait; to await/to look forward to/to anticipate (待つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">待っ</span><rt>まっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together; at the same time\" data-hsk=\"\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れすとらん\" data-defn=\"restaurant\" data-hsk=\"JLPT N5\"><span class=\"si\">レストラン</span><rt>れすとらん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にいちゃん\" data-defn=\"(one&#x27;s) older brother; young man/sonny/lad\" data-hsk=\"\"><span class=\"si\">兄ちゃん</span><rt>にいちゃん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なんじ\" data-defn=\"what time\" data-hsk=\"JLPT N5\"><span class=\"si\">何時</span><rt>なんじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"work, job\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわる\" data-defn=\"to end/to come to an end/to close/to finish\" data-hsk=\"JLPT N4\"><span class=\"si\">終わる</span><rt>おわる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さき\" data-defn=\"a short while ago/a moment ago/just now/some time ago\" data-hsk=\"\"><span class=\"si\">先</span><rt>さき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえる\" data-defn=\"to return/to come home/to go home/to go back; to leave\" data-hsk=\"JLPT N5\"><span class=\"si\">帰る</span><rt>かえる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"まー・ふぁん\" data-defn=\"マー・ファン (loanword / name)\" data-hsk=\"\"><span class=\"si\">マー・ファン</span><rt>まー・ふぁん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごじ\" data-defn=\"five o&#x27;clock\" data-hsk=\"\"><span class=\"si\">五時</span><rt>ごじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"work, job\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわっ\" data-defn=\"to end/to come to an end/to close/to finish (終わる)\" data-hsk=\"JLPT N4\"><span class=\"si\">終わっ</span><rt>おわっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ちょくせつ\" data-defn=\"directly\" data-hsk=\"JLPT N3\"><span class=\"si\">直接</span><rt>ちょくせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れすとらん\" data-defn=\"restaurant\" data-hsk=\"JLPT N5\"><span class=\"si\">レストラン</span><rt>れすとらん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わ\" data-defn=\"I/me; oneself\" data-hsk=\"\"><span class=\"si\">わ</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゃあ\" data-defn=\"then/well/so/well then; be/is\" data-hsk=\"\"><span class=\"si\">じゃあ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しゃおゆー\" data-defn=\"シャオユー (loanword / name)\" data-hsk=\"\"><span class=\"si\">シャオユー</span><rt>しゃおゆー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちょくせつ\" data-defn=\"directly\" data-hsk=\"JLPT N3\"><span class=\"si\">直接</span><rt>ちょくせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れすとらん\" data-defn=\"restaurant\" data-hsk=\"JLPT N5\"><span class=\"si\">レストラン</span><rt>れすとらん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"がっこう\" data-defn=\"school\" data-hsk=\"JLPT N5\"><span class=\"si\">学校</span><rt>がっこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とおりすぎ\" data-defn=\"to go past/to pass/to pass by (通り過ぎる)\" data-hsk=\"JLPT N5\"><span class=\"si\">通り過ぎ</span><rt>とおりすぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"だいたい\" data-defn=\"outline/main points/gist/substance/essence; generally/on the whole/mostly/almost/near\" data-hsk=\"\"><span class=\"si\">だいたい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごじ\" data-defn=\"five o&#x27;clock\" data-hsk=\"\"><span class=\"si\">五時</span><rt>ごじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten; ten years of age\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごふん\" data-defn=\"half/50%/tie/evenness; 5 parts/5%\" data-hsk=\"\"><span class=\"si\">五分</span><rt>ごふん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごろ\" data-defn=\"(approximate) time/around/about/toward; suitable time (or condition)\" data-hsk=\"\"><span class=\"si\">頃</span><rt>ごろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つく\" data-defn=\"to arrive at/to reach; to sit on/to sit at (e.g. the table)\" data-hsk=\"JLPT N5\"><span class=\"si\">着く</span><rt>つく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"でいびっど・うー\" data-defn=\"デイビッド・ウー (loanword / name)\" data-hsk=\"\"><span class=\"si\">デイビッド・ウー</span><rt>でいびっど・うー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかっ\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゃあ\" data-defn=\"then/well/so/well then; be/is\" data-hsk=\"\"><span class=\"si\">じゃあ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よん\" data-defn=\"four\" data-hsk=\"\"><span class=\"si\">四</span><rt>よん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じはん\" data-defn=\"half past (the hour)\" data-hsk=\"\"><span class=\"si\">時半</span><rt>じはん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"to leave/to exit/to go out/to come out/to get out; to leave (on a journey)/to depart/ (出る)\" data-hsk=\"JLPT N5\"><span class=\"si\">出</span><rt>で</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ごじ\" data-defn=\"five o&#x27;clock\" data-hsk=\"\"><span class=\"si\">五時</span><rt>ごじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうふん\" data-defn=\"10 minutes\" data-hsk=\"\"><span class=\"si\">十分</span><rt>じゅうふん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごろ\" data-defn=\"(approximate) time/around/about/toward; suitable time (or condition)\" data-hsk=\"\"><span class=\"si\">頃</span><rt>ごろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つく\" data-defn=\"to arrive at/to reach; to sit on/to sit at (e.g. the table)\" data-hsk=\"JLPT N5\"><span class=\"si\">着く</span><rt>つく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うん\" data-defn=\"yes/yeah/uh huh; hum/hmmm/well/erm/huh?\" data-hsk=\"\"><span class=\"si\">うん</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それで\" data-defn=\"and/thereupon/because of that\" data-hsk=\"\"><span class=\"si\">それで</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きまり\" data-defn=\"rule/regulation; settlement/conclusion/end/agreement/arrangement\" data-hsk=\"\"><span class=\"si\">決まり</span><rt>きまり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおゆー\" data-defn=\"ウー・シャオユー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオユー</span><rt>うー・しゃおゆー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いま\" data-defn=\"now / at present\" data-hsk=\"JLPT N5\"><span class=\"si\">今</span><rt>いま</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なんじ\" data-defn=\"what time\" data-hsk=\"JLPT N5\"><span class=\"si\">何時</span><rt>なんじ</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"まー・ふぁん\" data-defn=\"マー・ファン (loanword / name)\" data-hsk=\"\"><span class=\"si\">マー・ファン</span><rt>まー・ふぁん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いま\" data-defn=\"now / at present\" data-hsk=\"JLPT N5\"><span class=\"si\">今</span><rt>いま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はちじ\" data-defn=\"8 o&#x27;clock\" data-hsk=\"JLPT N5\"><span class=\"si\">八時</span><rt>はちじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten; ten years of age\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごふん\" data-defn=\"half/50%/tie/evenness; 5 parts/5%\" data-hsk=\"\"><span class=\"si\">五分</span><rt>ごふん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まえ\" data-defn=\"point/tip/end/nozzle; head (of a line)/front\" data-hsk=\"\"><span class=\"si\">前</span><rt>まえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおゆー\" data-defn=\"ウー・シャオユー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオユー</span><rt>うー・しゃおゆー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ああ\" data-defn=\"ah!/oh!/alas!; yes/indeed/that is correct\" data-hsk=\"\"><span class=\"si\">ああ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"はちじ\" data-defn=\"8 o&#x27;clock\" data-hsk=\"JLPT N5\"><span class=\"si\">八時</span><rt>はちじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅぎょう\" data-defn=\"class, lesson\" data-hsk=\"JLPT N5\"><span class=\"si\">授業</span><rt>じゅぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"さき\" data-defn=\"a short while ago/a moment ago/just now/some time ago\" data-hsk=\"\"><span class=\"si\">先</span><rt>さき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"また\" data-defn=\"crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)\" data-hsk=\"\"><span class=\"si\">また</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくれ\" data-defn=\"to be late/to be delayed/to fall behind schedule/to be overdue; to fall behind (in a  (遅れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">遅れ</span><rt>おくれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゃう\" data-defn=\"to do completely; to do accidentally/to do without meaning to/to happen to do\" data-hsk=\"JLPT N5\"><span class=\"si\">ちゃう</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"はちじ\" data-defn=\"8 o&#x27;clock\" data-hsk=\"JLPT N5\"><span class=\"si\">八時</span><rt>はちじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"five\" data-hsk=\"\"><span class=\"si\">五</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶんの\" data-defn=\"-th (e.g. one fifth)\" data-hsk=\"\"><span class=\"si\">分の</span><rt>ぶんの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばす\" data-defn=\"bus\" data-hsk=\"JLPT N5\"><span class=\"si\">バス</span><rt>ばす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のら\" data-defn=\"to get on (train, plane, bus, ship, etc.)/to get in/to board/to take/to embark; to ge (乗る)\" data-hsk=\"JLPT N5\"><span class=\"si\">乗ら</span><rt>のら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なきゃ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なきゃ</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_19360_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "ウー・シャオミー：シャオユー、今日は何時に授業が終わるの？",
+      "text_en": "Wu Xiaomi: Xiaoyu, when will you finish class today?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃおゆー\" data-defn=\"シャオユー (loanword / name)\" data-hsk=\"\"><span class=\"si\">シャオユー</span><rt>しゃおゆー</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なんじ\" data-defn=\"when/at what time/how soon; normal times/ordinary days\" data-hsk=\"\"><span class=\"si\">何時</span><rt>なんじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅぎょう\" data-defn=\"lesson/class work/teaching/instruction\" data-hsk=\"JLPT N4\"><span class=\"si\">授業</span><rt>じゅぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわる\" data-defn=\"to end/to come to an end/to close/to finish\" data-hsk=\"JLPT N4\"><span class=\"si\">終わる</span><rt>おわる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？",
+      "start": 0.1,
+      "end": 5.909,
+      "duration": 5.809
+    },
+    {
+      "id": "story_19360_p1_c0",
+      "chunk_index": 1,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "ウー・シャオユー：午後四時二十分だよ。",
+      "text_en": "Wu Xiaoyu: Four twenty in the afternoon.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおゆー\" data-defn=\"ウー・シャオユー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオユー</span><rt>うー・しゃおゆー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごご\" data-defn=\"afternoon/p.m.\" data-hsk=\"JLPT N5\"><span class=\"si\">午後</span><rt>ごご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よじ\" data-defn=\"four o&#x27;clock\" data-hsk=\"\"><span class=\"si\">四時</span><rt>よじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうぶん\" data-defn=\"10 minutes\" data-hsk=\"\"><span class=\"si\">十分</span><rt>じゅうぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。",
+      "start": 5.859,
+      "end": 9.974,
+      "duration": 4.115
+    },
+    {
+      "id": "story_19360_p1_c1",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "お姉ちゃんは？",
+      "text_en": "Sister, what about you?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねえちゃん\" data-defn=\"(one&#x27;s) older sister/(one&#x27;s) elder sister; girl\" data-hsk=\"\"><span class=\"si\">姉ちゃん</span><rt>ねえちゃん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>？",
+      "start": 9.974,
+      "end": 11.875,
+      "duration": 1.901
+    },
+    {
+      "id": "story_19360_p2_c0",
+      "chunk_index": 3,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "ウー・シャオミー：私は午後三時半に授業が終わるから、学校で待ってるね。",
+      "text_en": "Wu Xiaomi: I will finish class at 3:30 in the afternoon. I will wait for you at school.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごご\" data-defn=\"afternoon/p.m.\" data-hsk=\"JLPT N5\"><span class=\"si\">午後</span><rt>ごご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さん\" data-defn=\"three; tri-\" data-hsk=\"\"><span class=\"si\">三</span><rt>さん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じはん\" data-defn=\"half past (the hour)\" data-hsk=\"\"><span class=\"si\">時半</span><rt>じはん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅぎょう\" data-defn=\"lesson/class work/teaching/instruction\" data-hsk=\"JLPT N4\"><span class=\"si\">授業</span><rt>じゅぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわる\" data-defn=\"to end/to come to an end/to close/to finish\" data-hsk=\"JLPT N4\"><span class=\"si\">終わる</span><rt>おわる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"がっこう\" data-defn=\"school\" data-hsk=\"JLPT N5\"><span class=\"si\">学校</span><rt>がっこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まっ\" data-defn=\"to wait; to await/to look forward to/to anticipate (待つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">待っ</span><rt>まっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てる\" data-defn=\"to shine; to look slightly upward (of a noh mask\" data-hsk=\"JLPT N5\"><span class=\"si\">てる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
+      "start": 11.875,
+      "end": 18.594,
+      "duration": 6.719
+    },
+    {
+      "id": "story_19360_p3_c0",
+      "chunk_index": 4,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "マー・ファン：授業が終わったら、先に帰っておいて。",
+      "text_en": "Ma Fang: You go home first after class.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"まー・ふぁん\" data-defn=\"マー・ファン (loanword / name)\" data-hsk=\"\"><span class=\"si\">マー・ファン</span><rt>まー・ふぁん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅぎょう\" data-defn=\"lesson/class work/teaching/instruction\" data-hsk=\"JLPT N4\"><span class=\"si\">授業</span><rt>じゅぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわっ\" data-defn=\"to end/to come to an end/to close/to finish (終わる)\" data-hsk=\"JLPT N4\"><span class=\"si\">終わっ</span><rt>おわっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たら\" data-defn=\"if / when (conditional)\" data-hsk=\"JLPT N5\"><span class=\"si\">たら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"さき\" data-defn=\"a short while ago/a moment ago/just now/some time ago\" data-hsk=\"\"><span class=\"si\">先</span><rt>さき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえっ\" data-defn=\"to return/to come home/to go home/to go back; to leave (帰る)\" data-hsk=\"JLPT N5\"><span class=\"si\">帰っ</span><rt>かえっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おい\" data-defn=\"inner part/inside/interior/depths (e.g. of a forest)/back (of a house, drawer, etc.)/ (おく)\" data-hsk=\"JLPT N5\"><span class=\"si\">おい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>。",
+      "start": 18.594,
+      "end": 23.385,
+      "duration": 4.792
+    },
+    {
+      "id": "story_19360_p3_c1",
+      "chunk_index": 5,
+      "paragraph_index": 3,
+      "sentence_index": 1,
+      "text": "あなたのお父さんと私は家で待っているから、一緒にレストランに行きましょう。",
+      "text_en": "Your father and I will wait for you at home, and then we will go to the restaurant together.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まっ\" data-defn=\"to wait; to await/to look forward to/to anticipate (待つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">待っ</span><rt>まっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together; at the same time\" data-hsk=\"\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れすとらん\" data-defn=\"restaurant (esp. Western-style)\" data-hsk=\"\"><span class=\"si\">レストラン</span><rt>れすとらん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行き</span><rt>いき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+      "start": 23.385,
+      "end": 29.701,
+      "duration": 6.315
+    },
+    {
+      "id": "story_19360_p4_c0",
+      "chunk_index": 6,
+      "paragraph_index": 4,
+      "sentence_index": 0,
+      "text": "ウー・シャオミー：お兄ちゃんは何時に仕事が終わるの？",
+      "text_en": "Wu Xiaomi: What time does brother get off work?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にいちゃん\" data-defn=\"(one&#x27;s) older brother; young man/sonny/lad\" data-hsk=\"\"><span class=\"si\">兄ちゃん</span><rt>にいちゃん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なんじ\" data-defn=\"when/at what time/how soon; normal times/ordinary days\" data-hsk=\"\"><span class=\"si\">何時</span><rt>なんじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"work/job/labor/labour/business/task/assignment/occupation/employment; work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわる\" data-defn=\"to end/to come to an end/to close/to finish\" data-hsk=\"JLPT N4\"><span class=\"si\">終わる</span><rt>おわる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？",
+      "start": 29.701,
+      "end": 34.518,
+      "duration": 4.818
+    },
+    {
+      "id": "story_19360_p4_c1",
+      "chunk_index": 7,
+      "paragraph_index": 4,
+      "sentence_index": 1,
+      "text": "彼も先に帰るの？",
+      "text_en": "Does he want to go home first too?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さき\" data-defn=\"a short while ago/a moment ago/just now/some time ago\" data-hsk=\"\"><span class=\"si\">先</span><rt>さき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえる\" data-defn=\"to return/to come home/to go home/to go back; to leave\" data-hsk=\"JLPT N5\"><span class=\"si\">帰る</span><rt>かえる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？",
+      "start": 34.518,
+      "end": 36.979,
+      "duration": 2.461
+    },
+    {
+      "id": "story_19360_p5_c0",
+      "chunk_index": 8,
+      "paragraph_index": 5,
+      "sentence_index": 0,
+      "text": "マー・ファン：彼は五時に仕事が終わって、直接レストランに行くわ。",
+      "text_en": "Ma Fang: He gets off work at five o'clock and goes directly to the restaurant.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"まー・ふぁん\" data-defn=\"マー・ファン (loanword / name)\" data-hsk=\"\"><span class=\"si\">マー・ファン</span><rt>まー・ふぁん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごじ\" data-defn=\"five o&#x27;clock\" data-hsk=\"\"><span class=\"si\">五時</span><rt>ごじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"work/job/labor/labour/business/task/assignment/occupation/employment; work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわっ\" data-defn=\"to end/to come to an end/to close/to finish (終わる)\" data-hsk=\"JLPT N4\"><span class=\"si\">終わっ</span><rt>おわっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ちょくせつ\" data-defn=\"direct/immediate/personal/firsthand\" data-hsk=\"\"><span class=\"si\">直接</span><rt>ちょくせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れすとらん\" data-defn=\"restaurant (esp. Western-style)\" data-hsk=\"\"><span class=\"si\">レストラン</span><rt>れすとらん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わ\" data-defn=\"I/me; oneself\" data-hsk=\"\"><span class=\"si\">わ</span><rt></rt></ruby>。",
+      "start": 36.979,
+      "end": 43.099,
+      "duration": 6.12
+    },
+    {
+      "id": "story_19360_p6_c0",
+      "chunk_index": 9,
+      "paragraph_index": 6,
+      "sentence_index": 0,
+      "text": "ウー・シャオミー：じゃあ、シャオユーと私は直接レストランに行くね。",
+      "text_en": "Wu Xiaomi: Then Xiaoyu and I will go directly to the restaurant.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゃあ\" data-defn=\"then/well/so/well then; be/is\" data-hsk=\"\"><span class=\"si\">じゃあ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しゃおゆー\" data-defn=\"シャオユー (loanword / name)\" data-hsk=\"\"><span class=\"si\">シャオユー</span><rt>しゃおゆー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちょくせつ\" data-defn=\"direct/immediate/personal/firsthand\" data-hsk=\"\"><span class=\"si\">直接</span><rt>ちょくせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れすとらん\" data-defn=\"restaurant (esp. Western-style)\" data-hsk=\"\"><span class=\"si\">レストラン</span><rt>れすとらん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
+      "start": 43.099,
+      "end": 49.362,
+      "duration": 6.263
+    },
+    {
+      "id": "story_19360_p6_c1",
+      "chunk_index": 10,
+      "paragraph_index": 6,
+      "sentence_index": 1,
+      "text": "学校を通り過ぎて、だいたい五時十五分頃に着くよ。",
+      "text_en": "We passed by the school and arrived at about a quarter past five.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"がっこう\" data-defn=\"school\" data-hsk=\"JLPT N5\"><span class=\"si\">学校</span><rt>がっこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とおりすぎ\" data-defn=\"to go past/to pass/to pass by (通り過ぎる)\" data-hsk=\"JLPT N5\"><span class=\"si\">通り過ぎ</span><rt>とおりすぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"だいたい\" data-defn=\"outline/main points/gist/substance/essence; generally/on the whole/mostly/almost/near\" data-hsk=\"\"><span class=\"si\">だいたい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごじ\" data-defn=\"five o&#x27;clock\" data-hsk=\"\"><span class=\"si\">五時</span><rt>ごじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten; ten years of age\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごふん\" data-defn=\"half/50%/tie/evenness; 5 parts/5%\" data-hsk=\"\"><span class=\"si\">五分</span><rt>ごふん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごろ\" data-defn=\"(approximate) time/around/about/toward; suitable time (or condition)\" data-hsk=\"\"><span class=\"si\">頃</span><rt>ごろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つく\" data-defn=\"to arrive at/to reach; to sit on/to sit at (e.g. the table)\" data-hsk=\"JLPT N5\"><span class=\"si\">着く</span><rt>つく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。",
+      "start": 49.362,
+      "end": 54.583,
+      "duration": 5.221
+    },
+    {
+      "id": "story_19360_p7_c0",
+      "chunk_index": 11,
+      "paragraph_index": 7,
+      "sentence_index": 0,
+      "text": "デイビッド・ウー：わかった。",
+      "text_en": "David Wu: Okay then.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"でいびっど・うー\" data-defn=\"デイビッド・ウー (loanword / name)\" data-hsk=\"\"><span class=\"si\">デイビッド・ウー</span><rt>でいびっど・うー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかっ\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>。",
+      "start": 54.583,
+      "end": 57.487,
+      "duration": 2.904
+    },
+    {
+      "id": "story_19360_p7_c1",
+      "chunk_index": 12,
+      "paragraph_index": 7,
+      "sentence_index": 1,
+      "text": "それじゃあ、あなたのお母さんと私は四時半に出て、五時十分頃に着くよ。",
+      "text_en": "Your mother and I went out at 4:30 and arrived around 10 after 5:00.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゃあ\" data-defn=\"then/well/so/well then; be/is\" data-hsk=\"\"><span class=\"si\">じゃあ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よん\" data-defn=\"four\" data-hsk=\"\"><span class=\"si\">四</span><rt>よん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じはん\" data-defn=\"half past (the hour)\" data-hsk=\"\"><span class=\"si\">時半</span><rt>じはん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"to leave/to exit/to go out/to come out/to get out; to leave (on a journey)/to depart/ (出る)\" data-hsk=\"JLPT N5\"><span class=\"si\">出</span><rt>で</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ごじ\" data-defn=\"five o&#x27;clock\" data-hsk=\"\"><span class=\"si\">五時</span><rt>ごじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうふん\" data-defn=\"10 minutes\" data-hsk=\"\"><span class=\"si\">十分</span><rt>じゅうふん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごろ\" data-defn=\"(approximate) time/around/about/toward; suitable time (or condition)\" data-hsk=\"\"><span class=\"si\">頃</span><rt>ごろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つく\" data-defn=\"to arrive at/to reach; to sit on/to sit at (e.g. the table)\" data-hsk=\"JLPT N5\"><span class=\"si\">着く</span><rt>つく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。",
+      "start": 57.487,
+      "end": 64.557,
+      "duration": 7.07
+    },
+    {
+      "id": "story_19360_p8_c0",
+      "chunk_index": 13,
+      "paragraph_index": 8,
+      "sentence_index": 0,
+      "text": "ウー・シャオミー：うん、それで決まりだね。",
+      "text_en": "Wu Xiaomi: Okay, that’s it.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うん\" data-defn=\"yes/yeah/uh huh; hum/hmmm/well/erm/huh?\" data-hsk=\"\"><span class=\"si\">うん</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それで\" data-defn=\"and/thereupon/because of that\" data-hsk=\"\"><span class=\"si\">それで</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きまり\" data-defn=\"rule/regulation; settlement/conclusion/end/agreement/arrangement\" data-hsk=\"\"><span class=\"si\">決まり</span><rt>きまり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
+      "start": 64.557,
+      "end": 68.893,
+      "duration": 4.336
+    },
+    {
+      "id": "story_19360_p9_c0",
+      "chunk_index": 14,
+      "paragraph_index": 9,
+      "sentence_index": 0,
+      "text": "ウー・シャオユー：今、何時？",
+      "text_en": "Wu Xiaoyu: What time is it now?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおゆー\" data-defn=\"ウー・シャオユー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオユー</span><rt>うー・しゃおゆー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いま\" data-defn=\"now / at present\" data-hsk=\"JLPT N5\"><span class=\"si\">今</span><rt>いま</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なんじ\" data-defn=\"when/at what time/how soon; normal times/ordinary days\" data-hsk=\"\"><span class=\"si\">何時</span><rt>なんじ</rt></ruby>？",
+      "start": 68.893,
+      "end": 72.318,
+      "duration": 3.424
+    },
+    {
+      "id": "story_19360_p10_c0",
+      "chunk_index": 15,
+      "paragraph_index": 10,
+      "sentence_index": 0,
+      "text": "マー・ファン：今は八時の十五分前よ。",
+      "text_en": "Ma Fang: It's a quarter to eight now.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"まー・ふぁん\" data-defn=\"マー・ファン (loanword / name)\" data-hsk=\"\"><span class=\"si\">マー・ファン</span><rt>まー・ふぁん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いま\" data-defn=\"now / at present\" data-hsk=\"JLPT N5\"><span class=\"si\">今</span><rt>いま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はちじ\" data-defn=\"8 o&#x27;clock\" data-hsk=\"JLPT N5\"><span class=\"si\">八時</span><rt>はちじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten; ten years of age\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごふん\" data-defn=\"half/50%/tie/evenness; 5 parts/5%\" data-hsk=\"\"><span class=\"si\">五分</span><rt>ごふん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まえ\" data-defn=\"point/tip/end/nozzle; head (of a line)/front\" data-hsk=\"\"><span class=\"si\">前</span><rt>まえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。",
+      "start": 72.318,
+      "end": 76.563,
+      "duration": 4.245
+    },
+    {
+      "id": "story_19360_p11_c0",
+      "chunk_index": 16,
+      "paragraph_index": 11,
+      "sentence_index": 0,
+      "text": "ウー・シャオユー：ああ、八時に授業がある。",
+      "text_en": "Wu Xiaoyu: Oh, I have class at eight o'clock.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおゆー\" data-defn=\"ウー・シャオユー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオユー</span><rt>うー・しゃおゆー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ああ\" data-defn=\"ah!/oh!/alas!; yes/indeed/that is correct\" data-hsk=\"\"><span class=\"si\">ああ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"はちじ\" data-defn=\"8 o&#x27;clock\" data-hsk=\"JLPT N5\"><span class=\"si\">八時</span><rt>はちじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅぎょう\" data-defn=\"lesson/class work/teaching/instruction\" data-hsk=\"JLPT N4\"><span class=\"si\">授業</span><rt>じゅぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby>。",
+      "start": 76.563,
+      "end": 81.315,
+      "duration": 4.753
+    },
+    {
+      "id": "story_19360_p11_c1",
+      "chunk_index": 17,
+      "paragraph_index": 11,
+      "sentence_index": 1,
+      "text": "先に行くね、また遅れちゃう。",
+      "text_en": "I'm leaving first, I'm going to be late again.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"さき\" data-defn=\"a short while ago/a moment ago/just now/some time ago\" data-hsk=\"\"><span class=\"si\">先</span><rt>さき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"また\" data-defn=\"crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)\" data-hsk=\"\"><span class=\"si\">また</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくれ\" data-defn=\"to be late/to be delayed/to fall behind schedule/to be overdue; to fall behind (in a  (遅れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">遅れ</span><rt>おくれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゃう\" data-defn=\"to do completely; to do accidentally/to do without meaning to/to happen to do\" data-hsk=\"JLPT N5\"><span class=\"si\">ちゃう</span><rt></rt></ruby>。",
+      "start": 81.315,
+      "end": 84.596,
+      "duration": 3.281
+    },
+    {
+      "id": "story_19360_p12_c0",
+      "chunk_index": 18,
+      "paragraph_index": 12,
+      "sentence_index": 0,
+      "text": "ウー・シャオミー：私も行くよ。",
+      "text_en": "Wu Xiaomi: I’m leaving too.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うー・しゃおみー\" data-defn=\"ウー・シャオミー (loanword / name)\" data-hsk=\"\"><span class=\"si\">ウー・シャオミー</span><rt>うー・しゃおみー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。",
+      "start": 84.596,
+      "end": 87.995,
+      "duration": 3.398
+    },
+    {
+      "id": "story_19360_p12_c1",
+      "chunk_index": 19,
+      "paragraph_index": 12,
+      "sentence_index": 1,
+      "text": "八時五分のバスに乗らなきゃ。",
+      "text_en": "I have to take the 8:05 bus.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"はちじ\" data-defn=\"8 o&#x27;clock\" data-hsk=\"JLPT N5\"><span class=\"si\">八時</span><rt>はちじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"five\" data-hsk=\"\"><span class=\"si\">五</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶんの\" data-defn=\"-th (e.g. one fifth)\" data-hsk=\"\"><span class=\"si\">分の</span><rt>ぶんの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばす\" data-defn=\"bus\" data-hsk=\"JLPT N5\"><span class=\"si\">バス</span><rt>ばす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のら\" data-defn=\"to get on (train, plane, bus, ship, etc.)/to get in/to board/to take/to embark; to ge (乗る)\" data-hsk=\"JLPT N5\"><span class=\"si\">乗ら</span><rt>のら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なきゃ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なきゃ</span><rt></rt></ruby>。",
+      "start": 87.995,
+      "end": 91.055,
+      "duration": 3.06
+    }
+  ],
+  "total_chunks": 20,
+  "has_chunk_audio": true,
+  "audio_duration": 91.055
+}

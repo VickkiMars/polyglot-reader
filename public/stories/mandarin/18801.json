@@ -1,0 +1,807 @@
+{
+  "id": 18801,
+  "title": "Modern social classes",
+  "slug": "modern-social-classes",
+  "url": "/story/modern-social-classes",
+  "date": "2024-10-03T11:35:11",
+  "level": "Advanced",
+  "categories": [
+    "Advanced"
+  ],
+  "tags": [
+    "Lifestyle",
+    "HSK6"
+  ],
+  "hsk_tags": [
+    "HSK6"
+  ],
+  "audio_url": "/audio/mandarin/18801_modern-social-classes.mp3",
+  "original_audio_url": "https://traffic.libsyn.com/secure/learnchinese/6131.mp3",
+  "simplified_paragraphs": [
+    "由于社会分工的形成，不同的人群被划分到不同的阶层。“X领”阶层就是一种普遍的说法，它反映了个人的社会地位以及在生产过程中所承担的职责。“白领”指的是管理人员，介于资本家和普通工人之间，也被称为“高级打工人”。一些著名大公司中有一些超级高薪的打工人，年薪远超一般富人，被称为“打工皇帝”。",
+    "普通的工人被称为“蓝领”，主要从事体力劳动，在工厂的生产线上工作。随着生产自动化水平的提高，“钢领”出现了，开始取代传统的工人，成为生产中的重要角色。这也直接带来了两个结果：一是劳动生产力水平提高，二是大量出现的失业人员推动了第三产业——服务业的扩大。",
+    "在服务业中，出现了以女性为主的“粉领”阶层。“粉领”是第三产业的主要力量，在服务行业中具有重要地位。信息社会正在改变我们的社会结构，形成新的社会阶层。与电视、电脑和互联网一同成长的@世代代表了信息时代的新人类。由于21世纪是一个完全信息化的时代，@世代将成为21世纪的“金领”阶层。"
+  ],
+  "traditional_paragraphs": [
+    "由於社會分工的形成，不同的人群被劃分到不同的階層。“X領”階層就是一種普遍的說法，它反映了個人的社會地位以及在生產過程中所承擔的職責。“白領”指的是管理人員，介於資本家和普通工人之間，也被稱為“高級打工人”。一些著名大公司中有一些超級高薪的打工人，年薪遠超一般富人，被稱為“打工皇帝”。",
+    "普通的工人被稱為“藍領”，主要從事體力勞動，在工廠的生產線上工作。隨著生產自動化水平的提高，“鋼領”出現了，開始取代傳統的工人，成為生產中的重要角色。這也直接帶來了兩個結果：一是勞動生產力水平提高，二是大量出現的失業人員推動了第三產業——服務業的擴大。",
+    "在服務業中，出現了以女性為主的“粉領”階層。“粉領”是第三產業的主要力量，在服務行業中具有重要地位。信息社會正在改變我們的社會結構，形成新的社會階層。與電視、電腦和互聯網一同成長的@世代代表了信息時代的新人類。由於21世紀是一個完全信息化的時代，@世代將成為21世紀的“金領”階層。"
+  ],
+  "pinyin_paragraphs": [
+    "yóu yú shè huì fēn gōng de xíng chéng， bù tóng de rén qún bèi huà fēn dào bù tóng de jiē céng。“X lǐng” jiē céng jiù shì yī zhǒng pǔ biàn de shuō fa， tā fǎn yìng le gè rén de shè huì dì wèi yǐ jí zài shēng chǎn guò chéng zhōng suǒ chéng dān de zhí zé。“ bái lǐng” zhǐ de shì guǎn lǐ rén yuán， jiè yú zī běn jiā hé pǔ tōng gōng rén zhī jiān， yě bèi chēng wéi“ gāo jí dǎ gōng rén”。 yī xiē zhù míng dà gōng sī zhōng yǒu yī xiē chāo jí gāo xīn de dǎ gōng rén， nián xīn yuǎn chāo yī bān fù rén， bèi chēng wéi“ dǎ gōng huáng dì”。",
+    "pǔ tōng de gōng rén bèi chēng wéi“ lán lǐng”， zhǔ yào cóng shì tǐ lì láo dòng， zài gōng chǎng de shēng chǎn xiàn shàng gōng zuò。 suí zhe shēng chǎn zì dòng huà shuǐ píng de tí gāo，“ gāng lǐng” chū xiàn le， kāi shǐ qǔ dài chuán tǒng de gōng rén， chéng wéi shēng chǎn zhōng de zhòng yào jué sè。 zhè yě zhí jiē dài lái le liǎng gè jié guǒ： yī shì láo dòng shēng chǎn lì shuǐ píng tí gāo， èr shì dà liàng chū xiàn de shī yè rén yuán tuī dòng le dì sān chǎn yè —— fú wù yè de kuò dà。",
+    "zài fú wù yè zhōng， chū xiàn le yǐ nǚ xìng wéi zhǔ de“ fěn lǐng” jiē céng。“ fěn lǐng” shì dì sān chǎn yè de zhǔ yào lì liàng， zài fú wù háng yè zhōng jù yǒu zhòng yào dì wèi。 xìn xī shè huì zhèng zài gǎi biàn wǒ men de shè huì jié gòu， xíng chéng xīn de shè huì jiē céng。 yǔ diàn shì、 diàn nǎo hé Hù lián wǎng yī tóng chéng zhǎng de @ shì dài dài biǎo le xìn xī shí dài de xīn rén lèi。 yóu yú 21 shì jì shì yī gè wán quán xìn xī huà de shí dài，@ shì dài jiāng chéng wéi 21 shì jì de“ jīn lǐng” jiē céng。"
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"yóu yú\" data-defn=\"due to / as a result of / thanks to / owing to / since / because\" data-hsk=\"HSK 4\"><span class=\"si\">由于</span><span class=\"tr\">由於</span><rt>yóu yú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shè huì\" data-defn=\"society\" data-hsk=\"HSK 4\"><span class=\"si\">社会</span><span class=\"tr\">社會</span><rt>shè huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fēn gōng\" data-defn=\"division of labor\" data-hsk=\"HSK 6\"><span class=\"si\">分工</span><span class=\"tr\">分工</span><rt>fēn gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xíng chéng\" data-defn=\"to form; to take shape\" data-hsk=\"HSK 5\"><span class=\"si\">形成</span><span class=\"tr\">形成</span><rt>xíng chéng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bù tóng\" data-defn=\"different / distinct / not the same / not alike\" data-hsk=\"HSK 3\"><span class=\"si\">不同</span><span class=\"tr\">不同</span><rt>bù tóng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén qún\" data-defn=\"crowd\" data-hsk=\"HSK 5\"><span class=\"si\">人群</span><span class=\"tr\">人群</span><rt>rén qún</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bèi\" data-defn=\"used to indicate passive voice (placed before the doer of the action like &quot;by&quot; in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes\" data-hsk=\"HSK 3\"><span class=\"si\">被</span><span class=\"tr\">被</span><rt>bèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huà fēn\" data-defn=\"to divide up / to partition / to differentiate\" data-hsk=\"HSK 6\"><span class=\"si\">划分</span><span class=\"tr\">劃分</span><rt>huà fēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù tóng\" data-defn=\"different / distinct / not the same / not alike\" data-hsk=\"HSK 3\"><span class=\"si\">不同</span><span class=\"tr\">不同</span><rt>bù tóng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiē céng\" data-defn=\"social class\" data-hsk=\"HSK 7-9\"><span class=\"si\">阶层</span><span class=\"tr\">階層</span><rt>jiē céng</rt></ruby>。“X<ruby class=\"mb-tooltip\" data-py=\"lǐng\" data-defn=\"neck / collar\" data-hsk=\"HSK 5\"><span class=\"si\">领</span><span class=\"tr\">領</span><rt>lǐng</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"jiē céng\" data-defn=\"social class\" data-hsk=\"HSK 7-9\"><span class=\"si\">阶层</span><span class=\"tr\">階層</span><rt>jiē céng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"merely; nothing else but; simply; just; precisely; exactly\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǒng\" data-defn=\"classifier for types, kinds, sorts\" data-hsk=\"HSK 3\"><span class=\"si\">种</span><span class=\"tr\">種</span><rt>zhǒng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pǔ biàn\" data-defn=\"universal / general / widespread / common\" data-hsk=\"HSK 4\"><span class=\"si\">普遍</span><span class=\"tr\">普遍</span><rt>pǔ biàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō fa\" data-defn=\"way of speaking / wording / formulation / one&#x27;s version (of events) / statement / theory / hypothesis / interpretation\" data-hsk=\"\"><span class=\"si\">说法</span><span class=\"tr\">說法</span><rt>shuō fa</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"tā\" data-defn=\"it\" data-hsk=\"HSK 1\"><span class=\"si\">它</span><span class=\"tr\">它</span><rt>tā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fǎn yìng\" data-defn=\"to mirror / to reflect / mirror image / reflection\" data-hsk=\"HSK 5\"><span class=\"si\">反映</span><span class=\"tr\">反映</span><rt>fǎn yìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè rén\" data-defn=\"individual\" data-hsk=\"HSK 5\"><span class=\"si\">个人</span><span class=\"tr\">個人</span><rt>gè rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shè huì\" data-defn=\"society\" data-hsk=\"HSK 4\"><span class=\"si\">社会</span><span class=\"tr\">社會</span><rt>shè huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì wèi\" data-defn=\"position / status / place\" data-hsk=\"HSK 5\"><span class=\"si\">地位</span><span class=\"tr\">地位</span><rt>dì wèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐ jí\" data-defn=\"and; as well as\" data-hsk=\"HSK 5\"><span class=\"si\">以及</span><span class=\"tr\">以及</span><rt>yǐ jí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēng chǎn\" data-defn=\"to produce; to manufacture\" data-hsk=\"HSK 5\"><span class=\"si\">生产</span><span class=\"tr\">生產</span><rt>shēng chǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guò chéng\" data-defn=\"course of events; process\" data-hsk=\"HSK 4\"><span class=\"si\">过程</span><span class=\"tr\">過程</span><rt>guò chéng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhōng\" data-defn=\"while (doing sth); during\" data-hsk=\"HSK 3\"><span class=\"si\">中</span><span class=\"tr\">中</span><rt>zhōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"suǒ\" data-defn=\"particle introducing a relative clause or passive\" data-hsk=\"HSK 5(6)\"><span class=\"si\">所</span><span class=\"tr\">所</span><rt>suǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng dān\" data-defn=\"to undertake / to assume (responsibility etc)\" data-hsk=\"HSK 5\"><span class=\"si\">承担</span><span class=\"tr\">承擔</span><rt>chéng dān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhí zé\" data-defn=\"duty / responsibility / obligation\" data-hsk=\"HSK 6\"><span class=\"si\">职责</span><span class=\"tr\">職責</span><rt>zhí zé</rt></ruby>。“<ruby class=\"mb-tooltip\" data-py=\"bái\" data-defn=\"white / snowy / pure / bright / empty / blank / plain / clear / reactionary / anti-communist\" data-hsk=\"HSK 5\"><span class=\"si\">白</span><span class=\"tr\">白</span><rt>bái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǐng\" data-defn=\"neck / collar\" data-hsk=\"HSK 5\"><span class=\"si\">领</span><span class=\"tr\">領</span><rt>lǐng</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"zhǐ\" data-defn=\"to point at or to / to indicate or refer to\" data-hsk=\"HSK 4\"><span class=\"si\">指</span><span class=\"tr\">指</span><rt>zhǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guǎn lǐ\" data-defn=\"management / administration\" data-hsk=\"HSK 4\"><span class=\"si\">管理</span><span class=\"tr\">管理</span><rt>guǎn lǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén yuán\" data-defn=\"staff / crew / personnel\" data-hsk=\"HSK 4\"><span class=\"si\">人员</span><span class=\"tr\">人員</span><rt>rén yuán</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jiè yú\" data-defn=\"to lie between\" data-hsk=\"HSK 7-9\"><span class=\"si\">介于</span><span class=\"tr\">介於</span><rt>jiè yú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zī běn jiā\" data-defn=\"capitalist\" data-hsk=\"\"><span class=\"si\">资本家</span><span class=\"tr\">資本家</span><rt>zī běn jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pǔ tōng\" data-defn=\"common / ordinary / general / average\" data-hsk=\"HSK 4\"><span class=\"si\">普通</span><span class=\"tr\">普通</span><rt>pǔ tōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng rén\" data-defn=\"worker\" data-hsk=\"HSK 4\"><span class=\"si\">工人</span><span class=\"tr\">工人</span><rt>gōng rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhī jiān\" data-defn=\"(after a noun) between; among; amid\" data-hsk=\"HSK 4\"><span class=\"si\">之间</span><span class=\"tr\">之間</span><rt>zhī jiān</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"also; too; as well; (not ...) either\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bèi\" data-defn=\"used to indicate passive voice (placed before the doer of the action like &quot;by&quot; in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes\" data-hsk=\"HSK 3\"><span class=\"si\">被</span><span class=\"tr\">被</span><rt>bèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chēng wéi\" data-defn=\"to be called; to be known as; to call it &quot;...&quot;\" data-hsk=\"HSK 5\"><span class=\"si\">称为</span><span class=\"tr\">稱為</span><rt>chēng wéi</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"gāo jí\" data-defn=\"high level / high grade / advanced / high-ranking\" data-hsk=\"HSK 5\"><span class=\"si\">高级</span><span class=\"tr\">高級</span><rt>gāo jí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dǎ gōng\" data-defn=\"to work a temporary or casual job / (of students) to have a job outside of class time, or during vacation\" data-hsk=\"HSK 4\"><span class=\"si\">打工</span><span class=\"tr\">打工</span><rt>dǎ gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby>”。<ruby class=\"mb-tooltip\" data-py=\"yī xiē\" data-defn=\"some; a few; a little; (following an adjective) slightly ...er\" data-hsk=\"HSK 1\"><span class=\"si\">一些</span><span class=\"tr\">一些</span><rt>yī xiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhù míng\" data-defn=\"famous / noted / well-known / celebrated\" data-hsk=\"HSK 4\"><span class=\"si\">著名</span><span class=\"tr\">著名</span><rt>zhù míng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng sī\" data-defn=\"company; firm; corporation\" data-hsk=\"HSK 1\"><span class=\"si\">公司</span><span class=\"tr\">公司</span><rt>gōng sī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhōng\" data-defn=\"within; among; in\" data-hsk=\"HSK 3\"><span class=\"si\">中</span><span class=\"tr\">中</span><rt>zhōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī xiē\" data-defn=\"some; a few; a little; (following an adjective) slightly ...er\" data-hsk=\"HSK 1\"><span class=\"si\">一些</span><span class=\"tr\">一些</span><rt>yī xiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chāo jí\" data-defn=\"super- / ultra- / hyper-\" data-hsk=\"HSK 5\"><span class=\"si\">超级</span><span class=\"tr\">超級</span><rt>chāo jí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gāo\" data-defn=\"high / tall / above average / loud\" data-hsk=\"HSK 2\"><span class=\"si\">高</span><span class=\"tr\">高</span><rt>gāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn\" data-defn=\"(literary) firewood; fuel / (bound form) salary\" data-hsk=\"\"><span class=\"si\">薪</span><span class=\"tr\">薪</span><rt>xīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dǎ gōng\" data-defn=\"to work a temporary or casual job / (of students) to have a job outside of class time, or during vacation\" data-hsk=\"HSK 4\"><span class=\"si\">打工</span><span class=\"tr\">打工</span><rt>dǎ gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nián\" data-defn=\"year\" data-hsk=\"HSK 1\"><span class=\"si\">年</span><span class=\"tr\">年</span><rt>nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn\" data-defn=\"(literary) firewood; fuel / (bound form) salary\" data-hsk=\"\"><span class=\"si\">薪</span><span class=\"tr\">薪</span><rt>xīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yuǎn\" data-defn=\"(intensifier in a comparison) by far / much (lower etc)\" data-hsk=\"HSK 2\"><span class=\"si\">远</span><span class=\"tr\">遠</span><rt>yuǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chāo\" data-defn=\"to exceed / to overtake / to surpass / to transcend / to pass / to cross\" data-hsk=\"HSK 5\"><span class=\"si\">超</span><span class=\"tr\">超</span><rt>chāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī bān\" data-defn=\"ordinary / so-so / common / general\" data-hsk=\"HSK 3\"><span class=\"si\">一般</span><span class=\"tr\">一般</span><rt>yī bān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fù rén\" data-defn=\"rich person / the rich\" data-hsk=\"\"><span class=\"si\">富人</span><span class=\"tr\">富人</span><rt>fù rén</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bèi\" data-defn=\"used to indicate passive voice (placed before the doer of the action like &quot;by&quot; in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes\" data-hsk=\"HSK 3\"><span class=\"si\">被</span><span class=\"tr\">被</span><rt>bèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chēng wéi\" data-defn=\"to be called; to be known as; to call it &quot;...&quot;\" data-hsk=\"HSK 5\"><span class=\"si\">称为</span><span class=\"tr\">稱為</span><rt>chēng wéi</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"dǎ gōng\" data-defn=\"to work a temporary or casual job / (of students) to have a job outside of class time, or during vacation\" data-hsk=\"HSK 4\"><span class=\"si\">打工</span><span class=\"tr\">打工</span><rt>dǎ gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huáng dì\" data-defn=\"emperor\" data-hsk=\"HSK 6\"><span class=\"si\">皇帝</span><span class=\"tr\">皇帝</span><rt>huáng dì</rt></ruby>”。",
+    "<ruby class=\"mb-tooltip\" data-py=\"pǔ tōng\" data-defn=\"common / ordinary / general / average\" data-hsk=\"HSK 4\"><span class=\"si\">普通</span><span class=\"tr\">普通</span><rt>pǔ tōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng rén\" data-defn=\"worker\" data-hsk=\"HSK 4\"><span class=\"si\">工人</span><span class=\"tr\">工人</span><rt>gōng rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bèi\" data-defn=\"used to indicate passive voice (placed before the doer of the action like &quot;by&quot; in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes\" data-hsk=\"HSK 3\"><span class=\"si\">被</span><span class=\"tr\">被</span><rt>bèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chēng wéi\" data-defn=\"to be called; to be known as; to call it &quot;...&quot;\" data-hsk=\"HSK 5\"><span class=\"si\">称为</span><span class=\"tr\">稱為</span><rt>chēng wéi</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"lán\" data-defn=\"blue\" data-hsk=\"HSK 3\"><span class=\"si\">蓝</span><span class=\"tr\">藍</span><rt>lán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǐng\" data-defn=\"neck / collar\" data-hsk=\"HSK 5\"><span class=\"si\">领</span><span class=\"tr\">領</span><rt>lǐng</rt></ruby>”，<ruby class=\"mb-tooltip\" data-py=\"zhǔ yào\" data-defn=\"main; principal; major; primary\" data-hsk=\"HSK 3\"><span class=\"si\">主要</span><span class=\"tr\">主要</span><rt>zhǔ yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cóng shì\" data-defn=\"to go for / to engage in / to undertake / to deal with / to handle / to do\" data-hsk=\"HSK 5\"><span class=\"si\">从事</span><span class=\"tr\">從事</span><rt>cóng shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tǐ lì\" data-defn=\"physical strength / physical power\" data-hsk=\"HSK 5\"><span class=\"si\">体力</span><span class=\"tr\">體力</span><rt>tǐ lì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"láo dòng\" data-defn=\"work / toil / physical labor\" data-hsk=\"HSK 5\"><span class=\"si\">劳动</span><span class=\"tr\">勞動</span><rt>láo dòng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng chǎng\" data-defn=\"factory\" data-hsk=\"HSK 4\"><span class=\"si\">工厂</span><span class=\"tr\">工廠</span><rt>gōng chǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēng chǎn\" data-defn=\"to produce; to manufacture\" data-hsk=\"HSK 5\"><span class=\"si\">生产</span><span class=\"tr\">生產</span><rt>shēng chǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiàn\" data-defn=\"thread / string / wire / line / (after a number) tier (unofficial ranking of a Chinese city)\" data-hsk=\"HSK 6\"><span class=\"si\">线</span><span class=\"tr\">線</span><rt>xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shàng\" data-defn=\"(noun suffix) on; above\" data-hsk=\"HSK 1\"><span class=\"si\">上</span><span class=\"tr\">上</span><rt>shàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng zuò\" data-defn=\"to work / (of a machine) to operate\" data-hsk=\"HSK 1\"><span class=\"si\">工作</span><span class=\"tr\">工作</span><rt>gōng zuò</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"suí zhe\" data-defn=\"along with / in the wake of / following\" data-hsk=\"HSK 4\"><span class=\"si\">随着</span><span class=\"tr\">隨著</span><rt>suí zhe</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēng chǎn\" data-defn=\"to produce; to manufacture\" data-hsk=\"HSK 5\"><span class=\"si\">生产</span><span class=\"tr\">生產</span><rt>shēng chǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì dòng\" data-defn=\"automatic\" data-hsk=\"HSK 5\"><span class=\"si\">自动</span><span class=\"tr\">自動</span><rt>zì dòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huà\" data-defn=\"-ization\" data-hsk=\"HSK 5(6)\"><span class=\"si\">化</span><span class=\"tr\">化</span><rt>huà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuǐ píng\" data-defn=\"a standard; a level (of ability, development etc)\" data-hsk=\"HSK 3\"><span class=\"si\">水平</span><span class=\"tr\">水平</span><rt>shuǐ píng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tí gāo\" data-defn=\"to raise / to increase / to improve\" data-hsk=\"HSK 3\"><span class=\"si\">提高</span><span class=\"tr\">提高</span><rt>tí gāo</rt></ruby>，“<ruby class=\"mb-tooltip\" data-py=\"gāng\" data-defn=\"steel\" data-hsk=\"\"><span class=\"si\">钢</span><span class=\"tr\">鋼</span><rt>gāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǐng\" data-defn=\"neck / collar\" data-hsk=\"HSK 5\"><span class=\"si\">领</span><span class=\"tr\">領</span><rt>lǐng</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"chū xiàn\" data-defn=\"to appear / to arise / to emerge / to show up\" data-hsk=\"HSK 4\"><span class=\"si\">出现</span><span class=\"tr\">出現</span><rt>chū xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"kāi shǐ\" data-defn=\"to begin / to start\" data-hsk=\"HSK 2\"><span class=\"si\">开始</span><span class=\"tr\">開始</span><rt>kāi shǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qǔ dài\" data-defn=\"to replace / to supersede / to supplant\" data-hsk=\"HSK 6\"><span class=\"si\">取代</span><span class=\"tr\">取代</span><rt>qǔ dài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chuán tǒng\" data-defn=\"traditional / conventional\" data-hsk=\"HSK 5\"><span class=\"si\">传统</span><span class=\"tr\">傳統</span><rt>chuán tǒng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng rén\" data-defn=\"worker\" data-hsk=\"HSK 4\"><span class=\"si\">工人</span><span class=\"tr\">工人</span><rt>gōng rén</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"chéng wéi\" data-defn=\"to become; to turn into\" data-hsk=\"HSK 4\"><span class=\"si\">成为</span><span class=\"tr\">成為</span><rt>chéng wéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēng chǎn\" data-defn=\"to produce; to manufacture\" data-hsk=\"HSK 5\"><span class=\"si\">生产</span><span class=\"tr\">生產</span><rt>shēng chǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhōng\" data-defn=\"within; among; in\" data-hsk=\"HSK 3\"><span class=\"si\">中</span><span class=\"tr\">中</span><rt>zhōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhòng yào\" data-defn=\"important; significant; major\" data-hsk=\"HSK 3\"><span class=\"si\">重要</span><span class=\"tr\">重要</span><rt>zhòng yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jué sè\" data-defn=\"role; part (in a play or movie etc)\" data-hsk=\"HSK 5\"><span class=\"si\">角色</span><span class=\"tr\">角色</span><rt>jué sè</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"also; too; as well; (not ...) either\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhí jiē\" data-defn=\"direct / immediate / straightforward\" data-hsk=\"HSK 4\"><span class=\"si\">直接</span><span class=\"tr\">直接</span><rt>zhí jiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dài lái\" data-defn=\"to bring / (fig.) to bring about; to produce\" data-hsk=\"\"><span class=\"si\">带来</span><span class=\"tr\">帶來</span><rt>dài lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jié guǒ\" data-defn=\"outcome; result; consequence\" data-hsk=\"HSK 4\"><span class=\"si\">结果</span><span class=\"tr\">結果</span><rt>jié guǒ</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"láo dòng\" data-defn=\"work / toil / physical labor\" data-hsk=\"HSK 5\"><span class=\"si\">劳动</span><span class=\"tr\">勞動</span><rt>láo dòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēng chǎn lì\" data-defn=\"production capability / productive force / productivity\" data-hsk=\"\"><span class=\"si\">生产力</span><span class=\"tr\">生產力</span><rt>shēng chǎn lì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuǐ píng\" data-defn=\"a standard; a level (of ability, development etc)\" data-hsk=\"HSK 3\"><span class=\"si\">水平</span><span class=\"tr\">水平</span><rt>shuǐ píng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tí gāo\" data-defn=\"to raise / to increase / to improve\" data-hsk=\"HSK 3\"><span class=\"si\">提高</span><span class=\"tr\">提高</span><rt>tí gāo</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"èr\" data-defn=\"two / 2\" data-hsk=\"HSK 1\"><span class=\"si\">二</span><span class=\"tr\">二</span><rt>èr</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà liàng\" data-defn=\"great amount / large quantity / bulk\" data-hsk=\"HSK 4\"><span class=\"si\">大量</span><span class=\"tr\">大量</span><rt>dà liàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chū xiàn\" data-defn=\"to appear / to arise / to emerge / to show up\" data-hsk=\"HSK 4\"><span class=\"si\">出现</span><span class=\"tr\">出現</span><rt>chū xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shī yè\" data-defn=\"unemployment\" data-hsk=\"HSK 5\"><span class=\"si\">失业</span><span class=\"tr\">失業</span><rt>shī yè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén yuán\" data-defn=\"staff / crew / personnel\" data-hsk=\"HSK 4\"><span class=\"si\">人员</span><span class=\"tr\">人員</span><rt>rén yuán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tuī dòng\" data-defn=\"to push; to promote; to give impetus to\" data-hsk=\"HSK 5\"><span class=\"si\">推动</span><span class=\"tr\">推動</span><rt>tuī dòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì sān\" data-defn=\"third; the third in sequence\" data-hsk=\"\"><span class=\"si\">第三</span><span class=\"tr\">第三</span><rt>dì sān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chǎn yè\" data-defn=\"industry / industrial\" data-hsk=\"HSK 5\"><span class=\"si\">产业</span><span class=\"tr\">產業</span><rt>chǎn yè</rt></ruby>——<ruby class=\"mb-tooltip\" data-py=\"fú wù yè\" data-defn=\"service industry\" data-hsk=\"\"><span class=\"si\">服务业</span><span class=\"tr\">服務業</span><rt>fú wù yè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kuò dà\" data-defn=\"to expand / to enlarge / to broaden one&#x27;s scope\" data-hsk=\"HSK 5\"><span class=\"si\">扩大</span><span class=\"tr\">擴大</span><rt>kuò dà</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fú wù yè\" data-defn=\"service industry\" data-hsk=\"\"><span class=\"si\">服务业</span><span class=\"tr\">服務業</span><rt>fú wù yè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhōng\" data-defn=\"within; among; in\" data-hsk=\"HSK 3\"><span class=\"si\">中</span><span class=\"tr\">中</span><rt>zhōng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"chū xiàn\" data-defn=\"to appear / to arise / to emerge / to show up\" data-hsk=\"HSK 4\"><span class=\"si\">出现</span><span class=\"tr\">出現</span><rt>chū xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐ\" data-defn=\"by means of / according to / in order to / because of / at\" data-hsk=\"HSK 5(7-9)\"><span class=\"si\">以</span><span class=\"tr\">以</span><rt>yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǚ xìng\" data-defn=\"woman / the female sex\" data-hsk=\"HSK 4\"><span class=\"si\">女性</span><span class=\"tr\">女性</span><rt>nǚ xìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wéi\" data-defn=\"to take sth as / to act as / to serve as / to behave as / to become / to be / to do\" data-hsk=\"HSK 4(5)\"><span class=\"si\">为</span><span class=\"tr\">為</span><rt>wéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǔ\" data-defn=\"main\" data-hsk=\"\"><span class=\"si\">主</span><span class=\"tr\">主</span><rt>zhǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"fěn\" data-defn=\"white / pink\" data-hsk=\"HSK 6\"><span class=\"si\">粉</span><span class=\"tr\">粉</span><rt>fěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǐng\" data-defn=\"neck / collar\" data-hsk=\"HSK 5\"><span class=\"si\">领</span><span class=\"tr\">領</span><rt>lǐng</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"jiē céng\" data-defn=\"social class\" data-hsk=\"HSK 7-9\"><span class=\"si\">阶层</span><span class=\"tr\">階層</span><rt>jiē céng</rt></ruby>。“<ruby class=\"mb-tooltip\" data-py=\"fěn\" data-defn=\"white / pink\" data-hsk=\"HSK 6\"><span class=\"si\">粉</span><span class=\"tr\">粉</span><rt>fěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǐng\" data-defn=\"neck / collar\" data-hsk=\"HSK 5\"><span class=\"si\">领</span><span class=\"tr\">領</span><rt>lǐng</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì sān\" data-defn=\"third; the third in sequence\" data-hsk=\"\"><span class=\"si\">第三</span><span class=\"tr\">第三</span><rt>dì sān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chǎn yè\" data-defn=\"industry / industrial\" data-hsk=\"HSK 5\"><span class=\"si\">产业</span><span class=\"tr\">產業</span><rt>chǎn yè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǔ yào\" data-defn=\"main; principal; major; primary\" data-hsk=\"HSK 3\"><span class=\"si\">主要</span><span class=\"tr\">主要</span><rt>zhǔ yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lì liàng\" data-defn=\"power; force; strength\" data-hsk=\"HSK 5\"><span class=\"si\">力量</span><span class=\"tr\">力量</span><rt>lì liàng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fú wù\" data-defn=\"service\" data-hsk=\"HSK 3\"><span class=\"si\">服务</span><span class=\"tr\">服務</span><rt>fú wù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"háng yè\" data-defn=\"trade; profession; industry; business\" data-hsk=\"HSK 5\"><span class=\"si\">行业</span><span class=\"tr\">行業</span><rt>háng yè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhōng\" data-defn=\"within; among; in\" data-hsk=\"HSK 3\"><span class=\"si\">中</span><span class=\"tr\">中</span><rt>zhōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jù yǒu\" data-defn=\"to have; to possess\" data-hsk=\"HSK 5\"><span class=\"si\">具有</span><span class=\"tr\">具有</span><rt>jù yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhòng yào\" data-defn=\"important; significant; major\" data-hsk=\"HSK 3\"><span class=\"si\">重要</span><span class=\"tr\">重要</span><rt>zhòng yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì wèi\" data-defn=\"position / status / place\" data-hsk=\"HSK 5\"><span class=\"si\">地位</span><span class=\"tr\">地位</span><rt>dì wèi</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"xìn xī\" data-defn=\"information; news; message\" data-hsk=\"HSK 4\"><span class=\"si\">信息</span><span class=\"tr\">信息</span><rt>xìn xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shè huì\" data-defn=\"society\" data-hsk=\"HSK 4\"><span class=\"si\">社会</span><span class=\"tr\">社會</span><rt>shè huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhèng zài\" data-defn=\"to be in the process of (doing sth); to be currently ...-ing\" data-hsk=\"HSK 1\"><span class=\"si\">正在</span><span class=\"tr\">正在</span><rt>zhèng zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎi biàn\" data-defn=\"to change / to alter / to transform\" data-hsk=\"HSK 4\"><span class=\"si\">改变</span><span class=\"tr\">改變</span><rt>gǎi biàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shè huì\" data-defn=\"society\" data-hsk=\"HSK 4\"><span class=\"si\">社会</span><span class=\"tr\">社會</span><rt>shè huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jié gòu\" data-defn=\"structure / composition / makeup / architecture\" data-hsk=\"HSK 5\"><span class=\"si\">结构</span><span class=\"tr\">結構</span><rt>jié gòu</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"xíng chéng\" data-defn=\"to form; to take shape\" data-hsk=\"HSK 5\"><span class=\"si\">形成</span><span class=\"tr\">形成</span><rt>xíng chéng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn\" data-defn=\"new; newly\" data-hsk=\"HSK 1\"><span class=\"si\">新</span><span class=\"tr\">新</span><rt>xīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shè huì\" data-defn=\"society\" data-hsk=\"HSK 4\"><span class=\"si\">社会</span><span class=\"tr\">社會</span><rt>shè huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiē céng\" data-defn=\"social class\" data-hsk=\"HSK 7-9\"><span class=\"si\">阶层</span><span class=\"tr\">階層</span><rt>jiē céng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"yǔ\" data-defn=\"(formal) and; together with (linking parallel nouns, verbs, or phrases)\" data-hsk=\"HSK 4\"><span class=\"si\">与</span><span class=\"tr\">與</span><rt>yǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diàn shì\" data-defn=\"television; TV\" data-hsk=\"HSK 1\"><span class=\"si\">电视</span><span class=\"tr\">電視</span><rt>diàn shì</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"diàn nǎo\" data-defn=\"computer\" data-hsk=\"HSK 1\"><span class=\"si\">电脑</span><span class=\"tr\">電腦</span><rt>diàn nǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Hù lián wǎng\" data-defn=\"Internet\" data-hsk=\"HSK 4\"><span class=\"si\">互联网</span><span class=\"tr\">互聯網</span><rt>Hù lián wǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī tóng\" data-defn=\"together\" data-hsk=\"HSK 6\"><span class=\"si\">一同</span><span class=\"tr\">一同</span><rt>yī tóng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng zhǎng\" data-defn=\"to mature / to grow\" data-hsk=\"HSK 5\"><span class=\"si\">成长</span><span class=\"tr\">成長</span><rt>chéng zhǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>@<ruby class=\"mb-tooltip\" data-py=\"shì dài\" data-defn=\"generation / era / age\" data-hsk=\"HSK 7-9\"><span class=\"si\">世代</span><span class=\"tr\">世代</span><rt>shì dài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dài biǎo\" data-defn=\"to represent / to stand for\" data-hsk=\"HSK 5\"><span class=\"si\">代表</span><span class=\"tr\">代表</span><rt>dài biǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xìn xī\" data-defn=\"information; news; message\" data-hsk=\"HSK 4\"><span class=\"si\">信息</span><span class=\"tr\">信息</span><rt>xìn xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí dài\" data-defn=\"age / era / epoch / period (in one&#x27;s life)\" data-hsk=\"HSK 5\"><span class=\"si\">时代</span><span class=\"tr\">時代</span><rt>shí dài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn\" data-defn=\"new; newly\" data-hsk=\"HSK 1\"><span class=\"si\">新</span><span class=\"tr\">新</span><rt>xīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén lèi\" data-defn=\"humanity / human race / mankind\" data-hsk=\"HSK 5\"><span class=\"si\">人类</span><span class=\"tr\">人類</span><rt>rén lèi</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"yóu yú\" data-defn=\"due to / as a result of / thanks to / owing to / since / because\" data-hsk=\"HSK 4\"><span class=\"si\">由于</span><span class=\"tr\">由於</span><rt>yóu yú</rt></ruby>21<ruby class=\"mb-tooltip\" data-py=\"shì jì\" data-defn=\"century\" data-hsk=\"HSK 4\"><span class=\"si\">世纪</span><span class=\"tr\">世紀</span><rt>shì jì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wán quán\" data-defn=\"totally; entirely\" data-hsk=\"HSK 4\"><span class=\"si\">完全</span><span class=\"tr\">完全</span><rt>wán quán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xìn xī\" data-defn=\"information; news; message\" data-hsk=\"HSK 4\"><span class=\"si\">信息</span><span class=\"tr\">信息</span><rt>xìn xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huà\" data-defn=\"-ization\" data-hsk=\"HSK 5(6)\"><span class=\"si\">化</span><span class=\"tr\">化</span><rt>huà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí dài\" data-defn=\"age / era / epoch / period (in one&#x27;s life)\" data-hsk=\"HSK 5\"><span class=\"si\">时代</span><span class=\"tr\">時代</span><rt>shí dài</rt></ruby>，@<ruby class=\"mb-tooltip\" data-py=\"shì dài\" data-defn=\"generation / era / age\" data-hsk=\"HSK 7-9\"><span class=\"si\">世代</span><span class=\"tr\">世代</span><rt>shì dài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiāng\" data-defn=\"will / shall\" data-hsk=\"HSK 4\"><span class=\"si\">将</span><span class=\"tr\">將</span><rt>jiāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng wéi\" data-defn=\"to become; to turn into\" data-hsk=\"HSK 4\"><span class=\"si\">成为</span><span class=\"tr\">成為</span><rt>chéng wéi</rt></ruby>21<ruby class=\"mb-tooltip\" data-py=\"shì jì\" data-defn=\"century\" data-hsk=\"HSK 4\"><span class=\"si\">世纪</span><span class=\"tr\">世紀</span><rt>shì jì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"jīn\" data-defn=\"golden / highly respected\" data-hsk=\"\"><span class=\"si\">金</span><span class=\"tr\">金</span><rt>jīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǐng\" data-defn=\"neck / collar\" data-hsk=\"HSK 5\"><span class=\"si\">领</span><span class=\"tr\">領</span><rt>lǐng</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"jiē céng\" data-defn=\"social class\" data-hsk=\"HSK 7-9\"><span class=\"si\">阶层</span><span class=\"tr\">階層</span><rt>jiē céng</rt></ruby>。"
+  ],
+  "english_paragraphs": [
+    "Due to the formation of social division of labor, different groups of people are divided into different classes. \"X-collar\" class is a common term, which reflects an individual's social status and responsibilities in the production process. \"White-collar workers\" refer to managers, between capitalists and ordinary workers, also known as \"senior workers.\" There are some super-high-paid migrant workers in some famous large companies, whose annual salary is far higher than that of ordinary rich people, and they are called \"employee emperors\".",
+    "Ordinary workers are called \"blue collar\" and perform mainly manual labor, working on the production line in factories. As the level of production automation increases, \"steel rings\" appear and begin to replace traditional workers and become an important role in production. This has also directly brought about two results: first, the level of labor productivity has improved, and second, the large number of unemployed people has promoted the expansion of the tertiary industry-the service industry.",
+    "In the service industry, a “pink-collar” class, dominated by women, has emerged. “Pink collars” are the main force in the tertiary industry and play an important role in the service industry. The information society is changing our social structure and forming new social classes. The @ generation, which grew up with television, computers and the Internet, represents the new human race in the information age. Since the 21st century is a completely information-based era, the @ generation will become the “gold-collar” class of the 21st century."
+  ],
+  "simplified_full": "由于社会分工的形成，不同的人群被划分到不同的阶层。“X领”阶层就是一种普遍的说法，它反映了个人的社会地位以及在生产过程中所承担的职责。“白领”指的是管理人员，介于资本家和普通工人之间，也被称为“高级打工人”。一些著名大公司中有一些超级高薪的打工人，年薪远超一般富人，被称为“打工皇帝”。\n\n普通的工人被称为“蓝领”，主要从事体力劳动，在工厂的生产线上工作。随着生产自动化水平的提高，“钢领”出现了，开始取代传统的工人，成为生产中的重要角色。这也直接带来了两个结果：一是劳动生产力水平提高，二是大量出现的失业人员推动了第三产业——服务业的扩大。\n\n在服务业中，出现了以女性为主的“粉领”阶层。“粉领”是第三产业的主要力量，在服务行业中具有重要地位。信息社会正在改变我们的社会结构，形成新的社会阶层。与电视、电脑和互联网一同成长的@世代代表了信息时代的新人类。由于21世纪是一个完全信息化的时代，@世代将成为21世纪的“金领”阶层。",
+  "traditional_full": "由於社會分工的形成，不同的人群被劃分到不同的階層。“X領”階層就是一種普遍的說法，它反映了個人的社會地位以及在生產過程中所承擔的職責。“白領”指的是管理人員，介於資本家和普通工人之間，也被稱為“高級打工人”。一些著名大公司中有一些超級高薪的打工人，年薪遠超一般富人，被稱為“打工皇帝”。\n\n普通的工人被稱為“藍領”，主要從事體力勞動，在工廠的生產線上工作。隨著生產自動化水平的提高，“鋼領”出現了，開始取代傳統的工人，成為生產中的重要角色。這也直接帶來了兩個結果：一是勞動生產力水平提高，二是大量出現的失業人員推動了第三產業——服務業的擴大。\n\n在服務業中，出現了以女性為主的“粉領”階層。“粉領”是第三產業的主要力量，在服務行業中具有重要地位。信息社會正在改變我們的社會結構，形成新的社會階層。與電視、電腦和互聯網一同成長的@世代代表了信息時代的新人類。由於21世紀是一個完全信息化的時代，@世代將成為21世紀的“金領”階層。",
+  "pinyin_full": "yóu yú shè huì fēn gōng de xíng chéng， bù tóng de rén qún bèi huà fēn dào bù tóng de jiē céng。“X lǐng” jiē céng jiù shì yī zhǒng pǔ biàn de shuō fa， tā fǎn yìng le gè rén de shè huì dì wèi yǐ jí zài shēng chǎn guò chéng zhōng suǒ chéng dān de zhí zé。“ bái lǐng” zhǐ de shì guǎn lǐ rén yuán， jiè yú zī běn jiā hé pǔ tōng gōng rén zhī jiān， yě bèi chēng wéi“ gāo jí dǎ gōng rén”。 yī xiē zhù míng dà gōng sī zhōng yǒu yī xiē chāo jí gāo xīn de dǎ gōng rén， nián xīn yuǎn chāo yī bān fù rén， bèi chēng wéi“ dǎ gōng huáng dì”。\n\npǔ tōng de gōng rén bèi chēng wéi“ lán lǐng”， zhǔ yào cóng shì tǐ lì láo dòng， zài gōng chǎng de shēng chǎn xiàn shàng gōng zuò。 suí zhe shēng chǎn zì dòng huà shuǐ píng de tí gāo，“ gāng lǐng” chū xiàn le， kāi shǐ qǔ dài chuán tǒng de gōng rén， chéng wéi shēng chǎn zhōng de zhòng yào jué sè。 zhè yě zhí jiē dài lái le liǎng gè jié guǒ： yī shì láo dòng shēng chǎn lì shuǐ píng tí gāo， èr shì dà liàng chū xiàn de shī yè rén yuán tuī dòng le dì sān chǎn yè —— fú wù yè de kuò dà。\n\nzài fú wù yè zhōng， chū xiàn le yǐ nǚ xìng wéi zhǔ de“ fěn lǐng” jiē céng。“ fěn lǐng” shì dì sān chǎn yè de zhǔ yào lì liàng， zài fú wù háng yè zhōng jù yǒu zhòng yào dì wèi。 xìn xī shè huì zhèng zài gǎi biàn wǒ men de shè huì jié gòu， xíng chéng xīn de shè huì jiē céng。 yǔ diàn shì、 diàn nǎo hé Hù lián wǎng yī tóng chéng zhǎng de @ shì dài dài biǎo le xìn xī shí dài de xīn rén lèi。 yóu yú 21 shì jì shì yī gè wán quán xìn xī huà de shí dài，@ shì dài jiāng chéng wéi 21 shì jì de“ jīn lǐng” jiē céng。",
+  "english_full": "Due to the formation of social division of labor, different groups of people are divided into different classes. \"X-collar\" class is a common term, which reflects an individual's social status and responsibilities in the production process. \"White-collar workers\" refer to managers, between capitalists and ordinary workers, also known as \"senior workers.\" There are some super-high-paid migrant workers in some famous large companies, whose annual salary is far higher than that of ordinary rich people, and they are called \"employee emperors\".\n\nOrdinary workers are called \"blue collar\" and perform mainly manual labor, working on the production line in factories. As the level of production automation increases, \"steel rings\" appear and begin to replace traditional workers and become an important role in production. This has also directly brought about two results: first, the level of labor productivity has improved, and second, the large number of unemployed people has promoted the expansion of the tertiary industry-the service industry.\n\nIn the service industry, a “pink-collar” class, dominated by women, has emerged. “Pink collars” are the main force in the tertiary industry and play an important role in the service industry. The information society is changing our social structure and forming new social classes. The @ generation, which grew up with television, computers and the Internet, represents the new human race in the information age. Since the 21st century is a completely information-based era, the @ generation will become the “gold-collar” class of the 21st century.",
+  "vocabulary": [
+    {
+      "word": "由于",
+      "pinyin": "yóu yú",
+      "translation": "due to / as a result of / thanks to / owing to / since / because",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "社会",
+      "pinyin": "shè huì",
+      "translation": "society",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "分工",
+      "pinyin": "fēn gōng",
+      "translation": "division of labor",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "translation": "possessive particle (of; 's) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "形成",
+      "pinyin": "xíng chéng",
+      "translation": "to form; to take shape",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "不同",
+      "pinyin": "bù tóng",
+      "translation": "different / distinct / not the same / not alike",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "人群",
+      "pinyin": "rén qún",
+      "translation": "crowd",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "被",
+      "pinyin": "bèi",
+      "translation": "used to indicate passive voice (placed before the doer of the action like \"by\" in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "划分",
+      "pinyin": "huà fēn",
+      "translation": "to divide up / to partition / to differentiate",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "到",
+      "pinyin": "dào",
+      "translation": "to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "阶层",
+      "pinyin": "jiē céng",
+      "translation": "social class",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "领",
+      "pinyin": "lǐng",
+      "translation": "neck / collar",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "就",
+      "pinyin": "jiù",
+      "translation": "merely; nothing else but; simply; just; precisely; exactly",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "是",
+      "pinyin": "shì",
+      "translation": "to be (followed by substantives only)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "translation": "one / single / a (article)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "种",
+      "pinyin": "zhǒng",
+      "translation": "classifier for types, kinds, sorts",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "普遍",
+      "pinyin": "pǔ biàn",
+      "translation": "universal / general / widespread / common",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "说法",
+      "pinyin": "shuō fa",
+      "translation": "way of speaking / wording / formulation / one's version (of events) / statement / theory / hypothesis / interpretation",
+      "hsk": ""
+    },
+    {
+      "word": "它",
+      "pinyin": "tā",
+      "translation": "it",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "反映",
+      "pinyin": "fǎn yìng",
+      "translation": "to mirror / to reflect / mirror image / reflection",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "translation": "(completed action marker) / (modal particle indicating change of state, situation now)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "个人",
+      "pinyin": "gè rén",
+      "translation": "individual",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "地位",
+      "pinyin": "dì wèi",
+      "translation": "position / status / place",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "以及",
+      "pinyin": "yǐ jí",
+      "translation": "and; as well as",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "translation": "(of sb or sth) to be (located) at",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "生产",
+      "pinyin": "shēng chǎn",
+      "translation": "to produce; to manufacture",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "过程",
+      "pinyin": "guò chéng",
+      "translation": "course of events; process",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "中",
+      "pinyin": "zhōng",
+      "translation": "while (doing sth); during",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "所",
+      "pinyin": "suǒ",
+      "translation": "particle introducing a relative clause or passive",
+      "hsk": "HSK 5(6)"
+    },
+    {
+      "word": "承担",
+      "pinyin": "chéng dān",
+      "translation": "to undertake / to assume (responsibility etc)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "职责",
+      "pinyin": "zhí zé",
+      "translation": "duty / responsibility / obligation",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "白",
+      "pinyin": "bái",
+      "translation": "white / snowy / pure / bright / empty / blank / plain / clear / reactionary / anti-communist",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "指",
+      "pinyin": "zhǐ",
+      "translation": "to point at or to / to indicate or refer to",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "管理",
+      "pinyin": "guǎn lǐ",
+      "translation": "management / administration",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "人员",
+      "pinyin": "rén yuán",
+      "translation": "staff / crew / personnel",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "介于",
+      "pinyin": "jiè yú",
+      "translation": "to lie between",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "资本家",
+      "pinyin": "zī běn jiā",
+      "translation": "capitalist",
+      "hsk": ""
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "translation": "and; together with",
+      "hsk": "HSK 1(7-9)"
+    },
+    {
+      "word": "普通",
+      "pinyin": "pǔ tōng",
+      "translation": "common / ordinary / general / average",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "工人",
+      "pinyin": "gōng rén",
+      "translation": "worker",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "之间",
+      "pinyin": "zhī jiān",
+      "translation": "(after a noun) between; among; amid",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "translation": "also; too; as well; (not ...) either",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "称为",
+      "pinyin": "chēng wéi",
+      "translation": "to be called; to be known as; to call it \"...\"",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "高级",
+      "pinyin": "gāo jí",
+      "translation": "high level / high grade / advanced / high-ranking",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "打工",
+      "pinyin": "dǎ gōng",
+      "translation": "to work a temporary or casual job / (of students) to have a job outside of class time, or during vacation",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "人",
+      "pinyin": "rén",
+      "translation": "person; people",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一些",
+      "pinyin": "yī xiē",
+      "translation": "some; a few; a little; (following an adjective) slightly ...er",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "著名",
+      "pinyin": "zhù míng",
+      "translation": "famous / noted / well-known / celebrated",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "大",
+      "pinyin": "dà",
+      "translation": "big; large; great / older (than another person) / eldest",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "公司",
+      "pinyin": "gōng sī",
+      "translation": "company; firm; corporation",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "有",
+      "pinyin": "yǒu",
+      "translation": "to have; there is",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "超级",
+      "pinyin": "chāo jí",
+      "translation": "super- / ultra- / hyper-",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "高",
+      "pinyin": "gāo",
+      "translation": "high / tall / above average / loud",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "薪",
+      "pinyin": "xīn",
+      "translation": "(literary) firewood; fuel / (bound form) salary",
+      "hsk": ""
+    },
+    {
+      "word": "年",
+      "pinyin": "nián",
+      "translation": "year",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "远",
+      "pinyin": "yuǎn",
+      "translation": "(intensifier in a comparison) by far / much (lower etc)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "超",
+      "pinyin": "chāo",
+      "translation": "to exceed / to overtake / to surpass / to transcend / to pass / to cross",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "一般",
+      "pinyin": "yī bān",
+      "translation": "ordinary / so-so / common / general",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "富人",
+      "pinyin": "fù rén",
+      "translation": "rich person / the rich",
+      "hsk": ""
+    },
+    {
+      "word": "皇帝",
+      "pinyin": "huáng dì",
+      "translation": "emperor",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "蓝",
+      "pinyin": "lán",
+      "translation": "blue",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "主要",
+      "pinyin": "zhǔ yào",
+      "translation": "main; principal; major; primary",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "从事",
+      "pinyin": "cóng shì",
+      "translation": "to go for / to engage in / to undertake / to deal with / to handle / to do",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "体力",
+      "pinyin": "tǐ lì",
+      "translation": "physical strength / physical power",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "劳动",
+      "pinyin": "láo dòng",
+      "translation": "work / toil / physical labor",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "工厂",
+      "pinyin": "gōng chǎng",
+      "translation": "factory",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "线",
+      "pinyin": "xiàn",
+      "translation": "thread / string / wire / line / (after a number) tier (unofficial ranking of a Chinese city)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "上",
+      "pinyin": "shàng",
+      "translation": "(noun suffix) on; above",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "工作",
+      "pinyin": "gōng zuò",
+      "translation": "to work / (of a machine) to operate",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "随着",
+      "pinyin": "suí zhe",
+      "translation": "along with / in the wake of / following",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "自动",
+      "pinyin": "zì dòng",
+      "translation": "automatic",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "化",
+      "pinyin": "huà",
+      "translation": "-ization",
+      "hsk": "HSK 5(6)"
+    },
+    {
+      "word": "水平",
+      "pinyin": "shuǐ píng",
+      "translation": "a standard; a level (of ability, development etc)",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "提高",
+      "pinyin": "tí gāo",
+      "translation": "to raise / to increase / to improve",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "钢",
+      "pinyin": "gāng",
+      "translation": "steel",
+      "hsk": ""
+    },
+    {
+      "word": "出现",
+      "pinyin": "chū xiàn",
+      "translation": "to appear / to arise / to emerge / to show up",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "开始",
+      "pinyin": "kāi shǐ",
+      "translation": "to begin / to start",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "取代",
+      "pinyin": "qǔ dài",
+      "translation": "to replace / to supersede / to supplant",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "传统",
+      "pinyin": "chuán tǒng",
+      "translation": "traditional / conventional",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "成为",
+      "pinyin": "chéng wéi",
+      "translation": "to become; to turn into",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "重要",
+      "pinyin": "zhòng yào",
+      "translation": "important; significant; major",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "角色",
+      "pinyin": "jué sè",
+      "translation": "role; part (in a play or movie etc)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "这",
+      "pinyin": "zhè",
+      "translation": "this; these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "直接",
+      "pinyin": "zhí jiē",
+      "translation": "direct / immediate / straightforward",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "带来",
+      "pinyin": "dài lái",
+      "translation": "to bring / (fig.) to bring about; to produce",
+      "hsk": ""
+    },
+    {
+      "word": "两",
+      "pinyin": "liǎng",
+      "translation": "two / both / some / a few",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "个",
+      "pinyin": "gè",
+      "translation": "classifier for people or objects in general",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "结果",
+      "pinyin": "jié guǒ",
+      "translation": "outcome; result; consequence",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "生产力",
+      "pinyin": "shēng chǎn lì",
+      "translation": "production capability / productive force / productivity",
+      "hsk": ""
+    },
+    {
+      "word": "二",
+      "pinyin": "èr",
+      "translation": "two / 2",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "大量",
+      "pinyin": "dà liàng",
+      "translation": "great amount / large quantity / bulk",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "失业",
+      "pinyin": "shī yè",
+      "translation": "unemployment",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "推动",
+      "pinyin": "tuī dòng",
+      "translation": "to push; to promote; to give impetus to",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "第三",
+      "pinyin": "dì sān",
+      "translation": "third; the third in sequence",
+      "hsk": ""
+    },
+    {
+      "word": "产业",
+      "pinyin": "chǎn yè",
+      "translation": "industry / industrial",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "服务业",
+      "pinyin": "fú wù yè",
+      "translation": "service industry",
+      "hsk": ""
+    },
+    {
+      "word": "扩大",
+      "pinyin": "kuò dà",
+      "translation": "to expand / to enlarge / to broaden one's scope",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "以",
+      "pinyin": "yǐ",
+      "translation": "by means of / according to / in order to / because of / at",
+      "hsk": "HSK 5(7-9)"
+    },
+    {
+      "word": "女性",
+      "pinyin": "nǚ xìng",
+      "translation": "woman / the female sex",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "为",
+      "pinyin": "wéi",
+      "translation": "to take sth as / to act as / to serve as / to behave as / to become / to be / to do",
+      "hsk": "HSK 4(5)"
+    },
+    {
+      "word": "主",
+      "pinyin": "zhǔ",
+      "translation": "main",
+      "hsk": ""
+    },
+    {
+      "word": "粉",
+      "pinyin": "fěn",
+      "translation": "white / pink",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "力量",
+      "pinyin": "lì liàng",
+      "translation": "power; force; strength",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "服务",
+      "pinyin": "fú wù",
+      "translation": "service",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "行业",
+      "pinyin": "háng yè",
+      "translation": "trade; profession; industry; business",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "具有",
+      "pinyin": "jù yǒu",
+      "translation": "to have; to possess",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "信息",
+      "pinyin": "xìn xī",
+      "translation": "information; news; message",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "正在",
+      "pinyin": "zhèng zài",
+      "translation": "to be in the process of (doing sth); to be currently ...-ing",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "改变",
+      "pinyin": "gǎi biàn",
+      "translation": "to change / to alter / to transform",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "我们",
+      "pinyin": "wǒ men",
+      "translation": "we; us; ourselves; our",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "结构",
+      "pinyin": "jié gòu",
+      "translation": "structure / composition / makeup / architecture",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "新",
+      "pinyin": "xīn",
+      "translation": "new; newly",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "与",
+      "pinyin": "yǔ",
+      "translation": "(formal) and; together with (linking parallel nouns, verbs, or phrases)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "电视",
+      "pinyin": "diàn shì",
+      "translation": "television; TV",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "电脑",
+      "pinyin": "diàn nǎo",
+      "translation": "computer",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "互联网",
+      "pinyin": "Hù lián wǎng",
+      "translation": "Internet",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "一同",
+      "pinyin": "yī tóng",
+      "translation": "together",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "成长",
+      "pinyin": "chéng zhǎng",
+      "translation": "to mature / to grow",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "世代",
+      "pinyin": "shì dài",
+      "translation": "generation / era / age",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "代表",
+      "pinyin": "dài biǎo",
+      "translation": "to represent / to stand for",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "时代",
+      "pinyin": "shí dài",
+      "translation": "age / era / epoch / period (in one's life)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "人类",
+      "pinyin": "rén lèi",
+      "translation": "humanity / human race / mankind",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "世纪",
+      "pinyin": "shì jì",
+      "translation": "century",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "完全",
+      "pinyin": "wán quán",
+      "translation": "totally; entirely",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "将",
+      "pinyin": "jiāng",
+      "translation": "will / shall",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "金",
+      "pinyin": "jīn",
+      "translation": "golden / highly respected",
+      "hsk": ""
+    }
+  ]
+}

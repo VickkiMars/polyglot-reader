@@ -1,0 +1,771 @@
+{
+  "id": 19195,
+  "title": "Artificial intelligence systems are able to lie",
+  "japanese_title": "人工知能システムは人間を欺くことができる",
+  "level": "Advanced",
+  "hsk_tags": [
+    "HSK5"
+  ],
+  "slug": "artificial-intelligence-systems-are-able-to-lie",
+  "audio_url": "/audio/japanese/19195_artificial-intelligence-systems-are-able-to-lie.mp3",
+  "english_paragraphs": [
+    "Whether artificial intelligence systems will deceive humans has always been a major concern for everyone. A research team in the United States recently stated that some artificial intelligence systems have learned how to deceive humans, including some that claim to have been trained to be helpful and honest.",
+    "For example, the artificial intelligence system of a Metaverse platform company is designed to be an opponent of human players in a virtual game. Although the company claims that the system is largely honest and helpful and does not deliberately backstab its human allies in the game, their paper data shows that the system does not play the game fairly and honestly. There are other AI systems with the ability to bluff or skew preferences in games, for example.",
+    "Researchers say that while cheating in games by AI systems may seem harmless, it could lead to breakthroughs in deceptive AI capabilities and evolve into more advanced forms of deception in the future."
+  ],
+  "english_full": "Whether artificial intelligence systems will deceive humans has always been a major concern for everyone. A research team in the United States recently stated that some artificial intelligence systems have learned how to deceive humans, including some that claim to have been trained to be helpful and honest.\n\nFor example, the artificial intelligence system of a Metaverse platform company is designed to be an opponent of human players in a virtual game. Although the company claims that the system is largely honest and helpful and does not deliberately backstab its human allies in the game, their paper data shows that the system does not play the game fairly and honestly. There are other AI systems with the ability to bluff or skew preferences in games, for example.\n\nResearchers say that while cheating in games by AI systems may seem harmless, it could lead to breakthroughs in deceptive AI capabilities and evolve into more advanced forms of deception in the future.",
+  "japanese_paragraphs": [
+    "人工知能システムが人間を欺くかどうかは、常に多くの人々が関心を寄せている重要な問題です。最近、アメリカの研究チームは、一部の人工知能システムが人間を欺く方法を学んでおり、その中には助けになり、誠実であると主張しているものも含まれていると発表しました。",
+    "例えば、あるメタバースプラットフォーム企業の人工知能システムは、仮想ゲームの中で人間プレイヤーの対戦相手として設計されています。この企業は、そのシステムが大部分において誠実で助けになるものであり、ゲーム内で人間の味方を故意に裏切ることはないと主張していますが、彼らの論文データは、そのシステムがゲームを公平かつ誠実にプレイしていないことを示しています。他にも、ゲーム内でブラフをかけたり、好みを歪めたりする能力を持つ人工知能システムが存在します。",
+    "研究者たちは、人工知能システムがゲームで不正を行うことは無害に見えるかもしれませんが、それが欺瞞的な人工知能能力の突破口となり、将来的にはより高度な欺瞞の形に進化する可能性があると述べています。"
+  ],
+  "reading_paragraphs": [
+    "じんこうちのうしすてむがにんげんをあざむくかどうかは、つねにおおくのひとびとがかんしんをよせているじゅうようなもんだいです。さいきん、あめりかのけんきゅうちーむは、いちぶのじんこうちのうしすてむがにんげんをあざむくほうほうをまなんでおり、そのなかにはたすけになり、せいじつであるとしゅちょうしているものもふくまれているとはっぴょうしました。",
+    "たとえば、あるめたばーすぷらっとふぉーむきぎょうのじんこうちのうしすてむは、かそうげーむのなかでにんげんぷれいやーのたいせんあいてとしてせっけいされています。このきぎょうは、そのしすてむがだいぶぶんにおいてせいじつでたすけになるものであり、げーむないでにんげんのともだちをこいにうらぎることはないとしゅちょうしていますが、かれらのろんぶんでーたは、そのしすてむがげーむをこうへいかつせいじつにぷれいしていないことをしめしています。ほかにも、げーむないでぶらふをかけたり、このみをゆがめたりするのうりょくをもつじんこうちのうしすてむがそんざいします。",
+    "けんきゅうしゃたちは、じんこうちのうしすてむがげーむでふせいをおこなうことはむがいにみえるかもしれませんが、それがぎまんてきなじんこうちのうのうりょくのとっぱくとなり、しょうらいにはよりこうどなぎまんのかたちにしんかするかのうせいがあるとのべています。"
+  ],
+  "vocabulary": [
+    {
+      "word": "人工",
+      "reading": "じんこう",
+      "definition": "artificial/man-made/human work/human skill/artificiality",
+      "jlpt": "-"
+    },
+    {
+      "word": "知能",
+      "reading": "ちのう",
+      "definition": "intelligence/intellect/brains",
+      "jlpt": "-"
+    },
+    {
+      "word": "システム",
+      "reading": "しすてむ",
+      "definition": "system",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "人間",
+      "reading": "にんげん",
+      "definition": "human being/human/person/man/mankind/humankind; character (of a person)",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "欺く",
+      "reading": "あざむく",
+      "definition": "to deceive/to delude/to trick/to fool; to be as ... as ... (e.g. \"as bright as day\", ",
+      "jlpt": "N5"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "どう",
+      "reading": "どう",
+      "definition": "how/in what way/how about",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "常に",
+      "reading": "つねに",
+      "definition": "always/constantly",
+      "jlpt": "-"
+    },
+    {
+      "word": "多く",
+      "reading": "おおく",
+      "definition": "many/much/plenty/a lot; majority (of)/greater part (of)",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "人々",
+      "reading": "ひとびと",
+      "definition": "people/men and women; each person/everybody",
+      "jlpt": "-"
+    },
+    {
+      "word": "関心",
+      "reading": "かんしん",
+      "definition": "interest, concern",
+      "jlpt": "N3"
+    },
+    {
+      "word": "寄せ",
+      "reading": "よせ",
+      "definition": "to come near/to let someone approach; to bring near/to bring together/to collect/to g (寄せる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "重要",
+      "reading": "じゅうよう",
+      "definition": "important/momentous/essential/principal/major",
+      "jlpt": "-"
+    },
+    {
+      "word": "な",
+      "reading": "な",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "問題",
+      "reading": "もんだい",
+      "definition": "question (e.g. on a test)/problem; problem (e.g. societal, political)/question/issue/",
+      "jlpt": "-"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "最近",
+      "reading": "さいきん",
+      "definition": "recently/lately/these days/nowadays/right now; nearest/closest",
+      "jlpt": "-"
+    },
+    {
+      "word": "アメリカ",
+      "reading": "あめりか",
+      "definition": "America; United States of America",
+      "jlpt": "-"
+    },
+    {
+      "word": "研究",
+      "reading": "けんきゅう",
+      "definition": "research",
+      "jlpt": "N5"
+    },
+    {
+      "word": "チーム",
+      "reading": "ちーむ",
+      "definition": "team",
+      "jlpt": "-"
+    },
+    {
+      "word": "一部",
+      "reading": "いちぶ",
+      "definition": "one part/one portion/one section/some; one copy (e.g. of a document)",
+      "jlpt": "-"
+    },
+    {
+      "word": "方法",
+      "reading": "ほうほう",
+      "definition": "method/process/manner/way/means/technique",
+      "jlpt": "-"
+    },
+    {
+      "word": "学ん",
+      "reading": "まなん",
+      "definition": "to study (in depth)/to learn/to take lessons in (学ぶ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "おり",
+      "reading": "おり",
+      "definition": "to weave (おる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "その",
+      "reading": "その",
+      "definition": "that/the; part (as in \"part two\")",
+      "jlpt": "-"
+    },
+    {
+      "word": "中",
+      "reading": "なか",
+      "definition": "inside/interior/in; among/within",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "助け",
+      "reading": "たすけ",
+      "definition": "assistance/help/aid/support/reinforcement",
+      "jlpt": "-"
+    },
+    {
+      "word": "なり",
+      "reading": "なり",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "誠実",
+      "reading": "せいじつ",
+      "definition": "honesty, sincerity",
+      "jlpt": "N2"
+    },
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "主張",
+      "reading": "しゅちょう",
+      "definition": "claim/insistence/assertion/advocacy/emphasis/contention/opinion/tenet",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "もの",
+      "reading": "もの",
+      "definition": "thing / object / item",
+      "jlpt": "N5"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "含ま",
+      "reading": "ふくま",
+      "definition": "to contain/to comprise/to have/to hold/to include/to embrace; to hold in the mouth (含む)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "れ",
+      "reading": "れ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "発表",
+      "reading": "はっぴょう",
+      "definition": "announcement/publication/presenting/statement/communique/making known/breaking (news ",
+      "jlpt": "-"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "例えば",
+      "reading": "たとえば",
+      "definition": "for example/for instance/e.g.",
+      "jlpt": "-"
+    },
+    {
+      "word": "メタバースプラットフォーム",
+      "reading": "めたばーすぷらっとふぉーむ",
+      "definition": "メタバースプラットフォーム (loanword / name)",
+      "jlpt": "-"
+    },
+    {
+      "word": "企業",
+      "reading": "きぎょう",
+      "definition": "enterprise/business/company/corporation",
+      "jlpt": "-"
+    },
+    {
+      "word": "仮想",
+      "reading": "かそう",
+      "definition": "virtual",
+      "jlpt": "N2"
+    },
+    {
+      "word": "ゲーム",
+      "reading": "げーむ",
+      "definition": "game",
+      "jlpt": "N5"
+    },
+    {
+      "word": "プレイヤー",
+      "reading": "ぷれいやー",
+      "definition": "player",
+      "jlpt": "-"
+    },
+    {
+      "word": "対戦",
+      "reading": "たいせん",
+      "definition": "fighting (against)/taking on (an opponent)/facing/confronting/competing (with)/battle",
+      "jlpt": "-"
+    },
+    {
+      "word": "相手",
+      "reading": "あいて",
+      "definition": "companion/partner/company; other party/addressee",
+      "jlpt": "-"
+    },
+    {
+      "word": "として",
+      "reading": "として",
+      "definition": "as (i.e. in the role of)/for (i.e. from the viewpoint of); apart from... (used to cha",
+      "jlpt": "-"
+    },
+    {
+      "word": "設計",
+      "reading": "せっけい",
+      "definition": "plan/design/layout",
+      "jlpt": "-"
+    },
+    {
+      "word": "さ",
+      "reading": "さ",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "この",
+      "reading": "この",
+      "definition": "nine",
+      "jlpt": "-"
+    },
+    {
+      "word": "大",
+      "reading": "だい",
+      "definition": "large/big/great/major/important/serious/heavy/loud; older/senior",
+      "jlpt": "-"
+    },
+    {
+      "word": "部分",
+      "reading": "ぶぶん",
+      "definition": "portion/section/part",
+      "jlpt": "-"
+    },
+    {
+      "word": "において",
+      "reading": "において",
+      "definition": "in/on/at (place)/as for/regarding",
+      "jlpt": "-"
+    },
+    {
+      "word": "なる",
+      "reading": "なる",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "内",
+      "reading": "ない",
+      "definition": "inside/within; while (e.g. one is young)/during/within (e.g. a day)/in the course of",
+      "jlpt": "-"
+    },
+    {
+      "word": "味方",
+      "reading": "みかた",
+      "definition": "ally, friend",
+      "jlpt": "N3"
+    },
+    {
+      "word": "故意",
+      "reading": "こい",
+      "definition": "intent/intention/bad faith; mens rea (guilty mind)",
+      "jlpt": "-"
+    },
+    {
+      "word": "裏切る",
+      "reading": "うらぎる",
+      "definition": "to betray/to turn traitor to/to double-cross",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ない",
+      "reading": "ない",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "彼ら",
+      "reading": "かれら",
+      "definition": "they/them",
+      "jlpt": "-"
+    },
+    {
+      "word": "論文",
+      "reading": "ろんぶん",
+      "definition": "paper, thesis",
+      "jlpt": "N2"
+    },
+    {
+      "word": "データ",
+      "reading": "でーた",
+      "definition": "data",
+      "jlpt": "N4"
+    },
+    {
+      "word": "公平",
+      "reading": "こうへい",
+      "definition": "chopped burdock root (and sometimes carrot) cooked in sugar and soy sauce",
+      "jlpt": "-"
+    },
+    {
+      "word": "かつ",
+      "reading": "かつ",
+      "definition": "and/moreover/besides/as well as/and on top of that/at the same time",
+      "jlpt": "-"
+    },
+    {
+      "word": "プレイ",
+      "reading": "ぷれい",
+      "definition": "play/recreation; play (theatre)",
+      "jlpt": "-"
+    },
+    {
+      "word": "示し",
+      "reading": "しめし",
+      "definition": "to (take out and) show/to demonstrate/to tell/to exemplify/to make apparent; to point (示す)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "他",
+      "reading": "た",
+      "definition": "other (place, thing, person)/the rest; outside/beyond",
+      "jlpt": "-"
+    },
+    {
+      "word": "ブラフ",
+      "reading": "ぶらふ",
+      "definition": "bluff",
+      "jlpt": "-"
+    },
+    {
+      "word": "かけ",
+      "reading": "かけ",
+      "definition": "to hang up (e.g. a coat, a picture on the wall)/to let hang/to suspend (from)/to hois (かける)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たり",
+      "reading": "たり",
+      "definition": "-ing and -ing (e.g. \"coming and going\"); doing such things as...",
+      "jlpt": "-"
+    },
+    {
+      "word": "好み",
+      "reading": "このみ",
+      "definition": "liking/taste/choice",
+      "jlpt": "-"
+    },
+    {
+      "word": "歪め",
+      "reading": "ゆがめ",
+      "definition": "to bend/to curve/to warp/to distort/to disfigure; to bend (the truth)/to falsify/to t (歪める)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "する",
+      "reading": "する",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "能力",
+      "reading": "のうりょく",
+      "definition": "ability, capability",
+      "jlpt": "N3"
+    },
+    {
+      "word": "持つ",
+      "reading": "もつ",
+      "definition": "to hold (in one's hand)/to take/to carry; to possess/to have/to own",
+      "jlpt": "N5"
+    },
+    {
+      "word": "存在",
+      "reading": "そんざい",
+      "definition": "existence/being",
+      "jlpt": "-"
+    },
+    {
+      "word": "者",
+      "reading": "しゃ",
+      "definition": "person",
+      "jlpt": "-"
+    },
+    {
+      "word": "たち",
+      "reading": "たち",
+      "definition": "plural suffix (group, e.g. 私たち: we)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "不正",
+      "reading": "ふせい",
+      "definition": "cheating, injustice",
+      "jlpt": "N2"
+    },
+    {
+      "word": "行う",
+      "reading": "おこなう",
+      "definition": "to perform/to do/to conduct oneself/to carry out",
+      "jlpt": "N5"
+    },
+    {
+      "word": "無害",
+      "reading": "むがい",
+      "definition": "harmless",
+      "jlpt": "N2"
+    },
+    {
+      "word": "見える",
+      "reading": "みえる",
+      "definition": "to be seen/to be in sight; to look/to seem/to appear",
+      "jlpt": "N5"
+    },
+    {
+      "word": "かも",
+      "reading": "かも",
+      "definition": "duck; easy mark/sucker/sitting duck",
+      "jlpt": "-"
+    },
+    {
+      "word": "しれ",
+      "reading": "しれ",
+      "definition": "to become known/to come to light/to be discovered; to be known/to be understood (しれる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "それ",
+      "reading": "それ",
+      "definition": "that/it; then/that point (in time)/that time",
+      "jlpt": "-"
+    },
+    {
+      "word": "欺瞞",
+      "reading": "ぎまん",
+      "definition": "deception/deceit",
+      "jlpt": "-"
+    },
+    {
+      "word": "的",
+      "reading": "てき",
+      "definition": "-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of",
+      "jlpt": "-"
+    },
+    {
+      "word": "突破口",
+      "reading": "とっぱこう",
+      "definition": "breakthrough (research, etc.)/breach/opening",
+      "jlpt": "-"
+    },
+    {
+      "word": "将来",
+      "reading": "しょうらい",
+      "definition": "future (usually near)/prospects",
+      "jlpt": "-"
+    },
+    {
+      "word": "より",
+      "reading": "より",
+      "definition": "more than / comparison",
+      "jlpt": "N4"
+    },
+    {
+      "word": "高度",
+      "reading": "こうど",
+      "definition": "altitude/height/elevation; high-degree/high-grade/advanced/sophisticated/strong",
+      "jlpt": "-"
+    },
+    {
+      "word": "形",
+      "reading": "かたち",
+      "definition": "form/shape/figure; visage",
+      "jlpt": "-"
+    },
+    {
+      "word": "進化",
+      "reading": "しんか",
+      "definition": "evolution",
+      "jlpt": "N3"
+    },
+    {
+      "word": "可能",
+      "reading": "かのう",
+      "definition": "possible/potential/practicable/feasible",
+      "jlpt": "-"
+    },
+    {
+      "word": "性",
+      "reading": "せい",
+      "definition": "one's nature/one's destiny; custom/tradition/habit/convention",
+      "jlpt": "-"
+    },
+    {
+      "word": "述べ",
+      "reading": "のべ",
+      "definition": "to state/to express/to mention (述べる)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんげん\" data-defn=\"human being/human/person/man/mankind/humankind; character (of a person)\" data-hsk=\"\"><span class=\"si\">人間</span><rt>にんげん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あざむく\" data-defn=\"to deceive/to delude/to trick/to fool; to be as ... as ... (e.g. &quot;as bright as day&quot;, \" data-hsk=\"JLPT N5\"><span class=\"si\">欺く</span><rt>あざむく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"つねに\" data-defn=\"always/constantly\" data-hsk=\"\"><span class=\"si\">常に</span><rt>つねに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとびと\" data-defn=\"people/men and women; each person/everybody\" data-hsk=\"\"><span class=\"si\">人々</span><rt>ひとびと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんしん\" data-defn=\"interest, concern\" data-hsk=\"JLPT N3\"><span class=\"si\">関心</span><rt>かんしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よせ\" data-defn=\"to come near/to let someone approach; to bring near/to bring together/to collect/to g (寄せる)\" data-hsk=\"JLPT N5\"><span class=\"si\">寄せ</span><rt>よせ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうよう\" data-defn=\"important/momentous/essential/principal/major\" data-hsk=\"\"><span class=\"si\">重要</span><rt>じゅうよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"question (e.g. on a test)/problem; problem (e.g. societal, political)/question/issue/\" data-hsk=\"\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"さいきん\" data-defn=\"recently/lately/these days/nowadays/right now; nearest/closest\" data-hsk=\"\"><span class=\"si\">最近</span><rt>さいきん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あめりか\" data-defn=\"America; United States of America\" data-hsk=\"\"><span class=\"si\">アメリカ</span><rt>あめりか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けんきゅう\" data-defn=\"research\" data-hsk=\"JLPT N5\"><span class=\"si\">研究</span><rt>けんきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちーむ\" data-defn=\"team\" data-hsk=\"\"><span class=\"si\">チーム</span><rt>ちーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いちぶ\" data-defn=\"one part/one portion/one section/some; one copy (e.g. of a document)\" data-hsk=\"\"><span class=\"si\">一部</span><rt>いちぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんげん\" data-defn=\"human being/human/person/man/mankind/humankind; character (of a person)\" data-hsk=\"\"><span class=\"si\">人間</span><rt>にんげん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あざむく\" data-defn=\"to deceive/to delude/to trick/to fool; to be as ... as ... (e.g. &quot;as bright as day&quot;, \" data-hsk=\"JLPT N5\"><span class=\"si\">欺く</span><rt>あざむく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほうほう\" data-defn=\"method/process/manner/way/means/technique\" data-hsk=\"\"><span class=\"si\">方法</span><rt>ほうほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まなん\" data-defn=\"to study (in depth)/to learn/to take lessons in (学ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">学ん</span><rt>まなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たすけ\" data-defn=\"assistance/help/aid/support/reinforcement\" data-hsk=\"\"><span class=\"si\">助け</span><rt>たすけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"せいじつ\" data-defn=\"honesty, sincerity\" data-hsk=\"JLPT N2\"><span class=\"si\">誠実</span><rt>せいじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅちょう\" data-defn=\"claim/insistence/assertion/advocacy/emphasis/contention/opinion/tenet\" data-hsk=\"\"><span class=\"si\">主張</span><rt>しゅちょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふくま\" data-defn=\"to contain/to comprise/to have/to hold/to include/to embrace; to hold in the mouth (含む)\" data-hsk=\"JLPT N5\"><span class=\"si\">含ま</span><rt>ふくま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はっぴょう\" data-defn=\"announcement/publication/presenting/statement/communique/making known/breaking (news \" data-hsk=\"\"><span class=\"si\">発表</span><rt>はっぴょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"たとえば\" data-defn=\"for example/for instance/e.g.\" data-hsk=\"\"><span class=\"si\">例えば</span><rt>たとえば</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"めたばーすぷらっとふぉーむ\" data-defn=\"メタバースプラットフォーム (loanword / name)\" data-hsk=\"\"><span class=\"si\">メタバースプラットフォーム</span><rt>めたばーすぷらっとふぉーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きぎょう\" data-defn=\"enterprise/business/company/corporation\" data-hsk=\"\"><span class=\"si\">企業</span><rt>きぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かそう\" data-defn=\"virtual\" data-hsk=\"JLPT N2\"><span class=\"si\">仮想</span><rt>かそう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げーむ\" data-defn=\"game\" data-hsk=\"JLPT N5\"><span class=\"si\">ゲーム</span><rt>げーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんげん\" data-defn=\"human being/human/person/man/mankind/humankind; character (of a person)\" data-hsk=\"\"><span class=\"si\">人間</span><rt>にんげん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぷれいやー\" data-defn=\"player\" data-hsk=\"\"><span class=\"si\">プレイヤー</span><rt>ぷれいやー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいせん\" data-defn=\"fighting (against)/taking on (an opponent)/facing/confronting/competing (with)/battle\" data-hsk=\"\"><span class=\"si\">対戦</span><rt>たいせん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あいて\" data-defn=\"companion/partner/company; other party/addressee\" data-hsk=\"\"><span class=\"si\">相手</span><rt>あいて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"として\" data-defn=\"as (i.e. in the role of)/for (i.e. from the viewpoint of); apart from... (used to cha\" data-hsk=\"\"><span class=\"si\">として</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっけい\" data-defn=\"plan/design/layout\" data-hsk=\"\"><span class=\"si\">設計</span><rt>せっけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きぎょう\" data-defn=\"enterprise/business/company/corporation\" data-hsk=\"\"><span class=\"si\">企業</span><rt>きぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だい\" data-defn=\"large/big/great/major/important/serious/heavy/loud; older/senior\" data-hsk=\"\"><span class=\"si\">大</span><rt>だい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶぶん\" data-defn=\"portion/section/part\" data-hsk=\"\"><span class=\"si\">部分</span><rt>ぶぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"において\" data-defn=\"in/on/at (place)/as for/regarding\" data-hsk=\"\"><span class=\"si\">において</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいじつ\" data-defn=\"honesty, sincerity\" data-hsk=\"JLPT N2\"><span class=\"si\">誠実</span><rt>せいじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たすけ\" data-defn=\"assistance/help/aid/support/reinforcement\" data-hsk=\"\"><span class=\"si\">助け</span><rt>たすけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be\" data-hsk=\"JLPT N5\"><span class=\"si\">なる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"げーむ\" data-defn=\"game\" data-hsk=\"JLPT N5\"><span class=\"si\">ゲーム</span><rt>げーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"inside/within; while (e.g. one is young)/during/within (e.g. a day)/in the course of\" data-hsk=\"\"><span class=\"si\">内</span><rt>ない</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんげん\" data-defn=\"human being/human/person/man/mankind/humankind; character (of a person)\" data-hsk=\"\"><span class=\"si\">人間</span><rt>にんげん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みかた\" data-defn=\"ally, friend\" data-hsk=\"JLPT N3\"><span class=\"si\">味方</span><rt>みかた</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こい\" data-defn=\"intent/intention/bad faith; mens rea (guilty mind)\" data-hsk=\"\"><span class=\"si\">故意</span><rt>こい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うらぎる\" data-defn=\"to betray/to turn traitor to/to double-cross\" data-hsk=\"JLPT N5\"><span class=\"si\">裏切る</span><rt>うらぎる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅちょう\" data-defn=\"claim/insistence/assertion/advocacy/emphasis/contention/opinion/tenet\" data-hsk=\"\"><span class=\"si\">主張</span><rt>しゅちょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれら\" data-defn=\"they/them\" data-hsk=\"\"><span class=\"si\">彼ら</span><rt>かれら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろんぶん\" data-defn=\"paper, thesis\" data-hsk=\"JLPT N2\"><span class=\"si\">論文</span><rt>ろんぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でーた\" data-defn=\"data\" data-hsk=\"JLPT N4\"><span class=\"si\">データ</span><rt>でーた</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げーむ\" data-defn=\"game\" data-hsk=\"JLPT N5\"><span class=\"si\">ゲーム</span><rt>げーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうへい\" data-defn=\"chopped burdock root (and sometimes carrot) cooked in sugar and soy sauce\" data-hsk=\"\"><span class=\"si\">公平</span><rt>こうへい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かつ\" data-defn=\"and/moreover/besides/as well as/and on top of that/at the same time\" data-hsk=\"\"><span class=\"si\">かつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいじつ\" data-defn=\"honesty, sincerity\" data-hsk=\"JLPT N2\"><span class=\"si\">誠実</span><rt>せいじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぷれい\" data-defn=\"play/recreation; play (theatre)\" data-hsk=\"\"><span class=\"si\">プレイ</span><rt>ぷれい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しめし\" data-defn=\"to (take out and) show/to demonstrate/to tell/to exemplify/to make apparent; to point (示す)\" data-hsk=\"JLPT N5\"><span class=\"si\">示し</span><rt>しめし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>た</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"げーむ\" data-defn=\"game\" data-hsk=\"JLPT N5\"><span class=\"si\">ゲーム</span><rt>げーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"inside/within; while (e.g. one is young)/during/within (e.g. a day)/in the course of\" data-hsk=\"\"><span class=\"si\">内</span><rt>ない</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶらふ\" data-defn=\"bluff\" data-hsk=\"\"><span class=\"si\">ブラフ</span><rt>ぶらふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かけ\" data-defn=\"to hang up (e.g. a coat, a picture on the wall)/to let hang/to suspend (from)/to hois (かける)\" data-hsk=\"JLPT N5\"><span class=\"si\">かけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"このみ\" data-defn=\"liking/taste/choice\" data-hsk=\"\"><span class=\"si\">好み</span><rt>このみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゆがめ\" data-defn=\"to bend/to curve/to warp/to distort/to disfigure; to bend (the truth)/to falsify/to t (歪める)\" data-hsk=\"JLPT N5\"><span class=\"si\">歪め</span><rt>ゆがめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のうりょく\" data-defn=\"ability, capability\" data-hsk=\"JLPT N3\"><span class=\"si\">能力</span><rt>のうりょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もつ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own\" data-hsk=\"JLPT N5\"><span class=\"si\">持つ</span><rt>もつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そんざい\" data-defn=\"existence/being\" data-hsk=\"\"><span class=\"si\">存在</span><rt>そんざい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"けんきゅう\" data-defn=\"research\" data-hsk=\"JLPT N5\"><span class=\"si\">研究</span><rt>けんきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃ\" data-defn=\"person\" data-hsk=\"\"><span class=\"si\">者</span><rt>しゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げーむ\" data-defn=\"game\" data-hsk=\"JLPT N5\"><span class=\"si\">ゲーム</span><rt>げーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふせい\" data-defn=\"cheating, injustice\" data-hsk=\"JLPT N2\"><span class=\"si\">不正</span><rt>ふせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おこなう\" data-defn=\"to perform/to do/to conduct oneself/to carry out\" data-hsk=\"JLPT N5\"><span class=\"si\">行う</span><rt>おこなう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むがい\" data-defn=\"harmless\" data-hsk=\"JLPT N2\"><span class=\"si\">無害</span><rt>むがい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みえる\" data-defn=\"to be seen/to be in sight; to look/to seem/to appear\" data-hsk=\"JLPT N5\"><span class=\"si\">見える</span><rt>みえる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かも\" data-defn=\"duck; easy mark/sucker/sitting duck\" data-hsk=\"\"><span class=\"si\">かも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しれ\" data-defn=\"to become known/to come to light/to be discovered; to be known/to be understood (しれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">しれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぎまん\" data-defn=\"deception/deceit\" data-hsk=\"\"><span class=\"si\">欺瞞</span><rt>ぎまん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のうりょく\" data-defn=\"ability, capability\" data-hsk=\"JLPT N3\"><span class=\"si\">能力</span><rt>のうりょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とっぱこう\" data-defn=\"breakthrough (research, etc.)/breach/opening\" data-hsk=\"\"><span class=\"si\">突破口</span><rt>とっぱこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しょうらい\" data-defn=\"future (usually near)/prospects\" data-hsk=\"\"><span class=\"si\">将来</span><rt>しょうらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうど\" data-defn=\"altitude/height/elevation; high-degree/high-grade/advanced/sophisticated/strong\" data-hsk=\"\"><span class=\"si\">高度</span><rt>こうど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぎまん\" data-defn=\"deception/deceit\" data-hsk=\"\"><span class=\"si\">欺瞞</span><rt>ぎまん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かたち\" data-defn=\"form/shape/figure; visage\" data-hsk=\"\"><span class=\"si\">形</span><rt>かたち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんか\" data-defn=\"evolution\" data-hsk=\"JLPT N3\"><span class=\"si\">進化</span><rt>しんか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かのう\" data-defn=\"possible/potential/practicable/feasible\" data-hsk=\"\"><span class=\"si\">可能</span><rt>かのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せい\" data-defn=\"one&#x27;s nature/one&#x27;s destiny; custom/tradition/habit/convention\" data-hsk=\"\"><span class=\"si\">性</span><rt>せい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のべ\" data-defn=\"to state/to express/to mention (述べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">述べ</span><rt>のべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_19195_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "人工知能システムが人間を欺くかどうかは、常に多くの人々が関心を寄せている重要な問題です。",
+      "text_en": "Whether artificial intelligence systems will deceive humans has always been a major concern for everyone.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんげん\" data-defn=\"human being/human/person/man/mankind/humankind; character (of a person)\" data-hsk=\"\"><span class=\"si\">人間</span><rt>にんげん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あざむく\" data-defn=\"to deceive/to delude/to trick/to fool; to be as ... as ... (e.g. &quot;as bright as day&quot;, \" data-hsk=\"JLPT N5\"><span class=\"si\">欺く</span><rt>あざむく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"つねに\" data-defn=\"always/constantly\" data-hsk=\"\"><span class=\"si\">常に</span><rt>つねに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとびと\" data-defn=\"people/men and women; each person/everybody\" data-hsk=\"\"><span class=\"si\">人々</span><rt>ひとびと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんしん\" data-defn=\"concern/interest\" data-hsk=\"\"><span class=\"si\">関心</span><rt>かんしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よせ\" data-defn=\"to come near/to let someone approach; to bring near/to bring together/to collect/to g (寄せる)\" data-hsk=\"JLPT N5\"><span class=\"si\">寄せ</span><rt>よせ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうよう\" data-defn=\"important/momentous/essential/principal/major\" data-hsk=\"\"><span class=\"si\">重要</span><rt>じゅうよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"question (e.g. on a test)/problem; problem (e.g. societal, political)/question/issue/\" data-hsk=\"\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 9.375,
+      "duration": 9.275
+    },
+    {
+      "id": "story_19195_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "最近、アメリカの研究チームは、一部の人工知能システムが人間を欺く方法を学んでおり、その中には助けになり、誠実であると主張しているものも含まれていると発表しました。",
+      "text_en": "A research team in the United States recently stated that some artificial intelligence systems have learned how to deceive humans, including some that claim to have been trained to be helpful and honest.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"さいきん\" data-defn=\"recently/lately/these days/nowadays/right now; nearest/closest\" data-hsk=\"\"><span class=\"si\">最近</span><rt>さいきん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あめりか\" data-defn=\"America; United States of America\" data-hsk=\"\"><span class=\"si\">アメリカ</span><rt>あめりか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けんきゅう\" data-defn=\"study/research/investigation\" data-hsk=\"\"><span class=\"si\">研究</span><rt>けんきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちーむ\" data-defn=\"team\" data-hsk=\"\"><span class=\"si\">チーム</span><rt>ちーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いちぶ\" data-defn=\"one part/one portion/one section/some; one copy (e.g. of a document)\" data-hsk=\"\"><span class=\"si\">一部</span><rt>いちぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんげん\" data-defn=\"human being/human/person/man/mankind/humankind; character (of a person)\" data-hsk=\"\"><span class=\"si\">人間</span><rt>にんげん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あざむく\" data-defn=\"to deceive/to delude/to trick/to fool; to be as ... as ... (e.g. &quot;as bright as day&quot;, \" data-hsk=\"JLPT N5\"><span class=\"si\">欺く</span><rt>あざむく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほうほう\" data-defn=\"method/process/manner/way/means/technique\" data-hsk=\"\"><span class=\"si\">方法</span><rt>ほうほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まなん\" data-defn=\"to study (in depth)/to learn/to take lessons in (学ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">学ん</span><rt>まなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たすけ\" data-defn=\"assistance/help/aid/support/reinforcement\" data-hsk=\"\"><span class=\"si\">助け</span><rt>たすけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"せいじつ\" data-defn=\"sincere/honest/faithful\" data-hsk=\"\"><span class=\"si\">誠実</span><rt>せいじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅちょう\" data-defn=\"claim/insistence/assertion/advocacy/emphasis/contention/opinion/tenet\" data-hsk=\"\"><span class=\"si\">主張</span><rt>しゅちょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふくま\" data-defn=\"to contain/to comprise/to have/to hold/to include/to embrace; to hold in the mouth (含む)\" data-hsk=\"JLPT N5\"><span class=\"si\">含ま</span><rt>ふくま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はっぴょう\" data-defn=\"announcement/publication/presenting/statement/communique/making known/breaking (news \" data-hsk=\"\"><span class=\"si\">発表</span><rt>はっぴょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 9.375,
+      "end": 24.948,
+      "duration": 15.573
+    },
+    {
+      "id": "story_19195_p1_c0",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "例えば、あるメタバースプラットフォーム企業の人工知能システムは、仮想ゲームの中で人間プレイヤーの対戦相手として設計されています。",
+      "text_en": "For example, the artificial intelligence system of a Metaverse platform company is designed to be an opponent of human players in a virtual game.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"たとえば\" data-defn=\"for example/for instance/e.g.\" data-hsk=\"\"><span class=\"si\">例えば</span><rt>たとえば</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"めたばーすぷらっとふぉーむ\" data-defn=\"メタバースプラットフォーム (loanword / name)\" data-hsk=\"\"><span class=\"si\">メタバースプラットフォーム</span><rt>めたばーすぷらっとふぉーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きぎょう\" data-defn=\"enterprise/business/company/corporation\" data-hsk=\"\"><span class=\"si\">企業</span><rt>きぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かそう\" data-defn=\"imagination/supposition/virtual/potential (enemy)\" data-hsk=\"\"><span class=\"si\">仮想</span><rt>かそう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げーむ\" data-defn=\"game\" data-hsk=\"\"><span class=\"si\">ゲーム</span><rt>げーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんげん\" data-defn=\"human being/human/person/man/mankind/humankind; character (of a person)\" data-hsk=\"\"><span class=\"si\">人間</span><rt>にんげん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぷれいやー\" data-defn=\"player\" data-hsk=\"\"><span class=\"si\">プレイヤー</span><rt>ぷれいやー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいせん\" data-defn=\"fighting (against)/taking on (an opponent)/facing/confronting/competing (with)/battle\" data-hsk=\"\"><span class=\"si\">対戦</span><rt>たいせん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あいて\" data-defn=\"companion/partner/company; other party/addressee\" data-hsk=\"\"><span class=\"si\">相手</span><rt>あいて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"として\" data-defn=\"as (i.e. in the role of)/for (i.e. from the viewpoint of); apart from... (used to cha\" data-hsk=\"\"><span class=\"si\">として</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっけい\" data-defn=\"plan/design/layout\" data-hsk=\"\"><span class=\"si\">設計</span><rt>せっけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 24.948,
+      "end": 36.328,
+      "duration": 11.38
+    },
+    {
+      "id": "story_19195_p1_c1",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "この企業は、そのシステムが大部分において誠実で助けになるものであり、ゲーム内で人間の味方を故意に裏切ることはないと主張していますが、彼らの論文データは、そのシステムがゲームを公平かつ誠実にプレイしていないことを示しています。",
+      "text_en": "Although the company claims that the system is largely honest and helpful and does not deliberately backstab its human allies in the game, their paper data shows that the system does not play the game fairly and honestly.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きぎょう\" data-defn=\"enterprise/business/company/corporation\" data-hsk=\"\"><span class=\"si\">企業</span><rt>きぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だい\" data-defn=\"large/big/great/major/important/serious/heavy/loud; older/senior\" data-hsk=\"\"><span class=\"si\">大</span><rt>だい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶぶん\" data-defn=\"portion/section/part\" data-hsk=\"\"><span class=\"si\">部分</span><rt>ぶぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"において\" data-defn=\"in/on/at (place)/as for/regarding\" data-hsk=\"\"><span class=\"si\">において</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいじつ\" data-defn=\"sincere/honest/faithful\" data-hsk=\"\"><span class=\"si\">誠実</span><rt>せいじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たすけ\" data-defn=\"assistance/help/aid/support/reinforcement\" data-hsk=\"\"><span class=\"si\">助け</span><rt>たすけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be\" data-hsk=\"JLPT N5\"><span class=\"si\">なる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"げーむ\" data-defn=\"game\" data-hsk=\"\"><span class=\"si\">ゲーム</span><rt>げーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"inside/within; while (e.g. one is young)/during/within (e.g. a day)/in the course of\" data-hsk=\"\"><span class=\"si\">内</span><rt>ない</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんげん\" data-defn=\"human being/human/person/man/mankind/humankind; character (of a person)\" data-hsk=\"\"><span class=\"si\">人間</span><rt>にんげん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みかた\" data-defn=\"friend/ally/supporter; taking sides with/supporting/standing by/backing up\" data-hsk=\"\"><span class=\"si\">味方</span><rt>みかた</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こい\" data-defn=\"intent/intention/bad faith; mens rea (guilty mind)\" data-hsk=\"\"><span class=\"si\">故意</span><rt>こい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うらぎる\" data-defn=\"to betray/to turn traitor to/to double-cross\" data-hsk=\"JLPT N5\"><span class=\"si\">裏切る</span><rt>うらぎる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅちょう\" data-defn=\"claim/insistence/assertion/advocacy/emphasis/contention/opinion/tenet\" data-hsk=\"\"><span class=\"si\">主張</span><rt>しゅちょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれら\" data-defn=\"they/them\" data-hsk=\"\"><span class=\"si\">彼ら</span><rt>かれら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろんぶん\" data-defn=\"thesis/essay/treatise/paper/article\" data-hsk=\"\"><span class=\"si\">論文</span><rt>ろんぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でーた\" data-defn=\"data/datum\" data-hsk=\"\"><span class=\"si\">データ</span><rt>でーた</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げーむ\" data-defn=\"game\" data-hsk=\"\"><span class=\"si\">ゲーム</span><rt>げーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうへい\" data-defn=\"chopped burdock root (and sometimes carrot) cooked in sugar and soy sauce\" data-hsk=\"\"><span class=\"si\">公平</span><rt>こうへい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かつ\" data-defn=\"and/moreover/besides/as well as/and on top of that/at the same time\" data-hsk=\"\"><span class=\"si\">かつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいじつ\" data-defn=\"sincere/honest/faithful\" data-hsk=\"\"><span class=\"si\">誠実</span><rt>せいじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぷれい\" data-defn=\"play/recreation; play (theatre)\" data-hsk=\"\"><span class=\"si\">プレイ</span><rt>ぷれい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しめし\" data-defn=\"to (take out and) show/to demonstrate/to tell/to exemplify/to make apparent; to point (示す)\" data-hsk=\"JLPT N5\"><span class=\"si\">示し</span><rt>しめし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 36.328,
+      "end": 55.742,
+      "duration": 19.414
+    },
+    {
+      "id": "story_19195_p1_c2",
+      "chunk_index": 4,
+      "paragraph_index": 1,
+      "sentence_index": 2,
+      "text": "他にも、ゲーム内でブラフをかけたり、好みを歪めたりする能力を持つ人工知能システムが存在します。",
+      "text_en": "There are other AI systems with the ability to bluff or skew preferences in games, for example.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>た</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"げーむ\" data-defn=\"game\" data-hsk=\"\"><span class=\"si\">ゲーム</span><rt>げーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"inside/within; while (e.g. one is young)/during/within (e.g. a day)/in the course of\" data-hsk=\"\"><span class=\"si\">内</span><rt>ない</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶらふ\" data-defn=\"bluff\" data-hsk=\"\"><span class=\"si\">ブラフ</span><rt>ぶらふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かけ\" data-defn=\"to hang up (e.g. a coat, a picture on the wall)/to let hang/to suspend (from)/to hois (かける)\" data-hsk=\"JLPT N5\"><span class=\"si\">かけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"このみ\" data-defn=\"liking/taste/choice\" data-hsk=\"\"><span class=\"si\">好み</span><rt>このみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゆがめ\" data-defn=\"to bend/to curve/to warp/to distort/to disfigure; to bend (the truth)/to falsify/to t (歪める)\" data-hsk=\"JLPT N5\"><span class=\"si\">歪め</span><rt>ゆがめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たり\" data-defn=\"-ing and -ing (e.g. &quot;coming and going&quot;); doing such things as...\" data-hsk=\"\"><span class=\"si\">たり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のうりょく\" data-defn=\"ability/faculty\" data-hsk=\"\"><span class=\"si\">能力</span><rt>のうりょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もつ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own\" data-hsk=\"JLPT N5\"><span class=\"si\">持つ</span><rt>もつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そんざい\" data-defn=\"existence/being\" data-hsk=\"\"><span class=\"si\">存在</span><rt>そんざい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 55.742,
+      "end": 64.531,
+      "duration": 8.789
+    },
+    {
+      "id": "story_19195_p2_c0",
+      "chunk_index": 5,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "研究者たちは、人工知能システムがゲームで不正を行うことは無害に見えるかもしれませんが、それが欺瞞的な人工知能能力の突破口となり、将来的にはより高度な欺瞞の形に進化する可能性があると述べています。",
+      "text_en": "Researchers say that while cheating in games by AI systems may seem harmless, it could lead to breakthroughs in deceptive AI capabilities and evolve into more advanced forms of deception in the future.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けんきゅう\" data-defn=\"study/research/investigation\" data-hsk=\"\"><span class=\"si\">研究</span><rt>けんきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃ\" data-defn=\"person\" data-hsk=\"\"><span class=\"si\">者</span><rt>しゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しすてむ\" data-defn=\"system\" data-hsk=\"\"><span class=\"si\">システム</span><rt>しすてむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げーむ\" data-defn=\"game\" data-hsk=\"\"><span class=\"si\">ゲーム</span><rt>げーむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふせい\" data-defn=\"injustice/unfairness/wrongdoing/iniquity/impropriety/irregularity/dishonesty/illegali\" data-hsk=\"\"><span class=\"si\">不正</span><rt>ふせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おこなう\" data-defn=\"to perform/to do/to conduct oneself/to carry out\" data-hsk=\"JLPT N5\"><span class=\"si\">行う</span><rt>おこなう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むがい\" data-defn=\"harmless\" data-hsk=\"\"><span class=\"si\">無害</span><rt>むがい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みえる\" data-defn=\"to be seen/to be in sight; to look/to seem/to appear\" data-hsk=\"JLPT N5\"><span class=\"si\">見える</span><rt>みえる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かも\" data-defn=\"duck; easy mark/sucker/sitting duck\" data-hsk=\"\"><span class=\"si\">かも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しれ\" data-defn=\"to become known/to come to light/to be discovered; to be known/to be understood (しれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">しれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぎまん\" data-defn=\"deception/deceit\" data-hsk=\"\"><span class=\"si\">欺瞞</span><rt>ぎまん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のうりょく\" data-defn=\"ability/faculty\" data-hsk=\"\"><span class=\"si\">能力</span><rt>のうりょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とっぱこう\" data-defn=\"breakthrough (research, etc.)/breach/opening\" data-hsk=\"\"><span class=\"si\">突破口</span><rt>とっぱこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しょうらい\" data-defn=\"future (usually near)/prospects\" data-hsk=\"\"><span class=\"si\">将来</span><rt>しょうらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうど\" data-defn=\"altitude/height/elevation; high-degree/high-grade/advanced/sophisticated/strong\" data-hsk=\"\"><span class=\"si\">高度</span><rt>こうど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぎまん\" data-defn=\"deception/deceit\" data-hsk=\"\"><span class=\"si\">欺瞞</span><rt>ぎまん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かたち\" data-defn=\"form/shape/figure; visage\" data-hsk=\"\"><span class=\"si\">形</span><rt>かたち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんか\" data-defn=\"evolution/progress\" data-hsk=\"\"><span class=\"si\">進化</span><rt>しんか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かのう\" data-defn=\"possible/potential/practicable/feasible\" data-hsk=\"\"><span class=\"si\">可能</span><rt>かのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せい\" data-defn=\"one&#x27;s nature/one&#x27;s destiny; custom/tradition/habit/convention\" data-hsk=\"\"><span class=\"si\">性</span><rt>せい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のべ\" data-defn=\"to state/to express/to mention (述べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">述べ</span><rt>のべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 64.531,
+      "end": 82.839,
+      "duration": 18.307
+    }
+  ],
+  "total_chunks": 6,
+  "has_chunk_audio": true,
+  "audio_duration": 82.839
+}

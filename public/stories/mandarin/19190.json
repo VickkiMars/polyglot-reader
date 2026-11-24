@@ -1,0 +1,795 @@
+{
+  "id": 19190,
+  "title": "How was yesterday’s game?",
+  "slug": "how-was-yesterdays-game",
+  "url": "/story/how-was-yesterdays-game",
+  "date": "2024-11-30T20:01:53",
+  "level": "Intermediate",
+  "categories": [
+    "Intermediate"
+  ],
+  "tags": [
+    "HSK4",
+    "Live in China"
+  ],
+  "hsk_tags": [
+    "HSK4"
+  ],
+  "audio_url": "/audio/mandarin/19190_how-was-yesterdays-game.mp3",
+  "original_audio_url": "https://traffic.libsyn.com/secure/learnchinese/4168.mp3",
+  "simplified_paragraphs": [
+    "大龙：昨天的足球比赛你看了吗？",
+    "吴小宇：看了。昨天晚上我和我哥哥一起看到凌晨两点才睡。",
+    "大龙：哪个队赢了？",
+    "吴小宇：你没看吗？",
+    "大龙：别提了，我昨天太累了，看到一半就睡着了。",
+    "吴小宇：那太可惜了。下半场精彩得不得了，你猜猜谁赢了？",
+    "大龙：别猜了！你快说说，发生什么了？",
+    "吴小宇：下半场的时候，阿根廷队踢进了一个球，比分变成了1比1。巴西队后来犯规了，阿根廷队得到一次点球的机会。",
+    "大龙：踢进了吗？",
+    "吴小宇：当然没进。在比赛还有三分钟就要结束的时候，巴西队又进了一球。",
+    "大龙：最后是几比几？2比1吗？",
+    "吴小宇：对，最后2比1巴西队有惊无险地赢了。",
+    "大龙：巴西队最后那一球是谁踢进的？",
+    "吴小宇：是你喜欢的那个巴西球星。",
+    "大龙：内马尔？没看到真是太可惜了。",
+    "吴小宇：没关系，一会儿下午有重播。",
+    "大龙：对了，今天晚上是哪个队对哪个队？",
+    "吴小宇：今天晚上是意大利对德国，半决赛。",
+    "大龙：你要在哪儿看比赛？家里吗？",
+    "吴小宇：我和苏南说好了去酒吧看，我姐姐也一起去。你要来吗？",
+    "大龙：好啊，我们一边喝啤酒一边看比赛。"
+  ],
+  "traditional_paragraphs": [
+    "大龍：昨天的足球比賽你看了嗎？",
+    "吳小宇：看了。昨天晚上我和我哥哥一起看到凌晨兩點才睡。",
+    "大龍：哪個隊贏了？",
+    "吳小宇：你沒看嗎？",
+    "大龍：別提了，我昨天太累了，看到一半就睡著了。",
+    "吳小宇：那太可惜了。下半場精彩得不得了，你猜猜誰贏了？",
+    "大龍：別猜了！你快說說，發生什麼了？",
+    "吳小宇：下半場的時候，阿根廷隊踢進了一個球，比分變成了1比1。巴西隊後來犯規了，阿根廷隊得到一次點球的機會。",
+    "大龍：踢進了嗎？",
+    "吳小宇：當然沒進。在比賽還有三分鐘就要結束的時候，巴西隊又進了一球。",
+    "大龍：最後是幾比幾？2比1嗎？",
+    "吳小宇：對，最後2比1巴西隊有驚無險地贏了。",
+    "大龍：巴西隊最後那一球是誰踢進的？",
+    "吳小宇：是你喜歡的那個巴西球星。",
+    "大龍：內馬爾？沒看到真是太可惜了。",
+    "吳小宇：沒關係，一會兒下午有重播。",
+    "大龍：對了，今天晚上是哪個隊對哪個隊？",
+    "吳小宇：今天晚上是意大利對德國，半決賽。",
+    "大龍：你要在哪兒看比賽？家裡嗎？",
+    "吳小宇：我和蘇南說好了去酒吧看，我姐姐也一起去。你要來嗎？",
+    "大龍：好啊，我們一邊喝啤酒一邊看比賽。"
+  ],
+  "pinyin_paragraphs": [
+    "Dà lóng： zuó tiān de zú qiú bǐ sài nǐ kàn le ma？",
+    "Wú Xiǎo yǔ： kàn le。 zuó tiān wǎn shang wǒ hé wǒ gē ge yī qǐ kàn dào líng chén liǎng diǎn cái shuì。",
+    "Dà lóng： nǎ gè duì yíng le？",
+    "Wú Xiǎo yǔ： nǐ méi kàn ma？",
+    "Dà lóng： bié tí le， wǒ zuó tiān tài lèi le， kàn dào yī bàn jiù shuì zháo le。",
+    "Wú Xiǎo yǔ： nà tài kě xī le。 xià bàn chǎng jīng cǎi de bù dé liǎo， nǐ cāi cāi shéi yíng le？",
+    "Dà lóng： bié cāi le！ nǐ kuài shuō shuo， fā shēng shén me le？",
+    "Wú Xiǎo yǔ： xià bàn chǎng de shí hou， Ā gēn tíng duì tī jìn le yī gè qiú， bǐ fēn biàn chéng le 1 bǐ 1。 Bā xī duì hòu lái fàn guī le， Ā gēn tíng duì dé dào yī cì diǎn qiú de jī huì。",
+    "Dà lóng： tī jìn le ma？",
+    "Wú Xiǎo yǔ： dāng rán méi jìn。 zài bǐ sài hái yǒu sān fēn zhōng jiù yào jié shù de shí hou， Bā xī duì yòu jìn le yī qiú。",
+    "Dà lóng： zuì hòu shì jǐ bǐ jǐ？2 bǐ 1 ma？",
+    "Wú Xiǎo yǔ： duì， zuì hòu 2 bǐ 1 Bā xī duì yǒu jīng wú xiǎn de yíng le。",
+    "Dà lóng： Bā xī duì zuì hòu nà yī qiú shì shéi tī jìn de？",
+    "Wú Xiǎo yǔ： shì nǐ xǐ huan de nà gè Bā xī qiú xīng。",
+    "Dà lóng： Nèi mǎ ěr？ méi kàn dào zhēn shì tài kě xī le。",
+    "Wú Xiǎo yǔ： méi guān xi， yī huì r xià wǔ yǒu chóng bō。",
+    "Dà lóng： duì le， jīn tiān wǎn shang shì nǎ gè duì duì nǎ gè duì？",
+    "Wú Xiǎo yǔ： jīn tiān wǎn shang shì Yì dà lì duì Dé guó， bàn jué sài。",
+    "Dà lóng： nǐ yào zài nǎ r kàn bǐ sài？ jiā lǐ ma？",
+    "Wú Xiǎo yǔ： wǒ hé Sūn án shuō hǎo le qù jiǔ bā kàn， wǒ jiě jie yě yī qǐ qù。 nǐ yào lái ma？",
+    "Dà lóng： hǎo a， wǒ men yī biān hē pí jiǔ yī biān kàn bǐ sài。"
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"zuó tiān\" data-defn=\"yesterday\" data-hsk=\"HSK 1\"><span class=\"si\">昨天</span><span class=\"tr\">昨天</span><rt>zuó tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zú qiú\" data-defn=\"soccer; football / a soccer ball; a football\" data-hsk=\"HSK 2\"><span class=\"si\">足球</span><span class=\"tr\">足球</span><rt>zú qiú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǐ sài\" data-defn=\"competition (sports etc) / match\" data-hsk=\"HSK 3\"><span class=\"si\">比赛</span><span class=\"tr\">比賽</span><rt>bǐ sài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo yǔ\" data-defn=\"a Chinese personal name\" data-hsk=\"\"><span class=\"si\">吴小宇</span><span class=\"tr\">吳小宇</span><rt>Wú Xiǎo yǔ</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zuó tiān\" data-defn=\"yesterday\" data-hsk=\"HSK 1\"><span class=\"si\">昨天</span><span class=\"tr\">昨天</span><rt>zuó tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǎn shang\" data-defn=\"evening / night\" data-hsk=\"HSK 1\"><span class=\"si\">晚上</span><span class=\"tr\">晚上</span><rt>wǎn shang</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gē ge\" data-defn=\"older brother\" data-hsk=\"HSK 1\"><span class=\"si\">哥哥</span><span class=\"tr\">哥哥</span><rt>gē ge</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī qǐ\" data-defn=\"together; in company (with)\" data-hsk=\"HSK 2\"><span class=\"si\">一起</span><span class=\"tr\">一起</span><rt>yī qǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"líng chén\" data-defn=\"very early in the morning / in the wee hours\" data-hsk=\"HSK 6\"><span class=\"si\">凌晨</span><span class=\"tr\">凌晨</span><rt>líng chén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"point; dot; spot; speck / dot stroke in Chinese characters / (math.) decimal point / point in time or space / (after a number) o&#x27;clock\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cái\" data-defn=\"then and only then\" data-hsk=\"HSK 3(5)\"><span class=\"si\">才</span><span class=\"tr\">才</span><rt>cái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuì\" data-defn=\"to sleep / to lie down\" data-hsk=\"HSK 1\"><span class=\"si\">睡</span><span class=\"tr\">睡</span><rt>shuì</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nǎ\" data-defn=\"which\" data-hsk=\"HSK 1\"><span class=\"si\">哪</span><span class=\"tr\">哪</span><rt>nǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"squadron / team / group\" data-hsk=\"HSK 4(5)\"><span class=\"si\">队</span><span class=\"tr\">隊</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yíng\" data-defn=\"to beat / to win / to profit\" data-hsk=\"HSK 4\"><span class=\"si\">赢</span><span class=\"tr\">贏</span><rt>yíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo yǔ\" data-defn=\"a Chinese personal name\" data-hsk=\"\"><span class=\"si\">吴小宇</span><span class=\"tr\">吳小宇</span><rt>Wú Xiǎo yǔ</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi\" data-defn=\"(negative prefix for verbs) have not; not\" data-hsk=\"HSK 1\"><span class=\"si\">没</span><span class=\"tr\">沒</span><rt>méi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"bié\" data-defn=\"don&#x27;t ...! / (noun suffix) category\" data-hsk=\"HSK 2(5)\"><span class=\"si\">别</span><span class=\"tr\">別</span><rt>bié</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tí\" data-defn=\"to carry (hanging down from the hand) / to lift / to put forward / to mention / to raise (an issue)\" data-hsk=\"HSK 4\"><span class=\"si\">提</span><span class=\"tr\">提</span><rt>tí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuó tiān\" data-defn=\"yesterday\" data-hsk=\"HSK 1\"><span class=\"si\">昨天</span><span class=\"tr\">昨天</span><rt>zuó tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tài\" data-defn=\"too (much) / very / extremely\" data-hsk=\"HSK 1\"><span class=\"si\">太</span><span class=\"tr\">太</span><rt>tài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lèi\" data-defn=\"tired / weary\" data-hsk=\"HSK 2\"><span class=\"si\">累</span><span class=\"tr\">累</span><rt>lèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī bàn\" data-defn=\"half\" data-hsk=\"HSK 1\"><span class=\"si\">一半</span><span class=\"tr\">一半</span><rt>yī bàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"as soon as; immediately after\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuì\" data-defn=\"to sleep / to lie down\" data-hsk=\"HSK 1\"><span class=\"si\">睡</span><span class=\"tr\">睡</span><rt>shuì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zháo\" data-defn=\"(coll.) to fall asleep\" data-hsk=\"HSK 4\"><span class=\"si\">着</span><span class=\"tr\">著</span><rt>zháo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo yǔ\" data-defn=\"a Chinese personal name\" data-hsk=\"\"><span class=\"si\">吴小宇</span><span class=\"tr\">吳小宇</span><rt>Wú Xiǎo yǔ</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"(specifier) that; the; those / (pronoun) that (referring to persons, things or situations)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tài\" data-defn=\"too (much) / very / extremely\" data-hsk=\"HSK 1\"><span class=\"si\">太</span><span class=\"tr\">太</span><rt>tài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě xī\" data-defn=\"it is a pity / what a pity\" data-hsk=\"HSK 4\"><span class=\"si\">可惜</span><span class=\"tr\">可惜</span><rt>kě xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"xià\" data-defn=\"second (of two parts)\" data-hsk=\"HSK 1\"><span class=\"si\">下</span><span class=\"tr\">下</span><rt>xià</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bàn\" data-defn=\"half / semi-\" data-hsk=\"HSK 1(4)\"><span class=\"si\">半</span><span class=\"tr\">半</span><rt>bàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chǎng\" data-defn=\"classifier for sporting or recreational activities / classifier for number of exams\" data-hsk=\"HSK 4\"><span class=\"si\">场</span><span class=\"tr\">場</span><rt>chǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jīng cǎi\" data-defn=\"wonderful / marvelous / brilliant\" data-hsk=\"HSK 4\"><span class=\"si\">精彩</span><span class=\"tr\">精彩</span><rt>jīng cǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc\" data-hsk=\"HSK 2\"><span class=\"si\">得</span><span class=\"tr\">得</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù dé liǎo\" data-defn=\"extremely / exceedingly\" data-hsk=\"HSK 5\"><span class=\"si\">不得了</span><span class=\"tr\">不得了</span><rt>bù dé liǎo</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cāi cāi\" data-defn=\"guess; take a guess\" data-hsk=\"\"><span class=\"si\">猜猜</span><span class=\"tr\">猜猜</span><rt>cāi cāi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shéi\" data-defn=\"who\" data-hsk=\"HSK 1\"><span class=\"si\">谁</span><span class=\"tr\">誰</span><rt>shéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yíng\" data-defn=\"to beat / to win / to profit\" data-hsk=\"HSK 4\"><span class=\"si\">赢</span><span class=\"tr\">贏</span><rt>yíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"bié\" data-defn=\"don&#x27;t ...! / (noun suffix) category\" data-hsk=\"HSK 2(5)\"><span class=\"si\">别</span><span class=\"tr\">別</span><rt>bié</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cāi\" data-defn=\"to guess\" data-hsk=\"HSK 4\"><span class=\"si\">猜</span><span class=\"tr\">猜</span><rt>cāi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kuài\" data-defn=\"to make haste\" data-hsk=\"HSK 2\"><span class=\"si\">快</span><span class=\"tr\">快</span><rt>kuài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō shuo\" data-defn=\"to say sth\" data-hsk=\"\"><span class=\"si\">说说</span><span class=\"tr\">說說</span><rt>shuō shuo</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"fā shēng\" data-defn=\"to happen; to occur; to take place; to break out\" data-hsk=\"HSK 3\"><span class=\"si\">发生</span><span class=\"tr\">發生</span><rt>fā shēng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"what?\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo yǔ\" data-defn=\"a Chinese personal name\" data-hsk=\"\"><span class=\"si\">吴小宇</span><span class=\"tr\">吳小宇</span><rt>Wú Xiǎo yǔ</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"xià\" data-defn=\"second (of two parts)\" data-hsk=\"HSK 1\"><span class=\"si\">下</span><span class=\"tr\">下</span><rt>xià</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bàn\" data-defn=\"half / semi-\" data-hsk=\"HSK 1(4)\"><span class=\"si\">半</span><span class=\"tr\">半</span><rt>bàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chǎng\" data-defn=\"classifier for sporting or recreational activities / classifier for number of exams\" data-hsk=\"HSK 4\"><span class=\"si\">场</span><span class=\"tr\">場</span><rt>chǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí hou\" data-defn=\"time / length of time / moment / period\" data-hsk=\"HSK 1\"><span class=\"si\">时候</span><span class=\"tr\">時候</span><rt>shí hou</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"Ā gēn tíng\" data-defn=\"Argentina\" data-hsk=\"\"><span class=\"si\">阿根廷</span><span class=\"tr\">阿根廷</span><rt>Ā gēn tíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"squadron / team / group\" data-hsk=\"HSK 4(5)\"><span class=\"si\">队</span><span class=\"tr\">隊</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tī\" data-defn=\"to kick / to play (e.g. soccer)\" data-hsk=\"HSK 2\"><span class=\"si\">踢</span><span class=\"tr\">踢</span><rt>tī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn\" data-defn=\"to go in / to enter / to put in / to submit / to take in / to admit\" data-hsk=\"HSK 2\"><span class=\"si\">进</span><span class=\"tr\">進</span><rt>jìn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qiú\" data-defn=\"ball / sphere / globe / ball game / match\" data-hsk=\"HSK 2\"><span class=\"si\">球</span><span class=\"tr\">球</span><rt>qiú</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bǐ fēn\" data-defn=\"score (of a game or competition)\" data-hsk=\"HSK 5\"><span class=\"si\">比分</span><span class=\"tr\">比分</span><rt>bǐ fēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"biàn\" data-defn=\"to change / to become different / to transform / to vary\" data-hsk=\"HSK 3\"><span class=\"si\">变</span><span class=\"tr\">變</span><rt>biàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng\" data-defn=\"to succeed / to finish / to complete / to accomplish / to become / to turn into / to be all right\" data-hsk=\"HSK 6\"><span class=\"si\">成</span><span class=\"tr\">成</span><rt>chéng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>1<ruby class=\"mb-tooltip\" data-py=\"bǐ\" data-defn=\"ratio\" data-hsk=\"HSK 2\"><span class=\"si\">比</span><span class=\"tr\">比</span><rt>bǐ</rt></ruby>1。<ruby class=\"mb-tooltip\" data-py=\"Bā xī\" data-defn=\"Brazil\" data-hsk=\"\"><span class=\"si\">巴西</span><span class=\"tr\">巴西</span><rt>Bā xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"squadron / team / group\" data-hsk=\"HSK 4(5)\"><span class=\"si\">队</span><span class=\"tr\">隊</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hòu lái\" data-defn=\"afterwards; later\" data-hsk=\"HSK 3\"><span class=\"si\">后来</span><span class=\"tr\">後來</span><rt>hòu lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fàn guī\" data-defn=\"to break the rules\" data-hsk=\"HSK 7-9\"><span class=\"si\">犯规</span><span class=\"tr\">犯規</span><rt>fàn guī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"Ā gēn tíng\" data-defn=\"Argentina\" data-hsk=\"\"><span class=\"si\">阿根廷</span><span class=\"tr\">阿根廷</span><rt>Ā gēn tíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"squadron / team / group\" data-hsk=\"HSK 4(5)\"><span class=\"si\">队</span><span class=\"tr\">隊</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dé dào\" data-defn=\"to get; to obtain; to receive\" data-hsk=\"HSK 3\"><span class=\"si\">得到</span><span class=\"tr\">得到</span><rt>dé dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cì\" data-defn=\"classifier for enumerated events: time\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">次</span><span class=\"tr\">次</span><rt>cì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diǎn qiú\" data-defn=\"penalty kick\" data-hsk=\"\"><span class=\"si\">点球</span><span class=\"tr\">點球</span><rt>diǎn qiú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jī huì\" data-defn=\"opportunity / chance / occasion\" data-hsk=\"HSK 3\"><span class=\"si\">机会</span><span class=\"tr\">機會</span><rt>jī huì</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"tī\" data-defn=\"to kick / to play (e.g. soccer)\" data-hsk=\"HSK 2\"><span class=\"si\">踢</span><span class=\"tr\">踢</span><rt>tī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn\" data-defn=\"to go in / to enter / to put in / to submit / to take in / to admit\" data-hsk=\"HSK 2\"><span class=\"si\">进</span><span class=\"tr\">進</span><rt>jìn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo yǔ\" data-defn=\"a Chinese personal name\" data-hsk=\"\"><span class=\"si\">吴小宇</span><span class=\"tr\">吳小宇</span><rt>Wú Xiǎo yǔ</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"dāng rán\" data-defn=\"certainly / of course / without doubt\" data-hsk=\"HSK 3\"><span class=\"si\">当然</span><span class=\"tr\">當然</span><rt>dāng rán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi\" data-defn=\"(negative prefix for verbs) have not; not\" data-hsk=\"HSK 1\"><span class=\"si\">没</span><span class=\"tr\">沒</span><rt>méi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn\" data-defn=\"to go in / to enter / to put in / to submit / to take in / to admit\" data-hsk=\"HSK 2\"><span class=\"si\">进</span><span class=\"tr\">進</span><rt>jìn</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǐ sài\" data-defn=\"competition (sports etc) / match\" data-hsk=\"HSK 3\"><span class=\"si\">比赛</span><span class=\"tr\">比賽</span><rt>bǐ sài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"still, still in progress, yet\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sān\" data-defn=\"three / 3\" data-hsk=\"HSK 1\"><span class=\"si\">三</span><span class=\"tr\">三</span><rt>sān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fēn zhōng\" data-defn=\"minute\" data-hsk=\"HSK 1\"><span class=\"si\">分钟</span><span class=\"tr\">分鐘</span><rt>fēn zhōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"as soon as; immediately after\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yào\" data-defn=\"will; shall; about to / need to; should / if\" data-hsk=\"HSK 1\"><span class=\"si\">要</span><span class=\"tr\">要</span><rt>yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jié shù\" data-defn=\"to finish / to end / to conclude / to close\" data-hsk=\"HSK 3\"><span class=\"si\">结束</span><span class=\"tr\">結束</span><rt>jié shù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí hou\" data-defn=\"time / length of time / moment / period\" data-hsk=\"HSK 1\"><span class=\"si\">时候</span><span class=\"tr\">時候</span><rt>shí hou</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"Bā xī\" data-defn=\"Brazil\" data-hsk=\"\"><span class=\"si\">巴西</span><span class=\"tr\">巴西</span><rt>Bā xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"squadron / team / group\" data-hsk=\"HSK 4(5)\"><span class=\"si\">队</span><span class=\"tr\">隊</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yòu\" data-defn=\"(once) again\" data-hsk=\"HSK 3\"><span class=\"si\">又</span><span class=\"tr\">又</span><rt>yòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn\" data-defn=\"to go in / to enter / to put in / to submit / to take in / to admit\" data-hsk=\"HSK 2\"><span class=\"si\">进</span><span class=\"tr\">進</span><rt>jìn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qiú\" data-defn=\"ball / sphere / globe / ball game / match\" data-hsk=\"HSK 2\"><span class=\"si\">球</span><span class=\"tr\">球</span><rt>qiú</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"zuì hòu\" data-defn=\"final; last; ultimate\" data-hsk=\"HSK 3\"><span class=\"si\">最后</span><span class=\"tr\">最後</span><rt>zuì hòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jǐ\" data-defn=\"how much / how many\" data-hsk=\"HSK 1\"><span class=\"si\">几</span><span class=\"tr\">幾</span><rt>jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǐ\" data-defn=\"ratio\" data-hsk=\"HSK 2\"><span class=\"si\">比</span><span class=\"tr\">比</span><rt>bǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jǐ\" data-defn=\"how much / how many\" data-hsk=\"HSK 1\"><span class=\"si\">几</span><span class=\"tr\">幾</span><rt>jǐ</rt></ruby>？2<ruby class=\"mb-tooltip\" data-py=\"bǐ\" data-defn=\"ratio\" data-hsk=\"HSK 2\"><span class=\"si\">比</span><span class=\"tr\">比</span><rt>bǐ</rt></ruby>1<ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo yǔ\" data-defn=\"a Chinese personal name\" data-hsk=\"\"><span class=\"si\">吴小宇</span><span class=\"tr\">吳小宇</span><rt>Wú Xiǎo yǔ</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"right; correct\" data-hsk=\"HSK 1(4)\"><span class=\"si\">对</span><span class=\"tr\">對</span><rt>duì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zuì hòu\" data-defn=\"finally; in the end\" data-hsk=\"HSK 3\"><span class=\"si\">最后</span><span class=\"tr\">最後</span><rt>zuì hòu</rt></ruby>2<ruby class=\"mb-tooltip\" data-py=\"bǐ\" data-defn=\"ratio\" data-hsk=\"HSK 2\"><span class=\"si\">比</span><span class=\"tr\">比</span><rt>bǐ</rt></ruby>1<ruby class=\"mb-tooltip\" data-py=\"Bā xī\" data-defn=\"Brazil\" data-hsk=\"\"><span class=\"si\">巴西</span><span class=\"tr\">巴西</span><rt>Bā xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"squadron / team / group\" data-hsk=\"HSK 4(5)\"><span class=\"si\">队</span><span class=\"tr\">隊</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu jīng wú xiǎn\" data-defn=\"to be more scared than hurt (idiom) / to get through a daunting experience without mishap\" data-hsk=\"\"><span class=\"si\">有惊无险</span><span class=\"tr\">有驚無險</span><rt>yǒu jīng wú xiǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"-ly / structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct\" data-hsk=\"HSK 2\"><span class=\"si\">地</span><span class=\"tr\">地</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yíng\" data-defn=\"to beat / to win / to profit\" data-hsk=\"HSK 4\"><span class=\"si\">赢</span><span class=\"tr\">贏</span><rt>yíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"Bā xī\" data-defn=\"Brazil\" data-hsk=\"\"><span class=\"si\">巴西</span><span class=\"tr\">巴西</span><rt>Bā xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"squadron / team / group\" data-hsk=\"HSK 4(5)\"><span class=\"si\">队</span><span class=\"tr\">隊</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuì hòu\" data-defn=\"final; last; ultimate\" data-hsk=\"HSK 3\"><span class=\"si\">最后</span><span class=\"tr\">最後</span><rt>zuì hòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"(specifier) that; the; those / (pronoun) that (referring to persons, things or situations)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qiú\" data-defn=\"ball / sphere / globe / ball game / match\" data-hsk=\"HSK 2\"><span class=\"si\">球</span><span class=\"tr\">球</span><rt>qiú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shéi\" data-defn=\"who\" data-hsk=\"HSK 1\"><span class=\"si\">谁</span><span class=\"tr\">誰</span><rt>shéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tī\" data-defn=\"to kick / to play (e.g. soccer)\" data-hsk=\"HSK 2\"><span class=\"si\">踢</span><span class=\"tr\">踢</span><rt>tī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn\" data-defn=\"to go in / to enter / to put in / to submit / to take in / to admit\" data-hsk=\"HSK 2\"><span class=\"si\">进</span><span class=\"tr\">進</span><rt>jìn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"emphatic particle (used at the end of a declarative sentence for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo yǔ\" data-defn=\"a Chinese personal name\" data-hsk=\"\"><span class=\"si\">吴小宇</span><span class=\"tr\">吳小宇</span><rt>Wú Xiǎo yǔ</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xǐ huan\" data-defn=\"to like; to be fond of\" data-hsk=\"HSK 1\"><span class=\"si\">喜欢</span><span class=\"tr\">喜歡</span><rt>xǐ huan</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"(specifier) that; the; those / (pronoun) that (referring to persons, things or situations)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Bā xī\" data-defn=\"Brazil\" data-hsk=\"\"><span class=\"si\">巴西</span><span class=\"tr\">巴西</span><rt>Bā xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qiú xīng\" data-defn=\"sports star (ball sport)\" data-hsk=\"\"><span class=\"si\">球星</span><span class=\"tr\">球星</span><rt>qiú xīng</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"Nèi mǎ ěr\" data-defn=\"Neymar; the Brazilian footballer Neymar da Silva Santos Júnior.\" data-hsk=\"\"><span class=\"si\">内马尔</span><span class=\"tr\">內馬爾</span><rt>Nèi mǎ ěr</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"méi\" data-defn=\"(negative prefix for verbs) have not; not\" data-hsk=\"HSK 1\"><span class=\"si\">没</span><span class=\"tr\">沒</span><rt>méi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhēn\" data-defn=\"really / truly / indeed\" data-hsk=\"HSK 1(4)\"><span class=\"si\">真</span><span class=\"tr\">真</span><rt>zhēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"indeed (used for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tài\" data-defn=\"too (much) / very / extremely\" data-hsk=\"HSK 1\"><span class=\"si\">太</span><span class=\"tr\">太</span><rt>tài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě xī\" data-defn=\"it is a pity / what a pity\" data-hsk=\"HSK 4\"><span class=\"si\">可惜</span><span class=\"tr\">可惜</span><rt>kě xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"modal particle (emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo yǔ\" data-defn=\"a Chinese personal name\" data-hsk=\"\"><span class=\"si\">吴小宇</span><span class=\"tr\">吳小宇</span><rt>Wú Xiǎo yǔ</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"méi guān xi\" data-defn=\"it doesn&#x27;t matter\" data-hsk=\"HSK 1\"><span class=\"si\">没关系</span><span class=\"tr\">沒關係</span><rt>méi guān xi</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yī huì r\" data-defn=\"in a moment\" data-hsk=\"HSK 2(3)\"><span class=\"si\">一会儿</span><span class=\"tr\">一會兒</span><rt>yī huì r</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xià wǔ\" data-defn=\"afternoon / p.m.\" data-hsk=\"HSK 1\"><span class=\"si\">下午</span><span class=\"tr\">下午</span><rt>xià wǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chóng bō\" data-defn=\"to replay / to rerun / (agriculture) to reseed / to oversow\" data-hsk=\"\"><span class=\"si\">重播</span><span class=\"tr\">重播</span><rt>chóng bō</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"duì le\" data-defn=\"Oh, that&#x27;s right, ... (when one suddenly remembers sth one wanted to mention) / Oh, by the way, ...\" data-hsk=\"\"><span class=\"si\">对了</span><span class=\"tr\">對了</span><rt>duì le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jīn tiān\" data-defn=\"today\" data-hsk=\"HSK 1\"><span class=\"si\">今天</span><span class=\"tr\">今天</span><rt>jīn tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǎn shang\" data-defn=\"evening / night\" data-hsk=\"HSK 1\"><span class=\"si\">晚上</span><span class=\"tr\">晚上</span><rt>wǎn shang</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǎ\" data-defn=\"which\" data-hsk=\"HSK 1\"><span class=\"si\">哪</span><span class=\"tr\">哪</span><rt>nǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"squadron / team / group\" data-hsk=\"HSK 4(5)\"><span class=\"si\">队</span><span class=\"tr\">隊</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"(bound form) opposite; facing; matching\" data-hsk=\"HSK 1(4)\"><span class=\"si\">对</span><span class=\"tr\">對</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǎ\" data-defn=\"which\" data-hsk=\"HSK 1\"><span class=\"si\">哪</span><span class=\"tr\">哪</span><rt>nǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"squadron / team / group\" data-hsk=\"HSK 4(5)\"><span class=\"si\">队</span><span class=\"tr\">隊</span><rt>duì</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo yǔ\" data-defn=\"a Chinese personal name\" data-hsk=\"\"><span class=\"si\">吴小宇</span><span class=\"tr\">吳小宇</span><rt>Wú Xiǎo yǔ</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"jīn tiān\" data-defn=\"today\" data-hsk=\"HSK 1\"><span class=\"si\">今天</span><span class=\"tr\">今天</span><rt>jīn tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǎn shang\" data-defn=\"evening / night\" data-hsk=\"HSK 1\"><span class=\"si\">晚上</span><span class=\"tr\">晚上</span><rt>wǎn shang</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Yì dà lì\" data-defn=\"Italy\" data-hsk=\"\"><span class=\"si\">意大利</span><span class=\"tr\">意大利</span><rt>Yì dà lì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"(bound form) opposite; facing; matching\" data-hsk=\"HSK 1(4)\"><span class=\"si\">对</span><span class=\"tr\">對</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Dé guó\" data-defn=\"Germany\" data-hsk=\"\"><span class=\"si\">德国</span><span class=\"tr\">德國</span><rt>Dé guó</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bàn\" data-defn=\"half / semi-\" data-hsk=\"HSK 1(4)\"><span class=\"si\">半</span><span class=\"tr\">半</span><rt>bàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jué sài\" data-defn=\"finals (of a competition)\" data-hsk=\"HSK 5\"><span class=\"si\">决赛</span><span class=\"tr\">決賽</span><rt>jué sài</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yào\" data-defn=\"will; shall; about to / need to; should / if\" data-hsk=\"HSK 1\"><span class=\"si\">要</span><span class=\"tr\">要</span><rt>yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǎ r\" data-defn=\"where?\" data-hsk=\"HSK 1\"><span class=\"si\">哪儿</span><span class=\"tr\">哪兒</span><rt>nǎ r</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǐ sài\" data-defn=\"competition (sports etc) / match\" data-hsk=\"HSK 3\"><span class=\"si\">比赛</span><span class=\"tr\">比賽</span><rt>bǐ sài</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"jiā\" data-defn=\"home / family / (polite) my (sister, uncle etc)\" data-hsk=\"HSK 1(3)\"><span class=\"si\">家</span><span class=\"tr\">家</span><rt>jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǐ\" data-defn=\"lining / interior / inside\" data-hsk=\"HSK 1\"><span class=\"si\">里</span><span class=\"tr\">裡</span><rt>lǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo yǔ\" data-defn=\"a Chinese personal name\" data-hsk=\"\"><span class=\"si\">吴小宇</span><span class=\"tr\">吳小宇</span><rt>Wú Xiǎo yǔ</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Sūn án\" data-defn=\"southern Jiangsu; the southern part of Jiangsu Province, China\" data-hsk=\"\"><span class=\"si\">苏南</span><span class=\"tr\">蘇南</span><rt>Sūn án</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō\" data-defn=\"to speak; to talk; to say\" data-hsk=\"HSK 1\"><span class=\"si\">说</span><span class=\"tr\">說</span><rt>shuō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"(verb complement indicating completion)\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qù\" data-defn=\"to go, to go to\" data-hsk=\"HSK 1\"><span class=\"si\">去</span><span class=\"tr\">去</span><rt>qù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiǔ bā\" data-defn=\"bar (place to buy drinks)\" data-hsk=\"HSK 5\"><span class=\"si\">酒吧</span><span class=\"tr\">酒吧</span><rt>jiǔ bā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiě jie\" data-defn=\"older sister\" data-hsk=\"HSK 1\"><span class=\"si\">姐姐</span><span class=\"tr\">姐姐</span><rt>jiě jie</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"also; too; as well; (not ...) either\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī qǐ\" data-defn=\"together; in company (with)\" data-hsk=\"HSK 2\"><span class=\"si\">一起</span><span class=\"tr\">一起</span><rt>yī qǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qù\" data-defn=\"to go, to go to\" data-hsk=\"HSK 1\"><span class=\"si\">去</span><span class=\"tr\">去</span><rt>qù</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yào\" data-defn=\"will; shall; about to / need to; should / if\" data-hsk=\"HSK 1\"><span class=\"si\">要</span><span class=\"tr\">要</span><rt>yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lái\" data-defn=\"to come\" data-hsk=\"HSK 1\"><span class=\"si\">来</span><span class=\"tr\">來</span><rt>lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"all right!\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"a\" data-defn=\"modal particle ending sentence, showing affirmation, approval, or consent\" data-hsk=\"HSK 2\"><span class=\"si\">啊</span><span class=\"tr\">啊</span><rt>a</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī biān\" data-defn=\"on the one hand / on the other hand / doing while\" data-hsk=\"HSK 3\"><span class=\"si\">一边</span><span class=\"tr\">一邊</span><rt>yī biān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hē\" data-defn=\"to drink\" data-hsk=\"HSK 1\"><span class=\"si\">喝</span><span class=\"tr\">喝</span><rt>hē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pí jiǔ\" data-defn=\"beer (loanword)\" data-hsk=\"HSK 3\"><span class=\"si\">啤酒</span><span class=\"tr\">啤酒</span><rt>pí jiǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī biān\" data-defn=\"on the one hand / on the other hand / doing while\" data-hsk=\"HSK 3\"><span class=\"si\">一边</span><span class=\"tr\">一邊</span><rt>yī biān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǐ sài\" data-defn=\"competition (sports etc) / match\" data-hsk=\"HSK 3\"><span class=\"si\">比赛</span><span class=\"tr\">比賽</span><rt>bǐ sài</rt></ruby>。"
+  ],
+  "english_paragraphs": [
+    "Dalong: Did you watch yesterday’s football match?",
+    "Wu Xiaoyu: I saw it. Last night my brother and I stayed up until two in the morning.",
+    "Baron: Which team won?",
+    "Wu Xiaoyu: Didn’t you see it?",
+    "Dalong: Forget it, I was too tired yesterday and fell asleep halfway through.",
+    "Wu Xiaoyu: That’s a pity. The second half was so exciting, guess who won?",
+    "Dalong: Stop guessing! Tell me quickly, what happened?",
+    "Wu Xiaoyu: In the second half, Argentina scored a goal and the score became 1-1. Brazil later committed a foul and Argentina got a penalty kick.",
+    "Baron: Did the kick go in?",
+    "Wu Xiaoyu: Of course I didn’t enter. With three minutes left in the game, Brazil scored another goal.",
+    "Dalong: What is the final score? 2 to 1?",
+    "Wu Xiaoyu: Yes, in the end the Brazilian team won almost 2-1.",
+    "Dalong: Who scored the last goal of the Brazilian team?",
+    "Wu Xiaoyu: It’s the Brazilian star you like.",
+    "Dalong: Neymar? What a shame not to see it.",
+    "Wu Xiaoyu: It doesn’t matter. There will be a replay in the afternoon.",
+    "Dalong: By the way, which team is playing against which team tonight?",
+    "Wu Xiaoyu: Tonight is Italy vs. Germany, the semifinals.",
+    "Dalong: Where are you going to watch the game? At home?",
+    "Wu Xiaoyu: Su Nan and I agreed to go to the bar to watch it, and my sister also went together. Are you coming?",
+    "Dalong: Okay, let's drink beer and watch the game."
+  ],
+  "simplified_full": "大龙：昨天的足球比赛你看了吗？\n\n吴小宇：看了。昨天晚上我和我哥哥一起看到凌晨两点才睡。\n\n大龙：哪个队赢了？\n\n吴小宇：你没看吗？\n\n大龙：别提了，我昨天太累了，看到一半就睡着了。\n\n吴小宇：那太可惜了。下半场精彩得不得了，你猜猜谁赢了？\n\n大龙：别猜了！你快说说，发生什么了？\n\n吴小宇：下半场的时候，阿根廷队踢进了一个球，比分变成了1比1。巴西队后来犯规了，阿根廷队得到一次点球的机会。\n\n大龙：踢进了吗？\n\n吴小宇：当然没进。在比赛还有三分钟就要结束的时候，巴西队又进了一球。\n\n大龙：最后是几比几？2比1吗？\n\n吴小宇：对，最后2比1巴西队有惊无险地赢了。\n\n大龙：巴西队最后那一球是谁踢进的？\n\n吴小宇：是你喜欢的那个巴西球星。\n\n大龙：内马尔？没看到真是太可惜了。\n\n吴小宇：没关系，一会儿下午有重播。\n\n大龙：对了，今天晚上是哪个队对哪个队？\n\n吴小宇：今天晚上是意大利对德国，半决赛。\n\n大龙：你要在哪儿看比赛？家里吗？\n\n吴小宇：我和苏南说好了去酒吧看，我姐姐也一起去。你要来吗？\n\n大龙：好啊，我们一边喝啤酒一边看比赛。",
+  "traditional_full": "大龍：昨天的足球比賽你看了嗎？\n\n吳小宇：看了。昨天晚上我和我哥哥一起看到凌晨兩點才睡。\n\n大龍：哪個隊贏了？\n\n吳小宇：你沒看嗎？\n\n大龍：別提了，我昨天太累了，看到一半就睡著了。\n\n吳小宇：那太可惜了。下半場精彩得不得了，你猜猜誰贏了？\n\n大龍：別猜了！你快說說，發生什麼了？\n\n吳小宇：下半場的時候，阿根廷隊踢進了一個球，比分變成了1比1。巴西隊後來犯規了，阿根廷隊得到一次點球的機會。\n\n大龍：踢進了嗎？\n\n吳小宇：當然沒進。在比賽還有三分鐘就要結束的時候，巴西隊又進了一球。\n\n大龍：最後是幾比幾？2比1嗎？\n\n吳小宇：對，最後2比1巴西隊有驚無險地贏了。\n\n大龍：巴西隊最後那一球是誰踢進的？\n\n吳小宇：是你喜歡的那個巴西球星。\n\n大龍：內馬爾？沒看到真是太可惜了。\n\n吳小宇：沒關係，一會兒下午有重播。\n\n大龍：對了，今天晚上是哪個隊對哪個隊？\n\n吳小宇：今天晚上是意大利對德國，半決賽。\n\n大龍：你要在哪兒看比賽？家裡嗎？\n\n吳小宇：我和蘇南說好了去酒吧看，我姐姐也一起去。你要來嗎？\n\n大龍：好啊，我們一邊喝啤酒一邊看比賽。",
+  "pinyin_full": "Dà lóng： zuó tiān de zú qiú bǐ sài nǐ kàn le ma？\n\nWú Xiǎo yǔ： kàn le。 zuó tiān wǎn shang wǒ hé wǒ gē ge yī qǐ kàn dào líng chén liǎng diǎn cái shuì。\n\nDà lóng： nǎ gè duì yíng le？\n\nWú Xiǎo yǔ： nǐ méi kàn ma？\n\nDà lóng： bié tí le， wǒ zuó tiān tài lèi le， kàn dào yī bàn jiù shuì zháo le。\n\nWú Xiǎo yǔ： nà tài kě xī le。 xià bàn chǎng jīng cǎi de bù dé liǎo， nǐ cāi cāi shéi yíng le？\n\nDà lóng： bié cāi le！ nǐ kuài shuō shuo， fā shēng shén me le？\n\nWú Xiǎo yǔ： xià bàn chǎng de shí hou， Ā gēn tíng duì tī jìn le yī gè qiú， bǐ fēn biàn chéng le 1 bǐ 1。 Bā xī duì hòu lái fàn guī le， Ā gēn tíng duì dé dào yī cì diǎn qiú de jī huì。\n\nDà lóng： tī jìn le ma？\n\nWú Xiǎo yǔ： dāng rán méi jìn。 zài bǐ sài hái yǒu sān fēn zhōng jiù yào jié shù de shí hou， Bā xī duì yòu jìn le yī qiú。\n\nDà lóng： zuì hòu shì jǐ bǐ jǐ？2 bǐ 1 ma？\n\nWú Xiǎo yǔ： duì， zuì hòu 2 bǐ 1 Bā xī duì yǒu jīng wú xiǎn de yíng le。\n\nDà lóng： Bā xī duì zuì hòu nà yī qiú shì shéi tī jìn de？\n\nWú Xiǎo yǔ： shì nǐ xǐ huan de nà gè Bā xī qiú xīng。\n\nDà lóng： Nèi mǎ ěr？ méi kàn dào zhēn shì tài kě xī le。\n\nWú Xiǎo yǔ： méi guān xi， yī huì r xià wǔ yǒu chóng bō。\n\nDà lóng： duì le， jīn tiān wǎn shang shì nǎ gè duì duì nǎ gè duì？\n\nWú Xiǎo yǔ： jīn tiān wǎn shang shì Yì dà lì duì Dé guó， bàn jué sài。\n\nDà lóng： nǐ yào zài nǎ r kàn bǐ sài？ jiā lǐ ma？\n\nWú Xiǎo yǔ： wǒ hé Sūn án shuō hǎo le qù jiǔ bā kàn， wǒ jiě jie yě yī qǐ qù。 nǐ yào lái ma？\n\nDà lóng： hǎo a， wǒ men yī biān hē pí jiǔ yī biān kàn bǐ sài。",
+  "english_full": "Dalong: Did you watch yesterday’s football match?\n\nWu Xiaoyu: I saw it. Last night my brother and I stayed up until two in the morning.\n\nBaron: Which team won?\n\nWu Xiaoyu: Didn’t you see it?\n\nDalong: Forget it, I was too tired yesterday and fell asleep halfway through.\n\nWu Xiaoyu: That’s a pity. The second half was so exciting, guess who won?\n\nDalong: Stop guessing! Tell me quickly, what happened?\n\nWu Xiaoyu: In the second half, Argentina scored a goal and the score became 1-1. Brazil later committed a foul and Argentina got a penalty kick.\n\nBaron: Did the kick go in?\n\nWu Xiaoyu: Of course I didn’t enter. With three minutes left in the game, Brazil scored another goal.\n\nDalong: What is the final score? 2 to 1?\n\nWu Xiaoyu: Yes, in the end the Brazilian team won almost 2-1.\n\nDalong: Who scored the last goal of the Brazilian team?\n\nWu Xiaoyu: It’s the Brazilian star you like.\n\nDalong: Neymar? What a shame not to see it.\n\nWu Xiaoyu: It doesn’t matter. There will be a replay in the afternoon.\n\nDalong: By the way, which team is playing against which team tonight?\n\nWu Xiaoyu: Tonight is Italy vs. Germany, the semifinals.\n\nDalong: Where are you going to watch the game? At home?\n\nWu Xiaoyu: Su Nan and I agreed to go to the bar to watch it, and my sister also went together. Are you coming?\n\nDalong: Okay, let's drink beer and watch the game.",
+  "vocabulary": [
+    {
+      "word": "大龙",
+      "pinyin": "Dà lóng",
+      "translation": "a name",
+      "hsk": ""
+    },
+    {
+      "word": "昨天",
+      "pinyin": "zuó tiān",
+      "translation": "yesterday",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "translation": "possessive particle (of; 's) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "足球",
+      "pinyin": "zú qiú",
+      "translation": "soccer; football / a soccer ball; a football",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "比赛",
+      "pinyin": "bǐ sài",
+      "translation": "competition (sports etc) / match",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "你",
+      "pinyin": "nǐ",
+      "translation": "you",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "translation": "to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "translation": "(completed action marker) / (modal particle indicating change of state, situation now)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "吗",
+      "pinyin": "ma",
+      "translation": "(question particle for \"yes-no\" questions)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "吴小宇",
+      "pinyin": "Wú Xiǎo yǔ",
+      "translation": "a Chinese personal name",
+      "hsk": ""
+    },
+    {
+      "word": "晚上",
+      "pinyin": "wǎn shang",
+      "translation": "evening / night",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "translation": "I; me; my",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "translation": "and; together with",
+      "hsk": "HSK 1(7-9)"
+    },
+    {
+      "word": "哥哥",
+      "pinyin": "gē ge",
+      "translation": "older brother",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一起",
+      "pinyin": "yī qǐ",
+      "translation": "together; in company (with)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "到",
+      "pinyin": "dào",
+      "translation": "to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "凌晨",
+      "pinyin": "líng chén",
+      "translation": "very early in the morning / in the wee hours",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "两",
+      "pinyin": "liǎng",
+      "translation": "two / both / some / a few",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "点",
+      "pinyin": "diǎn",
+      "translation": "point; dot; spot; speck / dot stroke in Chinese characters / (math.) decimal point / point in time or space / (after a number) o'clock",
+      "hsk": "HSK 1(2)(3)(4)"
+    },
+    {
+      "word": "才",
+      "pinyin": "cái",
+      "translation": "then and only then",
+      "hsk": "HSK 3(5)"
+    },
+    {
+      "word": "睡",
+      "pinyin": "shuì",
+      "translation": "to sleep / to lie down",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "哪",
+      "pinyin": "nǎ",
+      "translation": "which",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "个",
+      "pinyin": "gè",
+      "translation": "classifier for people or objects in general",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "队",
+      "pinyin": "duì",
+      "translation": "squadron / team / group",
+      "hsk": "HSK 4(5)"
+    },
+    {
+      "word": "赢",
+      "pinyin": "yíng",
+      "translation": "to beat / to win / to profit",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "没",
+      "pinyin": "méi",
+      "translation": "(negative prefix for verbs) have not; not",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "别",
+      "pinyin": "bié",
+      "translation": "don't ...! / (noun suffix) category",
+      "hsk": "HSK 2(5)"
+    },
+    {
+      "word": "提",
+      "pinyin": "tí",
+      "translation": "to carry (hanging down from the hand) / to lift / to put forward / to mention / to raise (an issue)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "太",
+      "pinyin": "tài",
+      "translation": "too (much) / very / extremely",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "累",
+      "pinyin": "lèi",
+      "translation": "tired / weary",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "一半",
+      "pinyin": "yī bàn",
+      "translation": "half",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "就",
+      "pinyin": "jiù",
+      "translation": "as soon as; immediately after",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "着",
+      "pinyin": "zháo",
+      "translation": "(coll.) to fall asleep",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "那",
+      "pinyin": "nà",
+      "translation": "(specifier) that; the; those / (pronoun) that (referring to persons, things or situations)",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "可惜",
+      "pinyin": "kě xī",
+      "translation": "it is a pity / what a pity",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "下",
+      "pinyin": "xià",
+      "translation": "second (of two parts)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "半",
+      "pinyin": "bàn",
+      "translation": "half / semi-",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "场",
+      "pinyin": "chǎng",
+      "translation": "classifier for sporting or recreational activities / classifier for number of exams",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "精彩",
+      "pinyin": "jīng cǎi",
+      "translation": "wonderful / marvelous / brilliant",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "得",
+      "pinyin": "de",
+      "translation": "structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "不得了",
+      "pinyin": "bù dé liǎo",
+      "translation": "extremely / exceedingly",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "猜猜",
+      "pinyin": "cāi cāi",
+      "translation": "guess; take a guess",
+      "hsk": ""
+    },
+    {
+      "word": "谁",
+      "pinyin": "shéi",
+      "translation": "who",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "猜",
+      "pinyin": "cāi",
+      "translation": "to guess",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "快",
+      "pinyin": "kuài",
+      "translation": "to make haste",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "说说",
+      "pinyin": "shuō shuo",
+      "translation": "to say sth",
+      "hsk": ""
+    },
+    {
+      "word": "发生",
+      "pinyin": "fā shēng",
+      "translation": "to happen; to occur; to take place; to break out",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "什么",
+      "pinyin": "shén me",
+      "translation": "what?",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "时候",
+      "pinyin": "shí hou",
+      "translation": "time / length of time / moment / period",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "阿根廷",
+      "pinyin": "Ā gēn tíng",
+      "translation": "Argentina",
+      "hsk": ""
+    },
+    {
+      "word": "踢",
+      "pinyin": "tī",
+      "translation": "to kick / to play (e.g. soccer)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "进",
+      "pinyin": "jìn",
+      "translation": "to go in / to enter / to put in / to submit / to take in / to admit",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "translation": "one / single / a (article)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "球",
+      "pinyin": "qiú",
+      "translation": "ball / sphere / globe / ball game / match",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "比分",
+      "pinyin": "bǐ fēn",
+      "translation": "score (of a game or competition)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "变",
+      "pinyin": "biàn",
+      "translation": "to change / to become different / to transform / to vary",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "成",
+      "pinyin": "chéng",
+      "translation": "to succeed / to finish / to complete / to accomplish / to become / to turn into / to be all right",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "比",
+      "pinyin": "bǐ",
+      "translation": "ratio",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "巴西",
+      "pinyin": "Bā xī",
+      "translation": "Brazil",
+      "hsk": ""
+    },
+    {
+      "word": "后来",
+      "pinyin": "hòu lái",
+      "translation": "afterwards; later",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "犯规",
+      "pinyin": "fàn guī",
+      "translation": "to break the rules",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "得到",
+      "pinyin": "dé dào",
+      "translation": "to get; to obtain; to receive",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "次",
+      "pinyin": "cì",
+      "translation": "classifier for enumerated events: time",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "点球",
+      "pinyin": "diǎn qiú",
+      "translation": "penalty kick",
+      "hsk": ""
+    },
+    {
+      "word": "机会",
+      "pinyin": "jī huì",
+      "translation": "opportunity / chance / occasion",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "当然",
+      "pinyin": "dāng rán",
+      "translation": "certainly / of course / without doubt",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "translation": "(of sb or sth) to be (located) at",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "还",
+      "pinyin": "hái",
+      "translation": "still, still in progress, yet",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "有",
+      "pinyin": "yǒu",
+      "translation": "to have; there is",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "三",
+      "pinyin": "sān",
+      "translation": "three / 3",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "分钟",
+      "pinyin": "fēn zhōng",
+      "translation": "minute",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "要",
+      "pinyin": "yào",
+      "translation": "will; shall; about to / need to; should / if",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "结束",
+      "pinyin": "jié shù",
+      "translation": "to finish / to end / to conclude / to close",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "又",
+      "pinyin": "yòu",
+      "translation": "(once) again",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "最后",
+      "pinyin": "zuì hòu",
+      "translation": "final; last; ultimate",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "是",
+      "pinyin": "shì",
+      "translation": "to be (followed by substantives only)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "几",
+      "pinyin": "jǐ",
+      "translation": "how much / how many",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "对",
+      "pinyin": "duì",
+      "translation": "right; correct",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "有惊无险",
+      "pinyin": "yǒu jīng wú xiǎn",
+      "translation": "to be more scared than hurt (idiom) / to get through a daunting experience without mishap",
+      "hsk": ""
+    },
+    {
+      "word": "地",
+      "pinyin": "de",
+      "translation": "-ly / structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "喜欢",
+      "pinyin": "xǐ huan",
+      "translation": "to like; to be fond of",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "球星",
+      "pinyin": "qiú xīng",
+      "translation": "sports star (ball sport)",
+      "hsk": ""
+    },
+    {
+      "word": "内马尔",
+      "pinyin": "Nèi mǎ ěr",
+      "translation": "Neymar; the Brazilian footballer Neymar da Silva Santos Júnior.",
+      "hsk": ""
+    },
+    {
+      "word": "真",
+      "pinyin": "zhēn",
+      "translation": "really / truly / indeed",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "没关系",
+      "pinyin": "méi guān xi",
+      "translation": "it doesn't matter",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一会儿",
+      "pinyin": "yī huì r",
+      "translation": "in a moment",
+      "hsk": "HSK 2(3)"
+    },
+    {
+      "word": "下午",
+      "pinyin": "xià wǔ",
+      "translation": "afternoon / p.m.",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "重播",
+      "pinyin": "chóng bō",
+      "translation": "to replay / to rerun / (agriculture) to reseed / to oversow",
+      "hsk": ""
+    },
+    {
+      "word": "对了",
+      "pinyin": "duì le",
+      "translation": "Oh, that's right, ... (when one suddenly remembers sth one wanted to mention) / Oh, by the way, ...",
+      "hsk": ""
+    },
+    {
+      "word": "今天",
+      "pinyin": "jīn tiān",
+      "translation": "today",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "意大利",
+      "pinyin": "Yì dà lì",
+      "translation": "Italy",
+      "hsk": ""
+    },
+    {
+      "word": "德国",
+      "pinyin": "Dé guó",
+      "translation": "Germany",
+      "hsk": ""
+    },
+    {
+      "word": "决赛",
+      "pinyin": "jué sài",
+      "translation": "finals (of a competition)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "哪儿",
+      "pinyin": "nǎ r",
+      "translation": "where?",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "家",
+      "pinyin": "jiā",
+      "translation": "home / family / (polite) my (sister, uncle etc)",
+      "hsk": "HSK 1(3)"
+    },
+    {
+      "word": "里",
+      "pinyin": "lǐ",
+      "translation": "lining / interior / inside",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "苏南",
+      "pinyin": "Sūn án",
+      "translation": "southern Jiangsu; the southern part of Jiangsu Province, China",
+      "hsk": ""
+    },
+    {
+      "word": "说",
+      "pinyin": "shuō",
+      "translation": "to speak; to talk; to say",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "好",
+      "pinyin": "hǎo",
+      "translation": "(verb complement indicating completion)",
+      "hsk": "HSK 1(2)(4)"
+    },
+    {
+      "word": "去",
+      "pinyin": "qù",
+      "translation": "to go, to go to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "酒吧",
+      "pinyin": "jiǔ bā",
+      "translation": "bar (place to buy drinks)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "姐姐",
+      "pinyin": "jiě jie",
+      "translation": "older sister",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "translation": "also; too; as well; (not ...) either",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "来",
+      "pinyin": "lái",
+      "translation": "to come",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "啊",
+      "pinyin": "a",
+      "translation": "modal particle ending sentence, showing affirmation, approval, or consent",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "我们",
+      "pinyin": "wǒ men",
+      "translation": "we; us; ourselves; our",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "translation": "on the one hand / on the other hand / doing while",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "喝",
+      "pinyin": "hē",
+      "translation": "to drink",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "啤酒",
+      "pinyin": "pí jiǔ",
+      "translation": "beer (loanword)",
+      "hsk": "HSK 3"
+    }
+  ]
+}

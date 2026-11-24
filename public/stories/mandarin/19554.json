@@ -1,0 +1,926 @@
+{
+  "id": 19554,
+  "title": "Lady Xin Zhui",
+  "slug": "lady-xin-zhui",
+  "url": "/story/lady-xin-zhui",
+  "date": "2025-02-08T14:49:40",
+  "level": "Advanced",
+  "categories": [
+    "Advanced"
+  ],
+  "tags": [
+    "Culture",
+    "HSK6"
+  ],
+  "hsk_tags": [
+    "HSK6"
+  ],
+  "audio_url": "/audio/mandarin/19554_lady-xin-zhui.mp3",
+  "original_audio_url": "https://traffic.libsyn.com/secure/learnchinese/6135.mp3",
+  "simplified_paragraphs": [
+    "辛追夫人是西汉长沙国丞相利苍的妻子，她被发现于长沙的马王堆汉墓。辛追夫人之所以有名，是因为她的遗体保存非常完整。自1972年至1974年发掘以来，她的湿尸被认为是世界上保存时间最长、状态最好的。辛追夫人出土时，皮肤、头发和五官都非常清晰，仿佛刚刚入葬不久，创造了两千多年不腐的奇迹。",
+    "除了遗体保存完好，辛追夫人的墓中还出土了大量珍贵的文物，包括丝绸、乐器、竹简等，这些文物提供了西汉时期贵族生活的宝贵资料。辛追夫人成为研究西汉文化、风俗和历史的重要线索。",
+    "湖南博物院发布了辛追夫人的3D数字人形象。这一形象包括35岁时的全身坐姿版和50岁左右的头部形象，还原了辛追夫人的面部细节、头发、服饰和妆容。这个形象将用于博物馆导览、教育课程，还可能出现在游戏和电影中，帮助传播西汉文化。这样不仅可以帮助观众更生动地了解西汉历史，还可以与现代人进行互动交流。",
+    "辛追夫人不仅是一位连接古今的重要人物，更是文化与科技成功结合的例子。"
+  ],
+  "traditional_paragraphs": [
+    "辛追夫人是西漢長沙國丞相利蒼的妻子，她被發現於長沙的馬王堆漢墓。辛追夫人之所以有名，是因為她的遺體保存非常完整。自1972年至1974年發掘以來，她的濕尸被認為是世界上保存時間最長、狀態最好的。辛追夫人出土時，皮膚、頭髮和五官都非常清晰，彷彿剛剛入葬不久，創造了兩千多年不腐的奇蹟。",
+    "除了遺體保存完好，辛追夫人的墓中還出土了大量珍貴的文物，包括絲綢、樂器、竹簡等，這些文物提供了西漢時期貴族生活的寶貴資料。辛追夫人成為研究西漢文化、風俗和歷史的重要線索。",
+    "湖南博物院發布了辛追夫人的3D數字人形象。這一形象包括35歲時的全身坐姿版和50歲左右的頭部形象，還原了辛追夫人的面部細節、頭髮、服飾和妝容。這個形象將用於博物館導覽、教育課程，還可能出現在遊戲和電影中，幫助傳播西漢文化。這樣不僅可以幫助觀眾更生動地瞭解西漢歷史，還可以與現代人進行互動交流。",
+    "辛追夫人不僅是一位連接古今的重要人物，更是文化與科技成功結合的例子。"
+  ],
+  "pinyin_paragraphs": [
+    "Xīn Zhuī fū rén shì Xī Hàn Cháng shā guó chéng xiàng Lì Cāng de qī zi， tā bèi fā xiàn yú Cháng shā de Mǎ Wáng duī Hàn mù。 Xīn Zhuī fū rén zhī suǒ yǐ yǒu míng， shì yīn wèi tā de yí tǐ bǎo cún fēi cháng wán zhěng。 zì 1972 nián zhì 1974 nián fā jué yǐ lái， tā de shī shī bèi rèn wéi shì shì jiè shàng bǎo cún shí jiān zuì cháng、 zhuàng tài zuì hǎo de。 Xīn Zhuī fū rén chū tǔ shí， pí fū、 tóu fa hé wǔ guān dōu fēi cháng qīng xī， fǎng fú gāng gāng rù zàng bù jiǔ， chuàng zào le liǎng qiān duō nián bù fǔ de qí jì。",
+    "chú le yí tǐ bǎo cún wán hǎo， Xīn Zhuī fū rén de mù zhōng hái chū tǔ le dà liàng zhēn guì de wén wù， bāo kuò sī chóu、 yuè qì、 zhú jiǎn děng， zhè xiē wén wù tí gōng le Xī Hàn shí qī guì zú shēng huó de bǎo guì zī liào。 Xīn Zhuī fū rén chéng wéi yán jiū Xī Hàn wén huà、 fēng sú hé lì shǐ de zhòng yào xiàn suǒ。",
+    "Hú Nán bó wù yuàn fā bù le Xīn Zhuī fū rén de 3D shù zì rén xíng xiàng。 zhè yī xíng xiàng bāo kuò 35 suì shí de quán shēn zuò zī bǎn hé 50 suì zuǒ yòu de tóu bù xíng xiàng， huán yuán le Xīn Zhuī fū rén de miàn bù xì jié、 tóu fa、 fú shì hé zhuāng róng。 zhè gè xíng xiàng jiāng yòng yú bó wù guǎn dǎo lǎn、 jiào yù kè chéng， hái kě néng chū xiàn zài yóu xì hé diàn yǐng zhōng， bāng zhù chuán bō Xī Hàn wén huà。 zhè yàng bù jǐn kě yǐ bāng zhù guān zhòng gèng shēng dòng de liǎo jiě Xī Hàn lì shǐ， hái kě yǐ yǔ xiàn dài rén jìn xíng hù dòng jiāo liú。",
+    "Xīn Zhuī fū rén bù jǐn shì yī wèi lián jiē gǔ jīn de zhòng yào rén wù， gèng shì wén huà yǔ kē jì chéng gōng jié hé de lì zi。"
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"Xīn Zhuī\" data-defn=\"Xin Zhui, the wife of Li Cang (Li Cang&#x27;s consort) from the Western Han period, famously found in the Mawangdui tombs in Changsha.\" data-hsk=\"\"><span class=\"si\">辛追</span><span class=\"tr\">辛追</span><rt>Xīn Zhuī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fū rén\" data-defn=\"lady / madam / Mrs.\" data-hsk=\"HSK 6\"><span class=\"si\">夫人</span><span class=\"tr\">夫人</span><rt>fū rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Xī Hàn\" data-defn=\"Western Han Dynasty (206 BC-8 AD)\" data-hsk=\"\"><span class=\"si\">西汉</span><span class=\"tr\">西漢</span><rt>Xī Hàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Cháng shā\" data-defn=\"Changsha, the capital city of Hunan Province, China.\" data-hsk=\"\"><span class=\"si\">长沙</span><span class=\"tr\">長沙</span><rt>Cháng shā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guó\" data-defn=\"country; nation; state\" data-hsk=\"HSK 1\"><span class=\"si\">国</span><span class=\"tr\">國</span><rt>guó</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng xiàng\" data-defn=\"the most senior minister of many kingdoms or dynasties (with varying roles) / prime minister\" data-hsk=\"\"><span class=\"si\">丞相</span><span class=\"tr\">丞相</span><rt>chéng xiàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Lì Cāng\" data-defn=\"Li Cang, the Chancellor of Changsha Kingdom in the Western Han dynasty; husband of Lady Xin Zhui.\" data-hsk=\"\"><span class=\"si\">利苍</span><span class=\"tr\">利蒼</span><rt>Lì Cāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qī zi\" data-defn=\"wife\" data-hsk=\"HSK 2\"><span class=\"si\">妻子</span><span class=\"tr\">妻子</span><rt>qī zi</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"tā\" data-defn=\"she\" data-hsk=\"HSK 1\"><span class=\"si\">她</span><span class=\"tr\">她</span><rt>tā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bèi\" data-defn=\"used to indicate passive voice (placed before the doer of the action like &quot;by&quot; in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes\" data-hsk=\"HSK 3\"><span class=\"si\">被</span><span class=\"tr\">被</span><rt>bèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fā xiàn\" data-defn=\"to notice; to become aware of / to discover; to find; to detect\" data-hsk=\"HSK 3\"><span class=\"si\">发现</span><span class=\"tr\">發現</span><rt>fā xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yú\" data-defn=\"(of time or place) in; at; on / (indicating any indirect relation) to; toward; vis-à-vis; with regard to; for / (indicating a source) from; out of / (used in comparison) than / (used in the passive voice) by\" data-hsk=\"HSK 6\"><span class=\"si\">于</span><span class=\"tr\">於</span><rt>yú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Cháng shā\" data-defn=\"Changsha, the capital city of Hunan Province, China.\" data-hsk=\"\"><span class=\"si\">长沙</span><span class=\"tr\">長沙</span><rt>Cháng shā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Mǎ Wáng duī\" data-defn=\"Mawangdui in Changsha, Hunan, a recent Han dynasty archaeological site\" data-hsk=\"\"><span class=\"si\">马王堆</span><span class=\"tr\">馬王堆</span><rt>Mǎ Wáng duī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Hàn\" data-defn=\"Han ethnic group / Chinese (language) / the Han dynasty (206 BC-220 AD)\" data-hsk=\"\"><span class=\"si\">汉</span><span class=\"tr\">漢</span><rt>Hàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mù\" data-defn=\"grave / tomb / mausoleum\" data-hsk=\"HSK 7-9\"><span class=\"si\">墓</span><span class=\"tr\">墓</span><rt>mù</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"Xīn Zhuī\" data-defn=\"Xin Zhui, the wife of Li Cang (Li Cang&#x27;s consort) from the Western Han period, famously found in the Mawangdui tombs in Changsha.\" data-hsk=\"\"><span class=\"si\">辛追</span><span class=\"tr\">辛追</span><rt>Xīn Zhuī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fū rén\" data-defn=\"lady / madam / Mrs.\" data-hsk=\"HSK 6\"><span class=\"si\">夫人</span><span class=\"tr\">夫人</span><rt>fū rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhī suǒ yǐ\" data-defn=\"(after a noun N and before a predicate P) the reason why N P\" data-hsk=\"HSK 6\"><span class=\"si\">之所以</span><span class=\"tr\">之所以</span><rt>zhī suǒ yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu míng\" data-defn=\"famous / well-known\" data-hsk=\"HSK 3\"><span class=\"si\">有名</span><span class=\"tr\">有名</span><rt>yǒu míng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"indeed (used for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yīn wèi\" data-defn=\"because; owing to; on account of\" data-hsk=\"HSK 2\"><span class=\"si\">因为</span><span class=\"tr\">因為</span><rt>yīn wèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tā de\" data-defn=\"her; hers\" data-hsk=\"\"><span class=\"si\">她的</span><span class=\"tr\">她的</span><rt>tā de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yí tǐ\" data-defn=\"remains (of a dead person)\" data-hsk=\"HSK 7-9\"><span class=\"si\">遗体</span><span class=\"tr\">遺體</span><rt>yí tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎo cún\" data-defn=\"to conserve; to preserve; to keep; to store; (computing) to save (a file etc)\" data-hsk=\"HSK 5\"><span class=\"si\">保存</span><span class=\"tr\">保存</span><rt>bǎo cún</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fēi cháng\" data-defn=\"very; really\" data-hsk=\"HSK 1\"><span class=\"si\">非常</span><span class=\"tr\">非常</span><rt>fēi cháng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wán zhěng\" data-defn=\"complete / intact\" data-hsk=\"HSK 5\"><span class=\"si\">完整</span><span class=\"tr\">完整</span><rt>wán zhěng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zì\" data-defn=\"from; since / naturally; as a matter of course\" data-hsk=\"HSK 4\"><span class=\"si\">自</span><span class=\"tr\">自</span><rt>zì</rt></ruby>1972<ruby class=\"mb-tooltip\" data-py=\"nián\" data-defn=\"year\" data-hsk=\"HSK 1\"><span class=\"si\">年</span><span class=\"tr\">年</span><rt>nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhì\" data-defn=\"to / until\" data-hsk=\"HSK 5\"><span class=\"si\">至</span><span class=\"tr\">至</span><rt>zhì</rt></ruby>1974<ruby class=\"mb-tooltip\" data-py=\"nián\" data-defn=\"year\" data-hsk=\"HSK 1\"><span class=\"si\">年</span><span class=\"tr\">年</span><rt>nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fā jué\" data-defn=\"to excavate / to explore / (fig.) to unearth / to tap into\" data-hsk=\"HSK 7-9\"><span class=\"si\">发掘</span><span class=\"tr\">發掘</span><rt>fā jué</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐ lái\" data-defn=\"since (used after a specified time or event)\" data-hsk=\"HSK 5\"><span class=\"si\">以来</span><span class=\"tr\">以來</span><rt>yǐ lái</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"tā de\" data-defn=\"her; hers\" data-hsk=\"\"><span class=\"si\">她的</span><span class=\"tr\">她的</span><rt>tā de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shī\" data-defn=\"moist / wet\" data-hsk=\"HSK 5\"><span class=\"si\">湿</span><span class=\"tr\">濕</span><rt>shī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shī\" data-defn=\"(literary) to put a corpse on display (after execution)\" data-hsk=\"\"><span class=\"si\">尸</span><span class=\"tr\">尸</span><rt>shī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bèi\" data-defn=\"used to indicate passive voice (placed before the doer of the action like &quot;by&quot; in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes\" data-hsk=\"HSK 3\"><span class=\"si\">被</span><span class=\"tr\">被</span><rt>bèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rèn wéi\" data-defn=\"to believe; to think; to consider; to feel\" data-hsk=\"HSK 3\"><span class=\"si\">认为</span><span class=\"tr\">認為</span><rt>rèn wéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì jiè\" data-defn=\"world\" data-hsk=\"HSK 3\"><span class=\"si\">世界</span><span class=\"tr\">世界</span><rt>shì jiè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shàng\" data-defn=\"(noun suffix) on; above\" data-hsk=\"HSK 1\"><span class=\"si\">上</span><span class=\"tr\">上</span><rt>shàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎo cún\" data-defn=\"to conserve; to preserve; to keep; to store; (computing) to save (a file etc)\" data-hsk=\"HSK 5\"><span class=\"si\">保存</span><span class=\"tr\">保存</span><rt>bǎo cún</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí jiān\" data-defn=\"time\" data-hsk=\"HSK 1\"><span class=\"si\">时间</span><span class=\"tr\">時間</span><rt>shí jiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuì\" data-defn=\"(before an adjective or verb) to the highest degree; (the) most ...; -est\" data-hsk=\"HSK 2\"><span class=\"si\">最</span><span class=\"tr\">最</span><rt>zuì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cháng\" data-defn=\"long\" data-hsk=\"HSK 2\"><span class=\"si\">长</span><span class=\"tr\">長</span><rt>cháng</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"zhuàng tài\" data-defn=\"condition; state; state of affairs\" data-hsk=\"HSK 5\"><span class=\"si\">状态</span><span class=\"tr\">狀態</span><rt>zhuàng tài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuì hǎo\" data-defn=\"best\" data-hsk=\"HSK 3\"><span class=\"si\">最好</span><span class=\"tr\">最好</span><rt>zuì hǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"Xīn Zhuī\" data-defn=\"Xin Zhui, the wife of Li Cang (Li Cang&#x27;s consort) from the Western Han period, famously found in the Mawangdui tombs in Changsha.\" data-hsk=\"\"><span class=\"si\">辛追</span><span class=\"tr\">辛追</span><rt>Xīn Zhuī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fū rén\" data-defn=\"lady / madam / Mrs.\" data-hsk=\"HSK 6\"><span class=\"si\">夫人</span><span class=\"tr\">夫人</span><rt>fū rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chū tǔ\" data-defn=\"to dig up / to appear in an excavation / to come up out of the ground\" data-hsk=\"HSK 7-9\"><span class=\"si\">出土</span><span class=\"tr\">出土</span><rt>chū tǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí\" data-defn=\"when\" data-hsk=\"HSK 2(6)\"><span class=\"si\">时</span><span class=\"tr\">時</span><rt>shí</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"pí fū\" data-defn=\"skin\" data-hsk=\"HSK 4\"><span class=\"si\">皮肤</span><span class=\"tr\">皮膚</span><rt>pí fū</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"tóu fa\" data-defn=\"hair (on the head)\" data-hsk=\"HSK 3\"><span class=\"si\">头发</span><span class=\"tr\">頭髮</span><rt>tóu fa</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǔ guān\" data-defn=\"five sense organs of TCM (nose, eyes, lips, tongue, ears) / facial features\" data-hsk=\"HSK 7-9\"><span class=\"si\">五官</span><span class=\"tr\">五官</span><rt>wǔ guān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fēi cháng\" data-defn=\"very; really\" data-hsk=\"HSK 1\"><span class=\"si\">非常</span><span class=\"tr\">非常</span><rt>fēi cháng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qīng xī\" data-defn=\"clear; distinct\" data-hsk=\"HSK 6\"><span class=\"si\">清晰</span><span class=\"tr\">清晰</span><rt>qīng xī</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"fǎng fú\" data-defn=\"to seem; as if; seemingly\" data-hsk=\"HSK 5\"><span class=\"si\">仿佛</span><span class=\"tr\">彷彿</span><rt>fǎng fú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gāng gāng\" data-defn=\"just recently / just a moment ago\" data-hsk=\"HSK 3\"><span class=\"si\">刚刚</span><span class=\"tr\">剛剛</span><rt>gāng gāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rù\" data-defn=\"to enter; to go into / to join; to become a member of / (bound form) to conform to\" data-hsk=\"HSK 4\"><span class=\"si\">入</span><span class=\"tr\">入</span><rt>rù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zàng\" data-defn=\"to bury (the dead) / to inter\" data-hsk=\"HSK 7-9\"><span class=\"si\">葬</span><span class=\"tr\">葬</span><rt>zàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiǔ\" data-defn=\"(of a period of time) long\" data-hsk=\"HSK 3\"><span class=\"si\">久</span><span class=\"tr\">久</span><rt>jiǔ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"chuàng zào\" data-defn=\"to create / to bring about / to produce / to set (a record)\" data-hsk=\"HSK 5\"><span class=\"si\">创造</span><span class=\"tr\">創造</span><rt>chuàng zào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qiān\" data-defn=\"thousand\" data-hsk=\"HSK 1\"><span class=\"si\">千</span><span class=\"tr\">千</span><rt>qiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"(after a numeral) ... odd\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nián\" data-defn=\"year\" data-hsk=\"HSK 1\"><span class=\"si\">年</span><span class=\"tr\">年</span><rt>nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fǔ\" data-defn=\"decay\" data-hsk=\"\"><span class=\"si\">腐</span><span class=\"tr\">腐</span><rt>fǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qí jì\" data-defn=\"miracle; wonder; marvel\" data-hsk=\"HSK 5\"><span class=\"si\">奇迹</span><span class=\"tr\">奇蹟</span><rt>qí jì</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"chú le\" data-defn=\"apart from; besides; in addition to\" data-hsk=\"HSK 3\"><span class=\"si\">除了</span><span class=\"tr\">除了</span><rt>chú le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yí tǐ\" data-defn=\"remains (of a dead person)\" data-hsk=\"HSK 7-9\"><span class=\"si\">遗体</span><span class=\"tr\">遺體</span><rt>yí tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎo cún\" data-defn=\"to conserve; to preserve; to keep; to store; (computing) to save (a file etc)\" data-hsk=\"HSK 5\"><span class=\"si\">保存</span><span class=\"tr\">保存</span><rt>bǎo cún</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wán hǎo\" data-defn=\"intact / in good condition\" data-hsk=\"HSK 7-9\"><span class=\"si\">完好</span><span class=\"tr\">完好</span><rt>wán hǎo</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"Xīn Zhuī\" data-defn=\"Xin Zhui, the wife of Li Cang (Li Cang&#x27;s consort) from the Western Han period, famously found in the Mawangdui tombs in Changsha.\" data-hsk=\"\"><span class=\"si\">辛追</span><span class=\"tr\">辛追</span><rt>Xīn Zhuī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fū rén\" data-defn=\"lady / madam / Mrs.\" data-hsk=\"HSK 6\"><span class=\"si\">夫人</span><span class=\"tr\">夫人</span><rt>fū rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mù\" data-defn=\"grave / tomb / mausoleum\" data-hsk=\"HSK 7-9\"><span class=\"si\">墓</span><span class=\"tr\">墓</span><rt>mù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhōng\" data-defn=\"within; among; in\" data-hsk=\"HSK 3\"><span class=\"si\">中</span><span class=\"tr\">中</span><rt>zhōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"in addition, also, else, even\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chū tǔ\" data-defn=\"unearthed\" data-hsk=\"HSK 7-9\"><span class=\"si\">出土</span><span class=\"tr\">出土</span><rt>chū tǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà liàng\" data-defn=\"great amount / large quantity / bulk\" data-hsk=\"HSK 4\"><span class=\"si\">大量</span><span class=\"tr\">大量</span><rt>dà liàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhēn guì\" data-defn=\"precious\" data-hsk=\"HSK 5\"><span class=\"si\">珍贵</span><span class=\"tr\">珍貴</span><rt>zhēn guì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wén wù\" data-defn=\"cultural relic / historical relic\" data-hsk=\"HSK 6\"><span class=\"si\">文物</span><span class=\"tr\">文物</span><rt>wén wù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bāo kuò\" data-defn=\"to comprise / to include / to involve / to incorporate / to consist of\" data-hsk=\"HSK 5\"><span class=\"si\">包括</span><span class=\"tr\">包括</span><rt>bāo kuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sī chóu\" data-defn=\"silk (cloth)\" data-hsk=\"HSK 7-9\"><span class=\"si\">丝绸</span><span class=\"tr\">絲綢</span><rt>sī chóu</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"yuè qì\" data-defn=\"musical instrument\" data-hsk=\"HSK 6\"><span class=\"si\">乐器</span><span class=\"tr\">樂器</span><rt>yuè qì</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"zhú jiǎn\" data-defn=\"bamboo slips (used for writing on in ancient times)\" data-hsk=\"\"><span class=\"si\">竹简</span><span class=\"tr\">竹簡</span><rt>zhú jiǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"and so on; etc.; et al. / (used to end an enumeration)\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhè xiē\" data-defn=\"these\" data-hsk=\"HSK 1\"><span class=\"si\">这些</span><span class=\"tr\">這些</span><rt>zhè xiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wén wù\" data-defn=\"cultural relic / historical relic\" data-hsk=\"HSK 6\"><span class=\"si\">文物</span><span class=\"tr\">文物</span><rt>wén wù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tí gōng\" data-defn=\"to offer / to supply / to provide / to furnish\" data-hsk=\"HSK 4\"><span class=\"si\">提供</span><span class=\"tr\">提供</span><rt>tí gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Xī Hàn\" data-defn=\"Western Han Dynasty (206 BC-8 AD)\" data-hsk=\"\"><span class=\"si\">西汉</span><span class=\"tr\">西漢</span><rt>Xī Hàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí qī\" data-defn=\"period / phase\" data-hsk=\"HSK 5\"><span class=\"si\">时期</span><span class=\"tr\">時期</span><rt>shí qī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guì zú\" data-defn=\"lord / nobility / nobleman / noblewoman / aristocrat / aristocracy\" data-hsk=\"HSK 7-9\"><span class=\"si\">贵族</span><span class=\"tr\">貴族</span><rt>guì zú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēng huó\" data-defn=\"life / livelihood\" data-hsk=\"HSK 3\"><span class=\"si\">生活</span><span class=\"tr\">生活</span><rt>shēng huó</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎo guì\" data-defn=\"valuable / precious\" data-hsk=\"HSK 5\"><span class=\"si\">宝贵</span><span class=\"tr\">寶貴</span><rt>bǎo guì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zī liào\" data-defn=\"material / resources / data / information / profile (Internet)\" data-hsk=\"HSK 4\"><span class=\"si\">资料</span><span class=\"tr\">資料</span><rt>zī liào</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"Xīn Zhuī\" data-defn=\"Xin Zhui, the wife of Li Cang (Li Cang&#x27;s consort) from the Western Han period, famously found in the Mawangdui tombs in Changsha.\" data-hsk=\"\"><span class=\"si\">辛追</span><span class=\"tr\">辛追</span><rt>Xīn Zhuī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fū rén\" data-defn=\"lady / madam / Mrs.\" data-hsk=\"HSK 6\"><span class=\"si\">夫人</span><span class=\"tr\">夫人</span><rt>fū rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng wéi\" data-defn=\"to become; to turn into\" data-hsk=\"HSK 4\"><span class=\"si\">成为</span><span class=\"tr\">成為</span><rt>chéng wéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yán jiū\" data-defn=\"to research / to look into\" data-hsk=\"HSK 4\"><span class=\"si\">研究</span><span class=\"tr\">研究</span><rt>yán jiū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Xī Hàn\" data-defn=\"Western Han Dynasty (206 BC-8 AD)\" data-hsk=\"\"><span class=\"si\">西汉</span><span class=\"tr\">西漢</span><rt>Xī Hàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wén huà\" data-defn=\"culture / civilization\" data-hsk=\"HSK 3\"><span class=\"si\">文化</span><span class=\"tr\">文化</span><rt>wén huà</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"fēng sú\" data-defn=\"social custom\" data-hsk=\"HSK 5\"><span class=\"si\">风俗</span><span class=\"tr\">風俗</span><rt>fēng sú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lì shǐ\" data-defn=\"history\" data-hsk=\"HSK 3\"><span class=\"si\">历史</span><span class=\"tr\">歷史</span><rt>lì shǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhòng yào\" data-defn=\"important; significant; major\" data-hsk=\"HSK 3\"><span class=\"si\">重要</span><span class=\"tr\">重要</span><rt>zhòng yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiàn suǒ\" data-defn=\"trail / clues / thread (of a story)\" data-hsk=\"HSK 6\"><span class=\"si\">线索</span><span class=\"tr\">線索</span><rt>xiàn suǒ</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Hú Nán\" data-defn=\"Hunan, a province in south-central China.\" data-hsk=\"\"><span class=\"si\">湖南</span><span class=\"tr\">湖南</span><rt>Hú Nán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bó wù yuàn\" data-defn=\"museum\" data-hsk=\"\"><span class=\"si\">博物院</span><span class=\"tr\">博物院</span><rt>bó wù yuàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fā bù\" data-defn=\"to release / to issue / to announce / to distribute\" data-hsk=\"HSK 5\"><span class=\"si\">发布</span><span class=\"tr\">發布</span><rt>fā bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Xīn Zhuī\" data-defn=\"Xin Zhui, the wife of Li Cang (Li Cang&#x27;s consort) from the Western Han period, famously found in the Mawangdui tombs in Changsha.\" data-hsk=\"\"><span class=\"si\">辛追</span><span class=\"tr\">辛追</span><rt>Xīn Zhuī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fū rén\" data-defn=\"lady / madam / Mrs.\" data-hsk=\"HSK 6\"><span class=\"si\">夫人</span><span class=\"tr\">夫人</span><rt>fū rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>3D<ruby class=\"mb-tooltip\" data-py=\"shù zì\" data-defn=\"digital (electronics etc)\" data-hsk=\"HSK 4\"><span class=\"si\">数字</span><span class=\"tr\">數字</span><rt>shù zì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xíng xiàng\" data-defn=\"image / form / figure / visualization\" data-hsk=\"HSK 5\"><span class=\"si\">形象</span><span class=\"tr\">形象</span><rt>xíng xiàng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xíng xiàng\" data-defn=\"image / form / figure / visualization\" data-hsk=\"HSK 5\"><span class=\"si\">形象</span><span class=\"tr\">形象</span><rt>xíng xiàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bāo kuò\" data-defn=\"to comprise / to include / to involve / to incorporate / to consist of\" data-hsk=\"HSK 5\"><span class=\"si\">包括</span><span class=\"tr\">包括</span><rt>bāo kuò</rt></ruby>35<ruby class=\"mb-tooltip\" data-py=\"suì\" data-defn=\"classifier for years (of age)\" data-hsk=\"HSK 1\"><span class=\"si\">岁</span><span class=\"tr\">歲</span><rt>suì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí\" data-defn=\"when\" data-hsk=\"HSK 2(6)\"><span class=\"si\">时</span><span class=\"tr\">時</span><rt>shí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"quán\" data-defn=\"all / whole / entire / every / complete\" data-hsk=\"HSK 4\"><span class=\"si\">全</span><span class=\"tr\">全</span><rt>quán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēn\" data-defn=\"body / the main part of a structure or body\" data-hsk=\"HSK 4\"><span class=\"si\">身</span><span class=\"tr\">身</span><rt>shēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to sit / to take a seat / to take (a bus, airplane etc) / to bear fruit\" data-hsk=\"HSK 1\"><span class=\"si\">坐</span><span class=\"tr\">坐</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zī\" data-defn=\"beauty / disposition / looks / appearance\" data-hsk=\"\"><span class=\"si\">姿</span><span class=\"tr\">姿</span><rt>zī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎn\" data-defn=\"a register / block of printing / edition / version / page\" data-hsk=\"HSK 6\"><span class=\"si\">版</span><span class=\"tr\">版</span><rt>bǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby>50<ruby class=\"mb-tooltip\" data-py=\"suì\" data-defn=\"classifier for years (of age)\" data-hsk=\"HSK 1\"><span class=\"si\">岁</span><span class=\"tr\">歲</span><rt>suì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuǒ yòu\" data-defn=\"approximately\" data-hsk=\"HSK 4(7-9)\"><span class=\"si\">左右</span><span class=\"tr\">左右</span><rt>zuǒ yòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tóu\" data-defn=\"head / the top / end / beginning or end / chief / boss / side / aspect\" data-hsk=\"HSK 2(3)(5)\"><span class=\"si\">头</span><span class=\"tr\">頭</span><rt>tóu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"ministry / department / section / part / division / troops / board\" data-hsk=\"HSK 4\"><span class=\"si\">部</span><span class=\"tr\">部</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xíng xiàng\" data-defn=\"image / form / figure / visualization\" data-hsk=\"HSK 5\"><span class=\"si\">形象</span><span class=\"tr\">形象</span><rt>xíng xiàng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"huán yuán\" data-defn=\"to restore to the original state / to reconstruct (an event)\" data-hsk=\"HSK 6\"><span class=\"si\">还原</span><span class=\"tr\">還原</span><rt>huán yuán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Xīn Zhuī\" data-defn=\"Xin Zhui, the wife of Li Cang (Li Cang&#x27;s consort) from the Western Han period, famously found in the Mawangdui tombs in Changsha.\" data-hsk=\"\"><span class=\"si\">辛追</span><span class=\"tr\">辛追</span><rt>Xīn Zhuī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fū rén\" data-defn=\"lady / madam / Mrs.\" data-hsk=\"HSK 6\"><span class=\"si\">夫人</span><span class=\"tr\">夫人</span><rt>fū rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"miàn\" data-defn=\"face\" data-hsk=\"HSK 2(5)\"><span class=\"si\">面</span><span class=\"tr\">面</span><rt>miàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"ministry / department / section / part / division / troops / board\" data-hsk=\"HSK 4\"><span class=\"si\">部</span><span class=\"tr\">部</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xì jié\" data-defn=\"details; particulars\" data-hsk=\"HSK 5\"><span class=\"si\">细节</span><span class=\"tr\">細節</span><rt>xì jié</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"tóu fa\" data-defn=\"hair (on the head)\" data-hsk=\"HSK 3\"><span class=\"si\">头发</span><span class=\"tr\">頭髮</span><rt>tóu fa</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"fú shì\" data-defn=\"apparel / clothing and personal adornment\" data-hsk=\"HSK 7-9\"><span class=\"si\">服饰</span><span class=\"tr\">服飾</span><rt>fú shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhuāng róng\" data-defn=\"a look (achieved by applying makeup)\" data-hsk=\"\"><span class=\"si\">妆容</span><span class=\"tr\">妝容</span><rt>zhuāng róng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xíng xiàng\" data-defn=\"image / form / figure / visualization\" data-hsk=\"HSK 5\"><span class=\"si\">形象</span><span class=\"tr\">形象</span><rt>xíng xiàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiāng\" data-defn=\"will / shall\" data-hsk=\"HSK 4\"><span class=\"si\">将</span><span class=\"tr\">將</span><rt>jiāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yòng\" data-defn=\"to use; to make use of; to employ / (coverb) with; using\" data-hsk=\"HSK 3\"><span class=\"si\">用</span><span class=\"tr\">用</span><rt>yòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yú\" data-defn=\"(of time or place) in; at; on / (indicating any indirect relation) to; toward; vis-à-vis; with regard to; for / (indicating a source) from; out of / (used in comparison) than / (used in the passive voice) by\" data-hsk=\"HSK 6\"><span class=\"si\">于</span><span class=\"tr\">於</span><rt>yú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bó wù guǎn\" data-defn=\"museum\" data-hsk=\"HSK 5\"><span class=\"si\">博物馆</span><span class=\"tr\">博物館</span><rt>bó wù guǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dǎo lǎn\" data-defn=\"guide / guided tour / (site) navigator\" data-hsk=\"\"><span class=\"si\">导览</span><span class=\"tr\">導覽</span><rt>dǎo lǎn</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"jiào yù\" data-defn=\"education\" data-hsk=\"HSK 4\"><span class=\"si\">教育</span><span class=\"tr\">教育</span><rt>jiào yù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kè chéng\" data-defn=\"course; academic program\" data-hsk=\"HSK 4\"><span class=\"si\">课程</span><span class=\"tr\">課程</span><rt>kè chéng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"in addition, also, else, even\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě néng\" data-defn=\"might (happen) / maybe / perhaps\" data-hsk=\"HSK 2\"><span class=\"si\">可能</span><span class=\"tr\">可能</span><rt>kě néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chū xiàn\" data-defn=\"to appear / to arise / to emerge / to show up\" data-hsk=\"HSK 4\"><span class=\"si\">出现</span><span class=\"tr\">出現</span><rt>chū xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yóu xì\" data-defn=\"game\" data-hsk=\"HSK 3\"><span class=\"si\">游戏</span><span class=\"tr\">遊戲</span><rt>yóu xì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diàn yǐng\" data-defn=\"movie; film\" data-hsk=\"HSK 1\"><span class=\"si\">电影</span><span class=\"tr\">電影</span><rt>diàn yǐng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhōng\" data-defn=\"within; among; in\" data-hsk=\"HSK 3\"><span class=\"si\">中</span><span class=\"tr\">中</span><rt>zhōng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bāng zhù\" data-defn=\"to help; to assist\" data-hsk=\"HSK 3\"><span class=\"si\">帮助</span><span class=\"tr\">幫助</span><rt>bāng zhù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chuán bō\" data-defn=\"to disseminate; to propagate; to spread\" data-hsk=\"HSK 5\"><span class=\"si\">传播</span><span class=\"tr\">傳播</span><rt>chuán bō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Xī Hàn\" data-defn=\"Western Han Dynasty (206 BC-8 AD)\" data-hsk=\"\"><span class=\"si\">西汉</span><span class=\"tr\">西漢</span><rt>Xī Hàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wén huà\" data-defn=\"culture / civilization\" data-hsk=\"HSK 3\"><span class=\"si\">文化</span><span class=\"tr\">文化</span><rt>wén huà</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zhè yàng\" data-defn=\"this way; like this; so\" data-hsk=\"HSK 2\"><span class=\"si\">这样</span><span class=\"tr\">這樣</span><rt>zhè yàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù jǐn\" data-defn=\"not just; not limited to / (as a correlative conjunction) not only (..., but also ...)\" data-hsk=\"HSK 4\"><span class=\"si\">不仅</span><span class=\"tr\">不僅</span><rt>bù jǐn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bāng zhù\" data-defn=\"to help; to assist\" data-hsk=\"HSK 3\"><span class=\"si\">帮助</span><span class=\"tr\">幫助</span><rt>bāng zhù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guān zhòng\" data-defn=\"spectators; audience; visitors (to an exhibition etc)\" data-hsk=\"HSK 4\"><span class=\"si\">观众</span><span class=\"tr\">觀眾</span><rt>guān zhòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gèng\" data-defn=\"more / even more / further / still / still more\" data-hsk=\"HSK 3\"><span class=\"si\">更</span><span class=\"tr\">更</span><rt>gèng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēng dòng\" data-defn=\"(of descriptions, writing etc) vivid; lively\" data-hsk=\"HSK 5\"><span class=\"si\">生动</span><span class=\"tr\">生動</span><rt>shēng dòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"-ly / structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct\" data-hsk=\"HSK 2\"><span class=\"si\">地</span><span class=\"tr\">地</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎo jiě\" data-defn=\"to understand / to realize / to find out\" data-hsk=\"HSK 3\"><span class=\"si\">了解</span><span class=\"tr\">瞭解</span><rt>liǎo jiě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Xī Hàn\" data-defn=\"Western Han Dynasty (206 BC-8 AD)\" data-hsk=\"\"><span class=\"si\">西汉</span><span class=\"tr\">西漢</span><rt>Xī Hàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lì shǐ\" data-defn=\"history\" data-hsk=\"HSK 3\"><span class=\"si\">历史</span><span class=\"tr\">歷史</span><rt>lì shǐ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"in addition, also, else, even\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǔ\" data-defn=\"(formal) with; from (marking the other participant in an interaction, comparison, or contrast)\" data-hsk=\"HSK 4\"><span class=\"si\">与</span><span class=\"tr\">與</span><rt>yǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiàn dài\" data-defn=\"modern times / modern age / modern era\" data-hsk=\"HSK 5\"><span class=\"si\">现代</span><span class=\"tr\">現代</span><rt>xiàn dài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn xíng\" data-defn=\"(of people) to carry out; to conduct (an investigation or discussion etc)\" data-hsk=\"HSK 4\"><span class=\"si\">进行</span><span class=\"tr\">進行</span><rt>jìn xíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hù dòng\" data-defn=\"to interact\" data-hsk=\"HSK 5\"><span class=\"si\">互动</span><span class=\"tr\">互動</span><rt>hù dòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiāo liú\" data-defn=\"communication / interaction / to have social contact (with sb)\" data-hsk=\"HSK 4\"><span class=\"si\">交流</span><span class=\"tr\">交流</span><rt>jiāo liú</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Xīn Zhuī\" data-defn=\"Xin Zhui, the wife of Li Cang (Li Cang&#x27;s consort) from the Western Han period, famously found in the Mawangdui tombs in Changsha.\" data-hsk=\"\"><span class=\"si\">辛追</span><span class=\"tr\">辛追</span><rt>Xīn Zhuī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fū rén\" data-defn=\"lady / madam / Mrs.\" data-hsk=\"HSK 6\"><span class=\"si\">夫人</span><span class=\"tr\">夫人</span><rt>fū rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù jǐn\" data-defn=\"not just; not limited to / (as a correlative conjunction) not only (..., but also ...)\" data-hsk=\"HSK 4\"><span class=\"si\">不仅</span><span class=\"tr\">不僅</span><rt>bù jǐn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèi\" data-defn=\"classifier for people (honorific)\" data-hsk=\"HSK 2\"><span class=\"si\">位</span><span class=\"tr\">位</span><rt>wèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lián jiē\" data-defn=\"to link; to join; to connect\" data-hsk=\"HSK 5\"><span class=\"si\">连接</span><span class=\"tr\">連接</span><rt>lián jiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǔ\" data-defn=\"ancient / old\" data-hsk=\"HSK 5\"><span class=\"si\">古</span><span class=\"tr\">古</span><rt>gǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jīn\" data-defn=\"now / the present time\" data-hsk=\"\"><span class=\"si\">今</span><span class=\"tr\">今</span><rt>jīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhòng yào\" data-defn=\"important; significant; major\" data-hsk=\"HSK 3\"><span class=\"si\">重要</span><span class=\"tr\">重要</span><rt>zhòng yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén wù\" data-defn=\"person; personage; figure (esp. sb of importance) / character (in a play, novel etc) / (genre of traditional Chinese painting) figure painting\" data-hsk=\"HSK 5\"><span class=\"si\">人物</span><span class=\"tr\">人物</span><rt>rén wù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"gèng\" data-defn=\"more / even more / further / still / still more\" data-hsk=\"HSK 3\"><span class=\"si\">更</span><span class=\"tr\">更</span><rt>gèng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wén huà\" data-defn=\"culture / civilization\" data-hsk=\"HSK 3\"><span class=\"si\">文化</span><span class=\"tr\">文化</span><rt>wén huà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǔ\" data-defn=\"(formal) and; together with (linking parallel nouns, verbs, or phrases)\" data-hsk=\"HSK 4\"><span class=\"si\">与</span><span class=\"tr\">與</span><rt>yǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kē jì\" data-defn=\"science and technology\" data-hsk=\"HSK 4\"><span class=\"si\">科技</span><span class=\"tr\">科技</span><rt>kē jì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng gōng\" data-defn=\"successful; fruitful\" data-hsk=\"HSK 4\"><span class=\"si\">成功</span><span class=\"tr\">成功</span><rt>chéng gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jié hé\" data-defn=\"to combine / to link / to integrate\" data-hsk=\"HSK 5\"><span class=\"si\">结合</span><span class=\"tr\">結合</span><rt>jié hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lì zi\" data-defn=\"case / (for) instance / example\" data-hsk=\"HSK 4\"><span class=\"si\">例子</span><span class=\"tr\">例子</span><rt>lì zi</rt></ruby>。"
+  ],
+  "english_paragraphs": [
+    "Mrs. Xin Zhui was the wife of Li Cang, the Prime Minister of Changsha in the Western Han Dynasty. She was found in the Mawangdui Han Tomb in Changsha. The reason why Mrs. Xin Zhui is famous is that her body is very well preserved. Since its excavation from 1972 to 1974, her wet corpse is considered to be the longest preserved and in the best condition in the world. When Mrs. Xin Zhui was unearthed, her skin, hair and facial features were all very clear, as if she had just been buried and had created a miracle of being incorruptible for more than two thousand years.",
+    "In addition to the well-preserved remains, a large number of precious cultural relics were unearthed from Mrs. Xin Zhui's tomb, including silk, musical instruments, bamboo slips, etc. These cultural relics provide valuable information on the life of the nobles during the Western Han Dynasty. Mrs. Xin Zhui has become an important clue for studying the culture, customs and history of the Western Han Dynasty.",
+    "Hunan Museum released a 3D digital human image of Mrs. Xin Zhui. This image includes a full-body sitting version when she was 35 years old and a head image when she was about 50 years old, restoring Mrs. Xin Zhui’s facial details, hair, clothing and makeup. This image will be used in museum tours, educational courses, and may also appear in games and movies to help spread Western Han culture. This will not only help the audience understand the history of the Western Han Dynasty more vividly, but also allow them to interact with modern people.",
+    "Mrs. Xin Zhui is not only an important figure connecting ancient and modern times, but also an example of the successful combination of culture and technology."
+  ],
+  "simplified_full": "辛追夫人是西汉长沙国丞相利苍的妻子，她被发现于长沙的马王堆汉墓。辛追夫人之所以有名，是因为她的遗体保存非常完整。自1972年至1974年发掘以来，她的湿尸被认为是世界上保存时间最长、状态最好的。辛追夫人出土时，皮肤、头发和五官都非常清晰，仿佛刚刚入葬不久，创造了两千多年不腐的奇迹。\n\n除了遗体保存完好，辛追夫人的墓中还出土了大量珍贵的文物，包括丝绸、乐器、竹简等，这些文物提供了西汉时期贵族生活的宝贵资料。辛追夫人成为研究西汉文化、风俗和历史的重要线索。\n\n湖南博物院发布了辛追夫人的3D数字人形象。这一形象包括35岁时的全身坐姿版和50岁左右的头部形象，还原了辛追夫人的面部细节、头发、服饰和妆容。这个形象将用于博物馆导览、教育课程，还可能出现在游戏和电影中，帮助传播西汉文化。这样不仅可以帮助观众更生动地了解西汉历史，还可以与现代人进行互动交流。\n\n辛追夫人不仅是一位连接古今的重要人物，更是文化与科技成功结合的例子。",
+  "traditional_full": "辛追夫人是西漢長沙國丞相利蒼的妻子，她被發現於長沙的馬王堆漢墓。辛追夫人之所以有名，是因為她的遺體保存非常完整。自1972年至1974年發掘以來，她的濕尸被認為是世界上保存時間最長、狀態最好的。辛追夫人出土時，皮膚、頭髮和五官都非常清晰，彷彿剛剛入葬不久，創造了兩千多年不腐的奇蹟。\n\n除了遺體保存完好，辛追夫人的墓中還出土了大量珍貴的文物，包括絲綢、樂器、竹簡等，這些文物提供了西漢時期貴族生活的寶貴資料。辛追夫人成為研究西漢文化、風俗和歷史的重要線索。\n\n湖南博物院發布了辛追夫人的3D數字人形象。這一形象包括35歲時的全身坐姿版和50歲左右的頭部形象，還原了辛追夫人的面部細節、頭髮、服飾和妝容。這個形象將用於博物館導覽、教育課程，還可能出現在遊戲和電影中，幫助傳播西漢文化。這樣不僅可以幫助觀眾更生動地瞭解西漢歷史，還可以與現代人進行互動交流。\n\n辛追夫人不僅是一位連接古今的重要人物，更是文化與科技成功結合的例子。",
+  "pinyin_full": "Xīn Zhuī fū rén shì Xī Hàn Cháng shā guó chéng xiàng Lì Cāng de qī zi， tā bèi fā xiàn yú Cháng shā de Mǎ Wáng duī Hàn mù。 Xīn Zhuī fū rén zhī suǒ yǐ yǒu míng， shì yīn wèi tā de yí tǐ bǎo cún fēi cháng wán zhěng。 zì 1972 nián zhì 1974 nián fā jué yǐ lái， tā de shī shī bèi rèn wéi shì shì jiè shàng bǎo cún shí jiān zuì cháng、 zhuàng tài zuì hǎo de。 Xīn Zhuī fū rén chū tǔ shí， pí fū、 tóu fa hé wǔ guān dōu fēi cháng qīng xī， fǎng fú gāng gāng rù zàng bù jiǔ， chuàng zào le liǎng qiān duō nián bù fǔ de qí jì。\n\nchú le yí tǐ bǎo cún wán hǎo， Xīn Zhuī fū rén de mù zhōng hái chū tǔ le dà liàng zhēn guì de wén wù， bāo kuò sī chóu、 yuè qì、 zhú jiǎn děng， zhè xiē wén wù tí gōng le Xī Hàn shí qī guì zú shēng huó de bǎo guì zī liào。 Xīn Zhuī fū rén chéng wéi yán jiū Xī Hàn wén huà、 fēng sú hé lì shǐ de zhòng yào xiàn suǒ。\n\nHú Nán bó wù yuàn fā bù le Xīn Zhuī fū rén de 3D shù zì rén xíng xiàng。 zhè yī xíng xiàng bāo kuò 35 suì shí de quán shēn zuò zī bǎn hé 50 suì zuǒ yòu de tóu bù xíng xiàng， huán yuán le Xīn Zhuī fū rén de miàn bù xì jié、 tóu fa、 fú shì hé zhuāng róng。 zhè gè xíng xiàng jiāng yòng yú bó wù guǎn dǎo lǎn、 jiào yù kè chéng， hái kě néng chū xiàn zài yóu xì hé diàn yǐng zhōng， bāng zhù chuán bō Xī Hàn wén huà。 zhè yàng bù jǐn kě yǐ bāng zhù guān zhòng gèng shēng dòng de liǎo jiě Xī Hàn lì shǐ， hái kě yǐ yǔ xiàn dài rén jìn xíng hù dòng jiāo liú。\n\nXīn Zhuī fū rén bù jǐn shì yī wèi lián jiē gǔ jīn de zhòng yào rén wù， gèng shì wén huà yǔ kē jì chéng gōng jié hé de lì zi。",
+  "english_full": "Mrs. Xin Zhui was the wife of Li Cang, the Prime Minister of Changsha in the Western Han Dynasty. She was found in the Mawangdui Han Tomb in Changsha. The reason why Mrs. Xin Zhui is famous is that her body is very well preserved. Since its excavation from 1972 to 1974, her wet corpse is considered to be the longest preserved and in the best condition in the world. When Mrs. Xin Zhui was unearthed, her skin, hair and facial features were all very clear, as if she had just been buried and had created a miracle of being incorruptible for more than two thousand years.\n\nIn addition to the well-preserved remains, a large number of precious cultural relics were unearthed from Mrs. Xin Zhui's tomb, including silk, musical instruments, bamboo slips, etc. These cultural relics provide valuable information on the life of the nobles during the Western Han Dynasty. Mrs. Xin Zhui has become an important clue for studying the culture, customs and history of the Western Han Dynasty.\n\nHunan Museum released a 3D digital human image of Mrs. Xin Zhui. This image includes a full-body sitting version when she was 35 years old and a head image when she was about 50 years old, restoring Mrs. Xin Zhui’s facial details, hair, clothing and makeup. This image will be used in museum tours, educational courses, and may also appear in games and movies to help spread Western Han culture. This will not only help the audience understand the history of the Western Han Dynasty more vividly, but also allow them to interact with modern people.\n\nMrs. Xin Zhui is not only an important figure connecting ancient and modern times, but also an example of the successful combination of culture and technology.",
+  "vocabulary": [
+    {
+      "word": "辛追",
+      "pinyin": "Xīn Zhuī",
+      "translation": "Xin Zhui, the wife of Li Cang (Li Cang's consort) from the Western Han period, famously found in the Mawangdui tombs in Changsha.",
+      "hsk": ""
+    },
+    {
+      "word": "夫人",
+      "pinyin": "fū rén",
+      "translation": "lady / madam / Mrs.",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "是",
+      "pinyin": "shì",
+      "translation": "to be (followed by substantives only)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "西汉",
+      "pinyin": "Xī Hàn",
+      "translation": "Western Han Dynasty (206 BC-8 AD)",
+      "hsk": ""
+    },
+    {
+      "word": "长沙",
+      "pinyin": "Cháng shā",
+      "translation": "Changsha, the capital city of Hunan Province, China.",
+      "hsk": ""
+    },
+    {
+      "word": "国",
+      "pinyin": "guó",
+      "translation": "country; nation; state",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "丞相",
+      "pinyin": "chéng xiàng",
+      "translation": "the most senior minister of many kingdoms or dynasties (with varying roles) / prime minister",
+      "hsk": ""
+    },
+    {
+      "word": "利苍",
+      "pinyin": "Lì Cāng",
+      "translation": "Li Cang, the Chancellor of Changsha Kingdom in the Western Han dynasty; husband of Lady Xin Zhui.",
+      "hsk": ""
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "translation": "possessive particle (of; 's) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "妻子",
+      "pinyin": "qī zi",
+      "translation": "wife",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "她",
+      "pinyin": "tā",
+      "translation": "she",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "被",
+      "pinyin": "bèi",
+      "translation": "used to indicate passive voice (placed before the doer of the action like \"by\" in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "发现",
+      "pinyin": "fā xiàn",
+      "translation": "to notice; to become aware of / to discover; to find; to detect",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "于",
+      "pinyin": "yú",
+      "translation": "(of time or place) in; at; on / (indicating any indirect relation) to; toward; vis-à-vis; with regard to; for / (indicating a source) from; out of / (used in comparison) than / (used in the passive voice) by",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "马王堆",
+      "pinyin": "Mǎ Wáng duī",
+      "translation": "Mawangdui in Changsha, Hunan, a recent Han dynasty archaeological site",
+      "hsk": ""
+    },
+    {
+      "word": "汉",
+      "pinyin": "Hàn",
+      "translation": "Han ethnic group / Chinese (language) / the Han dynasty (206 BC-220 AD)",
+      "hsk": ""
+    },
+    {
+      "word": "墓",
+      "pinyin": "mù",
+      "translation": "grave / tomb / mausoleum",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "之所以",
+      "pinyin": "zhī suǒ yǐ",
+      "translation": "(after a noun N and before a predicate P) the reason why N P",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "有名",
+      "pinyin": "yǒu míng",
+      "translation": "famous / well-known",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "因为",
+      "pinyin": "yīn wèi",
+      "translation": "because; owing to; on account of",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "她的",
+      "pinyin": "tā de",
+      "translation": "her; hers",
+      "hsk": ""
+    },
+    {
+      "word": "遗体",
+      "pinyin": "yí tǐ",
+      "translation": "remains (of a dead person)",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "保存",
+      "pinyin": "bǎo cún",
+      "translation": "to conserve; to preserve; to keep; to store; (computing) to save (a file etc)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "非常",
+      "pinyin": "fēi cháng",
+      "translation": "very; really",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "完整",
+      "pinyin": "wán zhěng",
+      "translation": "complete / intact",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "自",
+      "pinyin": "zì",
+      "translation": "from; since / naturally; as a matter of course",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "年",
+      "pinyin": "nián",
+      "translation": "year",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "至",
+      "pinyin": "zhì",
+      "translation": "to / until",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "发掘",
+      "pinyin": "fā jué",
+      "translation": "to excavate / to explore / (fig.) to unearth / to tap into",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "以来",
+      "pinyin": "yǐ lái",
+      "translation": "since (used after a specified time or event)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "湿",
+      "pinyin": "shī",
+      "translation": "moist / wet",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "尸",
+      "pinyin": "shī",
+      "translation": "(literary) to put a corpse on display (after execution)",
+      "hsk": ""
+    },
+    {
+      "word": "认为",
+      "pinyin": "rèn wéi",
+      "translation": "to believe; to think; to consider; to feel",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "世界",
+      "pinyin": "shì jiè",
+      "translation": "world",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "上",
+      "pinyin": "shàng",
+      "translation": "(noun suffix) on; above",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "时间",
+      "pinyin": "shí jiān",
+      "translation": "time",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "最",
+      "pinyin": "zuì",
+      "translation": "(before an adjective or verb) to the highest degree; (the) most ...; -est",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "长",
+      "pinyin": "cháng",
+      "translation": "long",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "状态",
+      "pinyin": "zhuàng tài",
+      "translation": "condition; state; state of affairs",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "最好",
+      "pinyin": "zuì hǎo",
+      "translation": "best",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "出土",
+      "pinyin": "chū tǔ",
+      "translation": "to dig up / to appear in an excavation / to come up out of the ground",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "时",
+      "pinyin": "shí",
+      "translation": "when",
+      "hsk": "HSK 2(6)"
+    },
+    {
+      "word": "皮肤",
+      "pinyin": "pí fū",
+      "translation": "skin",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "头发",
+      "pinyin": "tóu fa",
+      "translation": "hair (on the head)",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "translation": "and; together with",
+      "hsk": "HSK 1(7-9)"
+    },
+    {
+      "word": "五官",
+      "pinyin": "wǔ guān",
+      "translation": "five sense organs of TCM (nose, eyes, lips, tongue, ears) / facial features",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "都",
+      "pinyin": "dōu",
+      "translation": "all; both; entirely",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "清晰",
+      "pinyin": "qīng xī",
+      "translation": "clear; distinct",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "仿佛",
+      "pinyin": "fǎng fú",
+      "translation": "to seem; as if; seemingly",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "刚刚",
+      "pinyin": "gāng gāng",
+      "translation": "just recently / just a moment ago",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "入",
+      "pinyin": "rù",
+      "translation": "to enter; to go into / to join; to become a member of / (bound form) to conform to",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "葬",
+      "pinyin": "zàng",
+      "translation": "to bury (the dead) / to inter",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "不",
+      "pinyin": "bù",
+      "translation": "no; not so",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "久",
+      "pinyin": "jiǔ",
+      "translation": "(of a period of time) long",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "创造",
+      "pinyin": "chuàng zào",
+      "translation": "to create / to bring about / to produce / to set (a record)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "translation": "(completed action marker) / (modal particle indicating change of state, situation now)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "两",
+      "pinyin": "liǎng",
+      "translation": "two / both / some / a few",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "千",
+      "pinyin": "qiān",
+      "translation": "thousand",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "多",
+      "pinyin": "duō",
+      "translation": "(after a numeral) ... odd",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "腐",
+      "pinyin": "fǔ",
+      "translation": "decay",
+      "hsk": ""
+    },
+    {
+      "word": "奇迹",
+      "pinyin": "qí jì",
+      "translation": "miracle; wonder; marvel",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "除了",
+      "pinyin": "chú le",
+      "translation": "apart from; besides; in addition to",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "完好",
+      "pinyin": "wán hǎo",
+      "translation": "intact / in good condition",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "中",
+      "pinyin": "zhōng",
+      "translation": "within; among; in",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "还",
+      "pinyin": "hái",
+      "translation": "in addition, also, else, even",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "大量",
+      "pinyin": "dà liàng",
+      "translation": "great amount / large quantity / bulk",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "珍贵",
+      "pinyin": "zhēn guì",
+      "translation": "precious",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "文物",
+      "pinyin": "wén wù",
+      "translation": "cultural relic / historical relic",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "包括",
+      "pinyin": "bāo kuò",
+      "translation": "to comprise / to include / to involve / to incorporate / to consist of",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "丝绸",
+      "pinyin": "sī chóu",
+      "translation": "silk (cloth)",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "乐器",
+      "pinyin": "yuè qì",
+      "translation": "musical instrument",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "竹简",
+      "pinyin": "zhú jiǎn",
+      "translation": "bamboo slips (used for writing on in ancient times)",
+      "hsk": ""
+    },
+    {
+      "word": "等",
+      "pinyin": "děng",
+      "translation": "and so on; etc.; et al. / (used to end an enumeration)",
+      "hsk": "HSK 2(4)(5)"
+    },
+    {
+      "word": "这些",
+      "pinyin": "zhè xiē",
+      "translation": "these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "提供",
+      "pinyin": "tí gōng",
+      "translation": "to offer / to supply / to provide / to furnish",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "时期",
+      "pinyin": "shí qī",
+      "translation": "period / phase",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "贵族",
+      "pinyin": "guì zú",
+      "translation": "lord / nobility / nobleman / noblewoman / aristocrat / aristocracy",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "生活",
+      "pinyin": "shēng huó",
+      "translation": "life / livelihood",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "宝贵",
+      "pinyin": "bǎo guì",
+      "translation": "valuable / precious",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "资料",
+      "pinyin": "zī liào",
+      "translation": "material / resources / data / information / profile (Internet)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "成为",
+      "pinyin": "chéng wéi",
+      "translation": "to become; to turn into",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "研究",
+      "pinyin": "yán jiū",
+      "translation": "to research / to look into",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "文化",
+      "pinyin": "wén huà",
+      "translation": "culture / civilization",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "风俗",
+      "pinyin": "fēng sú",
+      "translation": "social custom",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "历史",
+      "pinyin": "lì shǐ",
+      "translation": "history",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "重要",
+      "pinyin": "zhòng yào",
+      "translation": "important; significant; major",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "线索",
+      "pinyin": "xiàn suǒ",
+      "translation": "trail / clues / thread (of a story)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "湖南",
+      "pinyin": "Hú Nán",
+      "translation": "Hunan, a province in south-central China.",
+      "hsk": ""
+    },
+    {
+      "word": "博物院",
+      "pinyin": "bó wù yuàn",
+      "translation": "museum",
+      "hsk": ""
+    },
+    {
+      "word": "发布",
+      "pinyin": "fā bù",
+      "translation": "to release / to issue / to announce / to distribute",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "数字",
+      "pinyin": "shù zì",
+      "translation": "digital (electronics etc)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "人",
+      "pinyin": "rén",
+      "translation": "person; people",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "形象",
+      "pinyin": "xíng xiàng",
+      "translation": "image / form / figure / visualization",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "这",
+      "pinyin": "zhè",
+      "translation": "this; these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "translation": "one / single / a (article)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "岁",
+      "pinyin": "suì",
+      "translation": "classifier for years (of age)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "全",
+      "pinyin": "quán",
+      "translation": "all / whole / entire / every / complete",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "身",
+      "pinyin": "shēn",
+      "translation": "body / the main part of a structure or body",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "坐",
+      "pinyin": "zuò",
+      "translation": "to sit / to take a seat / to take (a bus, airplane etc) / to bear fruit",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "姿",
+      "pinyin": "zī",
+      "translation": "beauty / disposition / looks / appearance",
+      "hsk": ""
+    },
+    {
+      "word": "版",
+      "pinyin": "bǎn",
+      "translation": "a register / block of printing / edition / version / page",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "左右",
+      "pinyin": "zuǒ yòu",
+      "translation": "approximately",
+      "hsk": "HSK 4(7-9)"
+    },
+    {
+      "word": "头",
+      "pinyin": "tóu",
+      "translation": "head / the top / end / beginning or end / chief / boss / side / aspect",
+      "hsk": "HSK 2(3)(5)"
+    },
+    {
+      "word": "部",
+      "pinyin": "bù",
+      "translation": "ministry / department / section / part / division / troops / board",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "还原",
+      "pinyin": "huán yuán",
+      "translation": "to restore to the original state / to reconstruct (an event)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "面",
+      "pinyin": "miàn",
+      "translation": "face",
+      "hsk": "HSK 2(5)"
+    },
+    {
+      "word": "细节",
+      "pinyin": "xì jié",
+      "translation": "details; particulars",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "服饰",
+      "pinyin": "fú shì",
+      "translation": "apparel / clothing and personal adornment",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "妆容",
+      "pinyin": "zhuāng róng",
+      "translation": "a look (achieved by applying makeup)",
+      "hsk": ""
+    },
+    {
+      "word": "个",
+      "pinyin": "gè",
+      "translation": "classifier for people or objects in general",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "将",
+      "pinyin": "jiāng",
+      "translation": "will / shall",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "用",
+      "pinyin": "yòng",
+      "translation": "to use; to make use of; to employ / (coverb) with; using",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "博物馆",
+      "pinyin": "bó wù guǎn",
+      "translation": "museum",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "导览",
+      "pinyin": "dǎo lǎn",
+      "translation": "guide / guided tour / (site) navigator",
+      "hsk": ""
+    },
+    {
+      "word": "教育",
+      "pinyin": "jiào yù",
+      "translation": "education",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "课程",
+      "pinyin": "kè chéng",
+      "translation": "course; academic program",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "可能",
+      "pinyin": "kě néng",
+      "translation": "might (happen) / maybe / perhaps",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "出现",
+      "pinyin": "chū xiàn",
+      "translation": "to appear / to arise / to emerge / to show up",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "translation": "(of sb or sth) to be (located) at",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "游戏",
+      "pinyin": "yóu xì",
+      "translation": "game",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "电影",
+      "pinyin": "diàn yǐng",
+      "translation": "movie; film",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "帮助",
+      "pinyin": "bāng zhù",
+      "translation": "to help; to assist",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "传播",
+      "pinyin": "chuán bō",
+      "translation": "to disseminate; to propagate; to spread",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "这样",
+      "pinyin": "zhè yàng",
+      "translation": "this way; like this; so",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "不仅",
+      "pinyin": "bù jǐn",
+      "translation": "not just; not limited to / (as a correlative conjunction) not only (..., but also ...)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "可以",
+      "pinyin": "kě yǐ",
+      "translation": "can / may / possible / able to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "观众",
+      "pinyin": "guān zhòng",
+      "translation": "spectators; audience; visitors (to an exhibition etc)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "更",
+      "pinyin": "gèng",
+      "translation": "more / even more / further / still / still more",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "生动",
+      "pinyin": "shēng dòng",
+      "translation": "(of descriptions, writing etc) vivid; lively",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "地",
+      "pinyin": "de",
+      "translation": "-ly / structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "了解",
+      "pinyin": "liǎo jiě",
+      "translation": "to understand / to realize / to find out",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "与",
+      "pinyin": "yǔ",
+      "translation": "(formal) with; from (marking the other participant in an interaction, comparison, or contrast)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "现代",
+      "pinyin": "xiàn dài",
+      "translation": "modern times / modern age / modern era",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "进行",
+      "pinyin": "jìn xíng",
+      "translation": "(of people) to carry out; to conduct (an investigation or discussion etc)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "互动",
+      "pinyin": "hù dòng",
+      "translation": "to interact",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "交流",
+      "pinyin": "jiāo liú",
+      "translation": "communication / interaction / to have social contact (with sb)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "位",
+      "pinyin": "wèi",
+      "translation": "classifier for people (honorific)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "连接",
+      "pinyin": "lián jiē",
+      "translation": "to link; to join; to connect",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "古",
+      "pinyin": "gǔ",
+      "translation": "ancient / old",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "今",
+      "pinyin": "jīn",
+      "translation": "now / the present time",
+      "hsk": ""
+    },
+    {
+      "word": "人物",
+      "pinyin": "rén wù",
+      "translation": "person; personage; figure (esp. sb of importance) / character (in a play, novel etc) / (genre of traditional Chinese painting) figure painting",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "科技",
+      "pinyin": "kē jì",
+      "translation": "science and technology",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "成功",
+      "pinyin": "chéng gōng",
+      "translation": "successful; fruitful",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "结合",
+      "pinyin": "jié hé",
+      "translation": "to combine / to link / to integrate",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "例子",
+      "pinyin": "lì zi",
+      "translation": "case / (for) instance / example",
+      "hsk": "HSK 4"
+    }
+  ]
+}

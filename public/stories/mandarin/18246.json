@@ -1,0 +1,907 @@
+{
+  "id": 18246,
+  "title": "Social media and depression",
+  "slug": "social-media-and-depression",
+  "url": "/story/social-media-and-depression",
+  "date": "2024-08-15T13:06:17",
+  "level": "Advanced",
+  "categories": [
+    "Advanced"
+  ],
+  "tags": [
+    "Lifestyle",
+    "HSK6"
+  ],
+  "hsk_tags": [
+    "HSK6"
+  ],
+  "audio_url": "/audio/mandarin/18246_social-media-and-depression.mp3",
+  "original_audio_url": "https://traffic.libsyn.com/secure/learnchinese/6129.mp3",
+  "simplified_paragraphs": [
+    "社交媒体是否让孩子们变得不幸福？越来越多的研究表明，使用社交媒体与抑郁之间存在某种关联。研究显示，经常使用Instagram、Facebook等平台的青少年，患抑郁症的比例高于那些不常使用的孩子。",
+    "从2010年到2015年，青少年的抑郁症状增加了33%，女生的自杀率上升了65%。这段时间智能手机的普及，使得青少年更多地通过社交媒体进行互动，减少了面对面的交流。",
+    "专家认为，社交媒体上的人际关系无法提供足够的情感价值，浅层次的关系容易导致孤独感和漂泊感。虽然有些孤独的青少年通过社交媒体找到情感支持，但整体来看，社交媒体对大多数人的心理健康影响较为负面。",
+    "此外，使用社交媒体还可能导致自我评价下降、注意力分散、缺乏锻炼和睡眠不足等问题。这些因素共同作用，进一步加剧了青少年的心理健康问题。",
+    "家长可以通过定期检查孩子的手机使用情况，平衡线上和线下的社交活动，限制睡前使用手机等措施来减少社交媒体的负面影响。关注孩子的行为和情绪变化，必要时寻求心理医生的帮助，以确保孩子的心理健康。"
+  ],
+  "traditional_paragraphs": [
+    "社交媒體是否讓孩子們變得不幸福？越來越多的研究表明，使用社交媒體與抑鬱之間存在某種關聯。研究顯示，經常使用Instagram、Facebook等平臺的青少年，患抑鬱症的比例高於那些不常使用的孩子。",
+    "從2010年到2015年，青少年的抑鬱症狀增加了33%，女生的自殺率上升了65%。這段時間智能手機的普及，使得青少年更多地通過社交媒體進行互動，減少了面對面的交流。",
+    "專家認為，社交媒體上的人際關係無法提供足夠的情感價值，淺層次的關係容易導致孤獨感和漂泊感。雖然有些孤獨的青少年通過社交媒體找到情感支持，但整體來看，社交媒體對大多數人的心理健康影響較為負面。",
+    "此外，使用社交媒體還可能導致自我評價下降、注意力分散、缺乏鍛鍊和睡眠不足等問題。這些因素共同作用，進一步加劇了青少年的心理健康問題。",
+    "家長可以通過定期檢查孩子的手機使用情況，平衡線上和線下的社交活動，限制睡前使用手機等措施來減少社交媒體的負面影響。關注孩子的行為和情緒變化，必要時尋求心理醫生的幫助，以確保孩子的心理健康。"
+  ],
+  "pinyin_paragraphs": [
+    "shè jiāo méi tǐ shì fǒu ràng hái zi men biàn de bù xìng fú？ yuè lái yuè duō de yán jiū biǎo míng， shǐ yòng shè jiāo méi tǐ yǔ yì yù zhī jiān cún zài mǒu zhǒng guān lián。 yán jiū xiǎn shì， jīng cháng shǐ yòng Instagram、Facebook děng píng tái de qīng shào nián， huàn yì yù zhèng de bǐ lì gāo yú nà xiē bù cháng shǐ yòng de hái zi。",
+    "cóng 2010 nián dào 2015 nián， qīng shào nián de yì yù zhèng zhuàng zēng jiā le 33%， nǚ shēng de zì shā lǜ shàng shēng le 65%。 zhè duàn shí jiān zhì néng shǒu jī de pǔ jí， shǐ de qīng shào nián gèng duō de tōng guò shè jiāo méi tǐ jìn xíng hù dòng， jiǎn shǎo le miàn duì miàn de jiāo liú。",
+    "zhuān jiā rèn wéi， shè jiāo méi tǐ shàng de rén jì guān xì wú fǎ tí gōng zú gòu de qíng gǎn jià zhí， qiǎn céng cì de guān xì róng yì dǎo zhì gū dú gǎn hé piāo bó gǎn。 suī rán yǒu xiē gū dú de qīng shào nián tōng guò shè jiāo méi tǐ zhǎo dào qíng gǎn zhī chí， dàn zhěng tǐ lái kàn， shè jiāo méi tǐ duì dà duō shù rén de xīn lǐ jiàn kāng yǐng xiǎng jiào wéi fù miàn。",
+    "cǐ wài， shǐ yòng shè jiāo méi tǐ hái kě néng dǎo zhì zì wǒ píng jià xià jiàng、 zhù yì lì fēn sàn、 quē fá duàn liàn hé shuì mián bù zú děng wèn tí。 zhè xiē yīn sù gòng tóng zuò yòng， jìn yī bù jiā jù le qīng shào nián de xīn lǐ jiàn kāng wèn tí。",
+    "jiā zhǎng kě yǐ tōng guò dìng qī jiǎn chá hái zi de shǒu jī shǐ yòng qíng kuàng， píng héng xiàn shàng hé xiàn xià de shè jiāo huó dòng， xiàn zhì shuì qián shǐ yòng shǒu jī děng cuò shī lái jiǎn shǎo shè jiāo méi tǐ de fù miàn yǐng xiǎng。 guān zhù hái zi de xíng wéi hé qíng xù biàn huà， bì yào shí xún qiú xīn lǐ yī shēng de bāng zhù， yǐ què bǎo hái zi de xīn lǐ jiàn kāng。"
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"shè jiāo\" data-defn=\"interaction / social contact\" data-hsk=\"HSK 7-9\"><span class=\"si\">社交</span><span class=\"tr\">社交</span><rt>shè jiāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi tǐ\" data-defn=\"media, esp. news media\" data-hsk=\"HSK 5\"><span class=\"si\">媒体</span><span class=\"tr\">媒體</span><rt>méi tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì fǒu\" data-defn=\"whether (or not) / if / is or isn&#x27;t\" data-hsk=\"HSK 4\"><span class=\"si\">是否</span><span class=\"tr\">是否</span><rt>shì fǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ràng\" data-defn=\"to permit / to let sb do sth / to have sb do sth / to make sb (feel sad etc)\" data-hsk=\"HSK 2(4)\"><span class=\"si\">让</span><span class=\"tr\">讓</span><rt>ràng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái zi\" data-defn=\"child\" data-hsk=\"HSK 1\"><span class=\"si\">孩子</span><span class=\"tr\">孩子</span><rt>hái zi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"men\" data-defn=\"plural marker for pronouns, and nouns referring to individuals\" data-hsk=\"HSK 1\"><span class=\"si\">们</span><span class=\"tr\">們</span><rt>men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"biàn\" data-defn=\"to change / to become different / to transform / to vary\" data-hsk=\"HSK 3\"><span class=\"si\">变</span><span class=\"tr\">變</span><rt>biàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc\" data-hsk=\"HSK 2\"><span class=\"si\">得</span><span class=\"tr\">得</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xìng fú\" data-defn=\"happy / blessed\" data-hsk=\"HSK 4\"><span class=\"si\">幸福</span><span class=\"tr\">幸福</span><rt>xìng fú</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"yuè lái yuè\" data-defn=\"more and more\" data-hsk=\"\"><span class=\"si\">越来越</span><span class=\"tr\">越來越</span><rt>yuè lái yuè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"many; much; more; a lot of\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yán jiū\" data-defn=\"research / a study\" data-hsk=\"HSK 4\"><span class=\"si\">研究</span><span class=\"tr\">研究</span><rt>yán jiū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"biǎo míng\" data-defn=\"to make clear / to make known / to state clearly / to indicate\" data-hsk=\"HSK 5\"><span class=\"si\">表明</span><span class=\"tr\">表明</span><rt>biǎo míng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"shǐ yòng\" data-defn=\"to use / to employ / to apply / to make use of\" data-hsk=\"HSK 4\"><span class=\"si\">使用</span><span class=\"tr\">使用</span><rt>shǐ yòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shè jiāo\" data-defn=\"interaction / social contact\" data-hsk=\"HSK 7-9\"><span class=\"si\">社交</span><span class=\"tr\">社交</span><rt>shè jiāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi tǐ\" data-defn=\"media, esp. news media\" data-hsk=\"HSK 5\"><span class=\"si\">媒体</span><span class=\"tr\">媒體</span><rt>méi tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǔ\" data-defn=\"(formal) and; together with (linking parallel nouns, verbs, or phrases)\" data-hsk=\"HSK 4\"><span class=\"si\">与</span><span class=\"tr\">與</span><rt>yǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yì yù\" data-defn=\"depressed; despondent; gloomy\" data-hsk=\"HSK 7-9\"><span class=\"si\">抑郁</span><span class=\"tr\">抑鬱</span><rt>yì yù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhī jiān\" data-defn=\"(after a noun) between; among; amid\" data-hsk=\"HSK 4\"><span class=\"si\">之间</span><span class=\"tr\">之間</span><rt>zhī jiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cún zài\" data-defn=\"to exist / to be\" data-hsk=\"HSK 5\"><span class=\"si\">存在</span><span class=\"tr\">存在</span><rt>cún zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǒu\" data-defn=\"some / a certain / sb or sth indefinite / such-and-such\" data-hsk=\"HSK 5\"><span class=\"si\">某</span><span class=\"tr\">某</span><rt>mǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǒng\" data-defn=\"classifier for types, kinds, sorts\" data-hsk=\"HSK 3\"><span class=\"si\">种</span><span class=\"tr\">種</span><rt>zhǒng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guān lián\" data-defn=\"relationship; connection\" data-hsk=\"HSK 6\"><span class=\"si\">关联</span><span class=\"tr\">關聯</span><rt>guān lián</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"yán jiū\" data-defn=\"research / a study\" data-hsk=\"HSK 4\"><span class=\"si\">研究</span><span class=\"tr\">研究</span><rt>yán jiū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎn shì\" data-defn=\"to show / to illustrate / to display / to demonstrate\" data-hsk=\"HSK 5\"><span class=\"si\">显示</span><span class=\"tr\">顯示</span><rt>xiǎn shì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jīng cháng\" data-defn=\"frequently; constantly; regularly; often\" data-hsk=\"HSK 2\"><span class=\"si\">经常</span><span class=\"tr\">經常</span><rt>jīng cháng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǐ yòng\" data-defn=\"to use / to employ / to apply / to make use of\" data-hsk=\"HSK 4\"><span class=\"si\">使用</span><span class=\"tr\">使用</span><rt>shǐ yòng</rt></ruby>Instagram、Facebook<ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"and so on; etc.; et al. / (used to end an enumeration)\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"píng tái\" data-defn=\"platform\" data-hsk=\"HSK 5\"><span class=\"si\">平台</span><span class=\"tr\">平臺</span><rt>píng tái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qīng shào nián\" data-defn=\"adolescent / youth / teenager\" data-hsk=\"HSK 5\"><span class=\"si\">青少年</span><span class=\"tr\">青少年</span><rt>qīng shào nián</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"huàn\" data-defn=\"to suffer (from illness) / to contract (a disease)\" data-hsk=\"HSK 6\"><span class=\"si\">患</span><span class=\"tr\">患</span><rt>huàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yì yù zhèng\" data-defn=\"clinical depression\" data-hsk=\"HSK 7-9\"><span class=\"si\">抑郁症</span><span class=\"tr\">抑鬱症</span><rt>yì yù zhèng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǐ lì\" data-defn=\"proportion / scale\" data-hsk=\"HSK 5\"><span class=\"si\">比例</span><span class=\"tr\">比例</span><rt>bǐ lì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gāo\" data-defn=\"high / tall / above average / loud\" data-hsk=\"HSK 2\"><span class=\"si\">高</span><span class=\"tr\">高</span><rt>gāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yú\" data-defn=\"(of time or place) in; at; on / (indicating any indirect relation) to; toward; vis-à-vis; with regard to; for / (indicating a source) from; out of / (used in comparison) than / (used in the passive voice) by\" data-hsk=\"HSK 6\"><span class=\"si\">于</span><span class=\"tr\">於</span><rt>yú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nà xiē\" data-defn=\"those\" data-hsk=\"HSK 1\"><span class=\"si\">那些</span><span class=\"tr\">那些</span><rt>nà xiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cháng\" data-defn=\"always / ever / often / frequently\" data-hsk=\"HSK 3\"><span class=\"si\">常</span><span class=\"tr\">常</span><rt>cháng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǐ yòng\" data-defn=\"to use / to employ / to apply / to make use of\" data-hsk=\"HSK 4\"><span class=\"si\">使用</span><span class=\"tr\">使用</span><rt>shǐ yòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái zi\" data-defn=\"child\" data-hsk=\"HSK 1\"><span class=\"si\">孩子</span><span class=\"tr\">孩子</span><rt>hái zi</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"cóng\" data-defn=\"from; through; via / (bound form) retainer; attendant / (bound form) assistant; auxiliary; subordinate / (bound form) related by common paternal grandfather or earlier ancestor\" data-hsk=\"HSK 2(4)\"><span class=\"si\">从</span><span class=\"tr\">從</span><rt>cóng</rt></ruby>2010<ruby class=\"mb-tooltip\" data-py=\"nián\" data-defn=\"year\" data-hsk=\"HSK 1\"><span class=\"si\">年</span><span class=\"tr\">年</span><rt>nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby>2015<ruby class=\"mb-tooltip\" data-py=\"nián\" data-defn=\"year\" data-hsk=\"HSK 1\"><span class=\"si\">年</span><span class=\"tr\">年</span><rt>nián</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"qīng shào nián\" data-defn=\"adolescent / youth / teenager\" data-hsk=\"HSK 5\"><span class=\"si\">青少年</span><span class=\"tr\">青少年</span><rt>qīng shào nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yì yù\" data-defn=\"depressed; despondent; gloomy\" data-hsk=\"HSK 7-9\"><span class=\"si\">抑郁</span><span class=\"tr\">抑鬱</span><rt>yì yù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhèng zhuàng\" data-defn=\"symptom (of an illness)\" data-hsk=\"HSK 6\"><span class=\"si\">症状</span><span class=\"tr\">症狀</span><rt>zhèng zhuàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zēng jiā\" data-defn=\"to raise; to increase\" data-hsk=\"HSK 4\"><span class=\"si\">增加</span><span class=\"tr\">增加</span><rt>zēng jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>33%，<ruby class=\"mb-tooltip\" data-py=\"nǚ shēng\" data-defn=\"schoolgirl / female student / girl\" data-hsk=\"HSK 3\"><span class=\"si\">女生</span><span class=\"tr\">女生</span><rt>nǚ shēng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì shā\" data-defn=\"to kill oneself / to commit suicide / to attempt suicide\" data-hsk=\"HSK 6\"><span class=\"si\">自杀</span><span class=\"tr\">自殺</span><rt>zì shā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǜ\" data-defn=\"(bound form) ratio; rate; proportion\" data-hsk=\"HSK 6\"><span class=\"si\">率</span><span class=\"tr\">率</span><rt>lǜ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shàng shēng\" data-defn=\"to rise / to go up / to ascend\" data-hsk=\"HSK 5\"><span class=\"si\">上升</span><span class=\"tr\">上升</span><rt>shàng shēng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>65%。<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duàn\" data-defn=\"classifier for stories, periods of time, lengths of thread etc\" data-hsk=\"HSK 3\"><span class=\"si\">段</span><span class=\"tr\">段</span><rt>duàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí jiān\" data-defn=\"time\" data-hsk=\"HSK 1\"><span class=\"si\">时间</span><span class=\"tr\">時間</span><rt>shí jiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhì néng\" data-defn=\"intelligent / smart\" data-hsk=\"HSK 5\"><span class=\"si\">智能</span><span class=\"tr\">智能</span><rt>zhì néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǒu jī\" data-defn=\"cell phone; mobile phone\" data-hsk=\"HSK 1\"><span class=\"si\">手机</span><span class=\"tr\">手機</span><rt>shǒu jī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pǔ jí\" data-defn=\"to spread extensively / to generalize\" data-hsk=\"HSK 5\"><span class=\"si\">普及</span><span class=\"tr\">普及</span><rt>pǔ jí</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"shǐ\" data-defn=\"to make / to cause / to enable\" data-hsk=\"HSK 4\"><span class=\"si\">使</span><span class=\"tr\">使</span><rt>shǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc\" data-hsk=\"HSK 2\"><span class=\"si\">得</span><span class=\"tr\">得</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qīng shào nián\" data-defn=\"adolescent / youth / teenager\" data-hsk=\"HSK 5\"><span class=\"si\">青少年</span><span class=\"tr\">青少年</span><rt>qīng shào nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gèng\" data-defn=\"more / even more / further / still / still more\" data-hsk=\"HSK 3\"><span class=\"si\">更</span><span class=\"tr\">更</span><rt>gèng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"many; much; more; a lot of\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"-ly / structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct\" data-hsk=\"HSK 2\"><span class=\"si\">地</span><span class=\"tr\">地</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tōng guò\" data-defn=\"by means of; through; via\" data-hsk=\"HSK 4\"><span class=\"si\">通过</span><span class=\"tr\">通過</span><rt>tōng guò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shè jiāo\" data-defn=\"interaction / social contact\" data-hsk=\"HSK 7-9\"><span class=\"si\">社交</span><span class=\"tr\">社交</span><rt>shè jiāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi tǐ\" data-defn=\"media, esp. news media\" data-hsk=\"HSK 5\"><span class=\"si\">媒体</span><span class=\"tr\">媒體</span><rt>méi tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn xíng\" data-defn=\"(of people) to carry out; to conduct (an investigation or discussion etc)\" data-hsk=\"HSK 4\"><span class=\"si\">进行</span><span class=\"tr\">進行</span><rt>jìn xíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hù dòng\" data-defn=\"to interact\" data-hsk=\"HSK 5\"><span class=\"si\">互动</span><span class=\"tr\">互動</span><rt>hù dòng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jiǎn shǎo\" data-defn=\"to lessen; to decrease; to reduce; to lower\" data-hsk=\"HSK 4\"><span class=\"si\">减少</span><span class=\"tr\">減少</span><rt>jiǎn shǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"miàn\" data-defn=\"face\" data-hsk=\"HSK 2(5)\"><span class=\"si\">面</span><span class=\"tr\">面</span><rt>miàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"towards; at; for / concerning; regarding\" data-hsk=\"HSK 1(4)\"><span class=\"si\">对</span><span class=\"tr\">對</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"miàn\" data-defn=\"face\" data-hsk=\"HSK 2(5)\"><span class=\"si\">面</span><span class=\"tr\">面</span><rt>miàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiāo liú\" data-defn=\"communication / interaction / to have social contact (with sb)\" data-hsk=\"HSK 4\"><span class=\"si\">交流</span><span class=\"tr\">交流</span><rt>jiāo liú</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"zhuān jiā\" data-defn=\"expert; specialist\" data-hsk=\"HSK 5\"><span class=\"si\">专家</span><span class=\"tr\">專家</span><rt>zhuān jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rèn wéi\" data-defn=\"to believe; to think; to consider; to feel\" data-hsk=\"HSK 3\"><span class=\"si\">认为</span><span class=\"tr\">認為</span><rt>rèn wéi</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"shè jiāo\" data-defn=\"interaction / social contact\" data-hsk=\"HSK 7-9\"><span class=\"si\">社交</span><span class=\"tr\">社交</span><rt>shè jiāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi tǐ\" data-defn=\"media, esp. news media\" data-hsk=\"HSK 5\"><span class=\"si\">媒体</span><span class=\"tr\">媒體</span><rt>méi tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shàng\" data-defn=\"(noun suffix) on; above\" data-hsk=\"HSK 1\"><span class=\"si\">上</span><span class=\"tr\">上</span><rt>shàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén jì\" data-defn=\"interpersonal\" data-hsk=\"HSK 5\"><span class=\"si\">人际</span><span class=\"tr\">人際</span><rt>rén jì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guān xì\" data-defn=\"relation / relationship / guanxi\" data-hsk=\"HSK 3(4)\"><span class=\"si\">关系</span><span class=\"tr\">關係</span><rt>guān xì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wú fǎ\" data-defn=\"unable to; incapable of\" data-hsk=\"HSK 4\"><span class=\"si\">无法</span><span class=\"tr\">無法</span><rt>wú fǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tí gōng\" data-defn=\"to offer / to supply / to provide / to furnish\" data-hsk=\"HSK 4\"><span class=\"si\">提供</span><span class=\"tr\">提供</span><rt>tí gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zú gòu\" data-defn=\"enough; sufficient\" data-hsk=\"HSK 5\"><span class=\"si\">足够</span><span class=\"tr\">足夠</span><rt>zú gòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qíng gǎn\" data-defn=\"feeling / emotion\" data-hsk=\"HSK 5\"><span class=\"si\">情感</span><span class=\"tr\">情感</span><rt>qíng gǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jià zhí\" data-defn=\"value; worth / (ethical, cultural etc) values\" data-hsk=\"HSK 5\"><span class=\"si\">价值</span><span class=\"tr\">價值</span><rt>jià zhí</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"qiǎn\" data-defn=\"shallow / light (color)\" data-hsk=\"HSK 5\"><span class=\"si\">浅</span><span class=\"tr\">淺</span><rt>qiǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"céng cì\" data-defn=\"layer / level / gradation / arrangement of ideas / (a person&#x27;s) standing\" data-hsk=\"HSK 6\"><span class=\"si\">层次</span><span class=\"tr\">層次</span><rt>céng cì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guān xì\" data-defn=\"relation / relationship / guanxi\" data-hsk=\"HSK 3(4)\"><span class=\"si\">关系</span><span class=\"tr\">關係</span><rt>guān xì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"róng yì\" data-defn=\"likely; liable to; apt to\" data-hsk=\"HSK 3\"><span class=\"si\">容易</span><span class=\"tr\">容易</span><rt>róng yì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dǎo zhì\" data-defn=\"to lead to; to create; to cause; to bring about\" data-hsk=\"HSK 5\"><span class=\"si\">导致</span><span class=\"tr\">導致</span><rt>dǎo zhì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gū dú\" data-defn=\"lonely / solitary\" data-hsk=\"HSK 6\"><span class=\"si\">孤独</span><span class=\"tr\">孤獨</span><rt>gū dú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn\" data-defn=\"(suffix) sense of ~\" data-hsk=\"HSK 4\"><span class=\"si\">感</span><span class=\"tr\">感</span><rt>gǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"piāo bó\" data-defn=\"(of a boat) to float; to drift; to lie at anchor / (fig.) to roam; to lead a wandering existence\" data-hsk=\"HSK 7-9\"><span class=\"si\">漂泊</span><span class=\"tr\">漂泊</span><rt>piāo bó</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn\" data-defn=\"(suffix) sense of ~\" data-hsk=\"HSK 4\"><span class=\"si\">感</span><span class=\"tr\">感</span><rt>gǎn</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"suī rán\" data-defn=\"although; even though\" data-hsk=\"HSK 2\"><span class=\"si\">虽然</span><span class=\"tr\">雖然</span><rt>suī rán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu xiē\" data-defn=\"some\" data-hsk=\"HSK 1(3)\"><span class=\"si\">有些</span><span class=\"tr\">有些</span><rt>yǒu xiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gū dú\" data-defn=\"lonely / solitary\" data-hsk=\"HSK 6\"><span class=\"si\">孤独</span><span class=\"tr\">孤獨</span><rt>gū dú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qīng shào nián\" data-defn=\"adolescent / youth / teenager\" data-hsk=\"HSK 5\"><span class=\"si\">青少年</span><span class=\"tr\">青少年</span><rt>qīng shào nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tōng guò\" data-defn=\"by means of; through; via\" data-hsk=\"HSK 4\"><span class=\"si\">通过</span><span class=\"tr\">通過</span><rt>tōng guò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shè jiāo\" data-defn=\"interaction / social contact\" data-hsk=\"HSK 7-9\"><span class=\"si\">社交</span><span class=\"tr\">社交</span><rt>shè jiāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi tǐ\" data-defn=\"media, esp. news media\" data-hsk=\"HSK 5\"><span class=\"si\">媒体</span><span class=\"tr\">媒體</span><rt>méi tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǎo\" data-defn=\"to try to find / to look for / to call on sb / to find / to seek\" data-hsk=\"HSK 1\"><span class=\"si\">找</span><span class=\"tr\">找</span><rt>zhǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qíng gǎn\" data-defn=\"feeling / emotion\" data-hsk=\"HSK 5\"><span class=\"si\">情感</span><span class=\"tr\">情感</span><rt>qíng gǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhī chí\" data-defn=\"support / backing\" data-hsk=\"HSK 4\"><span class=\"si\">支持</span><span class=\"tr\">支持</span><rt>zhī chí</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dàn\" data-defn=\"but; yet; however; still\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">但</span><span class=\"tr\">但</span><rt>dàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhěng tǐ\" data-defn=\"as a whole / integral / holistic / whole\" data-hsk=\"HSK 5\"><span class=\"si\">整体</span><span class=\"tr\">整體</span><rt>zhěng tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lái kàn\" data-defn=\"in terms of; from the perspective of\" data-hsk=\"\"><span class=\"si\">来看</span><span class=\"tr\">來看</span><rt>lái kàn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"shè jiāo\" data-defn=\"interaction / social contact\" data-hsk=\"HSK 7-9\"><span class=\"si\">社交</span><span class=\"tr\">社交</span><rt>shè jiāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi tǐ\" data-defn=\"media, esp. news media\" data-hsk=\"HSK 5\"><span class=\"si\">媒体</span><span class=\"tr\">媒體</span><rt>méi tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"towards; at; for / concerning; regarding\" data-hsk=\"HSK 1(4)\"><span class=\"si\">对</span><span class=\"tr\">對</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"many; much; more; a lot of\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shù\" data-defn=\"number; figure\" data-hsk=\"HSK 4\"><span class=\"si\">数</span><span class=\"tr\">數</span><rt>shù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn lǐ\" data-defn=\"psychology; mentality\" data-hsk=\"HSK 5\"><span class=\"si\">心理</span><span class=\"tr\">心理</span><rt>xīn lǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiàn kāng\" data-defn=\"health\" data-hsk=\"HSK 3\"><span class=\"si\">健康</span><span class=\"tr\">健康</span><rt>jiàn kāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐng xiǎng\" data-defn=\"influence / effect\" data-hsk=\"HSK 3\"><span class=\"si\">影响</span><span class=\"tr\">影響</span><rt>yǐng xiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiào\" data-defn=\"(before an adjective) relatively; comparatively; rather\" data-hsk=\"HSK 5\"><span class=\"si\">较</span><span class=\"tr\">較</span><rt>jiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wéi\" data-defn=\"to take sth as / to act as / to serve as / to behave as / to become / to be / to do\" data-hsk=\"HSK 4(5)\"><span class=\"si\">为</span><span class=\"tr\">為</span><rt>wéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fù miàn\" data-defn=\"negative\" data-hsk=\"HSK 6\"><span class=\"si\">负面</span><span class=\"tr\">負面</span><rt>fù miàn</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"cǐ wài\" data-defn=\"besides; in addition; moreover; furthermore\" data-hsk=\"HSK 4\"><span class=\"si\">此外</span><span class=\"tr\">此外</span><rt>cǐ wài</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"shǐ yòng\" data-defn=\"to use / to employ / to apply / to make use of\" data-hsk=\"HSK 4\"><span class=\"si\">使用</span><span class=\"tr\">使用</span><rt>shǐ yòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shè jiāo\" data-defn=\"interaction / social contact\" data-hsk=\"HSK 7-9\"><span class=\"si\">社交</span><span class=\"tr\">社交</span><rt>shè jiāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi tǐ\" data-defn=\"media, esp. news media\" data-hsk=\"HSK 5\"><span class=\"si\">媒体</span><span class=\"tr\">媒體</span><rt>méi tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"in addition, also, else, even\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě néng\" data-defn=\"might (happen) / maybe / perhaps\" data-hsk=\"HSK 2\"><span class=\"si\">可能</span><span class=\"tr\">可能</span><rt>kě néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dǎo zhì\" data-defn=\"to lead to; to create; to cause; to bring about\" data-hsk=\"HSK 5\"><span class=\"si\">导致</span><span class=\"tr\">導致</span><rt>dǎo zhì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì wǒ\" data-defn=\"the self; oneself; self- / (psychology) ego\" data-hsk=\"HSK 6\"><span class=\"si\">自我</span><span class=\"tr\">自我</span><rt>zì wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"píng jià\" data-defn=\"to evaluate / to assess\" data-hsk=\"HSK 5\"><span class=\"si\">评价</span><span class=\"tr\">評價</span><rt>píng jià</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xià jiàng\" data-defn=\"to decline / to drop / to fall / to go down / to decrease\" data-hsk=\"HSK 4\"><span class=\"si\">下降</span><span class=\"tr\">下降</span><rt>xià jiàng</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"zhù yì lì\" data-defn=\"attention\" data-hsk=\"\"><span class=\"si\">注意力</span><span class=\"tr\">注意力</span><rt>zhù yì lì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fēn sàn\" data-defn=\"to scatter / to disperse / to distribute\" data-hsk=\"HSK 6\"><span class=\"si\">分散</span><span class=\"tr\">分散</span><rt>fēn sàn</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"quē fá\" data-defn=\"to lack; to be short of\" data-hsk=\"HSK 5\"><span class=\"si\">缺乏</span><span class=\"tr\">缺乏</span><rt>quē fá</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duàn liàn\" data-defn=\"to toughen / to temper / to engage in physical exercise / to work out / (fig.) to develop one&#x27;s skills / to train oneself\" data-hsk=\"HSK 3\"><span class=\"si\">锻炼</span><span class=\"tr\">鍛鍊</span><rt>duàn liàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuì mián\" data-defn=\"sleep\" data-hsk=\"HSK 5\"><span class=\"si\">睡眠</span><span class=\"tr\">睡眠</span><rt>shuì mián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù zú\" data-defn=\"insufficient / lacking / not enough / inadequate\" data-hsk=\"HSK 5\"><span class=\"si\">不足</span><span class=\"tr\">不足</span><rt>bù zú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"and so on; etc.; et al. / (used to end an enumeration)\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèn tí\" data-defn=\"question / problem / issue / topic\" data-hsk=\"HSK 1\"><span class=\"si\">问题</span><span class=\"tr\">問題</span><rt>wèn tí</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zhè xiē\" data-defn=\"these\" data-hsk=\"HSK 1\"><span class=\"si\">这些</span><span class=\"tr\">這些</span><rt>zhè xiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yīn sù\" data-defn=\"element / factor\" data-hsk=\"HSK 5\"><span class=\"si\">因素</span><span class=\"tr\">因素</span><rt>yīn sù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gòng tóng\" data-defn=\"jointly / together\" data-hsk=\"HSK 4\"><span class=\"si\">共同</span><span class=\"tr\">共同</span><rt>gòng tóng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò yòng\" data-defn=\"to act on; to affect\" data-hsk=\"HSK 4(6)\"><span class=\"si\">作用</span><span class=\"tr\">作用</span><rt>zuò yòng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jìn\" data-defn=\"to go forward / to advance\" data-hsk=\"HSK 2\"><span class=\"si\">进</span><span class=\"tr\">進</span><rt>jìn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"a step / a pace / walk / march / stages in a process / situation\" data-hsk=\"HSK 4\"><span class=\"si\">步</span><span class=\"tr\">步</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā jù\" data-defn=\"to intensify\" data-hsk=\"HSK 6\"><span class=\"si\">加剧</span><span class=\"tr\">加劇</span><rt>jiā jù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qīng shào nián\" data-defn=\"adolescent / youth / teenager\" data-hsk=\"HSK 5\"><span class=\"si\">青少年</span><span class=\"tr\">青少年</span><rt>qīng shào nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn lǐ\" data-defn=\"psychology; mentality\" data-hsk=\"HSK 5\"><span class=\"si\">心理</span><span class=\"tr\">心理</span><rt>xīn lǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiàn kāng\" data-defn=\"health\" data-hsk=\"HSK 3\"><span class=\"si\">健康</span><span class=\"tr\">健康</span><rt>jiàn kāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèn tí\" data-defn=\"question / problem / issue / topic\" data-hsk=\"HSK 1\"><span class=\"si\">问题</span><span class=\"tr\">問題</span><rt>wèn tí</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"jiā zhǎng\" data-defn=\"head of a household / family head / patriarch / parent or guardian of a child\" data-hsk=\"HSK 4\"><span class=\"si\">家长</span><span class=\"tr\">家長</span><rt>jiā zhǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tōng guò\" data-defn=\"by means of; through; via\" data-hsk=\"HSK 4\"><span class=\"si\">通过</span><span class=\"tr\">通過</span><rt>tōng guò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dìng qī\" data-defn=\"at set dates / at regular intervals\" data-hsk=\"HSK 5\"><span class=\"si\">定期</span><span class=\"tr\">定期</span><rt>dìng qī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiǎn chá\" data-defn=\"to examine / to inspect\" data-hsk=\"HSK 3\"><span class=\"si\">检查</span><span class=\"tr\">檢查</span><rt>jiǎn chá</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái zi\" data-defn=\"child\" data-hsk=\"HSK 1\"><span class=\"si\">孩子</span><span class=\"tr\">孩子</span><rt>hái zi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǒu jī\" data-defn=\"cell phone; mobile phone\" data-hsk=\"HSK 1\"><span class=\"si\">手机</span><span class=\"tr\">手機</span><rt>shǒu jī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǐ yòng\" data-defn=\"to use / to employ / to apply / to make use of\" data-hsk=\"HSK 4\"><span class=\"si\">使用</span><span class=\"tr\">使用</span><rt>shǐ yòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qíng kuàng\" data-defn=\"circumstances; state of affairs; situation\" data-hsk=\"HSK 4\"><span class=\"si\">情况</span><span class=\"tr\">情況</span><rt>qíng kuàng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"píng héng\" data-defn=\"balance / equilibrium\" data-hsk=\"HSK 5\"><span class=\"si\">平衡</span><span class=\"tr\">平衡</span><rt>píng héng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiàn shàng\" data-defn=\"online\" data-hsk=\"HSK 4\"><span class=\"si\">线上</span><span class=\"tr\">線上</span><rt>xiàn shàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiàn xià\" data-defn=\"offline / below the line\" data-hsk=\"HSK 4\"><span class=\"si\">线下</span><span class=\"tr\">線下</span><rt>xiàn xià</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shè jiāo\" data-defn=\"interaction / social contact\" data-hsk=\"HSK 7-9\"><span class=\"si\">社交</span><span class=\"tr\">社交</span><rt>shè jiāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huó dòng\" data-defn=\"(volcanic, seismic, economic etc) activity / (outdoor etc) activity; event; (political) campaign; (military) maneuver\" data-hsk=\"HSK 4\"><span class=\"si\">活动</span><span class=\"tr\">活動</span><rt>huó dòng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"xiàn zhì\" data-defn=\"to restrict / to limit / to confine\" data-hsk=\"HSK 5\"><span class=\"si\">限制</span><span class=\"tr\">限制</span><rt>xiàn zhì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuì\" data-defn=\"to sleep / to lie down\" data-hsk=\"HSK 1\"><span class=\"si\">睡</span><span class=\"tr\">睡</span><rt>shuì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qián\" data-defn=\"ago / before / BC / former / formerly\" data-hsk=\"HSK 1\"><span class=\"si\">前</span><span class=\"tr\">前</span><rt>qián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǐ yòng\" data-defn=\"to use / to employ / to apply / to make use of\" data-hsk=\"HSK 4\"><span class=\"si\">使用</span><span class=\"tr\">使用</span><rt>shǐ yòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǒu jī\" data-defn=\"cell phone; mobile phone\" data-hsk=\"HSK 1\"><span class=\"si\">手机</span><span class=\"tr\">手機</span><rt>shǒu jī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"and so on; etc.; et al. / (used to end an enumeration)\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cuò shī\" data-defn=\"measure / step\" data-hsk=\"HSK 5\"><span class=\"si\">措施</span><span class=\"tr\">措施</span><rt>cuò shī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lái\" data-defn=\"(between two verbs) in order to\" data-hsk=\"HSK 1\"><span class=\"si\">来</span><span class=\"tr\">來</span><rt>lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiǎn shǎo\" data-defn=\"to lessen; to decrease; to reduce; to lower\" data-hsk=\"HSK 4\"><span class=\"si\">减少</span><span class=\"tr\">減少</span><rt>jiǎn shǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shè jiāo\" data-defn=\"interaction / social contact\" data-hsk=\"HSK 7-9\"><span class=\"si\">社交</span><span class=\"tr\">社交</span><rt>shè jiāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi tǐ\" data-defn=\"media, esp. news media\" data-hsk=\"HSK 5\"><span class=\"si\">媒体</span><span class=\"tr\">媒體</span><rt>méi tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fù miàn\" data-defn=\"negative\" data-hsk=\"HSK 6\"><span class=\"si\">负面</span><span class=\"tr\">負面</span><rt>fù miàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐng xiǎng\" data-defn=\"influence / effect\" data-hsk=\"HSK 3\"><span class=\"si\">影响</span><span class=\"tr\">影響</span><rt>yǐng xiǎng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"guān zhù\" data-defn=\"to pay attention to; to follow sth closely; to follow (on social media)\" data-hsk=\"HSK 3\"><span class=\"si\">关注</span><span class=\"tr\">關注</span><rt>guān zhù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái zi\" data-defn=\"child\" data-hsk=\"HSK 1\"><span class=\"si\">孩子</span><span class=\"tr\">孩子</span><rt>hái zi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xíng wéi\" data-defn=\"action; conduct; behavior; activity\" data-hsk=\"HSK 5\"><span class=\"si\">行为</span><span class=\"tr\">行為</span><rt>xíng wéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qíng xù\" data-defn=\"mood / state of mind / moodiness\" data-hsk=\"HSK 5\"><span class=\"si\">情绪</span><span class=\"tr\">情緒</span><rt>qíng xù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"biàn huà\" data-defn=\"change; variation\" data-hsk=\"HSK 3\"><span class=\"si\">变化</span><span class=\"tr\">變化</span><rt>biàn huà</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bì yào\" data-defn=\"necessary / essential / indispensable / required\" data-hsk=\"HSK 5\"><span class=\"si\">必要</span><span class=\"tr\">必要</span><rt>bì yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí\" data-defn=\"when\" data-hsk=\"HSK 2(6)\"><span class=\"si\">时</span><span class=\"tr\">時</span><rt>shí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xún qiú\" data-defn=\"to seek; to look for\" data-hsk=\"HSK 6\"><span class=\"si\">寻求</span><span class=\"tr\">尋求</span><rt>xún qiú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn lǐ\" data-defn=\"psychology; mentality\" data-hsk=\"HSK 5\"><span class=\"si\">心理</span><span class=\"tr\">心理</span><rt>xīn lǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī shēng\" data-defn=\"doctor\" data-hsk=\"HSK 1\"><span class=\"si\">医生</span><span class=\"tr\">醫生</span><rt>yī shēng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bāng zhù\" data-defn=\"assistance; aid\" data-hsk=\"HSK 3\"><span class=\"si\">帮助</span><span class=\"tr\">幫助</span><rt>bāng zhù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yǐ\" data-defn=\"by means of / according to / in order to / because of / at\" data-hsk=\"HSK 5(7-9)\"><span class=\"si\">以</span><span class=\"tr\">以</span><rt>yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"què bǎo\" data-defn=\"to ensure; to guarantee\" data-hsk=\"HSK 5\"><span class=\"si\">确保</span><span class=\"tr\">確保</span><rt>què bǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái zi\" data-defn=\"child\" data-hsk=\"HSK 1\"><span class=\"si\">孩子</span><span class=\"tr\">孩子</span><rt>hái zi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn lǐ\" data-defn=\"psychology; mentality\" data-hsk=\"HSK 5\"><span class=\"si\">心理</span><span class=\"tr\">心理</span><rt>xīn lǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiàn kāng\" data-defn=\"health\" data-hsk=\"HSK 3\"><span class=\"si\">健康</span><span class=\"tr\">健康</span><rt>jiàn kāng</rt></ruby>。"
+  ],
+  "english_paragraphs": [
+    "Is social media making kids unhappy? A growing body of research shows a link between social media use and depression. Studies show that teenagers who frequently use platforms such as Instagram and Facebook have higher rates of depression than those who do not.",
+    "From 2010 to 2015, depressive symptoms among teenagers increased by 33%, and suicide rates among girls increased by 65%. The popularity of smartphones during this period has caused teenagers to interact more through social media and reduce face-to-face communication.",
+    "Experts believe that interpersonal relationships on social media cannot provide sufficient emotional value, and shallow relationships can easily lead to feelings of loneliness and adrift. While some lonely teens find emotional support through social media, overall the impact of social media on the mental health of most people is negative.",
+    "In addition, social media use can lead to problems such as poor self-esteem, distractibility, lack of exercise, and lack of sleep. These factors combine to further exacerbate mental health problems among adolescents.",
+    "Parents can reduce the negative impact of social media by regularly checking their children's mobile phone usage, balancing online and offline social activities, and limiting mobile phone use before bedtime. Pay attention to your child's behavioral and emotional changes, and seek help from a psychologist if necessary to ensure your child's mental health."
+  ],
+  "simplified_full": "社交媒体是否让孩子们变得不幸福？越来越多的研究表明，使用社交媒体与抑郁之间存在某种关联。研究显示，经常使用Instagram、Facebook等平台的青少年，患抑郁症的比例高于那些不常使用的孩子。\n\n从2010年到2015年，青少年的抑郁症状增加了33%，女生的自杀率上升了65%。这段时间智能手机的普及，使得青少年更多地通过社交媒体进行互动，减少了面对面的交流。\n\n专家认为，社交媒体上的人际关系无法提供足够的情感价值，浅层次的关系容易导致孤独感和漂泊感。虽然有些孤独的青少年通过社交媒体找到情感支持，但整体来看，社交媒体对大多数人的心理健康影响较为负面。\n\n此外，使用社交媒体还可能导致自我评价下降、注意力分散、缺乏锻炼和睡眠不足等问题。这些因素共同作用，进一步加剧了青少年的心理健康问题。\n\n家长可以通过定期检查孩子的手机使用情况，平衡线上和线下的社交活动，限制睡前使用手机等措施来减少社交媒体的负面影响。关注孩子的行为和情绪变化，必要时寻求心理医生的帮助，以确保孩子的心理健康。",
+  "traditional_full": "社交媒體是否讓孩子們變得不幸福？越來越多的研究表明，使用社交媒體與抑鬱之間存在某種關聯。研究顯示，經常使用Instagram、Facebook等平臺的青少年，患抑鬱症的比例高於那些不常使用的孩子。\n\n從2010年到2015年，青少年的抑鬱症狀增加了33%，女生的自殺率上升了65%。這段時間智能手機的普及，使得青少年更多地通過社交媒體進行互動，減少了面對面的交流。\n\n專家認為，社交媒體上的人際關係無法提供足夠的情感價值，淺層次的關係容易導致孤獨感和漂泊感。雖然有些孤獨的青少年通過社交媒體找到情感支持，但整體來看，社交媒體對大多數人的心理健康影響較為負面。\n\n此外，使用社交媒體還可能導致自我評價下降、注意力分散、缺乏鍛鍊和睡眠不足等問題。這些因素共同作用，進一步加劇了青少年的心理健康問題。\n\n家長可以通過定期檢查孩子的手機使用情況，平衡線上和線下的社交活動，限制睡前使用手機等措施來減少社交媒體的負面影響。關注孩子的行為和情緒變化，必要時尋求心理醫生的幫助，以確保孩子的心理健康。",
+  "pinyin_full": "shè jiāo méi tǐ shì fǒu ràng hái zi men biàn de bù xìng fú？ yuè lái yuè duō de yán jiū biǎo míng， shǐ yòng shè jiāo méi tǐ yǔ yì yù zhī jiān cún zài mǒu zhǒng guān lián。 yán jiū xiǎn shì， jīng cháng shǐ yòng Instagram、Facebook děng píng tái de qīng shào nián， huàn yì yù zhèng de bǐ lì gāo yú nà xiē bù cháng shǐ yòng de hái zi。\n\ncóng 2010 nián dào 2015 nián， qīng shào nián de yì yù zhèng zhuàng zēng jiā le 33%， nǚ shēng de zì shā lǜ shàng shēng le 65%。 zhè duàn shí jiān zhì néng shǒu jī de pǔ jí， shǐ de qīng shào nián gèng duō de tōng guò shè jiāo méi tǐ jìn xíng hù dòng， jiǎn shǎo le miàn duì miàn de jiāo liú。\n\nzhuān jiā rèn wéi， shè jiāo méi tǐ shàng de rén jì guān xì wú fǎ tí gōng zú gòu de qíng gǎn jià zhí， qiǎn céng cì de guān xì róng yì dǎo zhì gū dú gǎn hé piāo bó gǎn。 suī rán yǒu xiē gū dú de qīng shào nián tōng guò shè jiāo méi tǐ zhǎo dào qíng gǎn zhī chí， dàn zhěng tǐ lái kàn， shè jiāo méi tǐ duì dà duō shù rén de xīn lǐ jiàn kāng yǐng xiǎng jiào wéi fù miàn。\n\ncǐ wài， shǐ yòng shè jiāo méi tǐ hái kě néng dǎo zhì zì wǒ píng jià xià jiàng、 zhù yì lì fēn sàn、 quē fá duàn liàn hé shuì mián bù zú děng wèn tí。 zhè xiē yīn sù gòng tóng zuò yòng， jìn yī bù jiā jù le qīng shào nián de xīn lǐ jiàn kāng wèn tí。\n\njiā zhǎng kě yǐ tōng guò dìng qī jiǎn chá hái zi de shǒu jī shǐ yòng qíng kuàng， píng héng xiàn shàng hé xiàn xià de shè jiāo huó dòng， xiàn zhì shuì qián shǐ yòng shǒu jī děng cuò shī lái jiǎn shǎo shè jiāo méi tǐ de fù miàn yǐng xiǎng。 guān zhù hái zi de xíng wéi hé qíng xù biàn huà， bì yào shí xún qiú xīn lǐ yī shēng de bāng zhù， yǐ què bǎo hái zi de xīn lǐ jiàn kāng。",
+  "english_full": "Is social media making kids unhappy? A growing body of research shows a link between social media use and depression. Studies show that teenagers who frequently use platforms such as Instagram and Facebook have higher rates of depression than those who do not.\n\nFrom 2010 to 2015, depressive symptoms among teenagers increased by 33%, and suicide rates among girls increased by 65%. The popularity of smartphones during this period has caused teenagers to interact more through social media and reduce face-to-face communication.\n\nExperts believe that interpersonal relationships on social media cannot provide sufficient emotional value, and shallow relationships can easily lead to feelings of loneliness and adrift. While some lonely teens find emotional support through social media, overall the impact of social media on the mental health of most people is negative.\n\nIn addition, social media use can lead to problems such as poor self-esteem, distractibility, lack of exercise, and lack of sleep. These factors combine to further exacerbate mental health problems among adolescents.\n\nParents can reduce the negative impact of social media by regularly checking their children's mobile phone usage, balancing online and offline social activities, and limiting mobile phone use before bedtime. Pay attention to your child's behavioral and emotional changes, and seek help from a psychologist if necessary to ensure your child's mental health.",
+  "vocabulary": [
+    {
+      "word": "社交",
+      "pinyin": "shè jiāo",
+      "translation": "interaction / social contact",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "媒体",
+      "pinyin": "méi tǐ",
+      "translation": "media, esp. news media",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "是否",
+      "pinyin": "shì fǒu",
+      "translation": "whether (or not) / if / is or isn't",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "让",
+      "pinyin": "ràng",
+      "translation": "to permit / to let sb do sth / to have sb do sth / to make sb (feel sad etc)",
+      "hsk": "HSK 2(4)"
+    },
+    {
+      "word": "孩子",
+      "pinyin": "hái zi",
+      "translation": "child",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "们",
+      "pinyin": "men",
+      "translation": "plural marker for pronouns, and nouns referring to individuals",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "变",
+      "pinyin": "biàn",
+      "translation": "to change / to become different / to transform / to vary",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "得",
+      "pinyin": "de",
+      "translation": "structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "不",
+      "pinyin": "bù",
+      "translation": "no; not so",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "幸福",
+      "pinyin": "xìng fú",
+      "translation": "happy / blessed",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "越来越",
+      "pinyin": "yuè lái yuè",
+      "translation": "more and more",
+      "hsk": ""
+    },
+    {
+      "word": "多",
+      "pinyin": "duō",
+      "translation": "many; much; more; a lot of",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "translation": "possessive particle (of; 's) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "研究",
+      "pinyin": "yán jiū",
+      "translation": "research / a study",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "表明",
+      "pinyin": "biǎo míng",
+      "translation": "to make clear / to make known / to state clearly / to indicate",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "使用",
+      "pinyin": "shǐ yòng",
+      "translation": "to use / to employ / to apply / to make use of",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "与",
+      "pinyin": "yǔ",
+      "translation": "(formal) and; together with (linking parallel nouns, verbs, or phrases)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "抑郁",
+      "pinyin": "yì yù",
+      "translation": "depressed; despondent; gloomy",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "之间",
+      "pinyin": "zhī jiān",
+      "translation": "(after a noun) between; among; amid",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "存在",
+      "pinyin": "cún zài",
+      "translation": "to exist / to be",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "某",
+      "pinyin": "mǒu",
+      "translation": "some / a certain / sb or sth indefinite / such-and-such",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "种",
+      "pinyin": "zhǒng",
+      "translation": "classifier for types, kinds, sorts",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "关联",
+      "pinyin": "guān lián",
+      "translation": "relationship; connection",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "显示",
+      "pinyin": "xiǎn shì",
+      "translation": "to show / to illustrate / to display / to demonstrate",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "经常",
+      "pinyin": "jīng cháng",
+      "translation": "frequently; constantly; regularly; often",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "等",
+      "pinyin": "děng",
+      "translation": "and so on; etc.; et al. / (used to end an enumeration)",
+      "hsk": "HSK 2(4)(5)"
+    },
+    {
+      "word": "平台",
+      "pinyin": "píng tái",
+      "translation": "platform",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "青少年",
+      "pinyin": "qīng shào nián",
+      "translation": "adolescent / youth / teenager",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "患",
+      "pinyin": "huàn",
+      "translation": "to suffer (from illness) / to contract (a disease)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "抑郁症",
+      "pinyin": "yì yù zhèng",
+      "translation": "clinical depression",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "比例",
+      "pinyin": "bǐ lì",
+      "translation": "proportion / scale",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "高",
+      "pinyin": "gāo",
+      "translation": "high / tall / above average / loud",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "于",
+      "pinyin": "yú",
+      "translation": "(of time or place) in; at; on / (indicating any indirect relation) to; toward; vis-à-vis; with regard to; for / (indicating a source) from; out of / (used in comparison) than / (used in the passive voice) by",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "那些",
+      "pinyin": "nà xiē",
+      "translation": "those",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "常",
+      "pinyin": "cháng",
+      "translation": "always / ever / often / frequently",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "从",
+      "pinyin": "cóng",
+      "translation": "from; through; via / (bound form) retainer; attendant / (bound form) assistant; auxiliary; subordinate / (bound form) related by common paternal grandfather or earlier ancestor",
+      "hsk": "HSK 2(4)"
+    },
+    {
+      "word": "年",
+      "pinyin": "nián",
+      "translation": "year",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "到",
+      "pinyin": "dào",
+      "translation": "to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "症状",
+      "pinyin": "zhèng zhuàng",
+      "translation": "symptom (of an illness)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "增加",
+      "pinyin": "zēng jiā",
+      "translation": "to raise; to increase",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "translation": "(completed action marker) / (modal particle indicating change of state, situation now)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "女生",
+      "pinyin": "nǚ shēng",
+      "translation": "schoolgirl / female student / girl",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "自杀",
+      "pinyin": "zì shā",
+      "translation": "to kill oneself / to commit suicide / to attempt suicide",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "率",
+      "pinyin": "lǜ",
+      "translation": "(bound form) ratio; rate; proportion",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "上升",
+      "pinyin": "shàng shēng",
+      "translation": "to rise / to go up / to ascend",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "这",
+      "pinyin": "zhè",
+      "translation": "this; these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "段",
+      "pinyin": "duàn",
+      "translation": "classifier for stories, periods of time, lengths of thread etc",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "时间",
+      "pinyin": "shí jiān",
+      "translation": "time",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "智能",
+      "pinyin": "zhì néng",
+      "translation": "intelligent / smart",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "手机",
+      "pinyin": "shǒu jī",
+      "translation": "cell phone; mobile phone",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "普及",
+      "pinyin": "pǔ jí",
+      "translation": "to spread extensively / to generalize",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "使",
+      "pinyin": "shǐ",
+      "translation": "to make / to cause / to enable",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "更",
+      "pinyin": "gèng",
+      "translation": "more / even more / further / still / still more",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "地",
+      "pinyin": "de",
+      "translation": "-ly / structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "通过",
+      "pinyin": "tōng guò",
+      "translation": "by means of; through; via",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "进行",
+      "pinyin": "jìn xíng",
+      "translation": "(of people) to carry out; to conduct (an investigation or discussion etc)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "互动",
+      "pinyin": "hù dòng",
+      "translation": "to interact",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "减少",
+      "pinyin": "jiǎn shǎo",
+      "translation": "to lessen; to decrease; to reduce; to lower",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "面",
+      "pinyin": "miàn",
+      "translation": "face",
+      "hsk": "HSK 2(5)"
+    },
+    {
+      "word": "对",
+      "pinyin": "duì",
+      "translation": "towards; at; for / concerning; regarding",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "交流",
+      "pinyin": "jiāo liú",
+      "translation": "communication / interaction / to have social contact (with sb)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "专家",
+      "pinyin": "zhuān jiā",
+      "translation": "expert; specialist",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "认为",
+      "pinyin": "rèn wéi",
+      "translation": "to believe; to think; to consider; to feel",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "上",
+      "pinyin": "shàng",
+      "translation": "(noun suffix) on; above",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "人际",
+      "pinyin": "rén jì",
+      "translation": "interpersonal",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "关系",
+      "pinyin": "guān xì",
+      "translation": "relation / relationship / guanxi",
+      "hsk": "HSK 3(4)"
+    },
+    {
+      "word": "无法",
+      "pinyin": "wú fǎ",
+      "translation": "unable to; incapable of",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "提供",
+      "pinyin": "tí gōng",
+      "translation": "to offer / to supply / to provide / to furnish",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "足够",
+      "pinyin": "zú gòu",
+      "translation": "enough; sufficient",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "情感",
+      "pinyin": "qíng gǎn",
+      "translation": "feeling / emotion",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "价值",
+      "pinyin": "jià zhí",
+      "translation": "value; worth / (ethical, cultural etc) values",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "浅",
+      "pinyin": "qiǎn",
+      "translation": "shallow / light (color)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "层次",
+      "pinyin": "céng cì",
+      "translation": "layer / level / gradation / arrangement of ideas / (a person's) standing",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "容易",
+      "pinyin": "róng yì",
+      "translation": "likely; liable to; apt to",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "导致",
+      "pinyin": "dǎo zhì",
+      "translation": "to lead to; to create; to cause; to bring about",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "孤独",
+      "pinyin": "gū dú",
+      "translation": "lonely / solitary",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "感",
+      "pinyin": "gǎn",
+      "translation": "(suffix) sense of ~",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "translation": "and; together with",
+      "hsk": "HSK 1(7-9)"
+    },
+    {
+      "word": "漂泊",
+      "pinyin": "piāo bó",
+      "translation": "(of a boat) to float; to drift; to lie at anchor / (fig.) to roam; to lead a wandering existence",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "虽然",
+      "pinyin": "suī rán",
+      "translation": "although; even though",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "有些",
+      "pinyin": "yǒu xiē",
+      "translation": "some",
+      "hsk": "HSK 1(3)"
+    },
+    {
+      "word": "找",
+      "pinyin": "zhǎo",
+      "translation": "to try to find / to look for / to call on sb / to find / to seek",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "支持",
+      "pinyin": "zhī chí",
+      "translation": "support / backing",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "但",
+      "pinyin": "dàn",
+      "translation": "but; yet; however; still",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "整体",
+      "pinyin": "zhěng tǐ",
+      "translation": "as a whole / integral / holistic / whole",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "来看",
+      "pinyin": "lái kàn",
+      "translation": "in terms of; from the perspective of",
+      "hsk": ""
+    },
+    {
+      "word": "大",
+      "pinyin": "dà",
+      "translation": "big; large; great / older (than another person) / eldest",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "数",
+      "pinyin": "shù",
+      "translation": "number; figure",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "人",
+      "pinyin": "rén",
+      "translation": "person; people",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "心理",
+      "pinyin": "xīn lǐ",
+      "translation": "psychology; mentality",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "健康",
+      "pinyin": "jiàn kāng",
+      "translation": "health",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "影响",
+      "pinyin": "yǐng xiǎng",
+      "translation": "influence / effect",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "较",
+      "pinyin": "jiào",
+      "translation": "(before an adjective) relatively; comparatively; rather",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "为",
+      "pinyin": "wéi",
+      "translation": "to take sth as / to act as / to serve as / to behave as / to become / to be / to do",
+      "hsk": "HSK 4(5)"
+    },
+    {
+      "word": "负面",
+      "pinyin": "fù miàn",
+      "translation": "negative",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "此外",
+      "pinyin": "cǐ wài",
+      "translation": "besides; in addition; moreover; furthermore",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "还",
+      "pinyin": "hái",
+      "translation": "in addition, also, else, even",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "可能",
+      "pinyin": "kě néng",
+      "translation": "might (happen) / maybe / perhaps",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "自我",
+      "pinyin": "zì wǒ",
+      "translation": "the self; oneself; self- / (psychology) ego",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "评价",
+      "pinyin": "píng jià",
+      "translation": "to evaluate / to assess",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "下降",
+      "pinyin": "xià jiàng",
+      "translation": "to decline / to drop / to fall / to go down / to decrease",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "注意力",
+      "pinyin": "zhù yì lì",
+      "translation": "attention",
+      "hsk": ""
+    },
+    {
+      "word": "分散",
+      "pinyin": "fēn sàn",
+      "translation": "to scatter / to disperse / to distribute",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "缺乏",
+      "pinyin": "quē fá",
+      "translation": "to lack; to be short of",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "锻炼",
+      "pinyin": "duàn liàn",
+      "translation": "to toughen / to temper / to engage in physical exercise / to work out / (fig.) to develop one's skills / to train oneself",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "睡眠",
+      "pinyin": "shuì mián",
+      "translation": "sleep",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "不足",
+      "pinyin": "bù zú",
+      "translation": "insufficient / lacking / not enough / inadequate",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "问题",
+      "pinyin": "wèn tí",
+      "translation": "question / problem / issue / topic",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "这些",
+      "pinyin": "zhè xiē",
+      "translation": "these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "因素",
+      "pinyin": "yīn sù",
+      "translation": "element / factor",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "共同",
+      "pinyin": "gòng tóng",
+      "translation": "jointly / together",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "作用",
+      "pinyin": "zuò yòng",
+      "translation": "to act on; to affect",
+      "hsk": "HSK 4(6)"
+    },
+    {
+      "word": "进",
+      "pinyin": "jìn",
+      "translation": "to go forward / to advance",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "translation": "one / single / a (article)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "步",
+      "pinyin": "bù",
+      "translation": "a step / a pace / walk / march / stages in a process / situation",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "加剧",
+      "pinyin": "jiā jù",
+      "translation": "to intensify",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "家长",
+      "pinyin": "jiā zhǎng",
+      "translation": "head of a household / family head / patriarch / parent or guardian of a child",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "可以",
+      "pinyin": "kě yǐ",
+      "translation": "can / may / possible / able to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "定期",
+      "pinyin": "dìng qī",
+      "translation": "at set dates / at regular intervals",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "检查",
+      "pinyin": "jiǎn chá",
+      "translation": "to examine / to inspect",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "情况",
+      "pinyin": "qíng kuàng",
+      "translation": "circumstances; state of affairs; situation",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "平衡",
+      "pinyin": "píng héng",
+      "translation": "balance / equilibrium",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "线上",
+      "pinyin": "xiàn shàng",
+      "translation": "online",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "线下",
+      "pinyin": "xiàn xià",
+      "translation": "offline / below the line",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "活动",
+      "pinyin": "huó dòng",
+      "translation": "(volcanic, seismic, economic etc) activity / (outdoor etc) activity; event; (political) campaign; (military) maneuver",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "限制",
+      "pinyin": "xiàn zhì",
+      "translation": "to restrict / to limit / to confine",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "睡",
+      "pinyin": "shuì",
+      "translation": "to sleep / to lie down",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "前",
+      "pinyin": "qián",
+      "translation": "ago / before / BC / former / formerly",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "措施",
+      "pinyin": "cuò shī",
+      "translation": "measure / step",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "来",
+      "pinyin": "lái",
+      "translation": "(between two verbs) in order to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "关注",
+      "pinyin": "guān zhù",
+      "translation": "to pay attention to; to follow sth closely; to follow (on social media)",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "行为",
+      "pinyin": "xíng wéi",
+      "translation": "action; conduct; behavior; activity",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "情绪",
+      "pinyin": "qíng xù",
+      "translation": "mood / state of mind / moodiness",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "变化",
+      "pinyin": "biàn huà",
+      "translation": "change; variation",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "必要",
+      "pinyin": "bì yào",
+      "translation": "necessary / essential / indispensable / required",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "时",
+      "pinyin": "shí",
+      "translation": "when",
+      "hsk": "HSK 2(6)"
+    },
+    {
+      "word": "寻求",
+      "pinyin": "xún qiú",
+      "translation": "to seek; to look for",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "医生",
+      "pinyin": "yī shēng",
+      "translation": "doctor",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "帮助",
+      "pinyin": "bāng zhù",
+      "translation": "assistance; aid",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "以",
+      "pinyin": "yǐ",
+      "translation": "by means of / according to / in order to / because of / at",
+      "hsk": "HSK 5(7-9)"
+    },
+    {
+      "word": "确保",
+      "pinyin": "què bǎo",
+      "translation": "to ensure; to guarantee",
+      "hsk": "HSK 5"
+    }
+  ]
+}

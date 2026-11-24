@@ -1,0 +1,903 @@
+{
+  "id": 18807,
+  "title": "Do you have WeChat account?",
+  "japanese_title": "あなたはWeChatのアカウントを持っていますか？",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK3"
+  ],
+  "slug": "do-you-have-wechat-account",
+  "audio_url": "/audio/japanese/18807_do-you-have-wechat-account.mp3",
+  "english_paragraphs": [
+    "Dalong: What is your major?",
+    "Wu Xiaomi: My major is Chinese language and literature. What is your major?",
+    "Dalong: I come to learn Chinese, but I have a job. What about you?",
+    "Suzumi: I’m here to learn Chinese too, and I also have a job.",
+    "Su Nan: I don’t have a job, I just come to the university to study.",
+    "Wu Xiaomi: Do you have WeChat? We add WeChat friends so we can keep in touch in the future.",
+    "Dalong: I have it, I have it!",
+    "Suzumi: Me too! My WeChat ID is my mobile phone number 131-7689-2322. Have you found it?",
+    "Wu Xiaomi: Found it. Is this it?",
+    "Suzumi: Yes, that’s it.",
+    "Wu Xiaomi: Okay, I’ll add you.",
+    "Dalong: Come on, scan my QR code and add me.",
+    "Wu Xiaomi: Okay, added.",
+    "Sunan, what about you? What is your WeChat ID?",
+    "Sunan: I don’t have WeChat yet. Let me give you my mobile phone number.",
+    "Wu Xiaomi: OK!",
+    "Sunan: 188-3558-7090.",
+    "Wu Xiaomi: 188-3558-7090. I called you, did you receive it?",
+    "Sunan: Got it.",
+    "Wu Xiaomi: This is my mobile phone number.",
+    "Sunan: Okay."
+  ],
+  "english_full": "Dalong: What is your major?\n\nWu Xiaomi: My major is Chinese language and literature. What is your major?\n\nDalong: I come to learn Chinese, but I have a job. What about you?\n\nSuzumi: I’m here to learn Chinese too, and I also have a job.\n\nSu Nan: I don’t have a job, I just come to the university to study.\n\nWu Xiaomi: Do you have WeChat? We add WeChat friends so we can keep in touch in the future.\n\nDalong: I have it, I have it!\n\nSuzumi: Me too! My WeChat ID is my mobile phone number 131-7689-2322. Have you found it?\n\nWu Xiaomi: Found it. Is this it?\n\nSuzumi: Yes, that’s it.\n\nWu Xiaomi: Okay, I’ll add you.\n\nDalong: Come on, scan my QR code and add me.\n\nWu Xiaomi: Okay, added.\n\nSunan, what about you? What is your WeChat ID?\n\nSunan: I don’t have WeChat yet. Let me give you my mobile phone number.\n\nWu Xiaomi: OK!\n\nSunan: 188-3558-7090.\n\nWu Xiaomi: 188-3558-7090. I called you, did you receive it?\n\nSunan: Got it.\n\nWu Xiaomi: This is my mobile phone number.\n\nSunan: Okay.",
+  "japanese_paragraphs": [
+    "大龍：あなたの専攻は何ですか？",
+    "呉小咪：私の専攻は中国語と文学です。あなたは何を専攻していますか？",
+    "大龍：私は中国語を学びに来ましたが、仕事もしています。あなたたちはどうですか？",
+    "鈴美：私も中国語を学びに来ました、そして私も仕事があります。",
+    "蘇南：私は仕事がありません、ただ大学に勉強しに来ています。",
+    "呉小咪：あなたたちはWeChatを持っていますか？私たちはWeChatで友達を追加して、将来連絡を取り合いましょう。",
+    "大龍：持っています、持っています！",
+    "鈴美：私も！私のWeChat IDは携帯電話の番号131-7689-2322です。見つけましたか？",
+    "呉小咪：見つけました。これですか？",
+    "鈴美：はい、それです。",
+    "呉小咪：わかりました、追加します。",
+    "大龍：さあ、私のQRコードをスキャンして追加して。",
+    "呉小咪：はい、追加しました。",
+    "蘇南、あなたはどうですか？あなたのWeChat IDは何ですか？",
+    "蘇南：私はまだWeChatを持っていません。私の携帯電話の番号を教えますね。",
+    "呉小咪：はい！",
+    "蘇南：188-3558-7090。",
+    "呉小咪：188-3558-7090。私はあなたに電話しましたが、受け取りましたか？",
+    "蘇南：受け取りました。",
+    "呉小咪：これが私の携帯電話の番号です。",
+    "蘇南：わかりました。"
+  ],
+  "reading_paragraphs": [
+    "だいりゅう：あなたのせんこうはなんですか？",
+    "ごしょうみ：わたしのせんこうはちゅうごくごとぶんがくです。あなたはなにをせんこうしていますか？",
+    "だいりゅう：わたしはちゅうごくごをまなびにきましたが、しごともしています。あなたたちはどうですか？",
+    "すずみ：わたしもちゅうごくごをまなびにきました、そしてわたしもしごとがあります。",
+    "すなん：わたしはしごとがありません、ただだいがくにべんきょうしにきています。",
+    "ごしょうみ：あなたたちはWeChatをもっていますか？わたしたちはWeChatでともだちをついかして、しょうらいれんらくをとりあいましょう。",
+    "だいりゅう：もっています、もっています！",
+    "すずみ：わたしも！わたしのWeChat IDはけいたいでんわのばんごう131-7689-2322です。みつけましたか？",
+    "ごしょうみ：みつけました。これですか？",
+    "すずみ：はい、それです。",
+    "ごしょうみ：わかりました、ついかします。",
+    "だいりゅう：さあ、わたしのQRコードをスキャンしてついかして。",
+    "ごしょうみ：はい、ついかしました。",
+    "すなん、あなたはどうですか？あなたのWeChat IDはなんですか？",
+    "すなん：わたしはまだWeChatをもっていません。わたしのけいたいでんわのばんごうをおしえますね。",
+    "ごしょうみ：はい！",
+    "すなん：188-3558-7090。",
+    "ごしょうみ：188-3558-7090。わたしはあなたにでんわしましたが、うけとりましたか？",
+    "すなん：うけとりました。",
+    "ごしょうみ：これがわたしのけいたいでんわのばんごうです。",
+    "すなん：わかりました。"
+  ],
+  "vocabulary": [
+    {
+      "word": "大龍",
+      "reading": "おおたつ",
+      "definition": "おおたつ (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "：",
+      "reading": "：",
+      "definition": "： (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "あなた",
+      "reading": "あなた",
+      "definition": "you; dear/honey",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "専攻",
+      "reading": "せんこう",
+      "definition": "major (in studies)",
+      "jlpt": "N3"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "何",
+      "reading": "なに",
+      "definition": "what; you-know-what/that thing",
+      "jlpt": "-"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "呉",
+      "reading": "ご",
+      "definition": "go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)",
+      "jlpt": "-"
+    },
+    {
+      "word": "小",
+      "reading": "しょう",
+      "definition": "smallness/small item; short month (i.e. having fewer than 31 days)",
+      "jlpt": "-"
+    },
+    {
+      "word": "咪",
+      "reading": "",
+      "definition": " (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "私",
+      "reading": "わたし",
+      "definition": "I/me",
+      "jlpt": "N5"
+    },
+    {
+      "word": "中国語",
+      "reading": "ちゅうごくご",
+      "definition": "Chinese language",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "文学",
+      "reading": "ぶんがく",
+      "definition": "literature",
+      "jlpt": "N3"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "学び",
+      "reading": "まなび",
+      "definition": "to study (in depth)/to learn/to take lessons in (学ぶ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "来",
+      "reading": "き",
+      "definition": "to come (spatially or temporally)/to approach/to arrive; to come back/to do ... and c (来る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "仕事",
+      "reading": "しごと",
+      "definition": "job, work",
+      "jlpt": "N5"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たち",
+      "reading": "たち",
+      "definition": "plural suffix (group, e.g. 私たち: we)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "どう",
+      "reading": "どう",
+      "definition": "how/in what way/how about",
+      "jlpt": "-"
+    },
+    {
+      "word": "鈴美",
+      "reading": "すずみ",
+      "definition": "すずみ (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "そして",
+      "reading": "そして",
+      "definition": "and/and then/thus/and now/and finally",
+      "jlpt": "-"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "蘇",
+      "reading": "そ",
+      "definition": "condensed milk; Soviet Union",
+      "jlpt": "-"
+    },
+    {
+      "word": "南",
+      "reading": "みなみ",
+      "definition": "south",
+      "jlpt": "-"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ただ",
+      "reading": "ただ",
+      "definition": "ordinary/common/usual; free of charge",
+      "jlpt": "-"
+    },
+    {
+      "word": "大学",
+      "reading": "だいがく",
+      "definition": "university",
+      "jlpt": "N5"
+    },
+    {
+      "word": "勉強",
+      "reading": "べんきょう",
+      "definition": "study; diligence",
+      "jlpt": "N5"
+    },
+    {
+      "word": "WeChat",
+      "reading": "WeChat",
+      "definition": "WeChat (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "持っ",
+      "reading": "もっ",
+      "definition": "to hold (in one's hand)/to take/to carry; to possess/to have/to own (持つ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "友達",
+      "reading": "ともだち",
+      "definition": "friend",
+      "jlpt": "N5"
+    },
+    {
+      "word": "追加",
+      "reading": "ついか",
+      "definition": "addition, to add",
+      "jlpt": "N3"
+    },
+    {
+      "word": "将来",
+      "reading": "しょうらい",
+      "definition": "future (usually near)/prospects",
+      "jlpt": "-"
+    },
+    {
+      "word": "連絡",
+      "reading": "れんらく",
+      "definition": "contact, communication",
+      "jlpt": "N3"
+    },
+    {
+      "word": "取り合い",
+      "reading": "とりあい",
+      "definition": "to join (hands)/to take (each other's hands); to scramble for/to struggle for/to figh (取り合う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ましょ",
+      "reading": "ましょ",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "う",
+      "reading": "う",
+      "definition": "cormorant (Phalacrocoracidae spp.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "ID",
+      "reading": "ID",
+      "definition": "person's identity/ID/past/background",
+      "jlpt": "-"
+    },
+    {
+      "word": "携帯",
+      "reading": "けいたい",
+      "definition": "carrying (on one's person or in the hand); mobile phone/cell phone",
+      "jlpt": "-"
+    },
+    {
+      "word": "電話",
+      "reading": "でんわ",
+      "definition": "telephone call/phone call; telephone (device)/phone",
+      "jlpt": "N5"
+    },
+    {
+      "word": "番号",
+      "reading": "ばんごう",
+      "definition": "number",
+      "jlpt": "N5"
+    },
+    {
+      "word": "131",
+      "reading": "131",
+      "definition": "131 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "7689",
+      "reading": "7689",
+      "definition": "7689 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "2322",
+      "reading": "2322",
+      "definition": "2322 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "見つけ",
+      "reading": "みつけ",
+      "definition": "to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo (見つける)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "これ",
+      "reading": "これ",
+      "definition": "this/this one; this person",
+      "jlpt": "-"
+    },
+    {
+      "word": "はい",
+      "reading": "はい",
+      "definition": "yes/that is correct; understood/I see/OK/okay",
+      "jlpt": "-"
+    },
+    {
+      "word": "それ",
+      "reading": "それ",
+      "definition": "that/it; then/that point (in time)/that time",
+      "jlpt": "-"
+    },
+    {
+      "word": "わかり",
+      "reading": "わかり",
+      "definition": "to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "さあ",
+      "reading": "さあ",
+      "definition": "come/come now/come along/go on/hurry up; well/who knows/I don't know.../uh/hmm",
+      "jlpt": "-"
+    },
+    {
+      "word": "QR",
+      "reading": "QR",
+      "definition": "QR (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "コード",
+      "reading": "こーど",
+      "definition": "code; cord",
+      "jlpt": "-"
+    },
+    {
+      "word": "スキャン",
+      "reading": "すきゃん",
+      "definition": "scan",
+      "jlpt": "-"
+    },
+    {
+      "word": "まだ",
+      "reading": "まだ",
+      "definition": "still/as yet/only; (not) yet",
+      "jlpt": "-"
+    },
+    {
+      "word": "教え",
+      "reading": "おしえ",
+      "definition": "to teach/to instruct; to tell/to inform (教える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ね",
+      "reading": "ね",
+      "definition": "sentence-ending particle (isn't it? / right?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "188",
+      "reading": "188",
+      "definition": "188 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "3558",
+      "reading": "3558",
+      "definition": "3558 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "7090",
+      "reading": "7090",
+      "definition": "7090 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "受け取り",
+      "reading": "うけとり",
+      "definition": "to receive/to get/to accept; to take/to interpret/to understand (受け取る)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"おおたつ\" data-defn=\"おおたつ (word)\" data-hsk=\"\"><span class=\"si\">大龍</span><rt>おおたつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんこう\" data-defn=\"major (in studies)\" data-hsk=\"JLPT N3\"><span class=\"si\">専攻</span><rt>せんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんこう\" data-defn=\"major (in studies)\" data-hsk=\"JLPT N3\"><span class=\"si\">専攻</span><rt>せんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごくご\" data-defn=\"Chinese language\" data-hsk=\"JLPT N5\"><span class=\"si\">中国語</span><rt>ちゅうごくご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶんがく\" data-defn=\"literature\" data-hsk=\"JLPT N3\"><span class=\"si\">文学</span><rt>ぶんがく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんこう\" data-defn=\"major (in studies)\" data-hsk=\"JLPT N3\"><span class=\"si\">専攻</span><rt>せんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"おおたつ\" data-defn=\"おおたつ (word)\" data-hsk=\"\"><span class=\"si\">大龍</span><rt>おおたつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごくご\" data-defn=\"Chinese language\" data-hsk=\"JLPT N5\"><span class=\"si\">中国語</span><rt>ちゅうごくご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まなび\" data-defn=\"to study (in depth)/to learn/to take lessons in (学ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">学び</span><rt>まなび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (spatially or temporally)/to approach/to arrive; to come back/to do ... and c (来る)\" data-hsk=\"JLPT N5\"><span class=\"si\">来</span><rt>き</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"job, work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごくご\" data-defn=\"Chinese language\" data-hsk=\"JLPT N5\"><span class=\"si\">中国語</span><rt>ちゅうごくご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まなび\" data-defn=\"to study (in depth)/to learn/to take lessons in (学ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">学び</span><rt>まなび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (spatially or temporally)/to approach/to arrive; to come back/to do ... and c (来る)\" data-hsk=\"JLPT N5\"><span class=\"si\">来</span><rt>き</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そして\" data-defn=\"and/and then/thus/and now/and finally\" data-hsk=\"\"><span class=\"si\">そして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"job, work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"job, work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ただ\" data-defn=\"ordinary/common/usual; free of charge\" data-hsk=\"\"><span class=\"si\">ただ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だいがく\" data-defn=\"university\" data-hsk=\"JLPT N5\"><span class=\"si\">大学</span><rt>だいがく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"べんきょう\" data-defn=\"study; diligence\" data-hsk=\"JLPT N5\"><span class=\"si\">勉強</span><rt>べんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (spatially or temporally)/to approach/to arrive; to come back/to do ... and c (来る)\" data-hsk=\"JLPT N5\"><span class=\"si\">来</span><rt>き</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"WeChat\" data-defn=\"WeChat (word)\" data-hsk=\"\"><span class=\"si\">WeChat</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"WeChat\" data-defn=\"WeChat (word)\" data-hsk=\"\"><span class=\"si\">WeChat</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ついか\" data-defn=\"addition, to add\" data-hsk=\"JLPT N3\"><span class=\"si\">追加</span><rt>ついか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しょうらい\" data-defn=\"future (usually near)/prospects\" data-hsk=\"\"><span class=\"si\">将来</span><rt>しょうらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんらく\" data-defn=\"contact, communication\" data-hsk=\"JLPT N3\"><span class=\"si\">連絡</span><rt>れんらく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とりあい\" data-defn=\"to join (hands)/to take (each other&#x27;s hands); to scramble for/to struggle for/to figh (取り合う)\" data-hsk=\"JLPT N5\"><span class=\"si\">取り合い</span><rt>とりあい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"おおたつ\" data-defn=\"おおたつ (word)\" data-hsk=\"\"><span class=\"si\">大龍</span><rt>おおたつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>！",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"WeChat\" data-defn=\"WeChat (word)\" data-hsk=\"\"><span class=\"si\">WeChat</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"ID\" data-defn=\"person&#x27;s identity/ID/past/background\" data-hsk=\"\"><span class=\"si\">ID</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいたい\" data-defn=\"carrying (on one&#x27;s person or in the hand); mobile phone/cell phone\" data-hsk=\"\"><span class=\"si\">携帯</span><rt>けいたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone call/phone call; telephone (device)/phone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number\" data-hsk=\"JLPT N5\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"131\" data-defn=\"131 (number / counter)\" data-hsk=\"\"><span class=\"si\">131</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"7689\" data-defn=\"7689 (number / counter)\" data-hsk=\"\"><span class=\"si\">7689</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"2322\" data-defn=\"2322 (number / counter)\" data-hsk=\"\"><span class=\"si\">2322</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"みつけ\" data-defn=\"to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo (見つける)\" data-hsk=\"JLPT N5\"><span class=\"si\">見つけ</span><rt>みつけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みつけ\" data-defn=\"to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo (見つける)\" data-hsk=\"JLPT N5\"><span class=\"si\">見つけ</span><rt>みつけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかり\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ついか\" data-defn=\"addition, to add\" data-hsk=\"JLPT N3\"><span class=\"si\">追加</span><rt>ついか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"おおたつ\" data-defn=\"おおたつ (word)\" data-hsk=\"\"><span class=\"si\">大龍</span><rt>おおたつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さあ\" data-defn=\"come/come now/come along/go on/hurry up; well/who knows/I don&#x27;t know.../uh/hmm\" data-hsk=\"\"><span class=\"si\">さあ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"QR\" data-defn=\"QR (word)\" data-hsk=\"\"><span class=\"si\">QR</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こーど\" data-defn=\"code; cord\" data-hsk=\"\"><span class=\"si\">コード</span><rt>こーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すきゃん\" data-defn=\"scan\" data-hsk=\"\"><span class=\"si\">スキャン</span><rt>すきゃん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ついか\" data-defn=\"addition, to add\" data-hsk=\"JLPT N3\"><span class=\"si\">追加</span><rt>ついか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ついか\" data-defn=\"addition, to add\" data-hsk=\"JLPT N3\"><span class=\"si\">追加</span><rt>ついか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"WeChat\" data-defn=\"WeChat (word)\" data-hsk=\"\"><span class=\"si\">WeChat</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"ID\" data-defn=\"person&#x27;s identity/ID/past/background\" data-hsk=\"\"><span class=\"si\">ID</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まだ\" data-defn=\"still/as yet/only; (not) yet\" data-hsk=\"\"><span class=\"si\">まだ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"WeChat\" data-defn=\"WeChat (word)\" data-hsk=\"\"><span class=\"si\">WeChat</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいたい\" data-defn=\"carrying (on one&#x27;s person or in the hand); mobile phone/cell phone\" data-hsk=\"\"><span class=\"si\">携帯</span><rt>けいたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone call/phone call; telephone (device)/phone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number\" data-hsk=\"JLPT N5\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おしえ\" data-defn=\"to teach/to instruct; to tell/to inform (教える)\" data-hsk=\"JLPT N5\"><span class=\"si\">教え</span><rt>おしえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>！",
+    "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"188\" data-defn=\"188 (number / counter)\" data-hsk=\"\"><span class=\"si\">188</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"3558\" data-defn=\"3558 (number / counter)\" data-hsk=\"\"><span class=\"si\">3558</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"7090\" data-defn=\"7090 (number / counter)\" data-hsk=\"\"><span class=\"si\">7090</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"188\" data-defn=\"188 (number / counter)\" data-hsk=\"\"><span class=\"si\">188</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"3558\" data-defn=\"3558 (number / counter)\" data-hsk=\"\"><span class=\"si\">3558</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"7090\" data-defn=\"7090 (number / counter)\" data-hsk=\"\"><span class=\"si\">7090</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone call/phone call; telephone (device)/phone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"うけとり\" data-defn=\"to receive/to get/to accept; to take/to interpret/to understand (受け取る)\" data-hsk=\"JLPT N5\"><span class=\"si\">受け取り</span><rt>うけとり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うけとり\" data-defn=\"to receive/to get/to accept; to take/to interpret/to understand (受け取る)\" data-hsk=\"JLPT N5\"><span class=\"si\">受け取り</span><rt>うけとり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいたい\" data-defn=\"carrying (on one&#x27;s person or in the hand); mobile phone/cell phone\" data-hsk=\"\"><span class=\"si\">携帯</span><rt>けいたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone call/phone call; telephone (device)/phone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number\" data-hsk=\"JLPT N5\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかり\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_18807_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "大龍：あなたの専攻は何ですか？",
+      "text_en": "Dalong: What is your major?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おおたつ\" data-defn=\"おおたつ (word)\" data-hsk=\"\"><span class=\"si\">大龍</span><rt>おおたつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんこう\" data-defn=\"major subject/special study\" data-hsk=\"\"><span class=\"si\">専攻</span><rt>せんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 0.1,
+      "end": 3.8,
+      "duration": 3.7
+    },
+    {
+      "id": "story_18807_p1_c0",
+      "chunk_index": 1,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "呉小咪：私の専攻は中国語と文学です。",
+      "text_en": "Wu Xiaomi: My major is Chinese language and literature.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんこう\" data-defn=\"major subject/special study\" data-hsk=\"\"><span class=\"si\">専攻</span><rt>せんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごくご\" data-defn=\"Chinese (language)\" data-hsk=\"JLPT N5\"><span class=\"si\">中国語</span><rt>ちゅうごくご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶんがく\" data-defn=\"literature\" data-hsk=\"\"><span class=\"si\">文学</span><rt>ぶんがく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 3.75,
+      "end": 8.516,
+      "duration": 4.766
+    },
+    {
+      "id": "story_18807_p1_c1",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "あなたは何を専攻していますか？",
+      "text_en": "What is your major?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんこう\" data-defn=\"major subject/special study\" data-hsk=\"\"><span class=\"si\">専攻</span><rt>せんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 8.516,
+      "end": 11.784,
+      "duration": 3.268
+    },
+    {
+      "id": "story_18807_p2_c0",
+      "chunk_index": 3,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "大龍：私は中国語を学びに来ましたが、仕事もしています。",
+      "text_en": "Dalong: I come to learn Chinese, but I have a job.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おおたつ\" data-defn=\"おおたつ (word)\" data-hsk=\"\"><span class=\"si\">大龍</span><rt>おおたつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごくご\" data-defn=\"Chinese (language)\" data-hsk=\"JLPT N5\"><span class=\"si\">中国語</span><rt>ちゅうごくご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まなび\" data-defn=\"to study (in depth)/to learn/to take lessons in (学ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">学び</span><rt>まなび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (spatially or temporally)/to approach/to arrive; to come back/to do ... and c (来る)\" data-hsk=\"JLPT N5\"><span class=\"si\">来</span><rt>き</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"work/job/labor/labour/business/task/assignment/occupation/employment; work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 11.784,
+      "end": 17.878,
+      "duration": 6.094
+    },
+    {
+      "id": "story_18807_p2_c1",
+      "chunk_index": 4,
+      "paragraph_index": 2,
+      "sentence_index": 1,
+      "text": "あなたたちはどうですか？",
+      "text_en": "What about you?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 17.878,
+      "end": 20.352,
+      "duration": 2.474
+    },
+    {
+      "id": "story_18807_p3_c0",
+      "chunk_index": 5,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "鈴美：私も中国語を学びに来ました、そして私も仕事があります。",
+      "text_en": "Suzumi: I’m here to learn Chinese too, and I also have a job.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごくご\" data-defn=\"Chinese (language)\" data-hsk=\"JLPT N5\"><span class=\"si\">中国語</span><rt>ちゅうごくご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まなび\" data-defn=\"to study (in depth)/to learn/to take lessons in (学ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">学び</span><rt>まなび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (spatially or temporally)/to approach/to arrive; to come back/to do ... and c (来る)\" data-hsk=\"JLPT N5\"><span class=\"si\">来</span><rt>き</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そして\" data-defn=\"and/and then/thus/and now/and finally\" data-hsk=\"\"><span class=\"si\">そして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"work/job/labor/labour/business/task/assignment/occupation/employment; work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 20.352,
+      "end": 26.797,
+      "duration": 6.445
+    },
+    {
+      "id": "story_18807_p4_c0",
+      "chunk_index": 6,
+      "paragraph_index": 4,
+      "sentence_index": 0,
+      "text": "蘇南：私は仕事がありません、ただ大学に勉強しに来ています。",
+      "text_en": "Su Nan: I don’t have a job, I just come to the university to study.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"work/job/labor/labour/business/task/assignment/occupation/employment; work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ただ\" data-defn=\"ordinary/common/usual; free of charge\" data-hsk=\"\"><span class=\"si\">ただ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だいがく\" data-defn=\"university/college; former central university of Kyoto (established under the ritsury\" data-hsk=\"\"><span class=\"si\">大学</span><rt>だいがく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"べんきょう\" data-defn=\"study; diligence\" data-hsk=\"JLPT N5\"><span class=\"si\">勉強</span><rt>べんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (spatially or temporally)/to approach/to arrive; to come back/to do ... and c (来る)\" data-hsk=\"JLPT N5\"><span class=\"si\">来</span><rt>き</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 26.797,
+      "end": 32.904,
+      "duration": 6.107
+    },
+    {
+      "id": "story_18807_p5_c0",
+      "chunk_index": 7,
+      "paragraph_index": 5,
+      "sentence_index": 0,
+      "text": "呉小咪：あなたたちはWeChatを持っていますか？",
+      "text_en": "Wu Xiaomi: Do you have WeChat?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"WeChat\" data-defn=\"WeChat (word)\" data-hsk=\"\"><span class=\"si\">WeChat</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 32.904,
+      "end": 37.161,
+      "duration": 4.258
+    },
+    {
+      "id": "story_18807_p5_c1",
+      "chunk_index": 8,
+      "paragraph_index": 5,
+      "sentence_index": 1,
+      "text": "私たちはWeChatで友達を追加して、将来連絡を取り合いましょう。",
+      "text_en": "We add WeChat friends so we can keep in touch in the future.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"WeChat\" data-defn=\"WeChat (word)\" data-hsk=\"\"><span class=\"si\">WeChat</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend/companion\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ついか\" data-defn=\"addition/supplement/appending/appendix\" data-hsk=\"\"><span class=\"si\">追加</span><rt>ついか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しょうらい\" data-defn=\"future (usually near)/prospects\" data-hsk=\"\"><span class=\"si\">将来</span><rt>しょうらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんらく\" data-defn=\"contacting/(making) contact/getting in touch/communication/correspondence/call/messag\" data-hsk=\"\"><span class=\"si\">連絡</span><rt>れんらく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とりあい\" data-defn=\"to join (hands)/to take (each other&#x27;s hands); to scramble for/to struggle for/to figh (取り合う)\" data-hsk=\"JLPT N5\"><span class=\"si\">取り合い</span><rt>とりあい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+      "start": 37.161,
+      "end": 43.607,
+      "duration": 6.445
+    },
+    {
+      "id": "story_18807_p6_c0",
+      "chunk_index": 9,
+      "paragraph_index": 6,
+      "sentence_index": 0,
+      "text": "大龍：持っています、持っています！",
+      "text_en": "Dalong: I have it, I have it!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おおたつ\" data-defn=\"おおたつ (word)\" data-hsk=\"\"><span class=\"si\">大龍</span><rt>おおたつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>！",
+      "start": 43.607,
+      "end": 47.148,
+      "duration": 3.542
+    },
+    {
+      "id": "story_18807_p7_c0",
+      "chunk_index": 10,
+      "paragraph_index": 7,
+      "sentence_index": 0,
+      "text": "鈴美：私も！",
+      "text_en": "Suzumi: Me too!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby>！",
+      "start": 47.148,
+      "end": 49.31,
+      "duration": 2.161
+    },
+    {
+      "id": "story_18807_p7_c1",
+      "chunk_index": 11,
+      "paragraph_index": 7,
+      "sentence_index": 1,
+      "text": "私のWeChat IDは携帯電話の番号131-7689-2322です。",
+      "text_en": "My WeChat ID is my mobile phone number 131-7689-2322.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"WeChat\" data-defn=\"WeChat (word)\" data-hsk=\"\"><span class=\"si\">WeChat</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"ID\" data-defn=\"person&#x27;s identity/ID/past/background\" data-hsk=\"\"><span class=\"si\">ID</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいたい\" data-defn=\"carrying (on one&#x27;s person or in the hand); mobile phone/cell phone\" data-hsk=\"\"><span class=\"si\">携帯</span><rt>けいたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone call/phone call; telephone (device)/phone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number/series of digits\" data-hsk=\"\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"131\" data-defn=\"131 (number / counter)\" data-hsk=\"\"><span class=\"si\">131</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"7689\" data-defn=\"7689 (number / counter)\" data-hsk=\"\"><span class=\"si\">7689</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"2322\" data-defn=\"2322 (number / counter)\" data-hsk=\"\"><span class=\"si\">2322</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 49.31,
+      "end": 59.336,
+      "duration": 10.026
+    },
+    {
+      "id": "story_18807_p7_c2",
+      "chunk_index": 12,
+      "paragraph_index": 7,
+      "sentence_index": 2,
+      "text": "見つけましたか？",
+      "text_en": "Have you found it?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"みつけ\" data-defn=\"to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo (見つける)\" data-hsk=\"JLPT N5\"><span class=\"si\">見つけ</span><rt>みつけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 59.336,
+      "end": 61.393,
+      "duration": 2.057
+    },
+    {
+      "id": "story_18807_p8_c0",
+      "chunk_index": 13,
+      "paragraph_index": 8,
+      "sentence_index": 0,
+      "text": "呉小咪：見つけました。",
+      "text_en": "Wu Xiaomi: Found it.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みつけ\" data-defn=\"to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo (見つける)\" data-hsk=\"JLPT N5\"><span class=\"si\">見つけ</span><rt>みつけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 61.393,
+      "end": 63.958,
+      "duration": 2.565
+    },
+    {
+      "id": "story_18807_p8_c1",
+      "chunk_index": 14,
+      "paragraph_index": 8,
+      "sentence_index": 1,
+      "text": "これですか？",
+      "text_en": "Is this it?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 63.958,
+      "end": 65.664,
+      "duration": 1.706
+    },
+    {
+      "id": "story_18807_p9_c0",
+      "chunk_index": 15,
+      "paragraph_index": 9,
+      "sentence_index": 0,
+      "text": "鈴美：はい、それです。",
+      "text_en": "Suzumi: Yes, that’s it.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すずみ\" data-defn=\"すずみ (word)\" data-hsk=\"\"><span class=\"si\">鈴美</span><rt>すずみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 65.664,
+      "end": 68.49,
+      "duration": 2.826
+    },
+    {
+      "id": "story_18807_p10_c0",
+      "chunk_index": 16,
+      "paragraph_index": 10,
+      "sentence_index": 0,
+      "text": "呉小咪：わかりました、追加します。",
+      "text_en": "Wu Xiaomi: Okay, I’ll add you.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかり\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ついか\" data-defn=\"addition/supplement/appending/appendix\" data-hsk=\"\"><span class=\"si\">追加</span><rt>ついか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 68.49,
+      "end": 71.927,
+      "duration": 3.438
+    },
+    {
+      "id": "story_18807_p11_c0",
+      "chunk_index": 17,
+      "paragraph_index": 11,
+      "sentence_index": 0,
+      "text": "大龍：さあ、私のQRコードをスキャンして追加して。",
+      "text_en": "Dalong: Come on, scan my QR code and add me.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おおたつ\" data-defn=\"おおたつ (word)\" data-hsk=\"\"><span class=\"si\">大龍</span><rt>おおたつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さあ\" data-defn=\"come/come now/come along/go on/hurry up; well/who knows/I don&#x27;t know.../uh/hmm\" data-hsk=\"\"><span class=\"si\">さあ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"QR\" data-defn=\"QR (word)\" data-hsk=\"\"><span class=\"si\">QR</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こーど\" data-defn=\"code; cord\" data-hsk=\"\"><span class=\"si\">コード</span><rt>こーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すきゃん\" data-defn=\"scan\" data-hsk=\"\"><span class=\"si\">スキャン</span><rt>すきゃん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ついか\" data-defn=\"addition/supplement/appending/appendix\" data-hsk=\"\"><span class=\"si\">追加</span><rt>ついか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>。",
+      "start": 71.927,
+      "end": 77.591,
+      "duration": 5.664
+    },
+    {
+      "id": "story_18807_p12_c0",
+      "chunk_index": 18,
+      "paragraph_index": 12,
+      "sentence_index": 0,
+      "text": "呉小咪：はい、追加しました。",
+      "text_en": "Wu Xiaomi: Okay, added.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ついか\" data-defn=\"addition/supplement/appending/appendix\" data-hsk=\"\"><span class=\"si\">追加</span><rt>ついか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 77.591,
+      "end": 80.846,
+      "duration": 3.255
+    },
+    {
+      "id": "story_18807_p13_c0",
+      "chunk_index": 19,
+      "paragraph_index": 13,
+      "sentence_index": 0,
+      "text": "蘇南、あなたはどうですか？",
+      "text_en": "Sunan, what about you?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 80.846,
+      "end": 83.802,
+      "duration": 2.956
+    },
+    {
+      "id": "story_18807_p13_c1",
+      "chunk_index": 20,
+      "paragraph_index": 13,
+      "sentence_index": 1,
+      "text": "あなたのWeChat IDは何ですか？",
+      "text_en": "What is your WeChat ID?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"WeChat\" data-defn=\"WeChat (word)\" data-hsk=\"\"><span class=\"si\">WeChat</span><rt></rt></ruby> <ruby class=\"mb-tooltip\" data-py=\"ID\" data-defn=\"person&#x27;s identity/ID/past/background\" data-hsk=\"\"><span class=\"si\">ID</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 83.802,
+      "end": 87.214,
+      "duration": 3.411
+    },
+    {
+      "id": "story_18807_p14_c0",
+      "chunk_index": 21,
+      "paragraph_index": 14,
+      "sentence_index": 0,
+      "text": "蘇南：私はまだWeChatを持っていません。",
+      "text_en": "Sunan: I don’t have WeChat yet.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まだ\" data-defn=\"still/as yet/only; (not) yet\" data-hsk=\"\"><span class=\"si\">まだ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"WeChat\" data-defn=\"WeChat (word)\" data-hsk=\"\"><span class=\"si\">WeChat</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 87.214,
+      "end": 91.393,
+      "duration": 4.18
+    },
+    {
+      "id": "story_18807_p14_c1",
+      "chunk_index": 22,
+      "paragraph_index": 14,
+      "sentence_index": 1,
+      "text": "私の携帯電話の番号を教えますね。",
+      "text_en": "Let me give you my mobile phone number.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいたい\" data-defn=\"carrying (on one&#x27;s person or in the hand); mobile phone/cell phone\" data-hsk=\"\"><span class=\"si\">携帯</span><rt>けいたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone call/phone call; telephone (device)/phone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number/series of digits\" data-hsk=\"\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おしえ\" data-defn=\"to teach/to instruct; to tell/to inform (教える)\" data-hsk=\"JLPT N5\"><span class=\"si\">教え</span><rt>おしえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
+      "start": 91.393,
+      "end": 95.378,
+      "duration": 3.984
+    },
+    {
+      "id": "story_18807_p15_c0",
+      "chunk_index": 23,
+      "paragraph_index": 15,
+      "sentence_index": 0,
+      "text": "呉小咪：はい！",
+      "text_en": "Wu Xiaomi: OK!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>！",
+      "start": 95.378,
+      "end": 97.292,
+      "duration": 1.914
+    },
+    {
+      "id": "story_18807_p16_c0",
+      "chunk_index": 24,
+      "paragraph_index": 16,
+      "sentence_index": 0,
+      "text": "蘇南：188-3558-7090。",
+      "text_en": "Sunan: 188-3558-7090.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"188\" data-defn=\"188 (number / counter)\" data-hsk=\"\"><span class=\"si\">188</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"3558\" data-defn=\"3558 (number / counter)\" data-hsk=\"\"><span class=\"si\">3558</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"7090\" data-defn=\"7090 (number / counter)\" data-hsk=\"\"><span class=\"si\">7090</span><rt></rt></ruby>。",
+      "start": 97.292,
+      "end": 103.125,
+      "duration": 5.833
+    },
+    {
+      "id": "story_18807_p17_c0",
+      "chunk_index": 25,
+      "paragraph_index": 17,
+      "sentence_index": 0,
+      "text": "呉小咪：188-3558-7090。",
+      "text_en": "Wu Xiaomi: 188-3558-7090.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"188\" data-defn=\"188 (number / counter)\" data-hsk=\"\"><span class=\"si\">188</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"3558\" data-defn=\"3558 (number / counter)\" data-hsk=\"\"><span class=\"si\">3558</span><rt></rt></ruby>-<ruby class=\"mb-tooltip\" data-py=\"7090\" data-defn=\"7090 (number / counter)\" data-hsk=\"\"><span class=\"si\">7090</span><rt></rt></ruby>。",
+      "start": 103.125,
+      "end": 109.167,
+      "duration": 6.042
+    },
+    {
+      "id": "story_18807_p17_c1",
+      "chunk_index": 26,
+      "paragraph_index": 17,
+      "sentence_index": 1,
+      "text": "私はあなたに電話しましたが、受け取りましたか？",
+      "text_en": "I called you, did you receive it?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone call/phone call; telephone (device)/phone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"うけとり\" data-defn=\"to receive/to get/to accept; to take/to interpret/to understand (受け取る)\" data-hsk=\"JLPT N5\"><span class=\"si\">受け取り</span><rt>うけとり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 109.167,
+      "end": 113.724,
+      "duration": 4.557
+    },
+    {
+      "id": "story_18807_p18_c0",
+      "chunk_index": 27,
+      "paragraph_index": 18,
+      "sentence_index": 0,
+      "text": "蘇南：受け取りました。",
+      "text_en": "Sunan: Got it.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うけとり\" data-defn=\"to receive/to get/to accept; to take/to interpret/to understand (受け取る)\" data-hsk=\"JLPT N5\"><span class=\"si\">受け取り</span><rt>うけとり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 113.724,
+      "end": 116.146,
+      "duration": 2.422
+    },
+    {
+      "id": "story_18807_p19_c0",
+      "chunk_index": 28,
+      "paragraph_index": 19,
+      "sentence_index": 0,
+      "text": "呉小咪：これが私の携帯電話の番号です。",
+      "text_en": "Wu Xiaomi: This is my mobile phone number.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"go/soy beans soaked and mashed to a creamy paste (ingredient of tofu and soy milk)\" data-hsk=\"\"><span class=\"si\">呉</span><rt>ご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">咪</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいたい\" data-defn=\"carrying (on one&#x27;s person or in the hand); mobile phone/cell phone\" data-hsk=\"\"><span class=\"si\">携帯</span><rt>けいたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone call/phone call; telephone (device)/phone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number/series of digits\" data-hsk=\"\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 116.146,
+      "end": 120.638,
+      "duration": 4.492
+    },
+    {
+      "id": "story_18807_p20_c0",
+      "chunk_index": 29,
+      "paragraph_index": 20,
+      "sentence_index": 0,
+      "text": "蘇南：わかりました。",
+      "text_en": "Sunan: Okay.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"そ\" data-defn=\"condensed milk; Soviet Union\" data-hsk=\"\"><span class=\"si\">蘇</span><rt>そ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかり\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (わかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">わかり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 120.638,
+      "end": 122.969,
+      "duration": 2.331
+    }
+  ],
+  "total_chunks": 30,
+  "has_chunk_audio": true,
+  "audio_duration": 122.969
+}

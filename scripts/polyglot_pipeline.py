@@ -1026,6 +1026,18 @@ class PolyglotPipeline:
                  len(all_stories_catalog))
 
     # -----------------------------------------------------------------------
+    # STAGE 7: Cloudflare R2 Audio Synchronization
+    # -----------------------------------------------------------------------
+    def run_upload_r2(self, lang: str | None = None):
+        import subprocess
+        log.info("=== STAGE 7: UPLOADING AUDIO ASSETS TO CLOUDFLARE R2 ===")
+        cmd = ["node", str(PROJECT_ROOT / "scripts" / "upload-to-r2.mjs")]
+        if lang:
+            cmd.append(lang)
+        subprocess.run(cmd, check=True)
+        log.info("✓ Cloudflare R2 Upload Complete.")
+
+    # -----------------------------------------------------------------------
     # Status Reporter
     # -----------------------------------------------------------------------
     def print_status(self):
@@ -1056,11 +1068,12 @@ class PolyglotPipeline:
 # ---------------------------------------------------------------------------
 def main():
     parser = argparse.ArgumentParser(description="Polyglot Unified Production Pipeline")
-    parser.add_argument("--stage", choices=["all", "ingest", "translate", "chunk", "audio_ja", "audio_zh", "sync", "status"],
+    parser.add_argument("--stage", choices=["all", "ingest", "translate", "chunk", "audio_ja", "audio_zh", "sync", "r2", "status"],
                         default="status", help="Pipeline stage to execute")
     parser.add_argument("--limit", type=int, default=None, help="Limit number of stories to process")
     parser.add_argument("--workers", type=int, default=2, help="Number of concurrent workers (max: 2)")
     parser.add_argument("--sid", nargs="+", help="Specific story IDs to process")
+    parser.add_argument("--upload-r2", action="store_true", help="Upload audio files to Cloudflare R2")
     args = parser.parse_args()
 
     pipeline = PolyglotPipeline(workers=args.workers)
@@ -1084,6 +1097,11 @@ def main():
         pipeline.print_status()
     elif args.stage == "sync":
         pipeline.run_sync()
+        if args.upload_r2:
+            pipeline.run_upload_r2()
+        pipeline.print_status()
+    elif args.stage == "r2":
+        pipeline.run_upload_r2()
         pipeline.print_status()
     elif args.stage == "all":
         pipeline.run_ingest(limit=args.limit)
@@ -1092,6 +1110,8 @@ def main():
         pipeline.run_audio_ja(limit=args.limit, sids=args.sid)
         pipeline.run_audio_zh(limit=args.limit)
         pipeline.run_sync()
+        if args.upload_r2:
+            pipeline.run_upload_r2()
         pipeline.print_status()
 
 

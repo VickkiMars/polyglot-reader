@@ -1,0 +1,579 @@
+{
+  "id": 577,
+  "title": "Earth Day",
+  "japanese_title": "地球の日",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK3"
+  ],
+  "slug": "earth-day",
+  "audio_url": "/audio/japanese/577_earth-day.mp3",
+  "english_paragraphs": [
+    "April 22nd of each year is Earth Day. This is a holiday established for global environmental protection, aimed at raising awareness about environmental issues and mobilizing everyone to participate in the environmental movement. Through a green and low-carbon lifestyle, we can improve the overall environment of our planet.",
+    "Earth Day was initiated in 1970, and now, there are 193 countries around the world participating, with over 1 billion people involved each year, making it the largest grassroots environmental festival in the world.",
+    "We only have one Earth, so let’s work together to protect the environment and safeguard our lives!"
+  ],
+  "english_full": "April 22nd of each year is Earth Day. This is a holiday established for global environmental protection, aimed at raising awareness about environmental issues and mobilizing everyone to participate in the environmental movement. Through a green and low-carbon lifestyle, we can improve the overall environment of our planet.\n\nEarth Day was initiated in 1970, and now, there are 193 countries around the world participating, with over 1 billion people involved each year, making it the largest grassroots environmental festival in the world.\n\nWe only have one Earth, so let’s work together to protect the environment and safeguard our lives!",
+  "japanese_paragraphs": [
+    "毎年4月22日は地球の日です。これは世界の環境保護のために設立された祝日で、環境問題への意識を高め、みんなが環境運動に参加することを促すことを目的としています。グリーンで低炭素なライフスタイルを通じて、私たちは地球全体の環境を改善することができます。",
+    "地球の日は1970年に始まり、現在では世界中の193カ国が参加しており、毎年10億人以上が関わっているため、世界で最も大きな草の根の環境祭りとなっています。",
+    "私たちには地球が一つしかありません。だから、環境を守り、私たちの生活を守るために一緒に働きましょう！"
+  ],
+  "reading_paragraphs": [
+    "まいとし 4がつ 22にちは ちきゅうのひ です。 これは せかいの かんきょうほごのために せつりつされた しゅくじつで、 かんきょうもんだいへの いしきを たかめ、 みんなが かんきょううんどうに さんかすることを うながすことを もくてきとしています。 グリーンで ていタンソな ライフスタイルを つうじて、 わたしたちは ちきゅうぜんたいの かんきょうを かいぜんすることが できます。",
+    "ちきゅうのひは 1970ねんに はじまり、 げんざいでは せかいじゅうの 193かこくが さんかしており、 まいとし 10おくにんいじょうが かかわっているため、 せかいで もっとも おおきな くさのねの かんきょうまつりと なっています。",
+    "わたしたちには ちきゅうが ひとつしか ありません。 だから、 かんきょうを まもり、 わたしたちの せいかつを まもるために いっしょに はたらきましょう！"
+  ],
+  "vocabulary": [
+    {
+      "word": "毎年",
+      "reading": "まいとし",
+      "definition": "every year/yearly/annually",
+      "jlpt": "-"
+    },
+    {
+      "word": "4月",
+      "reading": "4がつ",
+      "definition": "4月 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "22日",
+      "reading": "22にち",
+      "definition": "22日 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "地球",
+      "reading": "ちきゅう",
+      "definition": "Earth",
+      "jlpt": "N5"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "日",
+      "reading": "ひ",
+      "definition": "day / date",
+      "jlpt": "N5"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "これ",
+      "reading": "これ",
+      "definition": "this/this one; this person",
+      "jlpt": "-"
+    },
+    {
+      "word": "世界",
+      "reading": "せかい",
+      "definition": "the world/society/the universe; sphere/circle/world",
+      "jlpt": "-"
+    },
+    {
+      "word": "環境",
+      "reading": "かんきょう",
+      "definition": "environment",
+      "jlpt": "N4"
+    },
+    {
+      "word": "保護",
+      "reading": "ほご",
+      "definition": "protection",
+      "jlpt": "N3"
+    },
+    {
+      "word": "ため",
+      "reading": "ため",
+      "definition": "good/advantage/benefit/welfare; sake/purpose/objective/aim",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "設立",
+      "reading": "せつりつ",
+      "definition": "establishment",
+      "jlpt": "N2"
+    },
+    {
+      "word": "さ",
+      "reading": "さ",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "れ",
+      "reading": "れ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "祝日",
+      "reading": "しゅくじつ",
+      "definition": "national holiday/public holiday",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "問題",
+      "reading": "もんだい",
+      "definition": "question (e.g. on a test)/problem; problem (e.g. societal, political)/question/issue/",
+      "jlpt": "-"
+    },
+    {
+      "word": "へ",
+      "reading": "へ",
+      "definition": "direction marker (towards/to)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "意識",
+      "reading": "いしき",
+      "definition": "awareness",
+      "jlpt": "N2"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "高め",
+      "reading": "たかめ",
+      "definition": "to raise/to lift/to boost/to enhance (高める)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "みんな",
+      "reading": "みんな",
+      "definition": "everyone/everybody/all; everything/all",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "運動",
+      "reading": "うんどう",
+      "definition": "movement",
+      "jlpt": "N4"
+    },
+    {
+      "word": "参加",
+      "reading": "さんか",
+      "definition": "participation",
+      "jlpt": "N4"
+    },
+    {
+      "word": "する",
+      "reading": "する",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "促す",
+      "reading": "うながす",
+      "definition": "to urge/to encourage/to press/to prompt/to draw (attention to); to stimulate (e.g. gr",
+      "jlpt": "N5"
+    },
+    {
+      "word": "目的",
+      "reading": "もくてき",
+      "definition": "purpose/goal/aim/objective/intention",
+      "jlpt": "-"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "グリーン",
+      "reading": "ぐりーん",
+      "definition": "green (colour); green (energy, car, etc.)/environmentally friendly",
+      "jlpt": "-"
+    },
+    {
+      "word": "低",
+      "reading": "てい",
+      "definition": "low (level, value, price, etc.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "炭素",
+      "reading": "たんそ",
+      "definition": "carbon (C)",
+      "jlpt": "-"
+    },
+    {
+      "word": "な",
+      "reading": "な",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ライフスタイル",
+      "reading": "らいふすたいる",
+      "definition": "lifestyle",
+      "jlpt": "-"
+    },
+    {
+      "word": "を通じて",
+      "reading": "をつうじて",
+      "definition": "をつうじて (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "私",
+      "reading": "わたし",
+      "definition": "I/me",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たち",
+      "reading": "たち",
+      "definition": "plural suffix (group, e.g. 私たち: we)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "全体",
+      "reading": "ぜんたい",
+      "definition": "whole/entirety/whatever (is the matter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "改善",
+      "reading": "かいぜん",
+      "definition": "improvement",
+      "jlpt": "N3"
+    },
+    {
+      "word": "でき",
+      "reading": "でき",
+      "definition": "to be out of/to have no more at hand (できる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "1970年",
+      "reading": "1970ねん",
+      "definition": "1970年 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "始まり",
+      "reading": "はじまり",
+      "definition": "to begin/to start/to commence; to happen (again)/to begin (anew) (始まる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "現在",
+      "reading": "げんざい",
+      "definition": "now/current/present/present time/as of",
+      "jlpt": "-"
+    },
+    {
+      "word": "世界中",
+      "reading": "せかいじゅう",
+      "definition": "around the world/throughout the world",
+      "jlpt": "-"
+    },
+    {
+      "word": "193",
+      "reading": "193",
+      "definition": "193 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "カ国",
+      "reading": "かこく",
+      "definition": "counter for countries",
+      "jlpt": "-"
+    },
+    {
+      "word": "おり",
+      "reading": "おり",
+      "definition": "to weave (おる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "10",
+      "reading": "10",
+      "definition": "10/ten",
+      "jlpt": "-"
+    },
+    {
+      "word": "億人",
+      "reading": "おくにん",
+      "definition": "おくにん (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "以上",
+      "reading": "いじょう",
+      "definition": "not less than/... and over/... and above/... and upwards/... or more; beyond (e.g. on",
+      "jlpt": "-"
+    },
+    {
+      "word": "関わっ",
+      "reading": "かかわっ",
+      "definition": "to be affected/to be influenced; to be concerned with/to have to do with (関わる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "最も",
+      "reading": "もっとも",
+      "definition": "most/extremely",
+      "jlpt": "-"
+    },
+    {
+      "word": "大きな",
+      "reading": "おおきな",
+      "definition": "big; large",
+      "jlpt": "N5"
+    },
+    {
+      "word": "草の根",
+      "reading": "くさのね",
+      "definition": "roots of grass/places hidden from sight; grassroots (e.g. of a political party)/rank ",
+      "jlpt": "-"
+    },
+    {
+      "word": "祭り",
+      "reading": "まつり",
+      "definition": "festival/feast; harassment by an Internet pitchfork mob/online shaming/flaming",
+      "jlpt": "-"
+    },
+    {
+      "word": "なっ",
+      "reading": "なっ",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一つ",
+      "reading": "ひとつ",
+      "definition": "one; for one thing",
+      "jlpt": "-"
+    },
+    {
+      "word": "しか",
+      "reading": "しか",
+      "definition": "only/nothing but",
+      "jlpt": "-"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だから",
+      "reading": "だから",
+      "definition": "so/therefore/accordingly/consequently/on those grounds/that is why/for that reason; l",
+      "jlpt": "-"
+    },
+    {
+      "word": "守り",
+      "reading": "まもり",
+      "definition": "to protect/to guard/to defend; to keep (i.e. a promise)/to abide (by the rules)/to ob (守る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "生活",
+      "reading": "せいかつ",
+      "definition": "life; living",
+      "jlpt": "N5"
+    },
+    {
+      "word": "守る",
+      "reading": "まもる",
+      "definition": "to protect/to guard/to defend; to keep (i.e. a promise)/to abide (by the rules)/to ob",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一緒",
+      "reading": "いっしょ",
+      "definition": "together",
+      "jlpt": "N5"
+    },
+    {
+      "word": "働き",
+      "reading": "はたらき",
+      "definition": "to work/to labor/to labour; to function/to operate/to be effective/to work (i.e. ...  (働く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ましょ",
+      "reading": "ましょ",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "う",
+      "reading": "う",
+      "definition": "cormorant (Phalacrocoracidae spp.)",
+      "jlpt": "-"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"まいとし\" data-defn=\"every year/yearly/annually\" data-hsk=\"\"><span class=\"si\">毎年</span><rt>まいとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"4がつ\" data-defn=\"4月 (number / counter)\" data-hsk=\"\"><span class=\"si\">4月</span><rt>4がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"22にち\" data-defn=\"22日 (number / counter)\" data-hsk=\"\"><span class=\"si\">22日</span><rt>22にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちきゅう\" data-defn=\"Earth\" data-hsk=\"JLPT N5\"><span class=\"si\">地球</span><rt>ちきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せかい\" data-defn=\"the world/society/the universe; sphere/circle/world\" data-hsk=\"\"><span class=\"si\">世界</span><rt>せかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment\" data-hsk=\"JLPT N4\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほご\" data-defn=\"protection\" data-hsk=\"JLPT N3\"><span class=\"si\">保護</span><rt>ほご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せつりつ\" data-defn=\"establishment\" data-hsk=\"JLPT N2\"><span class=\"si\">設立</span><rt>せつりつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅくじつ\" data-defn=\"national holiday/public holiday\" data-hsk=\"\"><span class=\"si\">祝日</span><rt>しゅくじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment\" data-hsk=\"JLPT N4\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"question (e.g. on a test)/problem; problem (e.g. societal, political)/question/issue/\" data-hsk=\"\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"へ\" data-defn=\"direction marker (towards/to)\" data-hsk=\"JLPT N5\"><span class=\"si\">へ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いしき\" data-defn=\"awareness\" data-hsk=\"JLPT N2\"><span class=\"si\">意識</span><rt>いしき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たかめ\" data-defn=\"to raise/to lift/to boost/to enhance (高める)\" data-hsk=\"JLPT N5\"><span class=\"si\">高め</span><rt>たかめ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みんな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">みんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment\" data-hsk=\"JLPT N4\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うんどう\" data-defn=\"movement\" data-hsk=\"JLPT N4\"><span class=\"si\">運動</span><rt>うんどう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さんか\" data-defn=\"participation\" data-hsk=\"JLPT N4\"><span class=\"si\">参加</span><rt>さんか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うながす\" data-defn=\"to urge/to encourage/to press/to prompt/to draw (attention to); to stimulate (e.g. gr\" data-hsk=\"JLPT N5\"><span class=\"si\">促す</span><rt>うながす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もくてき\" data-defn=\"purpose/goal/aim/objective/intention\" data-hsk=\"\"><span class=\"si\">目的</span><rt>もくてき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"ぐりーん\" data-defn=\"green (colour); green (energy, car, etc.)/environmentally friendly\" data-hsk=\"\"><span class=\"si\">グリーン</span><rt>ぐりーん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てい\" data-defn=\"low (level, value, price, etc.)\" data-hsk=\"\"><span class=\"si\">低</span><rt>てい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たんそ\" data-defn=\"carbon (C)\" data-hsk=\"\"><span class=\"si\">炭素</span><rt>たんそ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"らいふすたいる\" data-defn=\"lifestyle\" data-hsk=\"\"><span class=\"si\">ライフスタイル</span><rt>らいふすたいる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"をつうじて\" data-defn=\"をつうじて (word)\" data-hsk=\"\"><span class=\"si\">を通じて</span><rt>をつうじて</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちきゅう\" data-defn=\"Earth\" data-hsk=\"JLPT N5\"><span class=\"si\">地球</span><rt>ちきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぜんたい\" data-defn=\"whole/entirety/whatever (is the matter)\" data-hsk=\"\"><span class=\"si\">全体</span><rt>ぜんたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment\" data-hsk=\"JLPT N4\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいぜん\" data-defn=\"improvement\" data-hsk=\"JLPT N3\"><span class=\"si\">改善</span><rt>かいぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ちきゅう\" data-defn=\"Earth\" data-hsk=\"JLPT N5\"><span class=\"si\">地球</span><rt>ちきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"1970ねん\" data-defn=\"1970年 (number / counter)\" data-hsk=\"\"><span class=\"si\">1970年</span><rt>1970ねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじまり\" data-defn=\"to begin/to start/to commence; to happen (again)/to begin (anew) (始まる)\" data-hsk=\"JLPT N5\"><span class=\"si\">始まり</span><rt>はじまり</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"げんざい\" data-defn=\"now/current/present/present time/as of\" data-hsk=\"\"><span class=\"si\">現在</span><rt>げんざい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せかいじゅう\" data-defn=\"around the world/throughout the world\" data-hsk=\"\"><span class=\"si\">世界中</span><rt>せかいじゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"193\" data-defn=\"193 (number / counter)\" data-hsk=\"\"><span class=\"si\">193</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かこく\" data-defn=\"counter for countries\" data-hsk=\"\"><span class=\"si\">カ国</span><rt>かこく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さんか\" data-defn=\"participation\" data-hsk=\"JLPT N4\"><span class=\"si\">参加</span><rt>さんか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"まいとし\" data-defn=\"every year/yearly/annually\" data-hsk=\"\"><span class=\"si\">毎年</span><rt>まいとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"10\" data-defn=\"10/ten\" data-hsk=\"\"><span class=\"si\">10</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくにん\" data-defn=\"おくにん (word)\" data-hsk=\"\"><span class=\"si\">億人</span><rt>おくにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いじょう\" data-defn=\"not less than/... and over/... and above/... and upwards/... or more; beyond (e.g. on\" data-hsk=\"\"><span class=\"si\">以上</span><rt>いじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かかわっ\" data-defn=\"to be affected/to be influenced; to be concerned with/to have to do with (関わる)\" data-hsk=\"JLPT N5\"><span class=\"si\">関わっ</span><rt>かかわっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"せかい\" data-defn=\"the world/society/the universe; sphere/circle/world\" data-hsk=\"\"><span class=\"si\">世界</span><rt>せかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっとも\" data-defn=\"most/extremely\" data-hsk=\"\"><span class=\"si\">最も</span><rt>もっとも</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおきな\" data-defn=\"big; large\" data-hsk=\"JLPT N5\"><span class=\"si\">大きな</span><rt>おおきな</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くさのね\" data-defn=\"roots of grass/places hidden from sight; grassroots (e.g. of a political party)/rank \" data-hsk=\"\"><span class=\"si\">草の根</span><rt>くさのね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment\" data-hsk=\"JLPT N4\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まつり\" data-defn=\"festival/feast; harassment by an Internet pitchfork mob/online shaming/flaming\" data-hsk=\"\"><span class=\"si\">祭り</span><rt>まつり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちきゅう\" data-defn=\"Earth\" data-hsk=\"JLPT N5\"><span class=\"si\">地球</span><rt>ちきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとつ\" data-defn=\"one; for one thing\" data-hsk=\"\"><span class=\"si\">一つ</span><rt>ひとつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しか\" data-defn=\"only/nothing but\" data-hsk=\"\"><span class=\"si\">しか</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"だから\" data-defn=\"so/therefore/accordingly/consequently/on those grounds/that is why/for that reason; l\" data-hsk=\"\"><span class=\"si\">だから</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment\" data-hsk=\"JLPT N4\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まもり\" data-defn=\"to protect/to guard/to defend; to keep (i.e. a promise)/to abide (by the rules)/to ob (守る)\" data-hsk=\"JLPT N5\"><span class=\"si\">守り</span><rt>まもり</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいかつ\" data-defn=\"life; living\" data-hsk=\"JLPT N5\"><span class=\"si\">生活</span><rt>せいかつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まもる\" data-defn=\"to protect/to guard/to defend; to keep (i.e. a promise)/to abide (by the rules)/to ob\" data-hsk=\"JLPT N5\"><span class=\"si\">守る</span><rt>まもる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together\" data-hsk=\"JLPT N5\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はたらき\" data-defn=\"to work/to labor/to labour; to function/to operate/to be effective/to work (i.e. ...  (働く)\" data-hsk=\"JLPT N5\"><span class=\"si\">働き</span><rt>はたらき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>！"
+  ],
+  "chunks": [
+    {
+      "id": "story_577_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "毎年4月22日は地球の日です。",
+      "text_en": "April 22nd of each year is Earth Day.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"まいとし\" data-defn=\"every year/yearly/annually\" data-hsk=\"\"><span class=\"si\">毎年</span><rt>まいとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"4がつ\" data-defn=\"4月 (number / counter)\" data-hsk=\"\"><span class=\"si\">4月</span><rt>4がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"22にち\" data-defn=\"22日 (number / counter)\" data-hsk=\"\"><span class=\"si\">22日</span><rt>22にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちきゅう\" data-defn=\"Earth/the globe\" data-hsk=\"\"><span class=\"si\">地球</span><rt>ちきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 4.321,
+      "duration": 4.221
+    },
+    {
+      "id": "story_577_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "これは世界の環境保護のために設立された祝日で、環境問題への意識を高め、みんなが環境運動に参加することを促すことを目的としています。",
+      "text_en": "This is a holiday established for global environmental protection, aimed at raising awareness about environmental issues and mobilizing everyone to participate in the environmental movement.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せかい\" data-defn=\"the world/society/the universe; sphere/circle/world\" data-hsk=\"\"><span class=\"si\">世界</span><rt>せかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment/circumstance\" data-hsk=\"\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほご\" data-defn=\"protection/safeguard/guardianship/custody/patronage; preservation/conservation\" data-hsk=\"\"><span class=\"si\">保護</span><rt>ほご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せつりつ\" data-defn=\"establishment/founding; incorporation (of a business)\" data-hsk=\"\"><span class=\"si\">設立</span><rt>せつりつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅくじつ\" data-defn=\"national holiday/public holiday\" data-hsk=\"\"><span class=\"si\">祝日</span><rt>しゅくじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment/circumstance\" data-hsk=\"\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"question (e.g. on a test)/problem; problem (e.g. societal, political)/question/issue/\" data-hsk=\"\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"へ\" data-defn=\"direction marker (towards/to)\" data-hsk=\"JLPT N5\"><span class=\"si\">へ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いしき\" data-defn=\"consciousness; becoming aware (of)/awareness/sense\" data-hsk=\"\"><span class=\"si\">意識</span><rt>いしき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たかめ\" data-defn=\"to raise/to lift/to boost/to enhance (高める)\" data-hsk=\"JLPT N5\"><span class=\"si\">高め</span><rt>たかめ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みんな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">みんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment/circumstance\" data-hsk=\"\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うんどう\" data-defn=\"exercise/physical training/work-out; appeal/campaign/drive/crusade/movement/lobbying\" data-hsk=\"\"><span class=\"si\">運動</span><rt>うんどう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さんか\" data-defn=\"participation/joining/entry/adherence\" data-hsk=\"\"><span class=\"si\">参加</span><rt>さんか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うながす\" data-defn=\"to urge/to encourage/to press/to prompt/to draw (attention to); to stimulate (e.g. gr\" data-hsk=\"JLPT N5\"><span class=\"si\">促す</span><rt>うながす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もくてき\" data-defn=\"purpose/goal/aim/objective/intention\" data-hsk=\"\"><span class=\"si\">目的</span><rt>もくてき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 4.271,
+      "end": 16.992,
+      "duration": 12.721
+    },
+    {
+      "id": "story_577_p0_c2",
+      "chunk_index": 2,
+      "paragraph_index": 0,
+      "sentence_index": 2,
+      "text": "グリーンで低炭素なライフスタイルを通じて、私たちは地球全体の環境を改善することができます。",
+      "text_en": "Through a green and low-carbon lifestyle, we can improve the overall environment of our planet.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ぐりーん\" data-defn=\"green (colour); green (energy, car, etc.)/environmentally friendly\" data-hsk=\"\"><span class=\"si\">グリーン</span><rt>ぐりーん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てい\" data-defn=\"low (level, value, price, etc.)\" data-hsk=\"\"><span class=\"si\">低</span><rt>てい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たんそ\" data-defn=\"carbon (C)\" data-hsk=\"\"><span class=\"si\">炭素</span><rt>たんそ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"らいふすたいる\" data-defn=\"lifestyle\" data-hsk=\"\"><span class=\"si\">ライフスタイル</span><rt>らいふすたいる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"をつうじて\" data-defn=\"をつうじて (word)\" data-hsk=\"\"><span class=\"si\">を通じて</span><rt>をつうじて</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちきゅう\" data-defn=\"Earth/the globe\" data-hsk=\"\"><span class=\"si\">地球</span><rt>ちきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぜんたい\" data-defn=\"whole/entirety/whatever (is the matter)\" data-hsk=\"\"><span class=\"si\">全体</span><rt>ぜんたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment/circumstance\" data-hsk=\"\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいぜん\" data-defn=\"betterment/improvement; kaizen (Japanese business philosophy of continuous improvemen\" data-hsk=\"\"><span class=\"si\">改善</span><rt>かいぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 16.992,
+      "end": 25.573,
+      "duration": 8.581
+    },
+    {
+      "id": "story_577_p1_c0",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "地球の日は1970年に始まり、現在では世界中の193カ国が参加しており、毎年10億人以上が関わっているため、世界で最も大きな草の根の環境祭りとなっています。",
+      "text_en": "Earth Day was initiated in 1970, and now, there are 193 countries around the world participating, with over 1 billion people involved each year, making it the largest grassroots environmental festival in the world.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ちきゅう\" data-defn=\"Earth/the globe\" data-hsk=\"\"><span class=\"si\">地球</span><rt>ちきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"1970ねん\" data-defn=\"1970年 (number / counter)\" data-hsk=\"\"><span class=\"si\">1970年</span><rt>1970ねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじまり\" data-defn=\"to begin/to start/to commence; to happen (again)/to begin (anew) (始まる)\" data-hsk=\"JLPT N5\"><span class=\"si\">始まり</span><rt>はじまり</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"げんざい\" data-defn=\"now/current/present/present time/as of\" data-hsk=\"\"><span class=\"si\">現在</span><rt>げんざい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せかいじゅう\" data-defn=\"around the world/throughout the world\" data-hsk=\"\"><span class=\"si\">世界中</span><rt>せかいじゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"193\" data-defn=\"193 (number / counter)\" data-hsk=\"\"><span class=\"si\">193</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かこく\" data-defn=\"counter for countries\" data-hsk=\"\"><span class=\"si\">カ国</span><rt>かこく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さんか\" data-defn=\"participation/joining/entry/adherence\" data-hsk=\"\"><span class=\"si\">参加</span><rt>さんか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"まいとし\" data-defn=\"every year/yearly/annually\" data-hsk=\"\"><span class=\"si\">毎年</span><rt>まいとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"10\" data-defn=\"10/ten\" data-hsk=\"\"><span class=\"si\">10</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくにん\" data-defn=\"おくにん (word)\" data-hsk=\"\"><span class=\"si\">億人</span><rt>おくにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いじょう\" data-defn=\"not less than/... and over/... and above/... and upwards/... or more; beyond (e.g. on\" data-hsk=\"\"><span class=\"si\">以上</span><rt>いじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かかわっ\" data-defn=\"to be affected/to be influenced; to be concerned with/to have to do with (関わる)\" data-hsk=\"JLPT N5\"><span class=\"si\">関わっ</span><rt>かかわっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"せかい\" data-defn=\"the world/society/the universe; sphere/circle/world\" data-hsk=\"\"><span class=\"si\">世界</span><rt>せかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっとも\" data-defn=\"most/extremely\" data-hsk=\"\"><span class=\"si\">最も</span><rt>もっとも</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおきな\" data-defn=\"big/large/great\" data-hsk=\"\"><span class=\"si\">大きな</span><rt>おおきな</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くさのね\" data-defn=\"roots of grass/places hidden from sight; grassroots (e.g. of a political party)/rank \" data-hsk=\"\"><span class=\"si\">草の根</span><rt>くさのね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment/circumstance\" data-hsk=\"\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まつり\" data-defn=\"festival/feast; harassment by an Internet pitchfork mob/online shaming/flaming\" data-hsk=\"\"><span class=\"si\">祭り</span><rt>まつり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 25.573,
+      "end": 42.174,
+      "duration": 16.602
+    },
+    {
+      "id": "story_577_p2_c0",
+      "chunk_index": 4,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "私たちには地球が一つしかありません。",
+      "text_en": "We only have one Earth, so let’s work together to protect the environment and safeguard our lives!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちきゅう\" data-defn=\"Earth/the globe\" data-hsk=\"\"><span class=\"si\">地球</span><rt>ちきゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとつ\" data-defn=\"one; for one thing\" data-hsk=\"\"><span class=\"si\">一つ</span><rt>ひとつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しか\" data-defn=\"only/nothing but\" data-hsk=\"\"><span class=\"si\">しか</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 42.174,
+      "end": 46.159,
+      "duration": 3.984
+    },
+    {
+      "id": "story_577_p2_c1",
+      "chunk_index": 5,
+      "paragraph_index": 2,
+      "sentence_index": 1,
+      "text": "だから、環境を守り、私たちの生活を守るために一緒に働きましょう！",
+      "text_en": "We only have one Earth, so let’s work together to protect the environment and safeguard our lives!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"だから\" data-defn=\"so/therefore/accordingly/consequently/on those grounds/that is why/for that reason; l\" data-hsk=\"\"><span class=\"si\">だから</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かんきょう\" data-defn=\"environment/circumstance\" data-hsk=\"\"><span class=\"si\">環境</span><rt>かんきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まもり\" data-defn=\"to protect/to guard/to defend; to keep (i.e. a promise)/to abide (by the rules)/to ob (守る)\" data-hsk=\"JLPT N5\"><span class=\"si\">守り</span><rt>まもり</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいかつ\" data-defn=\"living/life (one&#x27;s daily existence)/livelihood\" data-hsk=\"\"><span class=\"si\">生活</span><rt>せいかつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まもる\" data-defn=\"to protect/to guard/to defend; to keep (i.e. a promise)/to abide (by the rules)/to ob\" data-hsk=\"JLPT N5\"><span class=\"si\">守る</span><rt>まもる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together; at the same time\" data-hsk=\"\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はたらき\" data-defn=\"to work/to labor/to labour; to function/to operate/to be effective/to work (i.e. ...  (働く)\" data-hsk=\"JLPT N5\"><span class=\"si\">働き</span><rt>はたらき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ましょ\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ましょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>！",
+      "start": 46.159,
+      "end": 52.956,
+      "duration": 6.797
+    }
+  ],
+  "total_chunks": 6,
+  "has_chunk_audio": true,
+  "audio_duration": 52.956
+}

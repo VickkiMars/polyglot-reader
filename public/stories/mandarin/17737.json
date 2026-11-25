@@ -1,0 +1,958 @@
+{
+  "id": 17737,
+  "title": "Rent a house",
+  "slug": "rent-a-house",
+  "url": "/story/rent-a-house",
+  "date": "2024-06-20T16:26:45",
+  "level": "Intermediate",
+  "categories": [
+    "Intermediate"
+  ],
+  "tags": [
+    "Live in China",
+    "HSK3"
+  ],
+  "hsk_tags": [
+    "HSK3"
+  ],
+  "audio_url": "/audio/mandarin/17737_rent-a-house.mp3",
+  "original_audio_url": "https://traffic.libsyn.com/secure/learnchinese/3152.mp3",
+  "simplified_paragraphs": [
+    "吴小咪：大龙，今天你怎么迟到了？",
+    "大龙：唉，别提了！早上起晚了，没赶上地铁。",
+    "吴小咪：从你家到学校远吗？",
+    "大龙：坐地铁一个半小时才能到。",
+    "吴小咪：天啊，你怎么住那么远？",
+    "大龙：开学之前，我以为我们要住在老校区，开学的时候，才发现我们是在新校区。",
+    "吴小咪：那你怎么不搬家？",
+    "大龙：我已经付了六个月的房租，不能退。",
+    "吴小咪：你好惨啊！那现在还有多久到期？",
+    "大龙：谢天谢地，这个月底就到期了。",
+    "吴小咪：恭喜你，赶快在新校区附近找个房子吧！",
+    "大龙：我正要麻烦你呢！",
+    "吴小咪：我知道了，你想请我帮你找房子？",
+    "大龙：是啊，周末你有空吗？",
+    "吴小咪：有啊，不过你先说说你有什么要求？",
+    "大龙：我想住得近一点。",
+    "吴小咪：你想住校内还是校外？",
+    "大龙：校内跟校外有什么不一样？",
+    "吴小咪：校内的房子比校外的方便啊，离教室、图书馆和食堂都很近。",
+    "大龙：那校外的呢？",
+    "吴小咪：校外的比校内的大，交通更方便，离地铁口近，附近大商场比较多。",
+    "大龙：我想来想去，还是住在校外吧！一来房租更便宜，二来地方也更大。",
+    "吴小咪：那好，周六下午我陪你在附近看看？",
+    "大龙：太好了！两点可以吗？",
+    "吴小咪：好，我们明天下午两点见！",
+    "大龙：太谢谢你了，明天见！"
+  ],
+  "traditional_paragraphs": [
+    "吳小咪：大龍，今天你怎麼遲到了？",
+    "大龍：唉，別提了！早上起晚了，沒趕上地鐵。",
+    "吳小咪：從你家到學校遠嗎？",
+    "大龍：坐地鐵一個半小時才能到。",
+    "吳小咪：天啊，你怎麼住那麼遠？",
+    "大龍：開學之前，我以為我們要住在老校區，開學的時候，才發現我們是在新校區。",
+    "吳小咪：那你怎麼不搬家？",
+    "大龍：我已經付了六個月的房租，不能退。",
+    "吳小咪：你好慘啊！那現在還有多久到期？",
+    "大龍：謝天謝地，這個月底就到期了。",
+    "吳小咪：恭喜你，趕快在新校區附近找個房子吧！",
+    "大龍：我正要麻煩你呢！",
+    "吳小咪：我知道了，你想請我幫你找房子？",
+    "大龍：是啊，週末你有空嗎？",
+    "吳小咪：有啊，不過你先說說你有什麼要求？",
+    "大龍：我想住得近一點。",
+    "吳小咪：你想住校內還是校外？",
+    "大龍：校內跟校外有什麼不一樣？",
+    "吳小咪：校內的房子比校外的方便啊，離教室、圖書館和食堂都很近。",
+    "大龍：那校外的呢？",
+    "吳小咪：校外的比校內的大，交通更方便，離地鐵口近，附近大商場比較多。",
+    "大龍：我想來想去，還是住在校外吧！一來房租更便宜，二來地方也更大。",
+    "吳小咪：那好，週六下午我陪你在附近看看？",
+    "大龍：太好了！兩點可以嗎？",
+    "吳小咪：好，我們明天下午兩點見！",
+    "大龍：太謝謝你了，明天見！"
+  ],
+  "pinyin_paragraphs": [
+    "Wú Xiǎo mī： Dà lóng， jīn tiān nǐ zěn me chí dào le？",
+    "Dà lóng： ài， bié tí le！ zǎo shang qǐ wǎn le， méi gǎn shàng dì tiě。",
+    "Wú Xiǎo mī： cóng nǐ jiā dào xué xiào yuǎn ma？",
+    "Dà lóng： zuò dì tiě yī gè bàn xiǎo shí cái néng dào。",
+    "Wú Xiǎo mī： tiān ā， nǐ zěn me zhù nà me yuǎn？",
+    "Dà lóng： kāi xué zhī qián， wǒ yǐ wéi wǒ men yào zhù zài lǎo xiào qū， kāi xué de shí hou， cái fā xiàn wǒ men shì zài xīn xiào qū。",
+    "Wú Xiǎo mī： nà nǐ zěn me bù bān jiā？",
+    "Dà lóng： wǒ yǐ jīng fù le liù gè yuè de fáng zū， bù néng tuì。",
+    "Wú Xiǎo mī： nǐ hǎo cǎn a！ nà xiàn zài hái yǒu duō jiǔ dào qī？",
+    "Dà lóng： xiè tiān xiè dì， zhè gè yuè dǐ jiù dào qī le。",
+    "Wú Xiǎo mī： gōng xǐ nǐ， gǎn kuài zài xīn xiào qū fù jìn zhǎo gè fáng zi ba！",
+    "Dà lóng： wǒ zhèng yào má fan nǐ ne！",
+    "Wú Xiǎo mī： wǒ zhī dào le， nǐ xiǎng qǐng wǒ bāng nǐ zhǎo fáng zi？",
+    "Dà lóng： shì a， zhōu mò nǐ yǒu kòng ma？",
+    "Wú Xiǎo mī： yǒu a， bù guò nǐ xiān shuō shuo nǐ yǒu shén me yāo qiú？",
+    "Dà lóng： wǒ xiǎng zhù de jìn yī diǎn。",
+    "Wú Xiǎo mī： nǐ xiǎng zhù xiào nèi hái shi xiào wài？",
+    "Dà lóng： xiào nèi gēn xiào wài yǒu shén me bù yī yàng？",
+    "Wú Xiǎo mī： xiào nèi de fáng zi bǐ xiào wài de fāng biàn a， lí jiào shì、 tú shū guǎn hé shí táng dōu hěn jìn。",
+    "Dà lóng： nà xiào wài de ne？",
+    "Wú Xiǎo mī： xiào wài de bǐ xiào nèi de dà， jiāo tōng gèng fāng biàn， lí dì tiě kǒu jìn， fù jìn dà shāng chǎng bǐ jiào duō。",
+    "Dà lóng： wǒ xiǎng lái xiǎng qù， hái shì zhù zài xiào wài ba！ yī lái fáng zū gèng pián yi， èr lái dì fang yě gèng dà。",
+    "Wú Xiǎo mī： nà hǎo， Zhōu liù xià wǔ wǒ péi nǐ zài fù jìn kàn kan？",
+    "Dà lóng： tài hǎo le！ liǎng diǎn kě yǐ ma？",
+    "Wú Xiǎo mī： hǎo， wǒ men míng tiān xià wǔ liǎng diǎn jiàn！",
+    "Dà lóng： tài xiè xie nǐ le， míng tiān jiàn！"
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jīn tiān\" data-defn=\"today\" data-hsk=\"HSK 1\"><span class=\"si\">今天</span><span class=\"tr\">今天</span><rt>jīn tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zěn me\" data-defn=\"how? / what? / why?\" data-hsk=\"HSK 1\"><span class=\"si\">怎么</span><span class=\"tr\">怎麼</span><rt>zěn me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chí dào\" data-defn=\"to arrive late\" data-hsk=\"HSK 3\"><span class=\"si\">迟到</span><span class=\"tr\">遲到</span><rt>chí dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"ài\" data-defn=\"alas / oh dear\" data-hsk=\"HSK 5\"><span class=\"si\">唉</span><span class=\"tr\">唉</span><rt>ài</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bié\" data-defn=\"don&#x27;t ...! / (noun suffix) category\" data-hsk=\"HSK 2(5)\"><span class=\"si\">别</span><span class=\"tr\">別</span><rt>bié</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tí\" data-defn=\"to carry (hanging down from the hand) / to lift / to put forward / to mention / to raise (an issue)\" data-hsk=\"HSK 4\"><span class=\"si\">提</span><span class=\"tr\">提</span><rt>tí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"modal particle (emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"zǎo shang\" data-defn=\"early morning\" data-hsk=\"HSK 1\"><span class=\"si\">早上</span><span class=\"tr\">早上</span><rt>zǎo shang</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qǐ\" data-defn=\"to rise / to raise / to get up / to set out / to start / to appear / to launch / to initiate (action) / to draft / to establish / to get (from a depot or counter)\" data-hsk=\"HSK 3(5)\"><span class=\"si\">起</span><span class=\"tr\">起</span><rt>qǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǎn\" data-defn=\"late\" data-hsk=\"HSK 1\"><span class=\"si\">晚</span><span class=\"tr\">晚</span><rt>wǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"méi\" data-defn=\"(negative prefix for verbs) have not; not\" data-hsk=\"HSK 1\"><span class=\"si\">没</span><span class=\"tr\">沒</span><rt>méi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn\" data-defn=\"to overtake; to catch up with / to hurry; to rush / to try to catch (the bus etc) / to drive (cattle etc) forward; to drive (sb) away / to avail oneself of (an opportunity)\" data-hsk=\"HSK 4\"><span class=\"si\">赶</span><span class=\"tr\">趕</span><rt>gǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shàng\" data-defn=\"(bound form) up; upper; above; previous\" data-hsk=\"HSK 1\"><span class=\"si\">上</span><span class=\"tr\">上</span><rt>shàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì tiě\" data-defn=\"underground railway; subway / subway train\" data-hsk=\"HSK 2\"><span class=\"si\">地铁</span><span class=\"tr\">地鐵</span><rt>dì tiě</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"cóng\" data-defn=\"from; through; via / (bound form) retainer; attendant / (bound form) assistant; auxiliary; subordinate / (bound form) related by common paternal grandfather or earlier ancestor\" data-hsk=\"HSK 2(4)\"><span class=\"si\">从</span><span class=\"tr\">從</span><rt>cóng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā\" data-defn=\"home / family / (polite) my (sister, uncle etc)\" data-hsk=\"HSK 1(3)\"><span class=\"si\">家</span><span class=\"tr\">家</span><rt>jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xué xiào\" data-defn=\"school\" data-hsk=\"HSK 1\"><span class=\"si\">学校</span><span class=\"tr\">學校</span><rt>xué xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yuǎn\" data-defn=\"far / distant / remote\" data-hsk=\"HSK 2\"><span class=\"si\">远</span><span class=\"tr\">遠</span><rt>yuǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to sit / to take a seat / to take (a bus, airplane etc) / to bear fruit\" data-hsk=\"HSK 1\"><span class=\"si\">坐</span><span class=\"tr\">坐</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì tiě\" data-defn=\"underground railway; subway / subway train\" data-hsk=\"HSK 2\"><span class=\"si\">地铁</span><span class=\"tr\">地鐵</span><rt>dì tiě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bàn\" data-defn=\"(after a number) and a half\" data-hsk=\"HSK 1(4)\"><span class=\"si\">半</span><span class=\"tr\">半</span><rt>bàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎo shí\" data-defn=\"hour\" data-hsk=\"HSK 1\"><span class=\"si\">小时</span><span class=\"tr\">小時</span><rt>xiǎo shí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cái\" data-defn=\"then and only then\" data-hsk=\"HSK 3(5)\"><span class=\"si\">才</span><span class=\"tr\">才</span><rt>cái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"néng\" data-defn=\"can / to be able to / might possibly\" data-hsk=\"HSK 1\"><span class=\"si\">能</span><span class=\"tr\">能</span><rt>néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"tiān\" data-defn=\"heaven\" data-hsk=\"HSK 1\"><span class=\"si\">天</span><span class=\"tr\">天</span><rt>tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ā\" data-defn=\"interjection of surprise / Ah! / Oh!\" data-hsk=\"HSK 4\"><span class=\"si\">啊</span><span class=\"tr\">啊</span><rt>ā</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zěn me\" data-defn=\"how? / what? / why?\" data-hsk=\"HSK 1\"><span class=\"si\">怎么</span><span class=\"tr\">怎麼</span><rt>zěn me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhù\" data-defn=\"to live; to reside; to stay\" data-hsk=\"HSK 1\"><span class=\"si\">住</span><span class=\"tr\">住</span><rt>zhù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nà me\" data-defn=\"like that; in that way; to that extent\" data-hsk=\"HSK 2\"><span class=\"si\">那么</span><span class=\"tr\">那麼</span><rt>nà me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yuǎn\" data-defn=\"far / distant / remote\" data-hsk=\"HSK 2\"><span class=\"si\">远</span><span class=\"tr\">遠</span><rt>yuǎn</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"kāi xué\" data-defn=\"the start of a new term\" data-hsk=\"HSK 2\"><span class=\"si\">开学</span><span class=\"tr\">開學</span><rt>kāi xué</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhī\" data-defn=\"(possessive particle, literary equivalent of 的[de5])\" data-hsk=\"HSK 4(7-9)\"><span class=\"si\">之</span><span class=\"tr\">之</span><rt>zhī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qián\" data-defn=\"ago / before / BC / former / formerly\" data-hsk=\"HSK 1\"><span class=\"si\">前</span><span class=\"tr\">前</span><rt>qián</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐ wéi\" data-defn=\"to think; to believe\" data-hsk=\"HSK 3\"><span class=\"si\">以为</span><span class=\"tr\">以為</span><rt>yǐ wéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yào\" data-defn=\"will; shall; about to / need to; should / if\" data-hsk=\"HSK 1\"><span class=\"si\">要</span><span class=\"tr\">要</span><rt>yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhù\" data-defn=\"to live; to reside; to stay\" data-hsk=\"HSK 1\"><span class=\"si\">住</span><span class=\"tr\">住</span><rt>zhù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǎo\" data-defn=\"old (of people) / venerable (person) / experienced / of long standing / of the past / outdated\" data-hsk=\"HSK 3(4)\"><span class=\"si\">老</span><span class=\"tr\">老</span><rt>lǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiào qū\" data-defn=\"campus\" data-hsk=\"\"><span class=\"si\">校区</span><span class=\"tr\">校區</span><rt>xiào qū</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"kāi xué\" data-defn=\"the start of a new term\" data-hsk=\"HSK 2\"><span class=\"si\">开学</span><span class=\"tr\">開學</span><rt>kāi xué</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí hou\" data-defn=\"time / length of time / moment / period\" data-hsk=\"HSK 1\"><span class=\"si\">时候</span><span class=\"tr\">時候</span><rt>shí hou</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"cái\" data-defn=\"then and only then\" data-hsk=\"HSK 3(5)\"><span class=\"si\">才</span><span class=\"tr\">才</span><rt>cái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fā xiàn\" data-defn=\"to notice; to become aware of / to discover; to find; to detect\" data-hsk=\"HSK 3\"><span class=\"si\">发现</span><span class=\"tr\">發現</span><rt>fā xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"indeed (used for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn\" data-defn=\"new; newly\" data-hsk=\"HSK 1\"><span class=\"si\">新</span><span class=\"tr\">新</span><rt>xīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiào qū\" data-defn=\"campus\" data-hsk=\"\"><span class=\"si\">校区</span><span class=\"tr\">校區</span><rt>xiào qū</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"then (in that case)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zěn me\" data-defn=\"how? / what? / why?\" data-hsk=\"HSK 1\"><span class=\"si\">怎么</span><span class=\"tr\">怎麼</span><rt>zěn me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bān\" data-defn=\"to move / to move (sth relatively heavy or bulky) / to shift / to copy indiscriminately\" data-hsk=\"HSK 3\"><span class=\"si\">搬</span><span class=\"tr\">搬</span><rt>bān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā\" data-defn=\"home / family / (polite) my (sister, uncle etc)\" data-hsk=\"HSK 1(3)\"><span class=\"si\">家</span><span class=\"tr\">家</span><rt>jiā</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐ jīng\" data-defn=\"already\" data-hsk=\"HSK 2\"><span class=\"si\">已经</span><span class=\"tr\">已經</span><rt>yǐ jīng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fù\" data-defn=\"to pay / to hand over to\" data-hsk=\"HSK 4\"><span class=\"si\">付</span><span class=\"tr\">付</span><rt>fù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liù\" data-defn=\"six / 6\" data-hsk=\"HSK 1\"><span class=\"si\">六</span><span class=\"tr\">六</span><rt>liù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yuè\" data-defn=\"month / monthly\" data-hsk=\"HSK 1\"><span class=\"si\">月</span><span class=\"tr\">月</span><rt>yuè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fáng zū\" data-defn=\"rent for a room or house\" data-hsk=\"HSK 4\"><span class=\"si\">房租</span><span class=\"tr\">房租</span><rt>fáng zū</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bù néng\" data-defn=\"cannot / must not / should not\" data-hsk=\"\"><span class=\"si\">不能</span><span class=\"tr\">不能</span><rt>bù néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tuì\" data-defn=\"to retreat; to withdraw / to reject; to return (sth) / to decline\" data-hsk=\"HSK 5\"><span class=\"si\">退</span><span class=\"tr\">退</span><rt>tuì</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"(before an adjective for exclamatory effect) so\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cǎn\" data-defn=\"miserable / wretched / cruel / inhuman / disastrous / tragic / dim / gloomy\" data-hsk=\"HSK 7-9\"><span class=\"si\">惨</span><span class=\"tr\">慘</span><rt>cǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"a\" data-defn=\"modal particle ending sentence, showing affirmation, approval, or consent\" data-hsk=\"HSK 2\"><span class=\"si\">啊</span><span class=\"tr\">啊</span><rt>a</rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"then (in that case)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiàn zài\" data-defn=\"now; at present; currently\" data-hsk=\"HSK 1\"><span class=\"si\">现在</span><span class=\"tr\">現在</span><rt>xiàn zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"still, still in progress, yet\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō jiǔ\" data-defn=\"(of time) how long? / (not) a long time\" data-hsk=\"\"><span class=\"si\">多久</span><span class=\"tr\">多久</span><rt>duō jiǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào qī\" data-defn=\"to fall due (loan etc) / to expire (visa etc) / to mature (investment bond etc)\" data-hsk=\"HSK 5\"><span class=\"si\">到期</span><span class=\"tr\">到期</span><rt>dào qī</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"xiè tiān xiè dì\" data-defn=\"(idiom) thank goodness\" data-hsk=\"\"><span class=\"si\">谢天谢地</span><span class=\"tr\">謝天謝地</span><rt>xiè tiān xiè dì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yuè\" data-defn=\"month / monthly\" data-hsk=\"HSK 1\"><span class=\"si\">月</span><span class=\"tr\">月</span><rt>yuè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dǐ\" data-defn=\"bottom; base / background; foundation / copy (of a manuscript or receipt etc) kept as a record / (suffix) end of a year or month / (math.) radix; base\" data-hsk=\"HSK 4\"><span class=\"si\">底</span><span class=\"tr\">底</span><rt>dǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"as soon as; immediately after\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào qī\" data-defn=\"to fall due (loan etc) / to expire (visa etc) / to mature (investment bond etc)\" data-hsk=\"HSK 5\"><span class=\"si\">到期</span><span class=\"tr\">到期</span><rt>dào qī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"gōng xǐ\" data-defn=\"(interj.) congratulations!\" data-hsk=\"HSK 5\"><span class=\"si\">恭喜</span><span class=\"tr\">恭喜</span><rt>gōng xǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"gǎn kuài\" data-defn=\"quickly; at once\" data-hsk=\"HSK 4\"><span class=\"si\">赶快</span><span class=\"tr\">趕快</span><rt>gǎn kuài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn\" data-defn=\"new; newly\" data-hsk=\"HSK 1\"><span class=\"si\">新</span><span class=\"tr\">新</span><rt>xīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiào qū\" data-defn=\"campus\" data-hsk=\"\"><span class=\"si\">校区</span><span class=\"tr\">校區</span><rt>xiào qū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fù jìn\" data-defn=\"nearby; neighboring / (in the) vicinity (of); neighborhood\" data-hsk=\"HSK 3\"><span class=\"si\">附近</span><span class=\"tr\">附近</span><rt>fù jìn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǎo\" data-defn=\"to try to find / to look for / to call on sb / to find / to seek\" data-hsk=\"HSK 1\"><span class=\"si\">找</span><span class=\"tr\">找</span><rt>zhǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fáng zi\" data-defn=\"house / building (single- or two-story) / apartment / room\" data-hsk=\"HSK 3\"><span class=\"si\">房子</span><span class=\"tr\">房子</span><rt>fáng zi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ba\" data-defn=\"(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.\" data-hsk=\"HSK 1\"><span class=\"si\">吧</span><span class=\"tr\">吧</span><rt>ba</rt></ruby>！",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhèng yào\" data-defn=\"to be just about to / to be on the point of\" data-hsk=\"\"><span class=\"si\">正要</span><span class=\"tr\">正要</span><rt>zhèng yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"má fan\" data-defn=\"to bother sb; to put sb to trouble\" data-hsk=\"HSK 4\"><span class=\"si\">麻烦</span><span class=\"tr\">麻煩</span><rt>má fan</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ne\" data-defn=\"(discourse particle) used to mark a slight pause or emphasis in speech\" data-hsk=\"HSK 1\"><span class=\"si\">呢</span><span class=\"tr\">呢</span><rt>ne</rt></ruby>！",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhī dào\" data-defn=\"to know; to become aware of\" data-hsk=\"HSK 1\"><span class=\"si\">知道</span><span class=\"tr\">知道</span><rt>zhī dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎng\" data-defn=\"to desire; to want (to)\" data-hsk=\"HSK 1\"><span class=\"si\">想</span><span class=\"tr\">想</span><rt>xiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qǐng\" data-defn=\"to ask / to request\" data-hsk=\"HSK 1\"><span class=\"si\">请</span><span class=\"tr\">請</span><rt>qǐng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bāng\" data-defn=\"to help / to assist / to support / for sb (i.e. as a help)\" data-hsk=\"HSK 2\"><span class=\"si\">帮</span><span class=\"tr\">幫</span><rt>bāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǎo\" data-defn=\"to try to find / to look for / to call on sb / to find / to seek\" data-hsk=\"HSK 1\"><span class=\"si\">找</span><span class=\"tr\">找</span><rt>zhǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fáng zi\" data-defn=\"house / building (single- or two-story) / apartment / room\" data-hsk=\"HSK 3\"><span class=\"si\">房子</span><span class=\"tr\">房子</span><rt>fáng zi</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"indeed (used for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"a\" data-defn=\"modal particle ending sentence, showing affirmation, approval, or consent\" data-hsk=\"HSK 2\"><span class=\"si\">啊</span><span class=\"tr\">啊</span><rt>a</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhōu mò\" data-defn=\"weekend\" data-hsk=\"HSK 3\"><span class=\"si\">周末</span><span class=\"tr\">週末</span><rt>zhōu mò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kòng\" data-defn=\"space / leisure / free time\" data-hsk=\"HSK 4\"><span class=\"si\">空</span><span class=\"tr\">空</span><rt>kòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"a\" data-defn=\"modal particle ending sentence, showing affirmation, approval, or consent\" data-hsk=\"HSK 2\"><span class=\"si\">啊</span><span class=\"tr\">啊</span><rt>a</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bù guò\" data-defn=\"but / however\" data-hsk=\"HSK 4(5)\"><span class=\"si\">不过</span><span class=\"tr\">不過</span><rt>bù guò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiān\" data-defn=\"beforehand; first; earlier / at first; originally / for the time being; for now\" data-hsk=\"HSK 3\"><span class=\"si\">先</span><span class=\"tr\">先</span><rt>xiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō shuo\" data-defn=\"to say sth\" data-hsk=\"\"><span class=\"si\">说说</span><span class=\"tr\">說說</span><rt>shuō shuo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"what?\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yāo qiú\" data-defn=\"requirement\" data-hsk=\"HSK 3\"><span class=\"si\">要求</span><span class=\"tr\">要求</span><rt>yāo qiú</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎng\" data-defn=\"to desire; to want (to)\" data-hsk=\"HSK 1\"><span class=\"si\">想</span><span class=\"tr\">想</span><rt>xiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhù\" data-defn=\"to live; to reside; to stay\" data-hsk=\"HSK 1\"><span class=\"si\">住</span><span class=\"tr\">住</span><rt>zhù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc\" data-hsk=\"HSK 2\"><span class=\"si\">得</span><span class=\"tr\">得</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn\" data-defn=\"near / close to\" data-hsk=\"HSK 2\"><span class=\"si\">近</span><span class=\"tr\">近</span><rt>jìn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī diǎn\" data-defn=\"a bit; a little bit / (used in negative expressions) (not) the least bit / (after an adjective, used to form the comparative) a bit more, -er\" data-hsk=\"\"><span class=\"si\">一点</span><span class=\"tr\">一點</span><rt>yī diǎn</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎng\" data-defn=\"to desire; to want (to)\" data-hsk=\"HSK 1\"><span class=\"si\">想</span><span class=\"tr\">想</span><rt>xiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhù\" data-defn=\"to live; to reside; to stay\" data-hsk=\"HSK 1\"><span class=\"si\">住</span><span class=\"tr\">住</span><rt>zhù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiào\" data-defn=\"(bound form) school; college / (bound form) (military) field officer\" data-hsk=\"\"><span class=\"si\">校</span><span class=\"tr\">校</span><rt>xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nèi\" data-defn=\"inside / inner / internal / interior\" data-hsk=\"HSK 4\"><span class=\"si\">内</span><span class=\"tr\">內</span><rt>nèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái shi\" data-defn=\"or\" data-hsk=\"HSK 2\"><span class=\"si\">还是</span><span class=\"tr\">還是</span><rt>hái shi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiào\" data-defn=\"(bound form) school; college / (bound form) (military) field officer\" data-hsk=\"\"><span class=\"si\">校</span><span class=\"tr\">校</span><rt>xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wài\" data-defn=\"outside / external\" data-hsk=\"HSK 1\"><span class=\"si\">外</span><span class=\"tr\">外</span><rt>wài</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"xiào\" data-defn=\"(bound form) school; college / (bound form) (military) field officer\" data-hsk=\"\"><span class=\"si\">校</span><span class=\"tr\">校</span><rt>xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nèi\" data-defn=\"inside / inner / internal / interior\" data-hsk=\"HSK 4\"><span class=\"si\">内</span><span class=\"tr\">內</span><rt>nèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gēn\" data-defn=\"and (joining two nouns)\" data-hsk=\"HSK 2(5)\"><span class=\"si\">跟</span><span class=\"tr\">跟</span><rt>gēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiào\" data-defn=\"(bound form) school; college / (bound form) (military) field officer\" data-hsk=\"\"><span class=\"si\">校</span><span class=\"tr\">校</span><rt>xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wài\" data-defn=\"outside / external\" data-hsk=\"HSK 1\"><span class=\"si\">外</span><span class=\"tr\">外</span><rt>wài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"what?\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī yàng\" data-defn=\"same / like / equal to / the same as\" data-hsk=\"HSK 3\"><span class=\"si\">一样</span><span class=\"tr\">一樣</span><rt>yī yàng</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"xiào\" data-defn=\"(bound form) school; college / (bound form) (military) field officer\" data-hsk=\"\"><span class=\"si\">校</span><span class=\"tr\">校</span><rt>xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nèi\" data-defn=\"inside / inner / internal / interior\" data-hsk=\"HSK 4\"><span class=\"si\">内</span><span class=\"tr\">內</span><rt>nèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fáng zi\" data-defn=\"house / building (single- or two-story) / apartment / room\" data-hsk=\"HSK 3\"><span class=\"si\">房子</span><span class=\"tr\">房子</span><rt>fáng zi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǐ\" data-defn=\"(followed by a noun and adjective) more {adj.} than {noun} / (in some compounds derived from Classical Chinese)\" data-hsk=\"HSK 2\"><span class=\"si\">比</span><span class=\"tr\">比</span><rt>bǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiào\" data-defn=\"(bound form) school; college / (bound form) (military) field officer\" data-hsk=\"\"><span class=\"si\">校</span><span class=\"tr\">校</span><rt>xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wài\" data-defn=\"outside / external\" data-hsk=\"HSK 1\"><span class=\"si\">外</span><span class=\"tr\">外</span><rt>wài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fāng biàn\" data-defn=\"convenient; suitable\" data-hsk=\"HSK 3\"><span class=\"si\">方便</span><span class=\"tr\">方便</span><rt>fāng biàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"a\" data-defn=\"modal particle ending sentence, showing affirmation, approval, or consent\" data-hsk=\"HSK 2\"><span class=\"si\">啊</span><span class=\"tr\">啊</span><rt>a</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"lí\" data-defn=\"to leave / to part from / to be away from\" data-hsk=\"HSK 2\"><span class=\"si\">离</span><span class=\"tr\">離</span><rt>lí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiào shì\" data-defn=\"classroom\" data-hsk=\"HSK 2\"><span class=\"si\">教室</span><span class=\"tr\">教室</span><rt>jiào shì</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"tú shū guǎn\" data-defn=\"library\" data-hsk=\"HSK 3\"><span class=\"si\">图书馆</span><span class=\"tr\">圖書館</span><rt>tú shū guǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí táng\" data-defn=\"dining hall; cafeteria\" data-hsk=\"HSK 4\"><span class=\"si\">食堂</span><span class=\"tr\">食堂</span><rt>shí táng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn\" data-defn=\"near / close to\" data-hsk=\"HSK 2\"><span class=\"si\">近</span><span class=\"tr\">近</span><rt>jìn</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"(specifier) that; the; those / (pronoun) that (referring to persons, things or situations)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiào\" data-defn=\"(bound form) school; college / (bound form) (military) field officer\" data-hsk=\"\"><span class=\"si\">校</span><span class=\"tr\">校</span><rt>xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wài\" data-defn=\"outside / external\" data-hsk=\"HSK 1\"><span class=\"si\">外</span><span class=\"tr\">外</span><rt>wài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ne\" data-defn=\"(sentence-final particle) used in questions to link back to prior discourse or context (&quot;what about...?&quot;, &quot;and...?&quot;)\" data-hsk=\"HSK 1\"><span class=\"si\">呢</span><span class=\"tr\">呢</span><rt>ne</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"xiào\" data-defn=\"(bound form) school; college / (bound form) (military) field officer\" data-hsk=\"\"><span class=\"si\">校</span><span class=\"tr\">校</span><rt>xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wài\" data-defn=\"outside / external\" data-hsk=\"HSK 1\"><span class=\"si\">外</span><span class=\"tr\">外</span><rt>wài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǐ\" data-defn=\"(followed by a noun and adjective) more {adj.} than {noun} / (in some compounds derived from Classical Chinese)\" data-hsk=\"HSK 2\"><span class=\"si\">比</span><span class=\"tr\">比</span><rt>bǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiào\" data-defn=\"(bound form) school; college / (bound form) (military) field officer\" data-hsk=\"\"><span class=\"si\">校</span><span class=\"tr\">校</span><rt>xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nèi\" data-defn=\"inside / inner / internal / interior\" data-hsk=\"HSK 4\"><span class=\"si\">内</span><span class=\"tr\">內</span><rt>nèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jiāo tōng\" data-defn=\"traffic / transportation / communications / liaison\" data-hsk=\"HSK 4\"><span class=\"si\">交通</span><span class=\"tr\">交通</span><rt>jiāo tōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gèng\" data-defn=\"more / even more / further / still / still more\" data-hsk=\"HSK 3\"><span class=\"si\">更</span><span class=\"tr\">更</span><rt>gèng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fāng biàn\" data-defn=\"convenient; suitable\" data-hsk=\"HSK 3\"><span class=\"si\">方便</span><span class=\"tr\">方便</span><rt>fāng biàn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"lí\" data-defn=\"(in giving distances) from / without (sth) / independent of\" data-hsk=\"HSK 2\"><span class=\"si\">离</span><span class=\"tr\">離</span><rt>lí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì tiě\" data-defn=\"underground railway; subway / subway train\" data-hsk=\"HSK 2\"><span class=\"si\">地铁</span><span class=\"tr\">地鐵</span><rt>dì tiě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kǒu\" data-defn=\"mouth\" data-hsk=\"HSK 1\"><span class=\"si\">口</span><span class=\"tr\">口</span><rt>kǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn\" data-defn=\"near / close to\" data-hsk=\"HSK 2\"><span class=\"si\">近</span><span class=\"tr\">近</span><rt>jìn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"fù jìn\" data-defn=\"nearby; neighboring / (in the) vicinity (of); neighborhood\" data-hsk=\"HSK 3\"><span class=\"si\">附近</span><span class=\"tr\">附近</span><rt>fù jìn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shāng chǎng\" data-defn=\"shopping mall / shopping center / department store / emporium\" data-hsk=\"HSK 2\"><span class=\"si\">商场</span><span class=\"tr\">商場</span><rt>shāng chǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǐ jiào\" data-defn=\"comparatively / relatively / quite\" data-hsk=\"HSK 3\"><span class=\"si\">比较</span><span class=\"tr\">比較</span><rt>bǐ jiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"many; much; more; a lot of\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎng lái xiǎng qù\" data-defn=\"to think over and over; after much thought\" data-hsk=\"\"><span class=\"si\">想来想去</span><span class=\"tr\">想來想去</span><rt>xiǎng lái xiǎng qù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"still, still in progress, yet\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhù\" data-defn=\"to live; to reside; to stay\" data-hsk=\"HSK 1\"><span class=\"si\">住</span><span class=\"tr\">住</span><rt>zhù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiào\" data-defn=\"(bound form) school; college / (bound form) (military) field officer\" data-hsk=\"\"><span class=\"si\">校</span><span class=\"tr\">校</span><rt>xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wài\" data-defn=\"outside / external\" data-hsk=\"HSK 1\"><span class=\"si\">外</span><span class=\"tr\">外</span><rt>wài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ba\" data-defn=\"(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.\" data-hsk=\"HSK 1\"><span class=\"si\">吧</span><span class=\"tr\">吧</span><rt>ba</rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"yī lái\" data-defn=\"firstly, ...\" data-hsk=\"\"><span class=\"si\">一来</span><span class=\"tr\">一來</span><rt>yī lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fáng zū\" data-defn=\"rent for a room or house\" data-hsk=\"HSK 4\"><span class=\"si\">房租</span><span class=\"tr\">房租</span><rt>fáng zū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gèng\" data-defn=\"more / even more / further / still / still more\" data-hsk=\"HSK 3\"><span class=\"si\">更</span><span class=\"tr\">更</span><rt>gèng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pián yi\" data-defn=\"cheap; inexpensive\" data-hsk=\"HSK 1\"><span class=\"si\">便宜</span><span class=\"tr\">便宜</span><rt>pián yi</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"èr lái\" data-defn=\"secondly, ...\" data-hsk=\"\"><span class=\"si\">二来</span><span class=\"tr\">二來</span><rt>èr lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì fang\" data-defn=\"place; location; area; space; territory / aspect; part\" data-hsk=\"HSK 3\"><span class=\"si\">地方</span><span class=\"tr\">地方</span><rt>dì fang</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"also; too; as well; (not ...) either\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gèng\" data-defn=\"more / even more / further / still / still more\" data-hsk=\"HSK 3\"><span class=\"si\">更</span><span class=\"tr\">更</span><rt>gèng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"then (in that case)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"all right!\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"Zhōu liù\" data-defn=\"Saturday\" data-hsk=\"\"><span class=\"si\">周六</span><span class=\"tr\">週六</span><rt>Zhōu liù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xià wǔ\" data-defn=\"afternoon / p.m.\" data-hsk=\"HSK 1\"><span class=\"si\">下午</span><span class=\"tr\">下午</span><rt>xià wǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"péi\" data-defn=\"to accompany / to keep sb company / to assist\" data-hsk=\"HSK 4\"><span class=\"si\">陪</span><span class=\"tr\">陪</span><rt>péi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fù jìn\" data-defn=\"nearby; neighboring / (in the) vicinity (of); neighborhood\" data-hsk=\"HSK 3\"><span class=\"si\">附近</span><span class=\"tr\">附近</span><rt>fù jìn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn kan\" data-defn=\"to take a look at / to examine / to survey\" data-hsk=\"\"><span class=\"si\">看看</span><span class=\"tr\">看看</span><rt>kàn kan</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"tài\" data-defn=\"too (much) / very / extremely\" data-hsk=\"HSK 1\"><span class=\"si\">太</span><span class=\"tr\">太</span><rt>tài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"good / appropriate; proper\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"modal particle (emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"point; dot; spot; speck / dot stroke in Chinese characters / (math.) decimal point / point in time or space / (after a number) o&#x27;clock\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"all right!\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"míng tiān\" data-defn=\"tomorrow\" data-hsk=\"HSK 1\"><span class=\"si\">明天</span><span class=\"tr\">明天</span><rt>míng tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xià wǔ\" data-defn=\"afternoon / p.m.\" data-hsk=\"HSK 1\"><span class=\"si\">下午</span><span class=\"tr\">下午</span><rt>xià wǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"point; dot; spot; speck / dot stroke in Chinese characters / (math.) decimal point / point in time or space / (after a number) o&#x27;clock\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiàn\" data-defn=\"to see / to meet / to appear (to be sth) / to interview\" data-hsk=\"HSK 1\"><span class=\"si\">见</span><span class=\"tr\">見</span><rt>jiàn</rt></ruby>！",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"tài\" data-defn=\"too (much) / very / extremely\" data-hsk=\"HSK 1\"><span class=\"si\">太</span><span class=\"tr\">太</span><rt>tài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiè xie\" data-defn=\"thanks / thank you\" data-hsk=\"HSK 1\"><span class=\"si\">谢谢</span><span class=\"tr\">謝謝</span><rt>xiè xie</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"míng tiān\" data-defn=\"tomorrow\" data-hsk=\"HSK 1\"><span class=\"si\">明天</span><span class=\"tr\">明天</span><rt>míng tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiàn\" data-defn=\"to see / to meet / to appear (to be sth) / to interview\" data-hsk=\"HSK 1\"><span class=\"si\">见</span><span class=\"tr\">見</span><rt>jiàn</rt></ruby>！"
+  ],
+  "english_paragraphs": [
+    "Wu Xiaomi: Dalong, why are you late today?",
+    "Dalong: Oh, forget it! I got up late in the morning and missed the subway.",
+    "Wu Xiaomi: Is it far from your home to school?",
+    "Dalong: It takes an hour and a half by subway to get there.",
+    "Wu Xiaomi: Oh my god, why do you live so far away?",
+    "Dalong: Before school started, I thought we were going to live in the old campus. When school started, I realized we were in the new campus.",
+    "Wu Xiaomi: Then why don’t you move?",
+    "Dalong: I have paid six months’ rent and it cannot be refunded.",
+    "Wu Xiaomi: You are so miserable! How long until it expires now?",
+    "Dalong: Thank God, it expires at the end of this month.",
+    "Wu Xiaomi: Congratulations, hurry up and find a house near the new campus!",
+    "Dalong: I was about to trouble you!",
+    "Wu Xiaomi: I understand. Do you want me to help you find a house?",
+    "Dalong: Yes, are you free on the weekend?",
+    "Wu Xiaomi: Yes, but first tell me what your requirements are?",
+    "Dalong: I want to live closer.",
+    "Wu Xiaomi: Do you want to live on campus or off campus?",
+    "Dalong: What’s the difference between on-campus and off-campus?",
+    "Wu Xiaomi: The houses on campus are more convenient than those outside the campus. They are very close to classrooms, libraries and canteens.",
+    "Dalong: What about those outside the school?",
+    "Wu Xiaomi: The one outside the school is bigger than the one on campus, and the transportation is more convenient. It is close to the subway station and there are many large shopping malls nearby.",
+    "Dalong: After much thought, I’d rather live off campus! Firstly, the rent is cheaper, and secondly, the place is bigger.",
+    "Wu Xiaomi: Okay, can I accompany you to take a look around the area on Saturday afternoon?",
+    "Dalong: Great! Can two o'clock be okay?",
+    "Wu Xiaomi: Okay, let’s meet at two o’clock tomorrow afternoon!",
+    "Dalong: Thank you so much, see you tomorrow!"
+  ],
+  "simplified_full": "吴小咪：大龙，今天你怎么迟到了？\n\n大龙：唉，别提了！早上起晚了，没赶上地铁。\n\n吴小咪：从你家到学校远吗？\n\n大龙：坐地铁一个半小时才能到。\n\n吴小咪：天啊，你怎么住那么远？\n\n大龙：开学之前，我以为我们要住在老校区，开学的时候，才发现我们是在新校区。\n\n吴小咪：那你怎么不搬家？\n\n大龙：我已经付了六个月的房租，不能退。\n\n吴小咪：你好惨啊！那现在还有多久到期？\n\n大龙：谢天谢地，这个月底就到期了。\n\n吴小咪：恭喜你，赶快在新校区附近找个房子吧！\n\n大龙：我正要麻烦你呢！\n\n吴小咪：我知道了，你想请我帮你找房子？\n\n大龙：是啊，周末你有空吗？\n\n吴小咪：有啊，不过你先说说你有什么要求？\n\n大龙：我想住得近一点。\n\n吴小咪：你想住校内还是校外？\n\n大龙：校内跟校外有什么不一样？\n\n吴小咪：校内的房子比校外的方便啊，离教室、图书馆和食堂都很近。\n\n大龙：那校外的呢？\n\n吴小咪：校外的比校内的大，交通更方便，离地铁口近，附近大商场比较多。\n\n大龙：我想来想去，还是住在校外吧！一来房租更便宜，二来地方也更大。\n\n吴小咪：那好，周六下午我陪你在附近看看？\n\n大龙：太好了！两点可以吗？\n\n吴小咪：好，我们明天下午两点见！\n\n大龙：太谢谢你了，明天见！",
+  "traditional_full": "吳小咪：大龍，今天你怎麼遲到了？\n\n大龍：唉，別提了！早上起晚了，沒趕上地鐵。\n\n吳小咪：從你家到學校遠嗎？\n\n大龍：坐地鐵一個半小時才能到。\n\n吳小咪：天啊，你怎麼住那麼遠？\n\n大龍：開學之前，我以為我們要住在老校區，開學的時候，才發現我們是在新校區。\n\n吳小咪：那你怎麼不搬家？\n\n大龍：我已經付了六個月的房租，不能退。\n\n吳小咪：你好慘啊！那現在還有多久到期？\n\n大龍：謝天謝地，這個月底就到期了。\n\n吳小咪：恭喜你，趕快在新校區附近找個房子吧！\n\n大龍：我正要麻煩你呢！\n\n吳小咪：我知道了，你想請我幫你找房子？\n\n大龍：是啊，週末你有空嗎？\n\n吳小咪：有啊，不過你先說說你有什麼要求？\n\n大龍：我想住得近一點。\n\n吳小咪：你想住校內還是校外？\n\n大龍：校內跟校外有什麼不一樣？\n\n吳小咪：校內的房子比校外的方便啊，離教室、圖書館和食堂都很近。\n\n大龍：那校外的呢？\n\n吳小咪：校外的比校內的大，交通更方便，離地鐵口近，附近大商場比較多。\n\n大龍：我想來想去，還是住在校外吧！一來房租更便宜，二來地方也更大。\n\n吳小咪：那好，週六下午我陪你在附近看看？\n\n大龍：太好了！兩點可以嗎？\n\n吳小咪：好，我們明天下午兩點見！\n\n大龍：太謝謝你了，明天見！",
+  "pinyin_full": "Wú Xiǎo mī： Dà lóng， jīn tiān nǐ zěn me chí dào le？\n\nDà lóng： ài， bié tí le！ zǎo shang qǐ wǎn le， méi gǎn shàng dì tiě。\n\nWú Xiǎo mī： cóng nǐ jiā dào xué xiào yuǎn ma？\n\nDà lóng： zuò dì tiě yī gè bàn xiǎo shí cái néng dào。\n\nWú Xiǎo mī： tiān ā， nǐ zěn me zhù nà me yuǎn？\n\nDà lóng： kāi xué zhī qián， wǒ yǐ wéi wǒ men yào zhù zài lǎo xiào qū， kāi xué de shí hou， cái fā xiàn wǒ men shì zài xīn xiào qū。\n\nWú Xiǎo mī： nà nǐ zěn me bù bān jiā？\n\nDà lóng： wǒ yǐ jīng fù le liù gè yuè de fáng zū， bù néng tuì。\n\nWú Xiǎo mī： nǐ hǎo cǎn a！ nà xiàn zài hái yǒu duō jiǔ dào qī？\n\nDà lóng： xiè tiān xiè dì， zhè gè yuè dǐ jiù dào qī le。\n\nWú Xiǎo mī： gōng xǐ nǐ， gǎn kuài zài xīn xiào qū fù jìn zhǎo gè fáng zi ba！\n\nDà lóng： wǒ zhèng yào má fan nǐ ne！\n\nWú Xiǎo mī： wǒ zhī dào le， nǐ xiǎng qǐng wǒ bāng nǐ zhǎo fáng zi？\n\nDà lóng： shì a， zhōu mò nǐ yǒu kòng ma？\n\nWú Xiǎo mī： yǒu a， bù guò nǐ xiān shuō shuo nǐ yǒu shén me yāo qiú？\n\nDà lóng： wǒ xiǎng zhù de jìn yī diǎn。\n\nWú Xiǎo mī： nǐ xiǎng zhù xiào nèi hái shi xiào wài？\n\nDà lóng： xiào nèi gēn xiào wài yǒu shén me bù yī yàng？\n\nWú Xiǎo mī： xiào nèi de fáng zi bǐ xiào wài de fāng biàn a， lí jiào shì、 tú shū guǎn hé shí táng dōu hěn jìn。\n\nDà lóng： nà xiào wài de ne？\n\nWú Xiǎo mī： xiào wài de bǐ xiào nèi de dà， jiāo tōng gèng fāng biàn， lí dì tiě kǒu jìn， fù jìn dà shāng chǎng bǐ jiào duō。\n\nDà lóng： wǒ xiǎng lái xiǎng qù， hái shì zhù zài xiào wài ba！ yī lái fáng zū gèng pián yi， èr lái dì fang yě gèng dà。\n\nWú Xiǎo mī： nà hǎo， Zhōu liù xià wǔ wǒ péi nǐ zài fù jìn kàn kan？\n\nDà lóng： tài hǎo le！ liǎng diǎn kě yǐ ma？\n\nWú Xiǎo mī： hǎo， wǒ men míng tiān xià wǔ liǎng diǎn jiàn！\n\nDà lóng： tài xiè xie nǐ le， míng tiān jiàn！",
+  "english_full": "Wu Xiaomi: Dalong, why are you late today?\n\nDalong: Oh, forget it! I got up late in the morning and missed the subway.\n\nWu Xiaomi: Is it far from your home to school?\n\nDalong: It takes an hour and a half by subway to get there.\n\nWu Xiaomi: Oh my god, why do you live so far away?\n\nDalong: Before school started, I thought we were going to live in the old campus. When school started, I realized we were in the new campus.\n\nWu Xiaomi: Then why don’t you move?\n\nDalong: I have paid six months’ rent and it cannot be refunded.\n\nWu Xiaomi: You are so miserable! How long until it expires now?\n\nDalong: Thank God, it expires at the end of this month.\n\nWu Xiaomi: Congratulations, hurry up and find a house near the new campus!\n\nDalong: I was about to trouble you!\n\nWu Xiaomi: I understand. Do you want me to help you find a house?\n\nDalong: Yes, are you free on the weekend?\n\nWu Xiaomi: Yes, but first tell me what your requirements are?\n\nDalong: I want to live closer.\n\nWu Xiaomi: Do you want to live on campus or off campus?\n\nDalong: What’s the difference between on-campus and off-campus?\n\nWu Xiaomi: The houses on campus are more convenient than those outside the campus. They are very close to classrooms, libraries and canteens.\n\nDalong: What about those outside the school?\n\nWu Xiaomi: The one outside the school is bigger than the one on campus, and the transportation is more convenient. It is close to the subway station and there are many large shopping malls nearby.\n\nDalong: After much thought, I’d rather live off campus! Firstly, the rent is cheaper, and secondly, the place is bigger.\n\nWu Xiaomi: Okay, can I accompany you to take a look around the area on Saturday afternoon?\n\nDalong: Great! Can two o'clock be okay?\n\nWu Xiaomi: Okay, let’s meet at two o’clock tomorrow afternoon!\n\nDalong: Thank you so much, see you tomorrow!",
+  "vocabulary": [
+    {
+      "word": "吴小咪",
+      "pinyin": "Wú Xiǎo mī",
+      "translation": "a name",
+      "hsk": ""
+    },
+    {
+      "word": "大龙",
+      "pinyin": "Dà lóng",
+      "translation": "a name",
+      "hsk": ""
+    },
+    {
+      "word": "今天",
+      "pinyin": "jīn tiān",
+      "translation": "today",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "你",
+      "pinyin": "nǐ",
+      "translation": "you",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "怎么",
+      "pinyin": "zěn me",
+      "translation": "how? / what? / why?",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "迟到",
+      "pinyin": "chí dào",
+      "translation": "to arrive late",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "translation": "(completed action marker) / (modal particle indicating change of state, situation now)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "唉",
+      "pinyin": "ài",
+      "translation": "alas / oh dear",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "别",
+      "pinyin": "bié",
+      "translation": "don't ...! / (noun suffix) category",
+      "hsk": "HSK 2(5)"
+    },
+    {
+      "word": "提",
+      "pinyin": "tí",
+      "translation": "to carry (hanging down from the hand) / to lift / to put forward / to mention / to raise (an issue)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "早上",
+      "pinyin": "zǎo shang",
+      "translation": "early morning",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "起",
+      "pinyin": "qǐ",
+      "translation": "to rise / to raise / to get up / to set out / to start / to appear / to launch / to initiate (action) / to draft / to establish / to get (from a depot or counter)",
+      "hsk": "HSK 3(5)"
+    },
+    {
+      "word": "晚",
+      "pinyin": "wǎn",
+      "translation": "late",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "没",
+      "pinyin": "méi",
+      "translation": "(negative prefix for verbs) have not; not",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "赶",
+      "pinyin": "gǎn",
+      "translation": "to overtake; to catch up with / to hurry; to rush / to try to catch (the bus etc) / to drive (cattle etc) forward; to drive (sb) away / to avail oneself of (an opportunity)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "上",
+      "pinyin": "shàng",
+      "translation": "(bound form) up; upper; above; previous",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "地铁",
+      "pinyin": "dì tiě",
+      "translation": "underground railway; subway / subway train",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "从",
+      "pinyin": "cóng",
+      "translation": "from; through; via / (bound form) retainer; attendant / (bound form) assistant; auxiliary; subordinate / (bound form) related by common paternal grandfather or earlier ancestor",
+      "hsk": "HSK 2(4)"
+    },
+    {
+      "word": "家",
+      "pinyin": "jiā",
+      "translation": "home / family / (polite) my (sister, uncle etc)",
+      "hsk": "HSK 1(3)"
+    },
+    {
+      "word": "到",
+      "pinyin": "dào",
+      "translation": "to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "学校",
+      "pinyin": "xué xiào",
+      "translation": "school",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "远",
+      "pinyin": "yuǎn",
+      "translation": "far / distant / remote",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "吗",
+      "pinyin": "ma",
+      "translation": "(question particle for \"yes-no\" questions)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "坐",
+      "pinyin": "zuò",
+      "translation": "to sit / to take a seat / to take (a bus, airplane etc) / to bear fruit",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "translation": "one / single / a (article)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "个",
+      "pinyin": "gè",
+      "translation": "classifier for people or objects in general",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "半",
+      "pinyin": "bàn",
+      "translation": "(after a number) and a half",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "小时",
+      "pinyin": "xiǎo shí",
+      "translation": "hour",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "才",
+      "pinyin": "cái",
+      "translation": "then and only then",
+      "hsk": "HSK 3(5)"
+    },
+    {
+      "word": "能",
+      "pinyin": "néng",
+      "translation": "can / to be able to / might possibly",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "天",
+      "pinyin": "tiān",
+      "translation": "heaven",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "啊",
+      "pinyin": "ā",
+      "translation": "interjection of surprise / Ah! / Oh!",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "住",
+      "pinyin": "zhù",
+      "translation": "to live; to reside; to stay",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "那么",
+      "pinyin": "nà me",
+      "translation": "like that; in that way; to that extent",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "开学",
+      "pinyin": "kāi xué",
+      "translation": "the start of a new term",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "之",
+      "pinyin": "zhī",
+      "translation": "(possessive particle, literary equivalent of 的[de5])",
+      "hsk": "HSK 4(7-9)"
+    },
+    {
+      "word": "前",
+      "pinyin": "qián",
+      "translation": "ago / before / BC / former / formerly",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "translation": "I; me; my",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "以为",
+      "pinyin": "yǐ wéi",
+      "translation": "to think; to believe",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "我们",
+      "pinyin": "wǒ men",
+      "translation": "we; us; ourselves; our",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "要",
+      "pinyin": "yào",
+      "translation": "will; shall; about to / need to; should / if",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "translation": "(of sb or sth) to be (located) at",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "老",
+      "pinyin": "lǎo",
+      "translation": "old (of people) / venerable (person) / experienced / of long standing / of the past / outdated",
+      "hsk": "HSK 3(4)"
+    },
+    {
+      "word": "校区",
+      "pinyin": "xiào qū",
+      "translation": "campus",
+      "hsk": ""
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "translation": "possessive particle (of; 's) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "时候",
+      "pinyin": "shí hou",
+      "translation": "time / length of time / moment / period",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "发现",
+      "pinyin": "fā xiàn",
+      "translation": "to notice; to become aware of / to discover; to find; to detect",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "是",
+      "pinyin": "shì",
+      "translation": "indeed (used for emphasis)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "新",
+      "pinyin": "xīn",
+      "translation": "new; newly",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "那",
+      "pinyin": "nà",
+      "translation": "then (in that case)",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "不",
+      "pinyin": "bù",
+      "translation": "no; not so",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "搬",
+      "pinyin": "bān",
+      "translation": "to move / to move (sth relatively heavy or bulky) / to shift / to copy indiscriminately",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "已经",
+      "pinyin": "yǐ jīng",
+      "translation": "already",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "付",
+      "pinyin": "fù",
+      "translation": "to pay / to hand over to",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "六",
+      "pinyin": "liù",
+      "translation": "six / 6",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "月",
+      "pinyin": "yuè",
+      "translation": "month / monthly",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "房租",
+      "pinyin": "fáng zū",
+      "translation": "rent for a room or house",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "不能",
+      "pinyin": "bù néng",
+      "translation": "cannot / must not / should not",
+      "hsk": ""
+    },
+    {
+      "word": "退",
+      "pinyin": "tuì",
+      "translation": "to retreat; to withdraw / to reject; to return (sth) / to decline",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "好",
+      "pinyin": "hǎo",
+      "translation": "(before an adjective for exclamatory effect) so",
+      "hsk": "HSK 1(2)(4)"
+    },
+    {
+      "word": "惨",
+      "pinyin": "cǎn",
+      "translation": "miserable / wretched / cruel / inhuman / disastrous / tragic / dim / gloomy",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "现在",
+      "pinyin": "xiàn zài",
+      "translation": "now; at present; currently",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "还",
+      "pinyin": "hái",
+      "translation": "still, still in progress, yet",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "有",
+      "pinyin": "yǒu",
+      "translation": "to have; there is",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "多久",
+      "pinyin": "duō jiǔ",
+      "translation": "(of time) how long? / (not) a long time",
+      "hsk": ""
+    },
+    {
+      "word": "到期",
+      "pinyin": "dào qī",
+      "translation": "to fall due (loan etc) / to expire (visa etc) / to mature (investment bond etc)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "谢天谢地",
+      "pinyin": "xiè tiān xiè dì",
+      "translation": "(idiom) thank goodness",
+      "hsk": ""
+    },
+    {
+      "word": "这",
+      "pinyin": "zhè",
+      "translation": "this; these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "底",
+      "pinyin": "dǐ",
+      "translation": "bottom; base / background; foundation / copy (of a manuscript or receipt etc) kept as a record / (suffix) end of a year or month / (math.) radix; base",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "就",
+      "pinyin": "jiù",
+      "translation": "as soon as; immediately after",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "恭喜",
+      "pinyin": "gōng xǐ",
+      "translation": "(interj.) congratulations!",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "赶快",
+      "pinyin": "gǎn kuài",
+      "translation": "quickly; at once",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "附近",
+      "pinyin": "fù jìn",
+      "translation": "nearby; neighboring / (in the) vicinity (of); neighborhood",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "找",
+      "pinyin": "zhǎo",
+      "translation": "to try to find / to look for / to call on sb / to find / to seek",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "房子",
+      "pinyin": "fáng zi",
+      "translation": "house / building (single- or two-story) / apartment / room",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "吧",
+      "pinyin": "ba",
+      "translation": "(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "正要",
+      "pinyin": "zhèng yào",
+      "translation": "to be just about to / to be on the point of",
+      "hsk": ""
+    },
+    {
+      "word": "麻烦",
+      "pinyin": "má fan",
+      "translation": "to bother sb; to put sb to trouble",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "呢",
+      "pinyin": "ne",
+      "translation": "(discourse particle) used to mark a slight pause or emphasis in speech",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "知道",
+      "pinyin": "zhī dào",
+      "translation": "to know; to become aware of",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "想",
+      "pinyin": "xiǎng",
+      "translation": "to desire; to want (to)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "请",
+      "pinyin": "qǐng",
+      "translation": "to ask / to request",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "帮",
+      "pinyin": "bāng",
+      "translation": "to help / to assist / to support / for sb (i.e. as a help)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "周末",
+      "pinyin": "zhōu mò",
+      "translation": "weekend",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "空",
+      "pinyin": "kòng",
+      "translation": "space / leisure / free time",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "不过",
+      "pinyin": "bù guò",
+      "translation": "but / however",
+      "hsk": "HSK 4(5)"
+    },
+    {
+      "word": "先",
+      "pinyin": "xiān",
+      "translation": "beforehand; first; earlier / at first; originally / for the time being; for now",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "说说",
+      "pinyin": "shuō shuo",
+      "translation": "to say sth",
+      "hsk": ""
+    },
+    {
+      "word": "什么",
+      "pinyin": "shén me",
+      "translation": "what?",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "要求",
+      "pinyin": "yāo qiú",
+      "translation": "requirement",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "得",
+      "pinyin": "de",
+      "translation": "structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "近",
+      "pinyin": "jìn",
+      "translation": "near / close to",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "一点",
+      "pinyin": "yī diǎn",
+      "translation": "a bit; a little bit / (used in negative expressions) (not) the least bit / (after an adjective, used to form the comparative) a bit more, -er",
+      "hsk": ""
+    },
+    {
+      "word": "校",
+      "pinyin": "xiào",
+      "translation": "(bound form) school; college / (bound form) (military) field officer",
+      "hsk": ""
+    },
+    {
+      "word": "内",
+      "pinyin": "nèi",
+      "translation": "inside / inner / internal / interior",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "还是",
+      "pinyin": "hái shi",
+      "translation": "or",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "外",
+      "pinyin": "wài",
+      "translation": "outside / external",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "跟",
+      "pinyin": "gēn",
+      "translation": "and (joining two nouns)",
+      "hsk": "HSK 2(5)"
+    },
+    {
+      "word": "一样",
+      "pinyin": "yī yàng",
+      "translation": "same / like / equal to / the same as",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "比",
+      "pinyin": "bǐ",
+      "translation": "(followed by a noun and adjective) more {adj.} than {noun} / (in some compounds derived from Classical Chinese)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "方便",
+      "pinyin": "fāng biàn",
+      "translation": "convenient; suitable",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "离",
+      "pinyin": "lí",
+      "translation": "to leave / to part from / to be away from",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "教室",
+      "pinyin": "jiào shì",
+      "translation": "classroom",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "图书馆",
+      "pinyin": "tú shū guǎn",
+      "translation": "library",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "translation": "and; together with",
+      "hsk": "HSK 1(7-9)"
+    },
+    {
+      "word": "食堂",
+      "pinyin": "shí táng",
+      "translation": "dining hall; cafeteria",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "都",
+      "pinyin": "dōu",
+      "translation": "all; both; entirely",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "很",
+      "pinyin": "hěn",
+      "translation": "very; quite",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "大",
+      "pinyin": "dà",
+      "translation": "big; large; great / older (than another person) / eldest",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "交通",
+      "pinyin": "jiāo tōng",
+      "translation": "traffic / transportation / communications / liaison",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "更",
+      "pinyin": "gèng",
+      "translation": "more / even more / further / still / still more",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "口",
+      "pinyin": "kǒu",
+      "translation": "mouth",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "商场",
+      "pinyin": "shāng chǎng",
+      "translation": "shopping mall / shopping center / department store / emporium",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "比较",
+      "pinyin": "bǐ jiào",
+      "translation": "comparatively / relatively / quite",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "多",
+      "pinyin": "duō",
+      "translation": "many; much; more; a lot of",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "想来想去",
+      "pinyin": "xiǎng lái xiǎng qù",
+      "translation": "to think over and over; after much thought",
+      "hsk": ""
+    },
+    {
+      "word": "一来",
+      "pinyin": "yī lái",
+      "translation": "firstly, ...",
+      "hsk": ""
+    },
+    {
+      "word": "便宜",
+      "pinyin": "pián yi",
+      "translation": "cheap; inexpensive",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "二来",
+      "pinyin": "èr lái",
+      "translation": "secondly, ...",
+      "hsk": ""
+    },
+    {
+      "word": "地方",
+      "pinyin": "dì fang",
+      "translation": "place; location; area; space; territory / aspect; part",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "translation": "also; too; as well; (not ...) either",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "周六",
+      "pinyin": "Zhōu liù",
+      "translation": "Saturday",
+      "hsk": ""
+    },
+    {
+      "word": "下午",
+      "pinyin": "xià wǔ",
+      "translation": "afternoon / p.m.",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "陪",
+      "pinyin": "péi",
+      "translation": "to accompany / to keep sb company / to assist",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "看看",
+      "pinyin": "kàn kan",
+      "translation": "to take a look at / to examine / to survey",
+      "hsk": ""
+    },
+    {
+      "word": "太",
+      "pinyin": "tài",
+      "translation": "too (much) / very / extremely",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "两",
+      "pinyin": "liǎng",
+      "translation": "two / both / some / a few",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "点",
+      "pinyin": "diǎn",
+      "translation": "point; dot; spot; speck / dot stroke in Chinese characters / (math.) decimal point / point in time or space / (after a number) o'clock",
+      "hsk": "HSK 1(2)(3)(4)"
+    },
+    {
+      "word": "可以",
+      "pinyin": "kě yǐ",
+      "translation": "can / may / possible / able to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "明天",
+      "pinyin": "míng tiān",
+      "translation": "tomorrow",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "见",
+      "pinyin": "jiàn",
+      "translation": "to see / to meet / to appear (to be sth) / to interview",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "谢谢",
+      "pinyin": "xiè xie",
+      "translation": "thanks / thank you",
+      "hsk": "HSK 1"
+    }
+  ]
+}

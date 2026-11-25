@@ -1,0 +1,481 @@
+{
+  "id": 4813,
+  "title": "Ten fruits",
+  "japanese_title": "十個の果物",
+  "level": "Beginner",
+  "hsk_tags": [
+    "HSK2"
+  ],
+  "slug": "ten-fruits",
+  "audio_url": "/audio/japanese/4813_ten-fruits.mp3",
+  "english_paragraphs": [
+    "Mom asked her son: \"Son, if you have ten fruits and eat four, how many fruits do you have left?\"",
+    "The son replied: \"Ten.\"",
+    "Mom said: \"That's not right. Why do you say it's ten?\"",
+    "The son explained: \"Because the four fruits are in my stomach, and there are still six outside. Four plus six equals ten, doesn't it?\""
+  ],
+  "english_full": "Mom asked her son: \"Son, if you have ten fruits and eat four, how many fruits do you have left?\"\n\nThe son replied: \"Ten.\"\n\nMom said: \"That's not right. Why do you say it's ten?\"\n\nThe son explained: \"Because the four fruits are in my stomach, and there are still six outside. Four plus six equals ten, doesn't it?\"",
+  "japanese_paragraphs": [
+    "お母さんが息子に尋ねました。「息子よ、もし君が十個の果物を持っていて、四個食べたら、残りはいくつになるの？」",
+    "息子は答えました。「十個です。」",
+    "お母さんは言いました。「それは違うわ。どうして十個だと言うの？」",
+    "息子は説明しました。「だって、四個の果物は僕のお腹の中にあって、外にはまだ六個あるから。四足す六は十になるでしょう？」"
+  ],
+  "reading_paragraphs": [
+    "おかあさんがむすこにたずねました。「むすこよ、もしきみがじゅっこのくだものをもっていて、よんこたべたら、のこりはいくつになるの？」",
+    "むすこはこたえました。「じゅっこです。」",
+    "おかあさんはいいます。「それはちがうわ。どうしてじゅっこだというの？」",
+    "むすこはせつめいしました。「だって、よんこのくだものはぼくのおなかのなかにあって、そとはまだろっこあるから。よんたすろくはじゅうになるでしょう？」"
+  ],
+  "vocabulary": [
+    {
+      "word": "お母さん",
+      "reading": "おかあさん",
+      "definition": "mother/mom/mum/ma; wife",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "息子",
+      "reading": "むすこ",
+      "definition": "son; penis",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "尋ね",
+      "reading": "たずね",
+      "definition": "to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "よ",
+      "reading": "よ",
+      "definition": "sentence-ending particle (emphasis / you know)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "もし",
+      "reading": "もし",
+      "definition": "if/in case/supposing",
+      "jlpt": "-"
+    },
+    {
+      "word": "君",
+      "reading": "きみ",
+      "definition": "you/buddy/pal; monarch/ruler/sovereign/(one's) master",
+      "jlpt": "-"
+    },
+    {
+      "word": "十個",
+      "reading": "じゅうこ",
+      "definition": "じゅうこ (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "果物",
+      "reading": "くだもの",
+      "definition": "fruit",
+      "jlpt": "N5"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "持っ",
+      "reading": "もっ",
+      "definition": "to hold (in one's hand)/to take/to carry; to possess/to have/to own (持つ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "四個",
+      "reading": "よんこ",
+      "definition": "よんこ (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "食べ",
+      "reading": "たべ",
+      "definition": "to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たら",
+      "reading": "たら",
+      "definition": "if / when (conditional)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "残り",
+      "reading": "のこり",
+      "definition": "remaining",
+      "jlpt": "N4"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いくつ",
+      "reading": "いくつ",
+      "definition": "how many?; how old?",
+      "jlpt": "-"
+    },
+    {
+      "word": "なる",
+      "reading": "なる",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be",
+      "jlpt": "N5"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "答え",
+      "reading": "こたえ",
+      "definition": "to answer/to reply (答える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "言い",
+      "reading": "いい",
+      "definition": "to say/to utter/to declare; to name/to call (言う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "それ",
+      "reading": "それ",
+      "definition": "that/it; then/that point (in time)/that time",
+      "jlpt": "-"
+    },
+    {
+      "word": "違う",
+      "reading": "ちがう",
+      "definition": "to differ (from)/to vary; to not be in the usual condition",
+      "jlpt": "N5"
+    },
+    {
+      "word": "わ",
+      "reading": "わ",
+      "definition": "I/me; oneself",
+      "jlpt": "-"
+    },
+    {
+      "word": "どうして",
+      "reading": "どうして",
+      "definition": "how/in what way/by what means; why/for what reason/for what purpose/what for",
+      "jlpt": "-"
+    },
+    {
+      "word": "だ",
+      "reading": "だ",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "言う",
+      "reading": "いう",
+      "definition": "to say/to utter/to declare; to name/to call",
+      "jlpt": "N5"
+    },
+    {
+      "word": "説明",
+      "reading": "せつめい",
+      "definition": "explanation/exposition",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だって",
+      "reading": "だって",
+      "definition": "after all/because; but",
+      "jlpt": "-"
+    },
+    {
+      "word": "僕",
+      "reading": "ぼく",
+      "definition": "servant/manservant/menial",
+      "jlpt": "-"
+    },
+    {
+      "word": "お",
+      "reading": "お",
+      "definition": "cord/strap/thong; string (of a musical instrument, bow, etc.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "腹の中",
+      "reading": "はらのうち",
+      "definition": "in the belly; in one's heart of hearts",
+      "jlpt": "-"
+    },
+    {
+      "word": "あっ",
+      "reading": "あっ",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "外",
+      "reading": "そと",
+      "definition": "outside",
+      "jlpt": "N5"
+    },
+    {
+      "word": "まだ",
+      "reading": "まだ",
+      "definition": "still/as yet/only; (not) yet",
+      "jlpt": "-"
+    },
+    {
+      "word": "六個",
+      "reading": "ろくこ",
+      "definition": "ろくこ (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    },
+    {
+      "word": "四",
+      "reading": "よん",
+      "definition": "four",
+      "jlpt": "-"
+    },
+    {
+      "word": "足す",
+      "reading": "たす",
+      "definition": "to add (numbers); to add (something)/to top up (with something)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "六",
+      "reading": "ろく",
+      "definition": "six",
+      "jlpt": "-"
+    },
+    {
+      "word": "十",
+      "reading": "じゅう",
+      "definition": "ten",
+      "jlpt": "N5"
+    },
+    {
+      "word": "でしょ",
+      "reading": "でしょ",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "う",
+      "reading": "う",
+      "definition": "cormorant (Phalacrocoracidae spp.)",
+      "jlpt": "-"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"もし\" data-defn=\"if/in case/supposing\" data-hsk=\"\"><span class=\"si\">もし</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きみ\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>きみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうこ\" data-defn=\"じゅうこ (word)\" data-hsk=\"\"><span class=\"si\">十個</span><rt>じゅうこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くだもの\" data-defn=\"fruit\" data-hsk=\"JLPT N5\"><span class=\"si\">果物</span><rt>くだもの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"よんこ\" data-defn=\"よんこ (word)\" data-hsk=\"\"><span class=\"si\">四個</span><rt>よんこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たら\" data-defn=\"if / when (conditional)\" data-hsk=\"JLPT N5\"><span class=\"si\">たら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"のこり\" data-defn=\"remaining\" data-hsk=\"JLPT N4\"><span class=\"si\">残り</span><rt>のこり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いくつ\" data-defn=\"how many?; how old?\" data-hsk=\"\"><span class=\"si\">いくつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be\" data-hsk=\"JLPT N5\"><span class=\"si\">なる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+    "<ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうこ\" data-defn=\"じゅうこ (word)\" data-hsk=\"\"><span class=\"si\">十個</span><rt>じゅうこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+    "<ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちがう\" data-defn=\"to differ (from)/to vary; to not be in the usual condition\" data-hsk=\"JLPT N5\"><span class=\"si\">違う</span><rt>ちがう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わ\" data-defn=\"I/me; oneself\" data-hsk=\"\"><span class=\"si\">わ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"どうして\" data-defn=\"how/in what way/by what means; why/for what reason/for what purpose/what for\" data-hsk=\"\"><span class=\"si\">どうして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうこ\" data-defn=\"じゅうこ (word)\" data-hsk=\"\"><span class=\"si\">十個</span><rt>じゅうこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いう\" data-defn=\"to say/to utter/to declare; to name/to call\" data-hsk=\"JLPT N5\"><span class=\"si\">言う</span><rt>いう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+    "<ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せつめい\" data-defn=\"explanation/exposition\" data-hsk=\"\"><span class=\"si\">説明</span><rt>せつめい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だって\" data-defn=\"after all/because; but\" data-hsk=\"\"><span class=\"si\">だって</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"よんこ\" data-defn=\"よんこ (word)\" data-hsk=\"\"><span class=\"si\">四個</span><rt>よんこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くだもの\" data-defn=\"fruit\" data-hsk=\"JLPT N5\"><span class=\"si\">果物</span><rt>くだもの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぼく\" data-defn=\"servant/manservant/menial\" data-hsk=\"\"><span class=\"si\">僕</span><rt>ぼく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はらのうち\" data-defn=\"in the belly; in one&#x27;s heart of hearts\" data-hsk=\"\"><span class=\"si\">腹の中</span><rt>はらのうち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あっ\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">あっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そと\" data-defn=\"outside\" data-hsk=\"JLPT N5\"><span class=\"si\">外</span><rt>そと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まだ\" data-defn=\"still/as yet/only; (not) yet\" data-hsk=\"\"><span class=\"si\">まだ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろくこ\" data-defn=\"ろくこ (word)\" data-hsk=\"\"><span class=\"si\">六個</span><rt>ろくこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"よん\" data-defn=\"four\" data-hsk=\"\"><span class=\"si\">四</span><rt>よん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たす\" data-defn=\"to add (numbers); to add (something)/to top up (with something)\" data-hsk=\"JLPT N5\"><span class=\"si\">足す</span><rt>たす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろく\" data-defn=\"six\" data-hsk=\"\"><span class=\"si\">六</span><rt>ろく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten\" data-hsk=\"JLPT N5\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be\" data-hsk=\"JLPT N5\"><span class=\"si\">なる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でしょ\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でしょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>"
+  ],
+  "chunks": [
+    {
+      "id": "story_4813_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "お母さんが息子に尋ねました。",
+      "text_en": "Mom asked her son: \"Son, if you have ten fruits and eat four, how many fruits do you have left?\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 3.201,
+      "duration": 3.101
+    },
+    {
+      "id": "story_4813_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "「息子よ、もし君が十個の果物を持っていて、四個食べたら、残りはいくつになるの？」",
+      "text_en": "Mom asked her son: \"Son, if you have ten fruits and eat four, how many fruits do you have left?\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"もし\" data-defn=\"if/in case/supposing\" data-hsk=\"\"><span class=\"si\">もし</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きみ\" data-defn=\"you/buddy/pal; monarch/ruler/sovereign/(one&#x27;s) master\" data-hsk=\"\"><span class=\"si\">君</span><rt>きみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうこ\" data-defn=\"じゅうこ (word)\" data-hsk=\"\"><span class=\"si\">十個</span><rt>じゅうこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くだもの\" data-defn=\"fruit\" data-hsk=\"\"><span class=\"si\">果物</span><rt>くだもの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっ\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持っ</span><rt>もっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"よんこ\" data-defn=\"よんこ (word)\" data-hsk=\"\"><span class=\"si\">四個</span><rt>よんこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たら\" data-defn=\"if / when (conditional)\" data-hsk=\"JLPT N5\"><span class=\"si\">たら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"のこり\" data-defn=\"remnant/residue/remaining/left-over\" data-hsk=\"\"><span class=\"si\">残り</span><rt>のこり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いくつ\" data-defn=\"how many?; how old?\" data-hsk=\"\"><span class=\"si\">いくつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be\" data-hsk=\"JLPT N5\"><span class=\"si\">なる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 3.151,
+      "end": 10.885,
+      "duration": 7.734
+    },
+    {
+      "id": "story_4813_p1_c0",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "息子は答えました。",
+      "text_en": "The son replied: \"Ten.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 10.885,
+      "end": 13.255,
+      "duration": 2.37
+    },
+    {
+      "id": "story_4813_p1_c1",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "「十個です。」",
+      "text_en": "The son replied: \"Ten.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうこ\" data-defn=\"じゅうこ (word)\" data-hsk=\"\"><span class=\"si\">十個</span><rt>じゅうこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 13.255,
+      "end": 15.052,
+      "duration": 1.797
+    },
+    {
+      "id": "story_4813_p2_c0",
+      "chunk_index": 4,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "お母さんは言いました。",
+      "text_en": "Mom said: \"That's not right.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 15.052,
+      "end": 17.461,
+      "duration": 2.409
+    },
+    {
+      "id": "story_4813_p2_c1",
+      "chunk_index": 5,
+      "paragraph_index": 2,
+      "sentence_index": 1,
+      "text": "「それは違うわ。",
+      "text_en": "Mom said: \"That's not right.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちがう\" data-defn=\"to differ (from)/to vary; to not be in the usual condition\" data-hsk=\"JLPT N5\"><span class=\"si\">違う</span><rt>ちがう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わ\" data-defn=\"I/me; oneself\" data-hsk=\"\"><span class=\"si\">わ</span><rt></rt></ruby>。",
+      "start": 17.461,
+      "end": 19.531,
+      "duration": 2.07
+    },
+    {
+      "id": "story_4813_p2_c2",
+      "chunk_index": 6,
+      "paragraph_index": 2,
+      "sentence_index": 2,
+      "text": "どうして十個だと言うの？」",
+      "text_en": "Why do you say it's ten?\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"どうして\" data-defn=\"how/in what way/by what means; why/for what reason/for what purpose/what for\" data-hsk=\"\"><span class=\"si\">どうして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうこ\" data-defn=\"じゅうこ (word)\" data-hsk=\"\"><span class=\"si\">十個</span><rt>じゅうこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いう\" data-defn=\"to say/to utter/to declare; to name/to call\" data-hsk=\"JLPT N5\"><span class=\"si\">言う</span><rt>いう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 19.531,
+      "end": 22.201,
+      "duration": 2.669
+    },
+    {
+      "id": "story_4813_p3_c0",
+      "chunk_index": 7,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "息子は説明しました。",
+      "text_en": "The son explained: \"Because the four fruits are in my stomach, and there are still six outside.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せつめい\" data-defn=\"explanation/exposition\" data-hsk=\"\"><span class=\"si\">説明</span><rt>せつめい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 22.201,
+      "end": 24.857,
+      "duration": 2.656
+    },
+    {
+      "id": "story_4813_p3_c1",
+      "chunk_index": 8,
+      "paragraph_index": 3,
+      "sentence_index": 1,
+      "text": "「だって、四個の果物は僕のお腹の中にあって、外にはまだ六個あるから。",
+      "text_en": "The son explained: \"Because the four fruits are in my stomach, and there are still six outside.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だって\" data-defn=\"after all/because; but\" data-hsk=\"\"><span class=\"si\">だって</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"よんこ\" data-defn=\"よんこ (word)\" data-hsk=\"\"><span class=\"si\">四個</span><rt>よんこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くだもの\" data-defn=\"fruit\" data-hsk=\"\"><span class=\"si\">果物</span><rt>くだもの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぼく\" data-defn=\"servant/manservant/menial\" data-hsk=\"\"><span class=\"si\">僕</span><rt>ぼく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はらのうち\" data-defn=\"in the belly; in one&#x27;s heart of hearts\" data-hsk=\"\"><span class=\"si\">腹の中</span><rt>はらのうち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あっ\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">あっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そと\" data-defn=\"outside/exterior; the open (air)\" data-hsk=\"\"><span class=\"si\">外</span><rt>そと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まだ\" data-defn=\"still/as yet/only; (not) yet\" data-hsk=\"\"><span class=\"si\">まだ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろくこ\" data-defn=\"ろくこ (word)\" data-hsk=\"\"><span class=\"si\">六個</span><rt>ろくこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>。",
+      "start": 24.857,
+      "end": 31.875,
+      "duration": 7.018
+    },
+    {
+      "id": "story_4813_p3_c2",
+      "chunk_index": 9,
+      "paragraph_index": 3,
+      "sentence_index": 2,
+      "text": "四足す六は十になるでしょう？」",
+      "text_en": "Four plus six equals ten, doesn't it?\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"よん\" data-defn=\"four\" data-hsk=\"\"><span class=\"si\">四</span><rt>よん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たす\" data-defn=\"to add (numbers); to add (something)/to top up (with something)\" data-hsk=\"JLPT N5\"><span class=\"si\">足す</span><rt>たす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろく\" data-defn=\"six\" data-hsk=\"\"><span class=\"si\">六</span><rt>ろく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten; ten years of age\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be\" data-hsk=\"JLPT N5\"><span class=\"si\">なる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でしょ\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でしょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 31.875,
+      "end": 35.078,
+      "duration": 3.203
+    }
+  ],
+  "total_chunks": 10,
+  "has_chunk_audio": true,
+  "audio_duration": 35.078
+}

@@ -1,0 +1,907 @@
+{
+  "id": 17578,
+  "title": "After-sales service",
+  "slug": "after-sales-service",
+  "url": "/story/after-sales-service",
+  "date": "2024-06-08T20:42:23",
+  "level": "Intermediate",
+  "categories": [
+    "Intermediate"
+  ],
+  "tags": [
+    "HSK4",
+    "Live in China"
+  ],
+  "hsk_tags": [
+    "HSK4"
+  ],
+  "audio_url": "/audio/mandarin/17578_after-sales-service.mp3",
+  "original_audio_url": "https://traffic.libsyn.com/secure/learnchinese/4158.mp3",
+  "simplified_paragraphs": [
+    "铃美：您好，这里是超市服务台吗？",
+    "服务员：是的，请问有什么可以帮您？",
+    "铃美：我在你们超市买了一个吹风机，昨天我一打开突然就坏了。",
+    "服务员：吹风机您带来了吗？让我看看。",
+    "铃美：在这儿。",
+    "服务员：不好意思，女士，这个吹风机确实坏了。您是什么时候买的？",
+    "铃美：上个星期买的。",
+    "服务员：您有发票吗？",
+    "铃美：我只有购物小票。",
+    "服务员：小票也可以，我看一下。是的，您是在我们这儿买的。是这样的，这款吹风机您可以选择换货或者维修。",
+    "铃美：不能退吗？",
+    "服务员：您买的是特价商品，包装一打开就不能退了，只能七天内无条件换货或者维修。",
+    "铃美：如果维修的话要几天？",
+    "服务员：一般是三到五天，一修好我们就给您打电话。",
+    "铃美：但是我今天就需要用。我想换一个新的。",
+    "服务员：没问题，您稍等。",
+    "铃美：好的。",
+    "服务员：不好意思，女士，您的这款吹风机是特价商品，已经卖完了。我们给您换了另外一款，这款比原来那款贵一点，您看可以吗？",
+    "铃美：我要多付钱吗？",
+    "服务员：不用。另外，这是20元超市优惠券，作为我们对您的补偿。给您带来了不便，我们非常抱歉。",
+    "铃美：没关系。",
+    "服务员：如果新的吹风机有任何问题，您也可以再来，一年内免费维修。",
+    "铃美：谢谢你，我对你们的售后服务很满意。"
+  ],
+  "traditional_paragraphs": [
+    "鈴美：您好，這裡是超市服務檯嗎？",
+    "服務員：是的，請問有什麼可以幫您？",
+    "鈴美：我在你們超市買了一個吹風機，昨天我一打開突然就壞了。",
+    "服務員：吹風機您帶來了嗎？讓我看看。",
+    "鈴美：在這兒。",
+    "服務員：不好意思，女士，這個吹風機確實壞了。您是什麼時候買的？",
+    "鈴美：上個星期買的。",
+    "服務員：您有發票嗎？",
+    "鈴美：我只有購物小票。",
+    "服務員：小票也可以，我看一下。是的，您是在我們這兒買的。是這樣的，這款吹風機您可以選擇換貨或者維修。",
+    "鈴美：不能退嗎？",
+    "服務員：您買的是特價商品，包裝一打開就不能退了，只能七天內無條件換貨或者維修。",
+    "鈴美：如果維修的話要幾天？",
+    "服務員：一般是三到五天，一修好我們就給您打電話。",
+    "鈴美：但是我今天就需要用。我想換一個新的。",
+    "服務員：沒問題，您稍等。",
+    "鈴美：好的。",
+    "服務員：不好意思，女士，您的這款吹風機是特價商品，已經賣完了。我們給您換了另外一款，這款比原來那款貴一點，您看可以嗎？",
+    "鈴美：我要多付錢嗎？",
+    "服務員：不用。另外，這是20元超市優惠券，作為我們對您的補償。給您帶來了不便，我們非常抱歉。",
+    "鈴美：沒關係。",
+    "服務員：如果新的吹風機有任何問題，您也可以再來，一年內免費維修。",
+    "鈴美：謝謝你，我對你們的售後服務很滿意。"
+  ],
+  "pinyin_paragraphs": [
+    "Líng měi： nín hǎo， zhè lǐ shì chāo shì fú wù tái ma？",
+    "fú wù yuán： shì de， qǐng wèn yǒu shén me kě yǐ bāng nín？",
+    "Líng měi： wǒ zài nǐ men chāo shì mǎi le yī gè chuī fēng jī， zuó tiān wǒ yī dǎ kāi tū rán jiù huài le。",
+    "fú wù yuán： chuī fēng jī nín dài lái le ma？ ràng wǒ kàn kan。",
+    "Líng měi： zài zhè r。",
+    "fú wù yuán： bù hǎo yì si， nǚ shì， zhè gè chuī fēng jī què shí huài le。 nín shì shén me shí hou mǎi de？",
+    "Líng měi： shàng gè xīng qī mǎi de。",
+    "fú wù yuán： nín yǒu fā piào ma？",
+    "Líng měi： wǒ zhǐ yǒu gòu wù xiǎo piào。",
+    "fú wù yuán： xiǎo piào yě kě yǐ， wǒ kàn yī xià。 shì de， nín shì zài wǒ men zhè r mǎi de。 shì zhè yàng de， zhè kuǎn chuī fēng jī nín kě yǐ xuǎn zé huàn huò huò zhě wéi xiū。",
+    "Líng měi： bù néng tuì ma？",
+    "fú wù yuán： nín mǎi de shì tè jià shāng pǐn， bāo zhuāng yī dǎ kāi jiù bù néng tuì le， zhǐ néng qī tiān nèi wú tiáo jiàn huàn huò huò zhě wéi xiū。",
+    "Líng měi： rú guǒ wéi xiū de huà yào jǐ tiān？",
+    "fú wù yuán： yī bān shì sān dào wǔ tiān， yī xiū hǎo wǒ men jiù gěi nín dǎ diàn huà。",
+    "Líng měi： dàn shì wǒ jīn tiān jiù xū yào yòng。 wǒ xiǎng huàn yī gè xīn de。",
+    "fú wù yuán： méi wèn tí， nín shāo děng。",
+    "Líng měi： hǎo de。",
+    "fú wù yuán： bù hǎo yì si， nǚ shì， nín de zhè kuǎn chuī fēng jī shì tè jià shāng pǐn， yǐ jīng mài wán le。 wǒ men gěi nín huàn le lìng wài yī kuǎn， zhè kuǎn bǐ yuán lái nà kuǎn guì yī diǎn， nín kàn kě yǐ ma？",
+    "Líng měi： wǒ yào duō fù qián ma？",
+    "fú wù yuán： bù yòng。 lìng wài， zhè shì 20 yuán chāo shì yōu huì quàn， zuò wéi wǒ men duì nín de bǔ cháng。 gěi nín dài lái le bù biàn， wǒ men fēi cháng bào qiàn。",
+    "Líng měi： méi guān xi。",
+    "fú wù yuán： rú guǒ xīn de chuī fēng jī yǒu rèn hé wèn tí， nín yě kě yǐ zài lái， yī nián nèi miǎn fèi wéi xiū。",
+    "Líng měi： xiè xie nǐ， wǒ duì nǐ men de shòu hòu fú wù hěn mǎn yì。"
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nín hǎo\" data-defn=\"hello (polite)\" data-hsk=\"\"><span class=\"si\">您好</span><span class=\"tr\">您好</span><rt>nín hǎo</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhè lǐ\" data-defn=\"here\" data-hsk=\"HSK 1\"><span class=\"si\">这里</span><span class=\"tr\">這裡</span><rt>zhè lǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chāo shì\" data-defn=\"supermarket (abbr. for 超級市場|超级市场[chao1 ji2 shi4 chang3])\" data-hsk=\"HSK 1\"><span class=\"si\">超市</span><span class=\"tr\">超市</span><rt>chāo shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fú wù\" data-defn=\"service\" data-hsk=\"HSK 3\"><span class=\"si\">服务</span><span class=\"tr\">服務</span><rt>fú wù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tái\" data-defn=\"desk; table; counter\" data-hsk=\"HSK 4(5)\"><span class=\"si\">台</span><span class=\"tr\">檯</span><rt>tái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"shì de\" data-defn=\"yes, that&#x27;s right\" data-hsk=\"\"><span class=\"si\">是的</span><span class=\"tr\">是的</span><rt>shì de</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"qǐng wèn\" data-defn=\"Excuse me, may I ask...?\" data-hsk=\"HSK 1\"><span class=\"si\">请问</span><span class=\"tr\">請問</span><rt>qǐng wèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"something; anything\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bāng\" data-defn=\"to help / to assist / to support / for sb (i.e. as a help)\" data-hsk=\"HSK 2\"><span class=\"si\">帮</span><span class=\"tr\">幫</span><rt>bāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ men\" data-defn=\"you (plural)\" data-hsk=\"HSK 1\"><span class=\"si\">你们</span><span class=\"tr\">你們</span><rt>nǐ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chāo shì\" data-defn=\"supermarket (abbr. for 超級市場|超级市场[chao1 ji2 shi4 chang3])\" data-hsk=\"HSK 1\"><span class=\"si\">超市</span><span class=\"tr\">超市</span><rt>chāo shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chuī fēng jī\" data-defn=\"hair dryer\" data-hsk=\"\"><span class=\"si\">吹风机</span><span class=\"tr\">吹風機</span><rt>chuī fēng jī</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zuó tiān\" data-defn=\"yesterday\" data-hsk=\"HSK 1\"><span class=\"si\">昨天</span><span class=\"tr\">昨天</span><rt>zuó tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"as soon as\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dǎ kāi\" data-defn=\"to turn on / to switch on\" data-hsk=\"HSK 2\"><span class=\"si\">打开</span><span class=\"tr\">打開</span><rt>dǎ kāi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tū rán\" data-defn=\"sudden; abrupt; unexpected\" data-hsk=\"HSK 3\"><span class=\"si\">突然</span><span class=\"tr\">突然</span><rt>tū rán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"as soon as; immediately after\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huài\" data-defn=\"to break down\" data-hsk=\"HSK 2\"><span class=\"si\">坏</span><span class=\"tr\">壞</span><rt>huài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"chuī fēng jī\" data-defn=\"hair dryer\" data-hsk=\"\"><span class=\"si\">吹风机</span><span class=\"tr\">吹風機</span><rt>chuī fēng jī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dài\" data-defn=\"to wear / to carry / to take along / to bear / to bring\" data-hsk=\"HSK 3(5)\"><span class=\"si\">带</span><span class=\"tr\">帶</span><rt>dài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lái\" data-defn=\"hither (directional complement for motion toward the speaker)\" data-hsk=\"HSK 1\"><span class=\"si\">来</span><span class=\"tr\">來</span><rt>lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"ràng\" data-defn=\"to permit / to let sb do sth / to have sb do sth / to make sb (feel sad etc)\" data-hsk=\"HSK 2(4)\"><span class=\"si\">让</span><span class=\"tr\">讓</span><rt>ràng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn kan\" data-defn=\"to take a look at / to examine / to survey\" data-hsk=\"\"><span class=\"si\">看看</span><span class=\"tr\">看看</span><rt>kàn kan</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè r\" data-defn=\"here\" data-hsk=\"HSK 1\"><span class=\"si\">这儿</span><span class=\"tr\">這兒</span><rt>zhè r</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"bù hǎo yì si\" data-defn=\"to feel embarrassed / to find it embarrassing / to be sorry (for inconveniencing sb)\" data-hsk=\"HSK 2\"><span class=\"si\">不好意思</span><span class=\"tr\">不好意思</span><rt>bù hǎo yì si</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǚ shì\" data-defn=\"lady / madam / Miss / Ms\" data-hsk=\"HSK 1\"><span class=\"si\">女士</span><span class=\"tr\">女士</span><rt>nǚ shì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chuī fēng jī\" data-defn=\"hair dryer\" data-hsk=\"\"><span class=\"si\">吹风机</span><span class=\"tr\">吹風機</span><rt>chuī fēng jī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"què shí\" data-defn=\"indeed / really\" data-hsk=\"HSK 4\"><span class=\"si\">确实</span><span class=\"tr\">確實</span><rt>què shí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huài\" data-defn=\"to break down\" data-hsk=\"HSK 2\"><span class=\"si\">坏</span><span class=\"tr\">壞</span><rt>huài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"indeed (used for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me shí hou\" data-defn=\"when?; at what time?\" data-hsk=\"\"><span class=\"si\">什么时候</span><span class=\"tr\">什麼時候</span><rt>shén me shí hou</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"emphatic particle (used at the end of a declarative sentence for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"shàng\" data-defn=\"(bound form) up; upper; above; previous\" data-hsk=\"HSK 1\"><span class=\"si\">上</span><span class=\"tr\">上</span><rt>shàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīng qī\" data-defn=\"week\" data-hsk=\"HSK 1\"><span class=\"si\">星期</span><span class=\"tr\">星期</span><rt>xīng qī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fā piào\" data-defn=\"invoice; receipt; bill\" data-hsk=\"HSK 6\"><span class=\"si\">发票</span><span class=\"tr\">發票</span><rt>fā piào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǐ\" data-defn=\"only; merely; just\" data-hsk=\"HSK 3\"><span class=\"si\">只</span><span class=\"tr\">只</span><rt>zhǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gòu wù\" data-defn=\"shopping\" data-hsk=\"HSK 4\"><span class=\"si\">购物</span><span class=\"tr\">購物</span><rt>gòu wù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎo piào\" data-defn=\"receipt / banknote of small denomination\" data-hsk=\"\"><span class=\"si\">小票</span><span class=\"tr\">小票</span><rt>xiǎo piào</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"xiǎo piào\" data-defn=\"receipt / banknote of small denomination\" data-hsk=\"\"><span class=\"si\">小票</span><span class=\"tr\">小票</span><rt>xiǎo piào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"also; too; as well; (not ...) either\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī xià\" data-defn=\"(after a verb) a bit; a little (indicating brief duration, or softening the tone, or suggesting giving sth a try)\" data-hsk=\"HSK 1(4)\"><span class=\"si\">一下</span><span class=\"tr\">一下</span><rt>yī xià</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"shì de\" data-defn=\"yes, that&#x27;s right\" data-hsk=\"\"><span class=\"si\">是的</span><span class=\"tr\">是的</span><rt>shì de</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"indeed (used for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè r\" data-defn=\"here\" data-hsk=\"HSK 1\"><span class=\"si\">这儿</span><span class=\"tr\">這兒</span><rt>zhè r</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"emphatic particle (used at the end of a declarative sentence for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè yàng\" data-defn=\"this way; like this; so\" data-hsk=\"HSK 2\"><span class=\"si\">这样</span><span class=\"tr\">這樣</span><rt>zhè yàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"emphatic particle (used at the end of a declarative sentence for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kuǎn\" data-defn=\"classifier for versions or models (of a product)\" data-hsk=\"HSK 6\"><span class=\"si\">款</span><span class=\"tr\">款</span><rt>kuǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chuī fēng jī\" data-defn=\"hair dryer\" data-hsk=\"\"><span class=\"si\">吹风机</span><span class=\"tr\">吹風機</span><rt>chuī fēng jī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xuǎn zé\" data-defn=\"to select; to pick\" data-hsk=\"HSK 3\"><span class=\"si\">选择</span><span class=\"tr\">選擇</span><rt>xuǎn zé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huàn\" data-defn=\"to exchange / to change / to substitute / to switch / to convert (currency)\" data-hsk=\"HSK 3\"><span class=\"si\">换</span><span class=\"tr\">換</span><rt>huàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huò\" data-defn=\"goods / money / commodity\" data-hsk=\"HSK 4\"><span class=\"si\">货</span><span class=\"tr\">貨</span><rt>huò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huò zhě\" data-defn=\"or\" data-hsk=\"HSK 3\"><span class=\"si\">或者</span><span class=\"tr\">或者</span><rt>huò zhě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wéi xiū\" data-defn=\"maintenance (of equipment)\" data-hsk=\"HSK 5\"><span class=\"si\">维修</span><span class=\"tr\">維修</span><rt>wéi xiū</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"bù néng\" data-defn=\"cannot / must not / should not\" data-hsk=\"\"><span class=\"si\">不能</span><span class=\"tr\">不能</span><rt>bù néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tuì\" data-defn=\"to retreat; to withdraw / to reject; to return (sth) / to decline\" data-hsk=\"HSK 5\"><span class=\"si\">退</span><span class=\"tr\">退</span><rt>tuì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tè\" data-defn=\"special / unique / distinguished / unusual\" data-hsk=\"HSK 6\"><span class=\"si\">特</span><span class=\"tr\">特</span><rt>tè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jià\" data-defn=\"price / value / (chemistry) valence\" data-hsk=\"\"><span class=\"si\">价</span><span class=\"tr\">價</span><rt>jià</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shāng pǐn\" data-defn=\"commodity; goods; merchandise\" data-hsk=\"HSK 4\"><span class=\"si\">商品</span><span class=\"tr\">商品</span><rt>shāng pǐn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bāo zhuāng\" data-defn=\"packaging; packing materials\" data-hsk=\"HSK 5\"><span class=\"si\">包装</span><span class=\"tr\">包裝</span><rt>bāo zhuāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"as soon as\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dǎ kāi\" data-defn=\"to open / to show (a ticket)\" data-hsk=\"HSK 2\"><span class=\"si\">打开</span><span class=\"tr\">打開</span><rt>dǎ kāi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"as soon as; immediately after\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù néng\" data-defn=\"cannot / must not / should not\" data-hsk=\"\"><span class=\"si\">不能</span><span class=\"tr\">不能</span><rt>bù néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tuì\" data-defn=\"to retreat; to withdraw / to reject; to return (sth) / to decline\" data-hsk=\"HSK 5\"><span class=\"si\">退</span><span class=\"tr\">退</span><rt>tuì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhǐ\" data-defn=\"only; merely; just\" data-hsk=\"HSK 3\"><span class=\"si\">只</span><span class=\"tr\">只</span><rt>zhǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"néng\" data-defn=\"can / to be able to / might possibly\" data-hsk=\"HSK 1\"><span class=\"si\">能</span><span class=\"tr\">能</span><rt>néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qī\" data-defn=\"seven / 7\" data-hsk=\"HSK 1\"><span class=\"si\">七</span><span class=\"tr\">七</span><rt>qī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiān\" data-defn=\"day\" data-hsk=\"HSK 1\"><span class=\"si\">天</span><span class=\"tr\">天</span><rt>tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nèi\" data-defn=\"within\" data-hsk=\"HSK 4\"><span class=\"si\">内</span><span class=\"tr\">內</span><rt>nèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wú\" data-defn=\"un- / -less\" data-hsk=\"HSK 4\"><span class=\"si\">无</span><span class=\"tr\">無</span><rt>wú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiáo jiàn\" data-defn=\"condition; circumstance; term; factor / situation; state; condition\" data-hsk=\"HSK 4\"><span class=\"si\">条件</span><span class=\"tr\">條件</span><rt>tiáo jiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huàn\" data-defn=\"to exchange / to change / to substitute / to switch / to convert (currency)\" data-hsk=\"HSK 3\"><span class=\"si\">换</span><span class=\"tr\">換</span><rt>huàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huò\" data-defn=\"goods / money / commodity\" data-hsk=\"HSK 4\"><span class=\"si\">货</span><span class=\"tr\">貨</span><rt>huò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huò zhě\" data-defn=\"or\" data-hsk=\"HSK 3\"><span class=\"si\">或者</span><span class=\"tr\">或者</span><rt>huò zhě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wéi xiū\" data-defn=\"maintenance (of equipment)\" data-hsk=\"HSK 5\"><span class=\"si\">维修</span><span class=\"tr\">維修</span><rt>wéi xiū</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"rú guǒ\" data-defn=\"if; in case; in the event that\" data-hsk=\"HSK 3\"><span class=\"si\">如果</span><span class=\"tr\">如果</span><rt>rú guǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wéi xiū\" data-defn=\"maintenance (of equipment)\" data-hsk=\"HSK 5\"><span class=\"si\">维修</span><span class=\"tr\">維修</span><rt>wéi xiū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de huà\" data-defn=\"if (coming after a conditional clause)\" data-hsk=\"HSK 3\"><span class=\"si\">的话</span><span class=\"tr\">的話</span><rt>de huà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yào\" data-defn=\"will; shall; about to / need to; should / if\" data-hsk=\"HSK 1\"><span class=\"si\">要</span><span class=\"tr\">要</span><rt>yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jǐ\" data-defn=\"how much / how many\" data-hsk=\"HSK 1\"><span class=\"si\">几</span><span class=\"tr\">幾</span><rt>jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiān\" data-defn=\"day\" data-hsk=\"HSK 1\"><span class=\"si\">天</span><span class=\"tr\">天</span><rt>tiān</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"yī bān\" data-defn=\"generally / in general\" data-hsk=\"HSK 3\"><span class=\"si\">一般</span><span class=\"tr\">一般</span><rt>yī bān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sān\" data-defn=\"three / 3\" data-hsk=\"HSK 1\"><span class=\"si\">三</span><span class=\"tr\">三</span><rt>sān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǔ\" data-defn=\"five / 5\" data-hsk=\"HSK 1\"><span class=\"si\">五</span><span class=\"tr\">五</span><rt>wǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiān\" data-defn=\"day\" data-hsk=\"HSK 1\"><span class=\"si\">天</span><span class=\"tr\">天</span><rt>tiān</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"as soon as\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiū\" data-defn=\"to decorate / to embellish / to repair / to build / to write / to cultivate / to study / to take (a class)\" data-hsk=\"HSK 4\"><span class=\"si\">修</span><span class=\"tr\">修</span><rt>xiū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"(verb complement indicating completion)\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"as soon as; immediately after\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gěi\" data-defn=\"to / for / for the benefit of / to do sth (for sb)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">给</span><span class=\"tr\">給</span><rt>gěi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dǎ\" data-defn=\"a semantically light, transitive verb that is combined with various grammatical objects to form compound verbs and verb-object phrases with a diverse range of meanings\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">打</span><span class=\"tr\">打</span><rt>dǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diàn huà\" data-defn=\"telephone / phone call\" data-hsk=\"HSK 1\"><span class=\"si\">电话</span><span class=\"tr\">電話</span><rt>diàn huà</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"dàn shì\" data-defn=\"but; however\" data-hsk=\"HSK 2\"><span class=\"si\">但是</span><span class=\"tr\">但是</span><rt>dàn shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jīn tiān\" data-defn=\"today\" data-hsk=\"HSK 1\"><span class=\"si\">今天</span><span class=\"tr\">今天</span><rt>jīn tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"merely; nothing else but; simply; just; precisely; exactly\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xū yào\" data-defn=\"to need; to want; to demand; to require\" data-hsk=\"HSK 3\"><span class=\"si\">需要</span><span class=\"tr\">需要</span><rt>xū yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yòng\" data-defn=\"to use; to make use of; to employ / (coverb) with; using\" data-hsk=\"HSK 3\"><span class=\"si\">用</span><span class=\"tr\">用</span><rt>yòng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎng\" data-defn=\"to desire; to want (to)\" data-hsk=\"HSK 1\"><span class=\"si\">想</span><span class=\"tr\">想</span><rt>xiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huàn\" data-defn=\"to exchange / to change / to substitute / to switch / to convert (currency)\" data-hsk=\"HSK 3\"><span class=\"si\">换</span><span class=\"tr\">換</span><rt>huàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn\" data-defn=\"new; newly\" data-hsk=\"HSK 1\"><span class=\"si\">新</span><span class=\"tr\">新</span><rt>xīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"méi\" data-defn=\"(negative prefix for verbs) have not; not\" data-hsk=\"HSK 1\"><span class=\"si\">没</span><span class=\"tr\">沒</span><rt>méi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèn tí\" data-defn=\"question / problem / issue / topic\" data-hsk=\"HSK 1\"><span class=\"si\">问题</span><span class=\"tr\">問題</span><rt>wèn tí</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shāo\" data-defn=\"somewhat / a little\" data-hsk=\"HSK 4\"><span class=\"si\">稍</span><span class=\"tr\">稍</span><rt>shāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"to wait for; to await\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"hǎo de\" data-defn=\"okay; all right; got it\" data-hsk=\"\"><span class=\"si\">好的</span><span class=\"tr\">好的</span><rt>hǎo de</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"bù hǎo yì si\" data-defn=\"to feel embarrassed / to find it embarrassing / to be sorry (for inconveniencing sb)\" data-hsk=\"HSK 2\"><span class=\"si\">不好意思</span><span class=\"tr\">不好意思</span><rt>bù hǎo yì si</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǚ shì\" data-defn=\"lady / madam / Miss / Ms\" data-hsk=\"HSK 1\"><span class=\"si\">女士</span><span class=\"tr\">女士</span><rt>nǚ shì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kuǎn\" data-defn=\"classifier for versions or models (of a product)\" data-hsk=\"HSK 6\"><span class=\"si\">款</span><span class=\"tr\">款</span><rt>kuǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chuī fēng jī\" data-defn=\"hair dryer\" data-hsk=\"\"><span class=\"si\">吹风机</span><span class=\"tr\">吹風機</span><rt>chuī fēng jī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tè\" data-defn=\"special / unique / distinguished / unusual\" data-hsk=\"HSK 6\"><span class=\"si\">特</span><span class=\"tr\">特</span><rt>tè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jià\" data-defn=\"price / value / (chemistry) valence\" data-hsk=\"\"><span class=\"si\">价</span><span class=\"tr\">價</span><rt>jià</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shāng pǐn\" data-defn=\"commodity; goods; merchandise\" data-hsk=\"HSK 4\"><span class=\"si\">商品</span><span class=\"tr\">商品</span><rt>shāng pǐn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yǐ jīng\" data-defn=\"already\" data-hsk=\"HSK 2\"><span class=\"si\">已经</span><span class=\"tr\">已經</span><rt>yǐ jīng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mài\" data-defn=\"to sell\" data-hsk=\"HSK 1\"><span class=\"si\">卖</span><span class=\"tr\">賣</span><rt>mài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wán\" data-defn=\"to finish / to be over\" data-hsk=\"HSK 2\"><span class=\"si\">完</span><span class=\"tr\">完</span><rt>wán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gěi\" data-defn=\"to / for / for the benefit of / to do sth (for sb)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">给</span><span class=\"tr\">給</span><rt>gěi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huàn\" data-defn=\"to exchange / to change / to substitute / to switch / to convert (currency)\" data-hsk=\"HSK 3\"><span class=\"si\">换</span><span class=\"tr\">換</span><rt>huàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lìng wài\" data-defn=\"additional / separate / other\" data-hsk=\"HSK 4\"><span class=\"si\">另外</span><span class=\"tr\">另外</span><rt>lìng wài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kuǎn\" data-defn=\"classifier for versions or models (of a product)\" data-hsk=\"HSK 6\"><span class=\"si\">款</span><span class=\"tr\">款</span><rt>kuǎn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kuǎn\" data-defn=\"classifier for versions or models (of a product)\" data-hsk=\"HSK 6\"><span class=\"si\">款</span><span class=\"tr\">款</span><rt>kuǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǐ\" data-defn=\"(followed by a noun and adjective) more {adj.} than {noun} / (in some compounds derived from Classical Chinese)\" data-hsk=\"HSK 2\"><span class=\"si\">比</span><span class=\"tr\">比</span><rt>bǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yuán lái\" data-defn=\"original; former\" data-hsk=\"HSK 4\"><span class=\"si\">原来</span><span class=\"tr\">原來</span><rt>yuán lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"(specifier) that; the; those / (pronoun) that (referring to persons, things or situations)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kuǎn\" data-defn=\"classifier for versions or models (of a product)\" data-hsk=\"HSK 6\"><span class=\"si\">款</span><span class=\"tr\">款</span><rt>kuǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guì\" data-defn=\"expensive\" data-hsk=\"HSK 1\"><span class=\"si\">贵</span><span class=\"tr\">貴</span><rt>guì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī diǎn\" data-defn=\"a bit; a little bit / (used in negative expressions) (not) the least bit / (after an adjective, used to form the comparative) a bit more, -er\" data-hsk=\"\"><span class=\"si\">一点</span><span class=\"tr\">一點</span><rt>yī diǎn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yào\" data-defn=\"will; shall; about to / need to; should / if\" data-hsk=\"HSK 1\"><span class=\"si\">要</span><span class=\"tr\">要</span><rt>yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"many; much; more; a lot of\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fù\" data-defn=\"to pay / to hand over to\" data-hsk=\"HSK 4\"><span class=\"si\">付</span><span class=\"tr\">付</span><rt>fù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qián\" data-defn=\"coin / money / unit of weight, one tenth of a tael\" data-hsk=\"HSK 1\"><span class=\"si\">钱</span><span class=\"tr\">錢</span><rt>qián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"bù yòng\" data-defn=\"need not\" data-hsk=\"HSK 3\"><span class=\"si\">不用</span><span class=\"tr\">不用</span><rt>bù yòng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"lìng wài\" data-defn=\"in addition / besides / moreover / furthermore\" data-hsk=\"HSK 4\"><span class=\"si\">另外</span><span class=\"tr\">另外</span><rt>lìng wài</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby>20<ruby class=\"mb-tooltip\" data-py=\"yuán\" data-defn=\"currency unit (esp. Chinese yuan) / era (of a reign) / (geology) eon\" data-hsk=\"HSK 1\"><span class=\"si\">元</span><span class=\"tr\">元</span><rt>yuán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chāo shì\" data-defn=\"supermarket (abbr. for 超級市場|超级市场[chao1 ji2 shi4 chang3])\" data-hsk=\"HSK 1\"><span class=\"si\">超市</span><span class=\"tr\">超市</span><rt>chāo shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yōu huì\" data-defn=\"privilege / discount (price)\" data-hsk=\"HSK 5\"><span class=\"si\">优惠</span><span class=\"tr\">優惠</span><rt>yōu huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"quàn\" data-defn=\"bond / contract / deed / ticket / voucher / certificate\" data-hsk=\"HSK 6\"><span class=\"si\">券</span><span class=\"tr\">券</span><rt>quàn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zuò wéi\" data-defn=\"one&#x27;s conduct / deed / activity / accomplishment / achievement / as (in the capacity of) / qua\" data-hsk=\"HSK 4(7-9)\"><span class=\"si\">作为</span><span class=\"tr\">作為</span><rt>zuò wéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"towards; at; for / concerning; regarding\" data-hsk=\"HSK 1(4)\"><span class=\"si\">对</span><span class=\"tr\">對</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǔ cháng\" data-defn=\"to compensate / to make up\" data-hsk=\"HSK 6\"><span class=\"si\">补偿</span><span class=\"tr\">補償</span><rt>bǔ cháng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"gěi\" data-defn=\"to / for / for the benefit of / to do sth (for sb)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">给</span><span class=\"tr\">給</span><rt>gěi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dài\" data-defn=\"to wear / to carry / to take along / to bear / to bring\" data-hsk=\"HSK 3(5)\"><span class=\"si\">带</span><span class=\"tr\">帶</span><rt>dài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lái\" data-defn=\"hither (directional complement for motion toward the speaker)\" data-hsk=\"HSK 1\"><span class=\"si\">来</span><span class=\"tr\">來</span><rt>lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù biàn\" data-defn=\"inconvenient / inappropriate / unsuitable / short of cash\" data-hsk=\"HSK 4\"><span class=\"si\">不便</span><span class=\"tr\">不便</span><rt>bù biàn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fēi cháng\" data-defn=\"very; really\" data-hsk=\"HSK 1\"><span class=\"si\">非常</span><span class=\"tr\">非常</span><rt>fēi cháng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bào qiàn\" data-defn=\"to be sorry / to feel apologetic\" data-hsk=\"HSK 4\"><span class=\"si\">抱歉</span><span class=\"tr\">抱歉</span><rt>bào qiàn</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"méi guān xi\" data-defn=\"it doesn&#x27;t matter\" data-hsk=\"HSK 1\"><span class=\"si\">没关系</span><span class=\"tr\">沒關係</span><rt>méi guān xi</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"rú guǒ\" data-defn=\"if; in case; in the event that\" data-hsk=\"HSK 3\"><span class=\"si\">如果</span><span class=\"tr\">如果</span><rt>rú guǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn\" data-defn=\"new; newly\" data-hsk=\"HSK 1\"><span class=\"si\">新</span><span class=\"tr\">新</span><rt>xīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chuī fēng jī\" data-defn=\"hair dryer\" data-hsk=\"\"><span class=\"si\">吹风机</span><span class=\"tr\">吹風機</span><rt>chuī fēng jī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rèn hé\" data-defn=\"any; whatever; whichever\" data-hsk=\"HSK 4\"><span class=\"si\">任何</span><span class=\"tr\">任何</span><rt>rèn hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèn tí\" data-defn=\"question / problem / issue / topic\" data-hsk=\"HSK 1\"><span class=\"si\">问题</span><span class=\"tr\">問題</span><rt>wèn tí</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"also; too; as well; (not ...) either\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"again; once more; re-\" data-hsk=\"HSK 1\"><span class=\"si\">再</span><span class=\"tr\">再</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lái\" data-defn=\"to come\" data-hsk=\"HSK 1\"><span class=\"si\">来</span><span class=\"tr\">來</span><rt>lái</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nián\" data-defn=\"year\" data-hsk=\"HSK 1\"><span class=\"si\">年</span><span class=\"tr\">年</span><rt>nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nèi\" data-defn=\"within\" data-hsk=\"HSK 4\"><span class=\"si\">内</span><span class=\"tr\">內</span><rt>nèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"miǎn fèi\" data-defn=\"free (of charge)\" data-hsk=\"HSK 4\"><span class=\"si\">免费</span><span class=\"tr\">免費</span><rt>miǎn fèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wéi xiū\" data-defn=\"maintenance (of equipment)\" data-hsk=\"HSK 5\"><span class=\"si\">维修</span><span class=\"tr\">維修</span><rt>wéi xiū</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"xiè xie\" data-defn=\"thanks / thank you\" data-hsk=\"HSK 1\"><span class=\"si\">谢谢</span><span class=\"tr\">謝謝</span><rt>xiè xie</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"towards; at; for / concerning; regarding\" data-hsk=\"HSK 1(4)\"><span class=\"si\">对</span><span class=\"tr\">對</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ men\" data-defn=\"you (plural)\" data-hsk=\"HSK 1\"><span class=\"si\">你们</span><span class=\"tr\">你們</span><rt>nǐ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shòu\" data-defn=\"(bound form) to sell; to retail / (literary) to carry out (a plan or intrigue etc)\" data-hsk=\"\"><span class=\"si\">售</span><span class=\"tr\">售</span><rt>shòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hòu\" data-defn=\"behind / later / post-\" data-hsk=\"HSK 1\"><span class=\"si\">后</span><span class=\"tr\">後</span><rt>hòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fú wù\" data-defn=\"service\" data-hsk=\"HSK 3\"><span class=\"si\">服务</span><span class=\"tr\">服務</span><rt>fú wù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǎn yì\" data-defn=\"satisfied / pleased / to one&#x27;s satisfaction\" data-hsk=\"HSK 3\"><span class=\"si\">满意</span><span class=\"tr\">滿意</span><rt>mǎn yì</rt></ruby>。"
+  ],
+  "english_paragraphs": [
+    "Suzumi: Hello, is this the supermarket service desk?",
+    "Waiter: Yes, how can I help you?",
+    "Suzumi: I bought a hair dryer at your supermarket. Yesterday, it suddenly broke as soon as I turned it on.",
+    "Waiter: Did you bring the hair dryer? let me see.",
+    "Suzumi: Here.",
+    "Waiter: Sorry, ma'am, this hair dryer is indeed broken. When did you buy it?",
+    "Suzumi: I bought it last week.",
+    "Waiter: Do you have an invoice?",
+    "Suzumi: I only have shopping receipts.",
+    "Waiter: The receipt is fine too. Let me take a look. Yes, you bought it from us. That’s right, you can choose to exchange or repair this hair dryer.",
+    "Suzumi: Can’t you withdraw?",
+    "Waiter: What you bought is a special offer. Once the package is opened, it cannot be returned. It can only be exchanged or repaired unconditionally within seven days.",
+    "Suzumi: How many days will it take for repairs?",
+    "Waiter: Usually it takes three to five days. We will call you as soon as the repair is completed.",
+    "Suzumi: But I need it today. I want to get a new one.",
+    "Waiter: No problem, please wait.",
+    "Suzumi: Okay.",
+    "Waiter: Sorry, madam, your hair dryer is a special offer and has been sold out. We have exchanged another one for you. This one is a little more expensive than the original one. Do you think it’s OK?",
+    "Suzumi: Do I have to pay more?",
+    "Waiter: No need. In addition, this is a 20 yuan supermarket coupon as our compensation to you. We are very sorry for the inconvenience caused to you.",
+    "Suzumi: It's okay.",
+    "Waiter: If there are any problems with the new hair dryer, you can come back and it will be repaired free of charge within one year.",
+    "Suzume: Thank you, I am very satisfied with your after-sales service."
+  ],
+  "simplified_full": "铃美：您好，这里是超市服务台吗？\n\n服务员：是的，请问有什么可以帮您？\n\n铃美：我在你们超市买了一个吹风机，昨天我一打开突然就坏了。\n\n服务员：吹风机您带来了吗？让我看看。\n\n铃美：在这儿。\n\n服务员：不好意思，女士，这个吹风机确实坏了。您是什么时候买的？\n\n铃美：上个星期买的。\n\n服务员：您有发票吗？\n\n铃美：我只有购物小票。\n\n服务员：小票也可以，我看一下。是的，您是在我们这儿买的。是这样的，这款吹风机您可以选择换货或者维修。\n\n铃美：不能退吗？\n\n服务员：您买的是特价商品，包装一打开就不能退了，只能七天内无条件换货或者维修。\n\n铃美：如果维修的话要几天？\n\n服务员：一般是三到五天，一修好我们就给您打电话。\n\n铃美：但是我今天就需要用。我想换一个新的。\n\n服务员：没问题，您稍等。\n\n铃美：好的。\n\n服务员：不好意思，女士，您的这款吹风机是特价商品，已经卖完了。我们给您换了另外一款，这款比原来那款贵一点，您看可以吗？\n\n铃美：我要多付钱吗？\n\n服务员：不用。另外，这是20元超市优惠券，作为我们对您的补偿。给您带来了不便，我们非常抱歉。\n\n铃美：没关系。\n\n服务员：如果新的吹风机有任何问题，您也可以再来，一年内免费维修。\n\n铃美：谢谢你，我对你们的售后服务很满意。",
+  "traditional_full": "鈴美：您好，這裡是超市服務檯嗎？\n\n服務員：是的，請問有什麼可以幫您？\n\n鈴美：我在你們超市買了一個吹風機，昨天我一打開突然就壞了。\n\n服務員：吹風機您帶來了嗎？讓我看看。\n\n鈴美：在這兒。\n\n服務員：不好意思，女士，這個吹風機確實壞了。您是什麼時候買的？\n\n鈴美：上個星期買的。\n\n服務員：您有發票嗎？\n\n鈴美：我只有購物小票。\n\n服務員：小票也可以，我看一下。是的，您是在我們這兒買的。是這樣的，這款吹風機您可以選擇換貨或者維修。\n\n鈴美：不能退嗎？\n\n服務員：您買的是特價商品，包裝一打開就不能退了，只能七天內無條件換貨或者維修。\n\n鈴美：如果維修的話要幾天？\n\n服務員：一般是三到五天，一修好我們就給您打電話。\n\n鈴美：但是我今天就需要用。我想換一個新的。\n\n服務員：沒問題，您稍等。\n\n鈴美：好的。\n\n服務員：不好意思，女士，您的這款吹風機是特價商品，已經賣完了。我們給您換了另外一款，這款比原來那款貴一點，您看可以嗎？\n\n鈴美：我要多付錢嗎？\n\n服務員：不用。另外，這是20元超市優惠券，作為我們對您的補償。給您帶來了不便，我們非常抱歉。\n\n鈴美：沒關係。\n\n服務員：如果新的吹風機有任何問題，您也可以再來，一年內免費維修。\n\n鈴美：謝謝你，我對你們的售後服務很滿意。",
+  "pinyin_full": "Líng měi： nín hǎo， zhè lǐ shì chāo shì fú wù tái ma？\n\nfú wù yuán： shì de， qǐng wèn yǒu shén me kě yǐ bāng nín？\n\nLíng měi： wǒ zài nǐ men chāo shì mǎi le yī gè chuī fēng jī， zuó tiān wǒ yī dǎ kāi tū rán jiù huài le。\n\nfú wù yuán： chuī fēng jī nín dài lái le ma？ ràng wǒ kàn kan。\n\nLíng měi： zài zhè r。\n\nfú wù yuán： bù hǎo yì si， nǚ shì， zhè gè chuī fēng jī què shí huài le。 nín shì shén me shí hou mǎi de？\n\nLíng měi： shàng gè xīng qī mǎi de。\n\nfú wù yuán： nín yǒu fā piào ma？\n\nLíng měi： wǒ zhǐ yǒu gòu wù xiǎo piào。\n\nfú wù yuán： xiǎo piào yě kě yǐ， wǒ kàn yī xià。 shì de， nín shì zài wǒ men zhè r mǎi de。 shì zhè yàng de， zhè kuǎn chuī fēng jī nín kě yǐ xuǎn zé huàn huò huò zhě wéi xiū。\n\nLíng měi： bù néng tuì ma？\n\nfú wù yuán： nín mǎi de shì tè jià shāng pǐn， bāo zhuāng yī dǎ kāi jiù bù néng tuì le， zhǐ néng qī tiān nèi wú tiáo jiàn huàn huò huò zhě wéi xiū。\n\nLíng měi： rú guǒ wéi xiū de huà yào jǐ tiān？\n\nfú wù yuán： yī bān shì sān dào wǔ tiān， yī xiū hǎo wǒ men jiù gěi nín dǎ diàn huà。\n\nLíng měi： dàn shì wǒ jīn tiān jiù xū yào yòng。 wǒ xiǎng huàn yī gè xīn de。\n\nfú wù yuán： méi wèn tí， nín shāo děng。\n\nLíng měi： hǎo de。\n\nfú wù yuán： bù hǎo yì si， nǚ shì， nín de zhè kuǎn chuī fēng jī shì tè jià shāng pǐn， yǐ jīng mài wán le。 wǒ men gěi nín huàn le lìng wài yī kuǎn， zhè kuǎn bǐ yuán lái nà kuǎn guì yī diǎn， nín kàn kě yǐ ma？\n\nLíng měi： wǒ yào duō fù qián ma？\n\nfú wù yuán： bù yòng。 lìng wài， zhè shì 20 yuán chāo shì yōu huì quàn， zuò wéi wǒ men duì nín de bǔ cháng。 gěi nín dài lái le bù biàn， wǒ men fēi cháng bào qiàn。\n\nLíng měi： méi guān xi。\n\nfú wù yuán： rú guǒ xīn de chuī fēng jī yǒu rèn hé wèn tí， nín yě kě yǐ zài lái， yī nián nèi miǎn fèi wéi xiū。\n\nLíng měi： xiè xie nǐ， wǒ duì nǐ men de shòu hòu fú wù hěn mǎn yì。",
+  "english_full": "Suzumi: Hello, is this the supermarket service desk?\n\nWaiter: Yes, how can I help you?\n\nSuzumi: I bought a hair dryer at your supermarket. Yesterday, it suddenly broke as soon as I turned it on.\n\nWaiter: Did you bring the hair dryer? let me see.\n\nSuzumi: Here.\n\nWaiter: Sorry, ma'am, this hair dryer is indeed broken. When did you buy it?\n\nSuzumi: I bought it last week.\n\nWaiter: Do you have an invoice?\n\nSuzumi: I only have shopping receipts.\n\nWaiter: The receipt is fine too. Let me take a look. Yes, you bought it from us. That’s right, you can choose to exchange or repair this hair dryer.\n\nSuzumi: Can’t you withdraw?\n\nWaiter: What you bought is a special offer. Once the package is opened, it cannot be returned. It can only be exchanged or repaired unconditionally within seven days.\n\nSuzumi: How many days will it take for repairs?\n\nWaiter: Usually it takes three to five days. We will call you as soon as the repair is completed.\n\nSuzumi: But I need it today. I want to get a new one.\n\nWaiter: No problem, please wait.\n\nSuzumi: Okay.\n\nWaiter: Sorry, madam, your hair dryer is a special offer and has been sold out. We have exchanged another one for you. This one is a little more expensive than the original one. Do you think it’s OK?\n\nSuzumi: Do I have to pay more?\n\nWaiter: No need. In addition, this is a 20 yuan supermarket coupon as our compensation to you. We are very sorry for the inconvenience caused to you.\n\nSuzumi: It's okay.\n\nWaiter: If there are any problems with the new hair dryer, you can come back and it will be repaired free of charge within one year.\n\nSuzume: Thank you, I am very satisfied with your after-sales service.",
+  "vocabulary": [
+    {
+      "word": "铃美",
+      "pinyin": "Líng měi",
+      "translation": "Suzumi (a name)",
+      "hsk": ""
+    },
+    {
+      "word": "您好",
+      "pinyin": "nín hǎo",
+      "translation": "hello (polite)",
+      "hsk": ""
+    },
+    {
+      "word": "这里",
+      "pinyin": "zhè lǐ",
+      "translation": "here",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "是",
+      "pinyin": "shì",
+      "translation": "to be (followed by substantives only)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "超市",
+      "pinyin": "chāo shì",
+      "translation": "supermarket (abbr. for 超級市場|超级市场[chao1 ji2 shi4 chang3])",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "服务",
+      "pinyin": "fú wù",
+      "translation": "service",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "台",
+      "pinyin": "tái",
+      "translation": "desk; table; counter",
+      "hsk": "HSK 4(5)"
+    },
+    {
+      "word": "吗",
+      "pinyin": "ma",
+      "translation": "(question particle for \"yes-no\" questions)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "服务员",
+      "pinyin": "fú wù yuán",
+      "translation": "waiter / waitress / attendant / customer service personnel",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "是的",
+      "pinyin": "shì de",
+      "translation": "yes, that's right",
+      "hsk": ""
+    },
+    {
+      "word": "请问",
+      "pinyin": "qǐng wèn",
+      "translation": "Excuse me, may I ask...?",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "有",
+      "pinyin": "yǒu",
+      "translation": "to have; there is",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "什么",
+      "pinyin": "shén me",
+      "translation": "something; anything",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "可以",
+      "pinyin": "kě yǐ",
+      "translation": "can / may / possible / able to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "帮",
+      "pinyin": "bāng",
+      "translation": "to help / to assist / to support / for sb (i.e. as a help)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "您",
+      "pinyin": "nín",
+      "translation": "you (courteous, as opposed to informal 你[ni3])",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "translation": "I; me; my",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "translation": "(of sb or sth) to be (located) at",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "你们",
+      "pinyin": "nǐ men",
+      "translation": "you (plural)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "买",
+      "pinyin": "mǎi",
+      "translation": "to buy / to purchase",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "translation": "(completed action marker) / (modal particle indicating change of state, situation now)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "translation": "one / single / a (article)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "个",
+      "pinyin": "gè",
+      "translation": "classifier for people or objects in general",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "吹风机",
+      "pinyin": "chuī fēng jī",
+      "translation": "hair dryer",
+      "hsk": ""
+    },
+    {
+      "word": "昨天",
+      "pinyin": "zuó tiān",
+      "translation": "yesterday",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "打开",
+      "pinyin": "dǎ kāi",
+      "translation": "to turn on / to switch on",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "突然",
+      "pinyin": "tū rán",
+      "translation": "sudden; abrupt; unexpected",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "就",
+      "pinyin": "jiù",
+      "translation": "as soon as; immediately after",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "坏",
+      "pinyin": "huài",
+      "translation": "to break down",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "带",
+      "pinyin": "dài",
+      "translation": "to wear / to carry / to take along / to bear / to bring",
+      "hsk": "HSK 3(5)"
+    },
+    {
+      "word": "来",
+      "pinyin": "lái",
+      "translation": "hither (directional complement for motion toward the speaker)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "让",
+      "pinyin": "ràng",
+      "translation": "to permit / to let sb do sth / to have sb do sth / to make sb (feel sad etc)",
+      "hsk": "HSK 2(4)"
+    },
+    {
+      "word": "看看",
+      "pinyin": "kàn kan",
+      "translation": "to take a look at / to examine / to survey",
+      "hsk": ""
+    },
+    {
+      "word": "这儿",
+      "pinyin": "zhè r",
+      "translation": "here",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "不好意思",
+      "pinyin": "bù hǎo yì si",
+      "translation": "to feel embarrassed / to find it embarrassing / to be sorry (for inconveniencing sb)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "女士",
+      "pinyin": "nǚ shì",
+      "translation": "lady / madam / Miss / Ms",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "这",
+      "pinyin": "zhè",
+      "translation": "this; these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "确实",
+      "pinyin": "què shí",
+      "translation": "indeed / really",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "什么时候",
+      "pinyin": "shén me shí hou",
+      "translation": "when?; at what time?",
+      "hsk": ""
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "translation": "emphatic particle (used at the end of a declarative sentence for emphasis)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "上",
+      "pinyin": "shàng",
+      "translation": "(bound form) up; upper; above; previous",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "星期",
+      "pinyin": "xīng qī",
+      "translation": "week",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "发票",
+      "pinyin": "fā piào",
+      "translation": "invoice; receipt; bill",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "只",
+      "pinyin": "zhǐ",
+      "translation": "only; merely; just",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "购物",
+      "pinyin": "gòu wù",
+      "translation": "shopping",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "小票",
+      "pinyin": "xiǎo piào",
+      "translation": "receipt / banknote of small denomination",
+      "hsk": ""
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "translation": "also; too; as well; (not ...) either",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "translation": "to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一下",
+      "pinyin": "yī xià",
+      "translation": "(after a verb) a bit; a little (indicating brief duration, or softening the tone, or suggesting giving sth a try)",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "我们",
+      "pinyin": "wǒ men",
+      "translation": "we; us; ourselves; our",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "这样",
+      "pinyin": "zhè yàng",
+      "translation": "this way; like this; so",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "款",
+      "pinyin": "kuǎn",
+      "translation": "classifier for versions or models (of a product)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "选择",
+      "pinyin": "xuǎn zé",
+      "translation": "to select; to pick",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "换",
+      "pinyin": "huàn",
+      "translation": "to exchange / to change / to substitute / to switch / to convert (currency)",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "货",
+      "pinyin": "huò",
+      "translation": "goods / money / commodity",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "或者",
+      "pinyin": "huò zhě",
+      "translation": "or",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "维修",
+      "pinyin": "wéi xiū",
+      "translation": "maintenance (of equipment)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "不能",
+      "pinyin": "bù néng",
+      "translation": "cannot / must not / should not",
+      "hsk": ""
+    },
+    {
+      "word": "退",
+      "pinyin": "tuì",
+      "translation": "to retreat; to withdraw / to reject; to return (sth) / to decline",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "特",
+      "pinyin": "tè",
+      "translation": "special / unique / distinguished / unusual",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "价",
+      "pinyin": "jià",
+      "translation": "price / value / (chemistry) valence",
+      "hsk": ""
+    },
+    {
+      "word": "商品",
+      "pinyin": "shāng pǐn",
+      "translation": "commodity; goods; merchandise",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "包装",
+      "pinyin": "bāo zhuāng",
+      "translation": "packaging; packing materials",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "能",
+      "pinyin": "néng",
+      "translation": "can / to be able to / might possibly",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "七",
+      "pinyin": "qī",
+      "translation": "seven / 7",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "天",
+      "pinyin": "tiān",
+      "translation": "day",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "内",
+      "pinyin": "nèi",
+      "translation": "within",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "无",
+      "pinyin": "wú",
+      "translation": "un- / -less",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "条件",
+      "pinyin": "tiáo jiàn",
+      "translation": "condition; circumstance; term; factor / situation; state; condition",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "如果",
+      "pinyin": "rú guǒ",
+      "translation": "if; in case; in the event that",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "的话",
+      "pinyin": "de huà",
+      "translation": "if (coming after a conditional clause)",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "要",
+      "pinyin": "yào",
+      "translation": "will; shall; about to / need to; should / if",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "几",
+      "pinyin": "jǐ",
+      "translation": "how much / how many",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一般",
+      "pinyin": "yī bān",
+      "translation": "generally / in general",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "三",
+      "pinyin": "sān",
+      "translation": "three / 3",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "到",
+      "pinyin": "dào",
+      "translation": "to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "五",
+      "pinyin": "wǔ",
+      "translation": "five / 5",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "修",
+      "pinyin": "xiū",
+      "translation": "to decorate / to embellish / to repair / to build / to write / to cultivate / to study / to take (a class)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "好",
+      "pinyin": "hǎo",
+      "translation": "(verb complement indicating completion)",
+      "hsk": "HSK 1(2)(4)"
+    },
+    {
+      "word": "给",
+      "pinyin": "gěi",
+      "translation": "to / for / for the benefit of / to do sth (for sb)",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "打",
+      "pinyin": "dǎ",
+      "translation": "a semantically light, transitive verb that is combined with various grammatical objects to form compound verbs and verb-object phrases with a diverse range of meanings",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "电话",
+      "pinyin": "diàn huà",
+      "translation": "telephone / phone call",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "但是",
+      "pinyin": "dàn shì",
+      "translation": "but; however",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "今天",
+      "pinyin": "jīn tiān",
+      "translation": "today",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "需要",
+      "pinyin": "xū yào",
+      "translation": "to need; to want; to demand; to require",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "用",
+      "pinyin": "yòng",
+      "translation": "to use; to make use of; to employ / (coverb) with; using",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "想",
+      "pinyin": "xiǎng",
+      "translation": "to desire; to want (to)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "新",
+      "pinyin": "xīn",
+      "translation": "new; newly",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "没",
+      "pinyin": "méi",
+      "translation": "(negative prefix for verbs) have not; not",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "问题",
+      "pinyin": "wèn tí",
+      "translation": "question / problem / issue / topic",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "稍",
+      "pinyin": "shāo",
+      "translation": "somewhat / a little",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "等",
+      "pinyin": "děng",
+      "translation": "to wait for; to await",
+      "hsk": "HSK 2(4)(5)"
+    },
+    {
+      "word": "好的",
+      "pinyin": "hǎo de",
+      "translation": "okay; all right; got it",
+      "hsk": ""
+    },
+    {
+      "word": "已经",
+      "pinyin": "yǐ jīng",
+      "translation": "already",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "卖",
+      "pinyin": "mài",
+      "translation": "to sell",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "完",
+      "pinyin": "wán",
+      "translation": "to finish / to be over",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "另外",
+      "pinyin": "lìng wài",
+      "translation": "additional / separate / other",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "比",
+      "pinyin": "bǐ",
+      "translation": "(followed by a noun and adjective) more {adj.} than {noun} / (in some compounds derived from Classical Chinese)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "原来",
+      "pinyin": "yuán lái",
+      "translation": "original; former",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "那",
+      "pinyin": "nà",
+      "translation": "(specifier) that; the; those / (pronoun) that (referring to persons, things or situations)",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "贵",
+      "pinyin": "guì",
+      "translation": "expensive",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一点",
+      "pinyin": "yī diǎn",
+      "translation": "a bit; a little bit / (used in negative expressions) (not) the least bit / (after an adjective, used to form the comparative) a bit more, -er",
+      "hsk": ""
+    },
+    {
+      "word": "多",
+      "pinyin": "duō",
+      "translation": "many; much; more; a lot of",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "付",
+      "pinyin": "fù",
+      "translation": "to pay / to hand over to",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "钱",
+      "pinyin": "qián",
+      "translation": "coin / money / unit of weight, one tenth of a tael",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "不用",
+      "pinyin": "bù yòng",
+      "translation": "need not",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "元",
+      "pinyin": "yuán",
+      "translation": "currency unit (esp. Chinese yuan) / era (of a reign) / (geology) eon",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "优惠",
+      "pinyin": "yōu huì",
+      "translation": "privilege / discount (price)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "券",
+      "pinyin": "quàn",
+      "translation": "bond / contract / deed / ticket / voucher / certificate",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "作为",
+      "pinyin": "zuò wéi",
+      "translation": "one's conduct / deed / activity / accomplishment / achievement / as (in the capacity of) / qua",
+      "hsk": "HSK 4(7-9)"
+    },
+    {
+      "word": "对",
+      "pinyin": "duì",
+      "translation": "towards; at; for / concerning; regarding",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "补偿",
+      "pinyin": "bǔ cháng",
+      "translation": "to compensate / to make up",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "不便",
+      "pinyin": "bù biàn",
+      "translation": "inconvenient / inappropriate / unsuitable / short of cash",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "非常",
+      "pinyin": "fēi cháng",
+      "translation": "very; really",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "抱歉",
+      "pinyin": "bào qiàn",
+      "translation": "to be sorry / to feel apologetic",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "没关系",
+      "pinyin": "méi guān xi",
+      "translation": "it doesn't matter",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "任何",
+      "pinyin": "rèn hé",
+      "translation": "any; whatever; whichever",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "再",
+      "pinyin": "zài",
+      "translation": "again; once more; re-",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "年",
+      "pinyin": "nián",
+      "translation": "year",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "免费",
+      "pinyin": "miǎn fèi",
+      "translation": "free (of charge)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "谢谢",
+      "pinyin": "xiè xie",
+      "translation": "thanks / thank you",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "你",
+      "pinyin": "nǐ",
+      "translation": "you",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "售",
+      "pinyin": "shòu",
+      "translation": "(bound form) to sell; to retail / (literary) to carry out (a plan or intrigue etc)",
+      "hsk": ""
+    },
+    {
+      "word": "后",
+      "pinyin": "hòu",
+      "translation": "behind / later / post-",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "很",
+      "pinyin": "hěn",
+      "translation": "very; quite",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "满意",
+      "pinyin": "mǎn yì",
+      "translation": "satisfied / pleased / to one's satisfaction",
+      "hsk": "HSK 3"
+    }
+  ]
+}

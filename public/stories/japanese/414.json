@@ -1,0 +1,613 @@
+{
+  "id": 414,
+  "title": "Get back home",
+  "japanese_title": "家に帰る",
+  "level": "Beginner",
+  "hsk_tags": [
+    "HSK2"
+  ],
+  "slug": "get-back-home",
+  "audio_url": "/audio/japanese/414_get-back-home.mp3",
+  "english_paragraphs": [
+    "The husband, wife, and child are driving home together. Their home is on the 30th floor.",
+    "The elevator in the building is out of order today, so they can't take it.",
+    "They all want to go home and sleep.",
+    "The three of them walk up the stairs together, singing as they go to make it less tiring.",
+    "Each person sings a song, and they sing a total of 10 songs. By the time they reach the 29th floor, everyone feels quite tired.",
+    "The wife happily says, \"If we sing one more song, we'll be home.\"",
+    "The husband replies, \"Yes, but... the keys are in the car.\""
+  ],
+  "english_full": "The husband, wife, and child are driving home together. Their home is on the 30th floor.\n\nThe elevator in the building is out of order today, so they can't take it.\n\nThey all want to go home and sleep.\n\nThe three of them walk up the stairs together, singing as they go to make it less tiring.\n\nEach person sings a song, and they sing a total of 10 songs. By the time they reach the 29th floor, everyone feels quite tired.\n\nThe wife happily says, \"If we sing one more song, we'll be home.\"\n\nThe husband replies, \"Yes, but... the keys are in the car.\"",
+  "japanese_paragraphs": [
+    "夫と妻、そして子どもは一緒に車で家に帰っています。彼らの家は30階にあります。",
+    "今日はビルのエレベーターが故障しているので、エレベーターに乗れません。",
+    "みんな家に帰って寝たいと思っています。",
+    "三人は一緒に階段を上がりながら、歌を歌って疲れを少なくしています。",
+    "それぞれが一曲ずつ歌い、合計で10曲歌いました。29階に着く頃には、みんなかなり疲れていました。",
+    "妻は嬉しそうに言います。「もう一曲歌えば、家に着くよ。」",
+    "夫は答えます。「そうだけど…鍵は車の中だよ。」"
+  ],
+  "reading_paragraphs": [
+    "おっとと、つまと、こどもは いっしょに くるま で いえに かえっています。かれらの いえは 30かいに あります。",
+    "きょうは ビルの エレベーターが こしょうしているので、エレベーターに のれません。",
+    "みんな いえに かえって ねたいと おもっています。",
+    "さんにんは いっしょに かいだんを あがりながら、うたを うたって つかれを すくなくしています。",
+    "それぞれが いっきょくずつ うたい、 ごうけいで 10きょく うたいました。29かいに つくころには、みんな かなり つかれていました。",
+    "つまは うれしそうに いいます。「もう いっきょく うたえば、いえに つくよ。」",
+    "おっとは こたえます。「そうだけど…かぎは くるまの なかだよ。」"
+  ],
+  "vocabulary": [
+    {
+      "word": "夫",
+      "reading": "おっと",
+      "definition": "husband",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "妻",
+      "reading": "つま",
+      "definition": "wife",
+      "jlpt": "N5"
+    },
+    {
+      "word": "そして",
+      "reading": "そして",
+      "definition": "and/and then/thus/and now/and finally",
+      "jlpt": "-"
+    },
+    {
+      "word": "子ども",
+      "reading": "こども",
+      "definition": "child",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一緒",
+      "reading": "いっしょ",
+      "definition": "together",
+      "jlpt": "N5"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "車",
+      "reading": "くるま",
+      "definition": "car",
+      "jlpt": "N5"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "家",
+      "reading": "いえ",
+      "definition": "home",
+      "jlpt": "N5"
+    },
+    {
+      "word": "帰っ",
+      "reading": "かえっ",
+      "definition": "to return/to come home/to go home/to go back; to leave (帰る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "彼ら",
+      "reading": "かれら",
+      "definition": "they/them",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "30",
+      "reading": "30",
+      "definition": "thirty/30",
+      "jlpt": "-"
+    },
+    {
+      "word": "階",
+      "reading": "かい",
+      "definition": "floor",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "今日",
+      "reading": "きょう",
+      "definition": "today/this day; these days/recently/nowadays",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ビル",
+      "reading": "びる",
+      "definition": "multi-floor building/multi-storey building; bill",
+      "jlpt": "-"
+    },
+    {
+      "word": "エレベーター",
+      "reading": "えれべーたー",
+      "definition": "elevator",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "故障",
+      "reading": "こしょう",
+      "definition": "breakdown, failure",
+      "jlpt": "N5"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ので",
+      "reading": "ので",
+      "definition": "that being the case/because of .../the reason is .../given that ...",
+      "jlpt": "-"
+    },
+    {
+      "word": "乗れ",
+      "reading": "のれ",
+      "definition": "のれ (word)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "みんな",
+      "reading": "みんな",
+      "definition": "everyone/everybody/all; everything/all",
+      "jlpt": "-"
+    },
+    {
+      "word": "寝",
+      "reading": "ね",
+      "definition": "to sleep (lying down); to go to bed/to lie in bed (寝る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たい",
+      "reading": "たい",
+      "definition": "want to (verbal suffix of desire)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "思っ",
+      "reading": "おもっ",
+      "definition": "to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do) (思う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "三人",
+      "reading": "さんにん",
+      "definition": "three people",
+      "jlpt": "-"
+    },
+    {
+      "word": "階段",
+      "reading": "かいだん",
+      "definition": "stairs/stairway/staircase",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "上がり",
+      "reading": "あがり",
+      "definition": "to rise/to go up/to come up/to ascend/to be raised; to enter (esp. from outdoors)/to  (上がる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ながら",
+      "reading": "ながら",
+      "definition": "while/during/as; while/although/though/despite/in spite of/notwithstanding",
+      "jlpt": "-"
+    },
+    {
+      "word": "歌",
+      "reading": "うた",
+      "definition": "song",
+      "jlpt": "N5"
+    },
+    {
+      "word": "歌っ",
+      "reading": "うたっ",
+      "definition": "to sing; to sing (one's praises in a poem, etc.)/to compose a poem/to recite a poem (歌う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "疲れ",
+      "reading": "つかれ",
+      "definition": "tiredness/fatigue",
+      "jlpt": "-"
+    },
+    {
+      "word": "少なく",
+      "reading": "すくなく",
+      "definition": "few/a little/scarce/insufficient/seldom (少ない)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "それぞれ",
+      "reading": "それぞれ",
+      "definition": "each/respectively",
+      "jlpt": "-"
+    },
+    {
+      "word": "一",
+      "reading": "いち",
+      "definition": "one; best",
+      "jlpt": "-"
+    },
+    {
+      "word": "曲",
+      "reading": "きょく",
+      "definition": "composition/piece of music/song/track (on a record); tune/melody/air",
+      "jlpt": "-"
+    },
+    {
+      "word": "ずつ",
+      "reading": "ずつ",
+      "definition": "apiece/each; at a time/piecemeal",
+      "jlpt": "-"
+    },
+    {
+      "word": "歌い",
+      "reading": "うたい",
+      "definition": "to sing; to sing (one's praises in a poem, etc.)/to compose a poem/to recite a poem (歌う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "合計",
+      "reading": "ごうけい",
+      "definition": "sum total/total amount",
+      "jlpt": "-"
+    },
+    {
+      "word": "10",
+      "reading": "10",
+      "definition": "10/ten",
+      "jlpt": "-"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "29",
+      "reading": "29",
+      "definition": "29 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "着く",
+      "reading": "つく",
+      "definition": "to arrive at/to reach; to sit on/to sit at (e.g. the table)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "頃",
+      "reading": "ころ",
+      "definition": "(approximate) time/around/about/toward; suitable time (or condition)",
+      "jlpt": "-"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なり",
+      "reading": "なり",
+      "definition": "to be; to be (location)",
+      "jlpt": "-"
+    },
+    {
+      "word": "嬉し",
+      "reading": "うれし",
+      "definition": "happy/glad/pleased/delighted/overjoyed; joyful/delightful/gratifying/pleasant (嬉しい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "そう",
+      "reading": "そう",
+      "definition": "appearing that/seeming that/looking like/having the appearance of",
+      "jlpt": "-"
+    },
+    {
+      "word": "言い",
+      "reading": "いい",
+      "definition": "to say/to utter/to declare; to name/to call (言う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "もう",
+      "reading": "もう",
+      "definition": "now/soon/shortly/before long/presently; already/yet/by now/(not) anymore",
+      "jlpt": "-"
+    },
+    {
+      "word": "歌え",
+      "reading": "うたえ",
+      "definition": "to sing; to sing (one's praises in a poem, etc.)/to compose a poem/to recite a poem (歌う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ば",
+      "reading": "ば",
+      "definition": "if (conditional)",
+      "jlpt": "N4"
+    },
+    {
+      "word": "よ",
+      "reading": "よ",
+      "definition": "sentence-ending particle (emphasis / you know)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "答え",
+      "reading": "こたえ",
+      "definition": "to answer/to reply (答える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だ",
+      "reading": "だ",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "けど",
+      "reading": "けど",
+      "definition": "but/however/although",
+      "jlpt": "-"
+    },
+    {
+      "word": "…",
+      "reading": "…",
+      "definition": "… (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "鍵",
+      "reading": "かぎ",
+      "definition": "key",
+      "jlpt": "N5"
+    },
+    {
+      "word": "中",
+      "reading": "なか",
+      "definition": "inside/interior/in; among/within",
+      "jlpt": "-"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"おっと\" data-defn=\"husband\" data-hsk=\"JLPT N5\"><span class=\"si\">夫</span><rt>おっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つま\" data-defn=\"wife\" data-hsk=\"JLPT N5\"><span class=\"si\">妻</span><rt>つま</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そして\" data-defn=\"and/and then/thus/and now/and finally\" data-hsk=\"\"><span class=\"si\">そして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こども\" data-defn=\"child\" data-hsk=\"JLPT N5\"><span class=\"si\">子ども</span><rt>こども</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together\" data-hsk=\"JLPT N5\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くるま\" data-defn=\"car\" data-hsk=\"JLPT N5\"><span class=\"si\">車</span><rt>くるま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"home\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえっ\" data-defn=\"to return/to come home/to go home/to go back; to leave (帰る)\" data-hsk=\"JLPT N5\"><span class=\"si\">帰っ</span><rt>かえっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"かれら\" data-defn=\"they/them\" data-hsk=\"\"><span class=\"si\">彼ら</span><rt>かれら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"home\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"30\" data-defn=\"thirty/30\" data-hsk=\"\"><span class=\"si\">30</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かい\" data-defn=\"floor\" data-hsk=\"JLPT N5\"><span class=\"si\">階</span><rt>かい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"びる\" data-defn=\"multi-floor building/multi-storey building; bill\" data-hsk=\"\"><span class=\"si\">ビル</span><rt>びる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えれべーたー\" data-defn=\"elevator\" data-hsk=\"JLPT N5\"><span class=\"si\">エレベーター</span><rt>えれべーたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こしょう\" data-defn=\"breakdown, failure\" data-hsk=\"JLPT N5\"><span class=\"si\">故障</span><rt>こしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"えれべーたー\" data-defn=\"elevator\" data-hsk=\"JLPT N5\"><span class=\"si\">エレベーター</span><rt>えれべーたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のれ\" data-defn=\"のれ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">乗れ</span><rt>のれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"みんな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">みんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"home\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえっ\" data-defn=\"to return/to come home/to go home/to go back; to leave (帰る)\" data-hsk=\"JLPT N5\"><span class=\"si\">帰っ</span><rt>かえっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"to sleep (lying down); to go to bed/to lie in bed (寝る)\" data-hsk=\"JLPT N5\"><span class=\"si\">寝</span><rt>ね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たい\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもっ\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do) (思う)\" data-hsk=\"JLPT N5\"><span class=\"si\">思っ</span><rt>おもっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"さんにん\" data-defn=\"three people\" data-hsk=\"\"><span class=\"si\">三人</span><rt>さんにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together\" data-hsk=\"JLPT N5\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいだん\" data-defn=\"stairs/stairway/staircase\" data-hsk=\"\"><span class=\"si\">階段</span><rt>かいだん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あがり\" data-defn=\"to rise/to go up/to come up/to ascend/to be raised; to enter (esp. from outdoors)/to  (上がる)\" data-hsk=\"JLPT N5\"><span class=\"si\">上がり</span><rt>あがり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ながら\" data-defn=\"while/during/as; while/although/though/despite/in spite of/notwithstanding\" data-hsk=\"\"><span class=\"si\">ながら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"うた\" data-defn=\"song\" data-hsk=\"JLPT N5\"><span class=\"si\">歌</span><rt>うた</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたっ\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem (歌う)\" data-hsk=\"JLPT N5\"><span class=\"si\">歌っ</span><rt>うたっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかれ\" data-defn=\"tiredness/fatigue\" data-hsk=\"\"><span class=\"si\">疲れ</span><rt>つかれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すくなく\" data-defn=\"few/a little/scarce/insufficient/seldom (少ない)\" data-hsk=\"JLPT N5\"><span class=\"si\">少なく</span><rt>すくなく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"それぞれ\" data-defn=\"each/respectively\" data-hsk=\"\"><span class=\"si\">それぞれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょく\" data-defn=\"composition/piece of music/song/track (on a record); tune/melody/air\" data-hsk=\"\"><span class=\"si\">曲</span><rt>きょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ずつ\" data-defn=\"apiece/each; at a time/piecemeal\" data-hsk=\"\"><span class=\"si\">ずつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたい\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem (歌う)\" data-hsk=\"JLPT N5\"><span class=\"si\">歌い</span><rt>うたい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ごうけい\" data-defn=\"sum total/total amount\" data-hsk=\"\"><span class=\"si\">合計</span><rt>ごうけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"10\" data-defn=\"10/ten\" data-hsk=\"\"><span class=\"si\">10</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょく\" data-defn=\"composition/piece of music/song/track (on a record); tune/melody/air\" data-hsk=\"\"><span class=\"si\">曲</span><rt>きょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたい\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem (歌う)\" data-hsk=\"JLPT N5\"><span class=\"si\">歌い</span><rt>うたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"29\" data-defn=\"29 (number / counter)\" data-hsk=\"\"><span class=\"si\">29</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かい\" data-defn=\"floor\" data-hsk=\"JLPT N5\"><span class=\"si\">階</span><rt>かい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つく\" data-defn=\"to arrive at/to reach; to sit on/to sit at (e.g. the table)\" data-hsk=\"JLPT N5\"><span class=\"si\">着く</span><rt>つく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ころ\" data-defn=\"(approximate) time/around/about/toward; suitable time (or condition)\" data-hsk=\"\"><span class=\"si\">頃</span><rt>ころ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みんな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">みんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to be; to be (location)\" data-hsk=\"\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかれ\" data-defn=\"to get tired/to tire/to get fatigued/to become exhausted/to grow weary; to become wor (疲れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">疲れ</span><rt>つかれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"つま\" data-defn=\"wife\" data-hsk=\"JLPT N5\"><span class=\"si\">妻</span><rt>つま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うれし\" data-defn=\"happy/glad/pleased/delighted/overjoyed; joyful/delightful/gratifying/pleasant (嬉しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">嬉し</span><rt>うれし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もう\" data-defn=\"now/soon/shortly/before long/presently; already/yet/by now/(not) anymore\" data-hsk=\"\"><span class=\"si\">もう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょく\" data-defn=\"composition/piece of music/song/track (on a record); tune/melody/air\" data-hsk=\"\"><span class=\"si\">曲</span><rt>きょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたえ\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem (歌う)\" data-hsk=\"JLPT N5\"><span class=\"si\">歌え</span><rt>うたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ば\" data-defn=\"if (conditional)\" data-hsk=\"JLPT N4\"><span class=\"si\">ば</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"home\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つく\" data-defn=\"to arrive at/to reach; to sit on/to sit at (e.g. the table)\" data-hsk=\"JLPT N5\"><span class=\"si\">着く</span><rt>つく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+    "<ruby class=\"mb-tooltip\" data-py=\"おっと\" data-defn=\"husband\" data-hsk=\"JLPT N5\"><span class=\"si\">夫</span><rt>おっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けど\" data-defn=\"but/however/although\" data-hsk=\"\"><span class=\"si\">けど</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"…\" data-defn=\"… (word)\" data-hsk=\"\"><span class=\"si\">…</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かぎ\" data-defn=\"key\" data-hsk=\"JLPT N5\"><span class=\"si\">鍵</span><rt>かぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くるま\" data-defn=\"car\" data-hsk=\"JLPT N5\"><span class=\"si\">車</span><rt>くるま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>"
+  ],
+  "chunks": [
+    {
+      "id": "story_414_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "夫と妻、そして子どもは一緒に車で家に帰っています。",
+      "text_en": "The husband, wife, and child are driving home together.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おっと\" data-defn=\"wife; my dear/dear/honey\" data-hsk=\"\"><span class=\"si\">夫</span><rt>おっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つま\" data-defn=\"wife; my dear/dear/honey\" data-hsk=\"\"><span class=\"si\">妻</span><rt>つま</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そして\" data-defn=\"and/and then/thus/and now/and finally\" data-hsk=\"\"><span class=\"si\">そして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こども\" data-defn=\"child\" data-hsk=\"\"><span class=\"si\">子ども</span><rt>こども</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together; at the same time\" data-hsk=\"\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くるま\" data-defn=\"car/automobile/vehicle; wheel\" data-hsk=\"JLPT N5\"><span class=\"si\">車</span><rt>くるま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえっ\" data-defn=\"to return/to come home/to go home/to go back; to leave (帰る)\" data-hsk=\"JLPT N5\"><span class=\"si\">帰っ</span><rt>かえっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 5.662,
+      "duration": 5.562
+    },
+    {
+      "id": "story_414_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "彼らの家は30階にあります。",
+      "text_en": "Their home is on the 30th floor.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かれら\" data-defn=\"they/them\" data-hsk=\"\"><span class=\"si\">彼ら</span><rt>かれら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"30\" data-defn=\"thirty/30\" data-hsk=\"\"><span class=\"si\">30</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かい\" data-defn=\"storey/story/floor; stairs\" data-hsk=\"\"><span class=\"si\">階</span><rt>かい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 5.612,
+      "end": 9.049,
+      "duration": 3.438
+    },
+    {
+      "id": "story_414_p1_c0",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "今日はビルのエレベーターが故障しているので、エレベーターに乗れません。",
+      "text_en": "The elevator in the building is out of order today, so they can't take it.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"びる\" data-defn=\"multi-floor building/multi-storey building; bill\" data-hsk=\"\"><span class=\"si\">ビル</span><rt>びる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えれべーたー\" data-defn=\"elevator/lift; elevator (aviation)\" data-hsk=\"\"><span class=\"si\">エレベーター</span><rt>えれべーたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こしょう\" data-defn=\"breakdown/failure/fault/accident/out of order; damage/hurt\" data-hsk=\"\"><span class=\"si\">故障</span><rt>こしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"えれべーたー\" data-defn=\"elevator/lift; elevator (aviation)\" data-hsk=\"\"><span class=\"si\">エレベーター</span><rt>えれべーたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のれ\" data-defn=\"のれ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">乗れ</span><rt>のれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 9.049,
+      "end": 14.557,
+      "duration": 5.508
+    },
+    {
+      "id": "story_414_p2_c0",
+      "chunk_index": 3,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "みんな家に帰って寝たいと思っています。",
+      "text_en": "They all want to go home and sleep.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"みんな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">みんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>か</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえっ\" data-defn=\"to return/to come home/to go home/to go back; to leave (帰る)\" data-hsk=\"JLPT N5\"><span class=\"si\">帰っ</span><rt>かえっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"to sleep (lying down); to go to bed/to lie in bed (寝る)\" data-hsk=\"JLPT N5\"><span class=\"si\">寝</span><rt>ね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たい\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもっ\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do) (思う)\" data-hsk=\"JLPT N5\"><span class=\"si\">思っ</span><rt>おもっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 14.557,
+      "end": 18.138,
+      "duration": 3.581
+    },
+    {
+      "id": "story_414_p3_c0",
+      "chunk_index": 4,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "三人は一緒に階段を上がりながら、歌を歌って疲れを少なくしています。",
+      "text_en": "The three of them walk up the stairs together, singing as they go to make it less tiring.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"さんにん\" data-defn=\"three people\" data-hsk=\"\"><span class=\"si\">三人</span><rt>さんにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしょ\" data-defn=\"together; at the same time\" data-hsk=\"\"><span class=\"si\">一緒</span><rt>いっしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいだん\" data-defn=\"stairs/stairway/staircase\" data-hsk=\"\"><span class=\"si\">階段</span><rt>かいだん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あがり\" data-defn=\"to rise/to go up/to come up/to ascend/to be raised; to enter (esp. from outdoors)/to  (上がる)\" data-hsk=\"JLPT N5\"><span class=\"si\">上がり</span><rt>あがり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ながら\" data-defn=\"while/during/as; while/although/though/despite/in spite of/notwithstanding\" data-hsk=\"\"><span class=\"si\">ながら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"うた\" data-defn=\"song; classical Japanese poetry (esp. tanka)\" data-hsk=\"\"><span class=\"si\">歌</span><rt>うた</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたっ\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem (歌う)\" data-hsk=\"JLPT N5\"><span class=\"si\">歌っ</span><rt>うたっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかれ\" data-defn=\"tiredness/fatigue\" data-hsk=\"\"><span class=\"si\">疲れ</span><rt>つかれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すくなく\" data-defn=\"few/a little/scarce/insufficient/seldom (少ない)\" data-hsk=\"JLPT N5\"><span class=\"si\">少なく</span><rt>すくなく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 18.138,
+      "end": 24.622,
+      "duration": 6.484
+    },
+    {
+      "id": "story_414_p4_c0",
+      "chunk_index": 5,
+      "paragraph_index": 4,
+      "sentence_index": 0,
+      "text": "それぞれが一曲ずつ歌い、合計で10曲歌いました。",
+      "text_en": "Each person sings a song, and they sing a total of 10 songs.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"それぞれ\" data-defn=\"each/respectively\" data-hsk=\"\"><span class=\"si\">それぞれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょく\" data-defn=\"composition/piece of music/song/track (on a record); tune/melody/air\" data-hsk=\"\"><span class=\"si\">曲</span><rt>きょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ずつ\" data-defn=\"apiece/each; at a time/piecemeal\" data-hsk=\"\"><span class=\"si\">ずつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたい\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem (歌う)\" data-hsk=\"JLPT N5\"><span class=\"si\">歌い</span><rt>うたい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ごうけい\" data-defn=\"sum total/total amount\" data-hsk=\"\"><span class=\"si\">合計</span><rt>ごうけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"10\" data-defn=\"10/ten\" data-hsk=\"\"><span class=\"si\">10</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょく\" data-defn=\"composition/piece of music/song/track (on a record); tune/melody/air\" data-hsk=\"\"><span class=\"si\">曲</span><rt>きょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたい\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem (歌う)\" data-hsk=\"JLPT N5\"><span class=\"si\">歌い</span><rt>うたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 24.622,
+      "end": 29.661,
+      "duration": 5.039
+    },
+    {
+      "id": "story_414_p4_c1",
+      "chunk_index": 6,
+      "paragraph_index": 4,
+      "sentence_index": 1,
+      "text": "29階に着く頃には、みんなかなり疲れていました。",
+      "text_en": "By the time they reach the 29th floor, everyone feels quite tired.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"29\" data-defn=\"29 (number / counter)\" data-hsk=\"\"><span class=\"si\">29</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かい\" data-defn=\"storey/story/floor; stairs\" data-hsk=\"\"><span class=\"si\">階</span><rt>かい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つく\" data-defn=\"to arrive at/to reach; to sit on/to sit at (e.g. the table)\" data-hsk=\"JLPT N5\"><span class=\"si\">着く</span><rt>つく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ころ\" data-defn=\"(approximate) time/around/about/toward; suitable time (or condition)\" data-hsk=\"\"><span class=\"si\">頃</span><rt>ころ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みんな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">みんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to be; to be (location)\" data-hsk=\"\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかれ\" data-defn=\"to get tired/to tire/to get fatigued/to become exhausted/to grow weary; to become wor (疲れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">疲れ</span><rt>つかれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 29.661,
+      "end": 34.779,
+      "duration": 5.117
+    },
+    {
+      "id": "story_414_p5_c0",
+      "chunk_index": 7,
+      "paragraph_index": 5,
+      "sentence_index": 0,
+      "text": "妻は嬉しそうに言います。",
+      "text_en": "The wife happily says, \"If we sing one more song, we'll be home.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"つま\" data-defn=\"wife; my dear/dear/honey\" data-hsk=\"\"><span class=\"si\">妻</span><rt>つま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うれし\" data-defn=\"happy/glad/pleased/delighted/overjoyed; joyful/delightful/gratifying/pleasant (嬉しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">嬉し</span><rt>うれし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 34.779,
+      "end": 37.565,
+      "duration": 2.786
+    },
+    {
+      "id": "story_414_p5_c1",
+      "chunk_index": 8,
+      "paragraph_index": 5,
+      "sentence_index": 1,
+      "text": "「もう一曲歌えば、家に着くよ。」",
+      "text_en": "The wife happily says, \"If we sing one more song, we'll be home.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もう\" data-defn=\"now/soon/shortly/before long/presently; already/yet/by now/(not) anymore\" data-hsk=\"\"><span class=\"si\">もう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょく\" data-defn=\"composition/piece of music/song/track (on a record); tune/melody/air\" data-hsk=\"\"><span class=\"si\">曲</span><rt>きょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うたえ\" data-defn=\"to sing; to sing (one&#x27;s praises in a poem, etc.)/to compose a poem/to recite a poem (歌う)\" data-hsk=\"JLPT N5\"><span class=\"si\">歌え</span><rt>うたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ば\" data-defn=\"if (conditional)\" data-hsk=\"JLPT N4\"><span class=\"si\">ば</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つく\" data-defn=\"to arrive at/to reach; to sit on/to sit at (e.g. the table)\" data-hsk=\"JLPT N5\"><span class=\"si\">着く</span><rt>つく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 37.565,
+      "end": 41.146,
+      "duration": 3.581
+    },
+    {
+      "id": "story_414_p6_c0",
+      "chunk_index": 9,
+      "paragraph_index": 6,
+      "sentence_index": 0,
+      "text": "夫は答えます。",
+      "text_en": "The husband replies, \"Yes, but...",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おっと\" data-defn=\"wife; my dear/dear/honey\" data-hsk=\"\"><span class=\"si\">夫</span><rt>おっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 41.146,
+      "end": 43.438,
+      "duration": 2.292
+    },
+    {
+      "id": "story_414_p6_c1",
+      "chunk_index": 10,
+      "paragraph_index": 6,
+      "sentence_index": 1,
+      "text": "「そうだけど…鍵は車の中だよ。」",
+      "text_en": "the keys are in the car.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けど\" data-defn=\"but/however/although\" data-hsk=\"\"><span class=\"si\">けど</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"…\" data-defn=\"… (word)\" data-hsk=\"\"><span class=\"si\">…</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かぎ\" data-defn=\"key; lock\" data-hsk=\"\"><span class=\"si\">鍵</span><rt>かぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くるま\" data-defn=\"car/automobile/vehicle; wheel\" data-hsk=\"JLPT N5\"><span class=\"si\">車</span><rt>くるま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 43.438,
+      "end": 47.109,
+      "duration": 3.672
+    }
+  ],
+  "total_chunks": 11,
+  "has_chunk_audio": true,
+  "audio_duration": 47.109
+}

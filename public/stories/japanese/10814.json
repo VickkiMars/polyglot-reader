@@ -1,0 +1,715 @@
+{
+  "id": 10814,
+  "title": "Coded lock",
+  "japanese_title": "暗証番号のロック",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK4"
+  ],
+  "slug": "coded-lock",
+  "audio_url": "/audio/japanese/10814_coded-lock.mp3",
+  "english_paragraphs": [
+    "Around 1 AM on the 27th, an elderly man who got up to use the bathroom suddenly discovered a stranger in his home. He quickly called his son to report that someone had opened their front door. The police arrived at the scene shortly after. The stranger explained that he had made a mistake and lived in the adjacent unit. Unbeknownst to him, both their front door keypads had the same code, which allowed him to open the door. The elderly man and his family expressed their disbelief, questioning how this could be possible. Then, with the police as witnesses, they asked the stranger to open his own door, and to everyone's surprise, it opened. It turned out that the keypads for both doors were indeed identical. The police also verified his identity and confirmed that he was telling the truth. Everyone found the coincidence to be quite remarkable."
+  ],
+  "english_full": "Around 1 AM on the 27th, an elderly man who got up to use the bathroom suddenly discovered a stranger in his home. He quickly called his son to report that someone had opened their front door. The police arrived at the scene shortly after. The stranger explained that he had made a mistake and lived in the adjacent unit. Unbeknownst to him, both their front door keypads had the same code, which allowed him to open the door. The elderly man and his family expressed their disbelief, questioning how this could be possible. Then, with the police as witnesses, they asked the stranger to open his own door, and to everyone's surprise, it opened. It turned out that the keypads for both doors were indeed identical. The police also verified his identity and confirmed that he was telling the truth. Everyone found the coincidence to be quite remarkable.",
+  "japanese_paragraphs": [
+    "27日の午前1時頃、トイレに起きたおじいさんは、突然自宅に見知らぬ人がいることに気づきました。慌てて息子に電話をかけて、誰かが自分の家のドアを開けたと報告しました。警察はすぐに現場に到着しました。見知らぬ人は、自分が間違えて隣の部屋に入ってしまったと説明しました。実は、彼らの玄関のキーパッドは同じコードだったため、彼はドアを開けることができたのです。おじいさんとその家族は信じられない様子で、こんなことがあり得るのかと疑問を持ちました。そして、警察の証人のもとで、見知らぬ人に自分の家のドアを開けてもらうことにしました。すると、驚くことに彼の家のドアも開きました。実際に、両方のドアのキーパッドは全く同じでした。警察も彼の身分を確認し、彼が真実を話していることを確認しました。皆はこの偶然に驚きを隠せませんでした。"
+  ],
+  "reading_paragraphs": [
+    "にじゅうしちにちのごぜんいちじごろ、といれにおきたおじいさんは、とつぜんじたくにみしらぬひとがいることにきづきました。あわててむすこにでんわをかけて、だれかがじぶんのいえのどあをあけたとほうこくしました。けいさつはすぐにげんばにとうちゃくしました。みしらぬひとは、じぶんがまちがえてとなりのへやにはいってしまったとせつめいしました。じつは、かれらのげんかんのきーぱっどはおなじこーどだったため、かれはどあをあけることができたのです。おじいさんとそのかぞくはしんじられないようすで、こんなことがありえるのかとぎもんをもちました。そして、けいさつのしょうにんのもとで、みしらぬひとにじぶんのいえのどあをあけてもらうことにしました。すると、おどろくことにかれのいえのどあもあきました。じっさいに、りょうほうのどあのきーぱっどはまったくおなじでした。けいさつもかれのみぶんをかくにんし、かれがしんじつをはなしていることをかくにんしました。みんなはこのぐうぜんにおどろきをかくせませんでした。"
+  ],
+  "vocabulary": [
+    {
+      "word": "27日",
+      "reading": "27にち",
+      "definition": "27日 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "午前",
+      "reading": "ごぜん",
+      "definition": "morning/a.m.",
+      "jlpt": "N5"
+    },
+    {
+      "word": "1時",
+      "reading": "1とき",
+      "definition": "1時 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "頃",
+      "reading": "ごろ",
+      "definition": "(approximate) time/around/about/toward; suitable time (or condition)",
+      "jlpt": "-"
+    },
+    {
+      "word": "トイレ",
+      "reading": "といれ",
+      "definition": "toilet/restroom/bathroom/lavatory",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "起き",
+      "reading": "おき",
+      "definition": "to get up/to rise/to blaze up (fire); to wake up/to be awake/to stay awake (起きる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "おじいさん",
+      "reading": "おじいさん",
+      "definition": "elderly man, grandfather",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "突然",
+      "reading": "とつぜん",
+      "definition": "abrupt/sudden/unexpected",
+      "jlpt": "-"
+    },
+    {
+      "word": "自宅",
+      "reading": "じたく",
+      "definition": "one's home",
+      "jlpt": "N3"
+    },
+    {
+      "word": "見知らぬ",
+      "reading": "みしらぬ",
+      "definition": "unknown, unfamiliar",
+      "jlpt": "N3"
+    },
+    {
+      "word": "人",
+      "reading": "ひと",
+      "definition": "person / people (counter)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "気づき",
+      "reading": "きづき",
+      "definition": "to notice/to recognize/to recognise/to become aware of/to perceive/to realize/to real (気づく)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "慌て",
+      "reading": "あわて",
+      "definition": "to become confused (disconcerted, disorganized, disorganised)/to be flustered/to pani (慌てる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "息子",
+      "reading": "むすこ",
+      "definition": "son; penis",
+      "jlpt": "-"
+    },
+    {
+      "word": "電話",
+      "reading": "でんわ",
+      "definition": "telephone call/phone call; telephone (device)/phone",
+      "jlpt": "N5"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "かけ",
+      "reading": "かけ",
+      "definition": "to hang up (e.g. a coat, a picture on the wall)/to let hang/to suspend (from)/to hois (かける)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "誰か",
+      "reading": "だれか",
+      "definition": "someone/somebody",
+      "jlpt": "-"
+    },
+    {
+      "word": "自分",
+      "reading": "じぶん",
+      "definition": "myself/yourself/oneself/himself/herself; I/me",
+      "jlpt": "N4"
+    },
+    {
+      "word": "家",
+      "reading": "いえ",
+      "definition": "house/residence/dwelling; family/household",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ドア",
+      "reading": "どあ",
+      "definition": "door",
+      "jlpt": "N5"
+    },
+    {
+      "word": "開け",
+      "reading": "あけ",
+      "definition": "to open (a door, etc.)/to unwrap (e.g. parcel, package)/to unlock; to open (for busin (開ける)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "報告",
+      "reading": "ほうこく",
+      "definition": "report/information",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "警察",
+      "reading": "けいさつ",
+      "definition": "police",
+      "jlpt": "N5"
+    },
+    {
+      "word": "すぐ",
+      "reading": "すぐ",
+      "definition": "immediately/at once/right away/directly; soon/before long/shortly",
+      "jlpt": "-"
+    },
+    {
+      "word": "現場",
+      "reading": "げんば",
+      "definition": "actual spot/scene/scene of the crime/site/location/setting; shop floor/factory floor/",
+      "jlpt": "-"
+    },
+    {
+      "word": "到着",
+      "reading": "とうちゃく",
+      "definition": "arrival",
+      "jlpt": "-"
+    },
+    {
+      "word": "間違え",
+      "reading": "まちがえ",
+      "definition": "to make a mistake (in)/to commit an error (e.g. in calculation); to confuse/to mistak (間違える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "隣",
+      "reading": "となり",
+      "definition": "next (to)/adjoining/adjacent; house next door/neighbouring house/next-door neighbour/",
+      "jlpt": "-"
+    },
+    {
+      "word": "部屋",
+      "reading": "へや",
+      "definition": "room/chamber; apartment/flat/pad",
+      "jlpt": "N5"
+    },
+    {
+      "word": "入っ",
+      "reading": "はいっ",
+      "definition": "to get in/to go in/to come in/to flow into/to set/to set in (入る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "しまっ",
+      "reading": "しまっ",
+      "definition": "to finish/to stop/to end/to put an end to/to bring to a close; to close (a business,  (しまう)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "説明",
+      "reading": "せつめい",
+      "definition": "explanation",
+      "jlpt": "N3"
+    },
+    {
+      "word": "実は",
+      "reading": "じつは",
+      "definition": "as a matter of fact/by the way/to tell you the truth/to be honest/frankly",
+      "jlpt": "-"
+    },
+    {
+      "word": "彼ら",
+      "reading": "かれら",
+      "definition": "they/them",
+      "jlpt": "-"
+    },
+    {
+      "word": "玄関",
+      "reading": "げんかん",
+      "definition": "entrance/front door/entryway/entranceway/entry hall/vestibule/porch/foyer/mud room",
+      "jlpt": "-"
+    },
+    {
+      "word": "キー",
+      "reading": "きー",
+      "definition": "key (lock, keyboard, piano, clue, island, cay, etc.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "パッド",
+      "reading": "ぱっど",
+      "definition": "pad/padding",
+      "jlpt": "-"
+    },
+    {
+      "word": "同じ",
+      "reading": "おなじ",
+      "definition": "same",
+      "jlpt": "N5"
+    },
+    {
+      "word": "コード",
+      "reading": "こーど",
+      "definition": "code; cord",
+      "jlpt": "-"
+    },
+    {
+      "word": "だっ",
+      "reading": "だっ",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ため",
+      "reading": "ため",
+      "definition": "good/advantage/benefit/welfare; sake/purpose/objective/aim",
+      "jlpt": "-"
+    },
+    {
+      "word": "彼",
+      "reading": "かれ",
+      "definition": "that/that thing; that person",
+      "jlpt": "-"
+    },
+    {
+      "word": "開ける",
+      "reading": "あける",
+      "definition": "to open (a door, etc.)/to unwrap (e.g. parcel, package)/to unlock; to open (for busin",
+      "jlpt": "N5"
+    },
+    {
+      "word": "でき",
+      "reading": "でき",
+      "definition": "to be out of/to have no more at hand (できる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "その",
+      "reading": "その",
+      "definition": "that/the; part (as in \"part two\")",
+      "jlpt": "-"
+    },
+    {
+      "word": "家族",
+      "reading": "かぞく",
+      "definition": "family",
+      "jlpt": "N5"
+    },
+    {
+      "word": "信じ",
+      "reading": "しんじ",
+      "definition": "to believe/to believe in/to place trust in/to confide in/to have faith in (信じる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "られ",
+      "reading": "られ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (られる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ない",
+      "reading": "ない",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "様子",
+      "reading": "ようす",
+      "definition": "state/state of affairs/situation/circumstances; appearance/look/aspect",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こんな",
+      "reading": "こんな",
+      "definition": "this sort of/this kind of/like this/such",
+      "jlpt": "-"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "得る",
+      "reading": "える",
+      "definition": "to be able to .../can ...; to get/to acquire/to obtain/to procure/to earn/to win/to g",
+      "jlpt": "N5"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "疑問",
+      "reading": "ぎもん",
+      "definition": "doubt/question/suspicion/dubiousness",
+      "jlpt": "-"
+    },
+    {
+      "word": "持ち",
+      "reading": "もち",
+      "definition": "to hold (in one's hand)/to take/to carry; to possess/to have/to own (持つ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "そして",
+      "reading": "そして",
+      "definition": "and/and then/thus/and now/and finally",
+      "jlpt": "-"
+    },
+    {
+      "word": "証人",
+      "reading": "しょうにん",
+      "definition": "witness",
+      "jlpt": "N2"
+    },
+    {
+      "word": "もと",
+      "reading": "もと",
+      "definition": "origin/source; base/basis/foundation/root",
+      "jlpt": "-"
+    },
+    {
+      "word": "もらう",
+      "reading": "もらう",
+      "definition": "to receive/to take/to accept; to get somebody to do something",
+      "jlpt": "N5"
+    },
+    {
+      "word": "する",
+      "reading": "する",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "驚く",
+      "reading": "おどろく",
+      "definition": "to be surprised/to be astonished",
+      "jlpt": "N5"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "開き",
+      "reading": "ひらき",
+      "definition": "to open/to undo/to unseal/to unpack; to bloom/to unfold/to spread out (開く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "実際",
+      "reading": "じっさい",
+      "definition": "reality/actuality/truth/fact/actual conditions; practice (as opposed to theory)",
+      "jlpt": "-"
+    },
+    {
+      "word": "両方",
+      "reading": "りょうほう",
+      "definition": "both/both sides/both parties",
+      "jlpt": "-"
+    },
+    {
+      "word": "全く",
+      "reading": "まったく",
+      "definition": "really/truly/entirely/completely/wholly/perfectly; indeed",
+      "jlpt": "-"
+    },
+    {
+      "word": "でした",
+      "reading": "でした",
+      "definition": "was / were (past polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "身分",
+      "reading": "みぶん",
+      "definition": "identity",
+      "jlpt": "N2"
+    },
+    {
+      "word": "確認",
+      "reading": "かくにん",
+      "definition": "confirmation",
+      "jlpt": "N3"
+    },
+    {
+      "word": "真実",
+      "reading": "しんじつ",
+      "definition": "truth/reality; truly/really",
+      "jlpt": "-"
+    },
+    {
+      "word": "話し",
+      "reading": "はなし",
+      "definition": "to talk/to speak/to converse/to chat; to tell/to explain/to narrate/to mention/to des (話す)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "皆",
+      "reading": "みな",
+      "definition": "everyone/everybody/all; everything/all",
+      "jlpt": "-"
+    },
+    {
+      "word": "この",
+      "reading": "この",
+      "definition": "nine",
+      "jlpt": "-"
+    },
+    {
+      "word": "偶然",
+      "reading": "ぐうぜん",
+      "definition": "coincidence",
+      "jlpt": "N2"
+    },
+    {
+      "word": "驚き",
+      "reading": "おどろき",
+      "definition": "surprise/astonishment/wonder/amazement",
+      "jlpt": "-"
+    },
+    {
+      "word": "隠せ",
+      "reading": "かくせ",
+      "definition": "かくせ (word)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"27にち\" data-defn=\"27日 (number / counter)\" data-hsk=\"\"><span class=\"si\">27日</span><rt>27にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごぜん\" data-defn=\"morning/a.m.\" data-hsk=\"JLPT N5\"><span class=\"si\">午前</span><rt>ごぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"1とき\" data-defn=\"1時 (number / counter)\" data-hsk=\"\"><span class=\"si\">1時</span><rt>1とき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごろ\" data-defn=\"(approximate) time/around/about/toward; suitable time (or condition)\" data-hsk=\"\"><span class=\"si\">頃</span><rt>ごろ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"といれ\" data-defn=\"toilet/restroom/bathroom/lavatory\" data-hsk=\"\"><span class=\"si\">トイレ</span><rt>といれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おき\" data-defn=\"to get up/to rise/to blaze up (fire); to wake up/to be awake/to stay awake (起きる)\" data-hsk=\"JLPT N5\"><span class=\"si\">起き</span><rt>おき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おじいさん\" data-defn=\"elderly man, grandfather\" data-hsk=\"JLPT N5\"><span class=\"si\">おじいさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とつぜん\" data-defn=\"abrupt/sudden/unexpected\" data-hsk=\"\"><span class=\"si\">突然</span><rt>とつぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じたく\" data-defn=\"one&#x27;s home\" data-hsk=\"JLPT N3\"><span class=\"si\">自宅</span><rt>じたく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みしらぬ\" data-defn=\"unknown, unfamiliar\" data-hsk=\"JLPT N3\"><span class=\"si\">見知らぬ</span><rt>みしらぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひと\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>ひと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きづき\" data-defn=\"to notice/to recognize/to recognise/to become aware of/to perceive/to realize/to real (気づく)\" data-hsk=\"JLPT N5\"><span class=\"si\">気づき</span><rt>きづき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"あわて\" data-defn=\"to become confused (disconcerted, disorganized, disorganised)/to be flustered/to pani (慌てる)\" data-hsk=\"JLPT N5\"><span class=\"si\">慌て</span><rt>あわて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone call/phone call; telephone (device)/phone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かけ\" data-defn=\"to hang up (e.g. a coat, a picture on the wall)/to let hang/to suspend (from)/to hois (かける)\" data-hsk=\"JLPT N5\"><span class=\"si\">かけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"だれか\" data-defn=\"someone/somebody\" data-hsk=\"\"><span class=\"si\">誰か</span><rt>だれか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どあ\" data-defn=\"door\" data-hsk=\"JLPT N5\"><span class=\"si\">ドア</span><rt>どあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あけ\" data-defn=\"to open (a door, etc.)/to unwrap (e.g. parcel, package)/to unlock; to open (for busin (開ける)\" data-hsk=\"JLPT N5\"><span class=\"si\">開け</span><rt>あけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほうこく\" data-defn=\"report/information\" data-hsk=\"\"><span class=\"si\">報告</span><rt>ほうこく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すぐ\" data-defn=\"immediately/at once/right away/directly; soon/before long/shortly\" data-hsk=\"\"><span class=\"si\">すぐ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんば\" data-defn=\"actual spot/scene/scene of the crime/site/location/setting; shop floor/factory floor/\" data-hsk=\"\"><span class=\"si\">現場</span><rt>げんば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうちゃく\" data-defn=\"arrival\" data-hsk=\"\"><span class=\"si\">到着</span><rt>とうちゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"みしらぬ\" data-defn=\"unknown, unfamiliar\" data-hsk=\"JLPT N3\"><span class=\"si\">見知らぬ</span><rt>みしらぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひと\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>ひと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まちがえ\" data-defn=\"to make a mistake (in)/to commit an error (e.g. in calculation); to confuse/to mistak (間違える)\" data-hsk=\"JLPT N5\"><span class=\"si\">間違え</span><rt>まちがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"となり\" data-defn=\"next (to)/adjoining/adjacent; house next door/neighbouring house/next-door neighbour/\" data-hsk=\"\"><span class=\"si\">隣</span><rt>となり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"へや\" data-defn=\"room/chamber; apartment/flat/pad\" data-hsk=\"JLPT N5\"><span class=\"si\">部屋</span><rt>へや</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はいっ\" data-defn=\"to get in/to go in/to come in/to flow into/to set/to set in (入る)\" data-hsk=\"JLPT N5\"><span class=\"si\">入っ</span><rt>はいっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しまっ\" data-defn=\"to finish/to stop/to end/to put an end to/to bring to a close; to close (a business,  (しまう)\" data-hsk=\"JLPT N5\"><span class=\"si\">しまっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せつめい\" data-defn=\"explanation\" data-hsk=\"JLPT N3\"><span class=\"si\">説明</span><rt>せつめい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"じつは\" data-defn=\"as a matter of fact/by the way/to tell you the truth/to be honest/frankly\" data-hsk=\"\"><span class=\"si\">実は</span><rt>じつは</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれら\" data-defn=\"they/them\" data-hsk=\"\"><span class=\"si\">彼ら</span><rt>かれら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんかん\" data-defn=\"entrance/front door/entryway/entranceway/entry hall/vestibule/porch/foyer/mud room\" data-hsk=\"\"><span class=\"si\">玄関</span><rt>げんかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きー\" data-defn=\"key (lock, keyboard, piano, clue, island, cay, etc.)\" data-hsk=\"\"><span class=\"si\">キー</span><rt>きー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぱっど\" data-defn=\"pad/padding\" data-hsk=\"\"><span class=\"si\">パッド</span><rt>ぱっど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おなじ\" data-defn=\"same\" data-hsk=\"JLPT N5\"><span class=\"si\">同じ</span><rt>おなじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こーど\" data-defn=\"code; cord\" data-hsk=\"\"><span class=\"si\">コード</span><rt>こーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だっ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どあ\" data-defn=\"door\" data-hsk=\"JLPT N5\"><span class=\"si\">ドア</span><rt>どあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あける\" data-defn=\"to open (a door, etc.)/to unwrap (e.g. parcel, package)/to unlock; to open (for busin\" data-hsk=\"JLPT N5\"><span class=\"si\">開ける</span><rt>あける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"おじいさん\" data-defn=\"elderly man, grandfather\" data-hsk=\"JLPT N5\"><span class=\"si\">おじいさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かぞく\" data-defn=\"family\" data-hsk=\"JLPT N5\"><span class=\"si\">家族</span><rt>かぞく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんじ\" data-defn=\"to believe/to believe in/to place trust in/to confide in/to have faith in (信じる)\" data-hsk=\"JLPT N5\"><span class=\"si\">信じ</span><rt>しんじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"られ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (られる)\" data-hsk=\"JLPT N5\"><span class=\"si\">られ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ようす\" data-defn=\"state/state of affairs/situation/circumstances; appearance/look/aspect\" data-hsk=\"\"><span class=\"si\">様子</span><rt>ようす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こんな\" data-defn=\"this sort of/this kind of/like this/such\" data-hsk=\"\"><span class=\"si\">こんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"える\" data-defn=\"to be able to .../can ...; to get/to acquire/to obtain/to procure/to earn/to win/to g\" data-hsk=\"JLPT N5\"><span class=\"si\">得る</span><rt>える</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぎもん\" data-defn=\"doubt/question/suspicion/dubiousness\" data-hsk=\"\"><span class=\"si\">疑問</span><rt>ぎもん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もち\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持ち</span><rt>もち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"そして\" data-defn=\"and/and then/thus/and now/and finally\" data-hsk=\"\"><span class=\"si\">そして</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょうにん\" data-defn=\"witness\" data-hsk=\"JLPT N2\"><span class=\"si\">証人</span><rt>しょうにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もと\" data-defn=\"origin/source; base/basis/foundation/root\" data-hsk=\"\"><span class=\"si\">もと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みしらぬ\" data-defn=\"unknown, unfamiliar\" data-hsk=\"JLPT N3\"><span class=\"si\">見知らぬ</span><rt>みしらぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひと\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>ひと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どあ\" data-defn=\"door\" data-hsk=\"JLPT N5\"><span class=\"si\">ドア</span><rt>どあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あけ\" data-defn=\"to open (a door, etc.)/to unwrap (e.g. parcel, package)/to unlock; to open (for busin (開ける)\" data-hsk=\"JLPT N5\"><span class=\"si\">開け</span><rt>あけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もらう\" data-defn=\"to receive/to take/to accept; to get somebody to do something\" data-hsk=\"JLPT N5\"><span class=\"si\">もらう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おどろく\" data-defn=\"to be surprised/to be astonished\" data-hsk=\"JLPT N5\"><span class=\"si\">驚く</span><rt>おどろく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どあ\" data-defn=\"door\" data-hsk=\"JLPT N5\"><span class=\"si\">ドア</span><rt>どあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひらき\" data-defn=\"to open/to undo/to unseal/to unpack; to bloom/to unfold/to spread out (開く)\" data-hsk=\"JLPT N5\"><span class=\"si\">開き</span><rt>ひらき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"じっさい\" data-defn=\"reality/actuality/truth/fact/actual conditions; practice (as opposed to theory)\" data-hsk=\"\"><span class=\"si\">実際</span><rt>じっさい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"りょうほう\" data-defn=\"both/both sides/both parties\" data-hsk=\"\"><span class=\"si\">両方</span><rt>りょうほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どあ\" data-defn=\"door\" data-hsk=\"JLPT N5\"><span class=\"si\">ドア</span><rt>どあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きー\" data-defn=\"key (lock, keyboard, piano, clue, island, cay, etc.)\" data-hsk=\"\"><span class=\"si\">キー</span><rt>きー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぱっど\" data-defn=\"pad/padding\" data-hsk=\"\"><span class=\"si\">パッド</span><rt>ぱっど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まったく\" data-defn=\"really/truly/entirely/completely/wholly/perfectly; indeed\" data-hsk=\"\"><span class=\"si\">全く</span><rt>まったく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おなじ\" data-defn=\"same\" data-hsk=\"JLPT N5\"><span class=\"si\">同じ</span><rt>おなじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でした\" data-defn=\"was / were (past polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でした</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みぶん\" data-defn=\"identity\" data-hsk=\"JLPT N2\"><span class=\"si\">身分</span><rt>みぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくにん\" data-defn=\"confirmation\" data-hsk=\"JLPT N3\"><span class=\"si\">確認</span><rt>かくにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんじつ\" data-defn=\"truth/reality; truly/really\" data-hsk=\"\"><span class=\"si\">真実</span><rt>しんじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はなし\" data-defn=\"to talk/to speak/to converse/to chat; to tell/to explain/to narrate/to mention/to des (話す)\" data-hsk=\"JLPT N5\"><span class=\"si\">話し</span><rt>はなし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくにん\" data-defn=\"confirmation\" data-hsk=\"JLPT N3\"><span class=\"si\">確認</span><rt>かくにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"みな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">皆</span><rt>みな</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぐうぜん\" data-defn=\"coincidence\" data-hsk=\"JLPT N2\"><span class=\"si\">偶然</span><rt>ぐうぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おどろき\" data-defn=\"surprise/astonishment/wonder/amazement\" data-hsk=\"\"><span class=\"si\">驚き</span><rt>おどろき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくせ\" data-defn=\"かくせ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">隠せ</span><rt>かくせ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でした\" data-defn=\"was / were (past polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でした</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_10814_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "27日の午前1時頃、トイレに起きたおじいさんは、突然自宅に見知らぬ人がいることに気づきました。",
+      "text_en": "Around 1 AM on the 27th, an elderly man who got up to use the bathroom suddenly discovered a stranger in his home.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"27にち\" data-defn=\"27日 (number / counter)\" data-hsk=\"\"><span class=\"si\">27日</span><rt>27にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごぜん\" data-defn=\"morning/a.m.\" data-hsk=\"JLPT N5\"><span class=\"si\">午前</span><rt>ごぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"1とき\" data-defn=\"1時 (number / counter)\" data-hsk=\"\"><span class=\"si\">1時</span><rt>1とき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごろ\" data-defn=\"(approximate) time/around/about/toward; suitable time (or condition)\" data-hsk=\"\"><span class=\"si\">頃</span><rt>ごろ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"といれ\" data-defn=\"toilet/restroom/bathroom/lavatory\" data-hsk=\"\"><span class=\"si\">トイレ</span><rt>といれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おき\" data-defn=\"to get up/to rise/to blaze up (fire); to wake up/to be awake/to stay awake (起きる)\" data-hsk=\"JLPT N5\"><span class=\"si\">起き</span><rt>おき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おじいさん\" data-defn=\"grandfather; male senior-citizen\" data-hsk=\"\"><span class=\"si\">おじいさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とつぜん\" data-defn=\"abrupt/sudden/unexpected\" data-hsk=\"\"><span class=\"si\">突然</span><rt>とつぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じたく\" data-defn=\"one&#x27;s home/one&#x27;s house\" data-hsk=\"\"><span class=\"si\">自宅</span><rt>じたく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みしらぬ\" data-defn=\"strange/unfamiliar/unknown\" data-hsk=\"\"><span class=\"si\">見知らぬ</span><rt>みしらぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひと\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>ひと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きづき\" data-defn=\"to notice/to recognize/to recognise/to become aware of/to perceive/to realize/to real (気づく)\" data-hsk=\"JLPT N5\"><span class=\"si\">気づき</span><rt>きづき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 9.102,
+      "duration": 9.002
+    },
+    {
+      "id": "story_10814_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "慌てて息子に電話をかけて、誰かが自分の家のドアを開けたと報告しました。",
+      "text_en": "Around 1 AM on the 27th, an elderly man who got up to use the bathroom suddenly discovered a stranger in his home.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あわて\" data-defn=\"to become confused (disconcerted, disorganized, disorganised)/to be flustered/to pani (慌てる)\" data-hsk=\"JLPT N5\"><span class=\"si\">慌て</span><rt>あわて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone call/phone call; telephone (device)/phone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かけ\" data-defn=\"to hang up (e.g. a coat, a picture on the wall)/to let hang/to suspend (from)/to hois (かける)\" data-hsk=\"JLPT N5\"><span class=\"si\">かけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"だれか\" data-defn=\"someone/somebody\" data-hsk=\"\"><span class=\"si\">誰か</span><rt>だれか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どあ\" data-defn=\"door (Western-style, car, etc.)\" data-hsk=\"\"><span class=\"si\">ドア</span><rt>どあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あけ\" data-defn=\"to open (a door, etc.)/to unwrap (e.g. parcel, package)/to unlock; to open (for busin (開ける)\" data-hsk=\"JLPT N5\"><span class=\"si\">開け</span><rt>あけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほうこく\" data-defn=\"report/information\" data-hsk=\"\"><span class=\"si\">報告</span><rt>ほうこく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 9.102,
+      "end": 15.911,
+      "duration": 6.81
+    },
+    {
+      "id": "story_10814_p0_c2",
+      "chunk_index": 2,
+      "paragraph_index": 0,
+      "sentence_index": 2,
+      "text": "警察はすぐに現場に到着しました。",
+      "text_en": "He quickly called his son to report that someone had opened their front door.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すぐ\" data-defn=\"immediately/at once/right away/directly; soon/before long/shortly\" data-hsk=\"\"><span class=\"si\">すぐ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんば\" data-defn=\"actual spot/scene/scene of the crime/site/location/setting; shop floor/factory floor/\" data-hsk=\"\"><span class=\"si\">現場</span><rt>げんば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうちゃく\" data-defn=\"arrival\" data-hsk=\"\"><span class=\"si\">到着</span><rt>とうちゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 15.911,
+      "end": 19.544,
+      "duration": 3.633
+    },
+    {
+      "id": "story_10814_p0_c3",
+      "chunk_index": 3,
+      "paragraph_index": 0,
+      "sentence_index": 3,
+      "text": "見知らぬ人は、自分が間違えて隣の部屋に入ってしまったと説明しました。",
+      "text_en": "The police arrived at the scene shortly after.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"みしらぬ\" data-defn=\"strange/unfamiliar/unknown\" data-hsk=\"\"><span class=\"si\">見知らぬ</span><rt>みしらぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひと\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>ひと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まちがえ\" data-defn=\"to make a mistake (in)/to commit an error (e.g. in calculation); to confuse/to mistak (間違える)\" data-hsk=\"JLPT N5\"><span class=\"si\">間違え</span><rt>まちがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"となり\" data-defn=\"next (to)/adjoining/adjacent; house next door/neighbouring house/next-door neighbour/\" data-hsk=\"\"><span class=\"si\">隣</span><rt>となり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"へや\" data-defn=\"room/chamber; apartment/flat/pad\" data-hsk=\"JLPT N5\"><span class=\"si\">部屋</span><rt>へや</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はいっ\" data-defn=\"to get in/to go in/to come in/to flow into/to set/to set in (入る)\" data-hsk=\"JLPT N5\"><span class=\"si\">入っ</span><rt>はいっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しまっ\" data-defn=\"to finish/to stop/to end/to put an end to/to bring to a close; to close (a business,  (しまう)\" data-hsk=\"JLPT N5\"><span class=\"si\">しまっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せつめい\" data-defn=\"explanation/exposition\" data-hsk=\"\"><span class=\"si\">説明</span><rt>せつめい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 19.544,
+      "end": 26.289,
+      "duration": 6.745
+    },
+    {
+      "id": "story_10814_p0_c4",
+      "chunk_index": 4,
+      "paragraph_index": 0,
+      "sentence_index": 4,
+      "text": "実は、彼らの玄関のキーパッドは同じコードだったため、彼はドアを開けることができたのです。",
+      "text_en": "The stranger explained that he had made a mistake and lived in the adjacent unit.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"じつは\" data-defn=\"as a matter of fact/by the way/to tell you the truth/to be honest/frankly\" data-hsk=\"\"><span class=\"si\">実は</span><rt>じつは</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれら\" data-defn=\"they/them\" data-hsk=\"\"><span class=\"si\">彼ら</span><rt>かれら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんかん\" data-defn=\"entrance/front door/entryway/entranceway/entry hall/vestibule/porch/foyer/mud room\" data-hsk=\"\"><span class=\"si\">玄関</span><rt>げんかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きー\" data-defn=\"key (lock, keyboard, piano, clue, island, cay, etc.)\" data-hsk=\"\"><span class=\"si\">キー</span><rt>きー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぱっど\" data-defn=\"pad/padding\" data-hsk=\"\"><span class=\"si\">パッド</span><rt>ぱっど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おなじ\" data-defn=\"same/identical/equal/uniform/equivalent/similar/common (origin)/changeless/alike; any\" data-hsk=\"\"><span class=\"si\">同じ</span><rt>おなじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こーど\" data-defn=\"code; cord\" data-hsk=\"\"><span class=\"si\">コード</span><rt>こーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だっ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どあ\" data-defn=\"door (Western-style, car, etc.)\" data-hsk=\"\"><span class=\"si\">ドア</span><rt>どあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あける\" data-defn=\"to open (a door, etc.)/to unwrap (e.g. parcel, package)/to unlock; to open (for busin\" data-hsk=\"JLPT N5\"><span class=\"si\">開ける</span><rt>あける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 26.289,
+      "end": 34.479,
+      "duration": 8.19
+    },
+    {
+      "id": "story_10814_p0_c5",
+      "chunk_index": 5,
+      "paragraph_index": 0,
+      "sentence_index": 5,
+      "text": "おじいさんとその家族は信じられない様子で、こんなことがあり得るのかと疑問を持ちました。",
+      "text_en": "Unbeknownst to him, both their front door keypads had the same code, which allowed him to open the door.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おじいさん\" data-defn=\"grandfather; male senior-citizen\" data-hsk=\"\"><span class=\"si\">おじいさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かぞく\" data-defn=\"family/members of a family\" data-hsk=\"JLPT N5\"><span class=\"si\">家族</span><rt>かぞく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんじ\" data-defn=\"to believe/to believe in/to place trust in/to confide in/to have faith in (信じる)\" data-hsk=\"JLPT N5\"><span class=\"si\">信じ</span><rt>しんじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"られ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (られる)\" data-hsk=\"JLPT N5\"><span class=\"si\">られ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ようす\" data-defn=\"state/state of affairs/situation/circumstances; appearance/look/aspect\" data-hsk=\"\"><span class=\"si\">様子</span><rt>ようす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こんな\" data-defn=\"this sort of/this kind of/like this/such\" data-hsk=\"\"><span class=\"si\">こんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"える\" data-defn=\"to be able to .../can ...; to get/to acquire/to obtain/to procure/to earn/to win/to g\" data-hsk=\"JLPT N5\"><span class=\"si\">得る</span><rt>える</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぎもん\" data-defn=\"doubt/question/suspicion/dubiousness\" data-hsk=\"\"><span class=\"si\">疑問</span><rt>ぎもん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もち\" data-defn=\"to hold (in one&#x27;s hand)/to take/to carry; to possess/to have/to own (持つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">持ち</span><rt>もち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 34.479,
+      "end": 41.797,
+      "duration": 7.318
+    },
+    {
+      "id": "story_10814_p0_c6",
+      "chunk_index": 6,
+      "paragraph_index": 0,
+      "sentence_index": 6,
+      "text": "そして、警察の証人のもとで、見知らぬ人に自分の家のドアを開けてもらうことにしました。",
+      "text_en": "The elderly man and his family expressed their disbelief, questioning how this could be possible.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"そして\" data-defn=\"and/and then/thus/and now/and finally\" data-hsk=\"\"><span class=\"si\">そして</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょうにん\" data-defn=\"witness\" data-hsk=\"\"><span class=\"si\">証人</span><rt>しょうにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もと\" data-defn=\"origin/source; base/basis/foundation/root\" data-hsk=\"\"><span class=\"si\">もと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みしらぬ\" data-defn=\"strange/unfamiliar/unknown\" data-hsk=\"\"><span class=\"si\">見知らぬ</span><rt>みしらぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひと\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>ひと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どあ\" data-defn=\"door (Western-style, car, etc.)\" data-hsk=\"\"><span class=\"si\">ドア</span><rt>どあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あけ\" data-defn=\"to open (a door, etc.)/to unwrap (e.g. parcel, package)/to unlock; to open (for busin (開ける)\" data-hsk=\"JLPT N5\"><span class=\"si\">開け</span><rt>あけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もらう\" data-defn=\"to receive/to take/to accept; to get somebody to do something\" data-hsk=\"JLPT N5\"><span class=\"si\">もらう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 41.797,
+      "end": 49.688,
+      "duration": 7.891
+    },
+    {
+      "id": "story_10814_p0_c7",
+      "chunk_index": 7,
+      "paragraph_index": 0,
+      "sentence_index": 7,
+      "text": "すると、驚くことに彼の家のドアも開きました。",
+      "text_en": "Then, with the police as witnesses, they asked the stranger to open his own door, and to everyone's surprise, it opened.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すると\" data-defn=\"thereupon/hereupon\" data-hsk=\"\"><span class=\"si\">すると</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おどろく\" data-defn=\"to be surprised/to be astonished\" data-hsk=\"JLPT N5\"><span class=\"si\">驚く</span><rt>おどろく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どあ\" data-defn=\"door (Western-style, car, etc.)\" data-hsk=\"\"><span class=\"si\">ドア</span><rt>どあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひらき\" data-defn=\"to open/to undo/to unseal/to unpack; to bloom/to unfold/to spread out (開く)\" data-hsk=\"JLPT N5\"><span class=\"si\">開き</span><rt>ひらき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 49.688,
+      "end": 54.427,
+      "duration": 4.74
+    },
+    {
+      "id": "story_10814_p0_c8",
+      "chunk_index": 8,
+      "paragraph_index": 0,
+      "sentence_index": 8,
+      "text": "実際に、両方のドアのキーパッドは全く同じでした。",
+      "text_en": "It turned out that the keypads for both doors were indeed identical.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"じっさい\" data-defn=\"reality/actuality/truth/fact/actual conditions; practice (as opposed to theory)\" data-hsk=\"\"><span class=\"si\">実際</span><rt>じっさい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"りょうほう\" data-defn=\"both/both sides/both parties\" data-hsk=\"\"><span class=\"si\">両方</span><rt>りょうほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どあ\" data-defn=\"door (Western-style, car, etc.)\" data-hsk=\"\"><span class=\"si\">ドア</span><rt>どあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きー\" data-defn=\"key (lock, keyboard, piano, clue, island, cay, etc.)\" data-hsk=\"\"><span class=\"si\">キー</span><rt>きー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぱっど\" data-defn=\"pad/padding\" data-hsk=\"\"><span class=\"si\">パッド</span><rt>ぱっど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まったく\" data-defn=\"really/truly/entirely/completely/wholly/perfectly; indeed\" data-hsk=\"\"><span class=\"si\">全く</span><rt>まったく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おなじ\" data-defn=\"same/identical/equal/uniform/equivalent/similar/common (origin)/changeless/alike; any\" data-hsk=\"\"><span class=\"si\">同じ</span><rt>おなじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でした\" data-defn=\"was / were (past polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でした</span><rt></rt></ruby>。",
+      "start": 54.427,
+      "end": 59.844,
+      "duration": 5.417
+    },
+    {
+      "id": "story_10814_p0_c9",
+      "chunk_index": 9,
+      "paragraph_index": 0,
+      "sentence_index": 9,
+      "text": "警察も彼の身分を確認し、彼が真実を話していることを確認しました。",
+      "text_en": "The police also verified his identity and confirmed that he was telling the truth.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みぶん\" data-defn=\"(social) standing/status/position/rank; identity/birth/origin\" data-hsk=\"\"><span class=\"si\">身分</span><rt>みぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくにん\" data-defn=\"confirmation/verification/validation/review/check/affirmation/identification\" data-hsk=\"\"><span class=\"si\">確認</span><rt>かくにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんじつ\" data-defn=\"truth/reality; truly/really\" data-hsk=\"\"><span class=\"si\">真実</span><rt>しんじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はなし\" data-defn=\"to talk/to speak/to converse/to chat; to tell/to explain/to narrate/to mention/to des (話す)\" data-hsk=\"JLPT N5\"><span class=\"si\">話し</span><rt>はなし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくにん\" data-defn=\"confirmation/verification/validation/review/check/affirmation/identification\" data-hsk=\"\"><span class=\"si\">確認</span><rt>かくにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 59.844,
+      "end": 66.966,
+      "duration": 7.122
+    },
+    {
+      "id": "story_10814_p0_c10",
+      "chunk_index": 10,
+      "paragraph_index": 0,
+      "sentence_index": 10,
+      "text": "皆はこの偶然に驚きを隠せませんでした。",
+      "text_en": "Everyone found the coincidence to be quite remarkable.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"みな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">皆</span><rt>みな</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぐうぜん\" data-defn=\"coincidence/chance/accident/fortuity; by chance/unexpectedly/accidentally\" data-hsk=\"\"><span class=\"si\">偶然</span><rt>ぐうぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おどろき\" data-defn=\"surprise/astonishment/wonder/amazement\" data-hsk=\"\"><span class=\"si\">驚き</span><rt>おどろき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくせ\" data-defn=\"かくせ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">隠せ</span><rt>かくせ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でした\" data-defn=\"was / were (past polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でした</span><rt></rt></ruby>。",
+      "start": 66.966,
+      "end": 71.497,
+      "duration": 4.531
+    }
+  ],
+  "total_chunks": 11,
+  "has_chunk_audio": true,
+  "audio_duration": 71.497
+}

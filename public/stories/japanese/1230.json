@@ -1,0 +1,363 @@
+{
+  "id": 1230,
+  "title": "Grain in Ear",
+  "japanese_title": "芒種（ぼうしゅ）",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK3"
+  ],
+  "slug": "grain-in-ear",
+  "audio_url": "/audio/japanese/1230_grain-in-ear.mp3",
+  "english_paragraphs": [
+    "Grain in Ear (Mangzhong) is the ninth solar term among the twenty-four solar terms and the third solar term of summer.",
+    "It usually falls on June 5th, 6th, or 7th each year.",
+    "With the arrival of Grain in Ear, temperatures rise significantly, and there is more and heavier rainfall. The southern regions enter a rainy season."
+  ],
+  "english_full": "Grain in Ear (Mangzhong) is the ninth solar term among the twenty-four solar terms and the third solar term of summer.\n\nIt usually falls on June 5th, 6th, or 7th each year.\n\nWith the arrival of Grain in Ear, temperatures rise significantly, and there is more and heavier rainfall. The southern regions enter a rainy season.",
+  "japanese_paragraphs": [
+    "芒種（ぼうしゅ）は二十四節気の中で第九番目の節気であり、夏の第三番目の節気です。",
+    "通常、毎年6月5日、6日、または7日にあたります。",
+    "芒種の到来により、気温が著しく上昇し、雨も増え、より激しく降ります。南の地域では雨季に入ります。"
+  ],
+  "reading_paragraphs": [
+    "ぼうしゅはにじゅうしせっきのなかでだいきゅうばんめのせっきであり、なつのだいさんばんめのせっきです。",
+    "つうじょう、まいとし6がつ5にち、6にち、または7にちにあたります。",
+    "ぼうしゅのとうらいにより、きおんがちょくしょくじょじょうし、あめもふえ、よりはげしくふります。みなみのちいきではうきにいります。"
+  ],
+  "vocabulary": [
+    {
+      "word": "芒",
+      "reading": "すすき",
+      "definition": "Japanese pampas grass (Miscanthus sinensis)/maiden silvergrass/zebra grass",
+      "jlpt": "-"
+    },
+    {
+      "word": "種",
+      "reading": "しゅ",
+      "definition": "kind/variety; (biological) species",
+      "jlpt": "-"
+    },
+    {
+      "word": "ぼうし",
+      "reading": "ぼうし",
+      "definition": "one's late elder sister",
+      "jlpt": "-"
+    },
+    {
+      "word": "ゅ",
+      "reading": "ゅ",
+      "definition": "ゅ (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "二",
+      "reading": "に",
+      "definition": "two",
+      "jlpt": "-"
+    },
+    {
+      "word": "十",
+      "reading": "じゅう",
+      "definition": "ten; ten years of age",
+      "jlpt": "-"
+    },
+    {
+      "word": "四",
+      "reading": "よん",
+      "definition": "four",
+      "jlpt": "-"
+    },
+    {
+      "word": "節気",
+      "reading": "せっき",
+      "definition": "solar term",
+      "jlpt": "N2"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "中",
+      "reading": "なか",
+      "definition": "inside/interior/in; among/within",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "第",
+      "reading": "だい",
+      "definition": "prefix for forming ordinal numbers",
+      "jlpt": "-"
+    },
+    {
+      "word": "九",
+      "reading": "きゅう",
+      "definition": "nine",
+      "jlpt": "-"
+    },
+    {
+      "word": "番目",
+      "reading": "ばんめ",
+      "definition": "indicates position in a sequence; divisions of a kabuki performance",
+      "jlpt": "-"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "夏",
+      "reading": "なつ",
+      "definition": "summer",
+      "jlpt": "N5"
+    },
+    {
+      "word": "三",
+      "reading": "さん",
+      "definition": "three; tri-",
+      "jlpt": "-"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "通常",
+      "reading": "つうじょう",
+      "definition": "usual/ordinary/normal/regular/general/common",
+      "jlpt": "-"
+    },
+    {
+      "word": "毎年",
+      "reading": "まいとし",
+      "definition": "every year/yearly/annually",
+      "jlpt": "-"
+    },
+    {
+      "word": "6月",
+      "reading": "6がつ",
+      "definition": "6月 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "5日",
+      "reading": "5にち",
+      "definition": "5日 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "6日",
+      "reading": "6にち",
+      "definition": "6日 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "または",
+      "reading": "または",
+      "definition": "or/either ... or ...",
+      "jlpt": "-"
+    },
+    {
+      "word": "7日",
+      "reading": "7にち",
+      "definition": "7日 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あたり",
+      "reading": "あたり",
+      "definition": "to be hit/to strike; to touch/to be in contact/to be affixed (あたる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "到来",
+      "reading": "とうらい",
+      "definition": "arrival/coming (e.g. something awaited)/advent",
+      "jlpt": "-"
+    },
+    {
+      "word": "により",
+      "reading": "により",
+      "definition": "similarity",
+      "jlpt": "-"
+    },
+    {
+      "word": "気温",
+      "reading": "きおん",
+      "definition": "temperature",
+      "jlpt": "N3"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "著しく",
+      "reading": "いちじるしく",
+      "definition": "striking/remarkable/considerable (著しい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "上昇",
+      "reading": "じょうしょう",
+      "definition": "rising/ascending/climbing",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "雨",
+      "reading": "あめ",
+      "definition": "rain; rainy day/rainy weather",
+      "jlpt": "N5"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "増え",
+      "reading": "ふえ",
+      "definition": "to increase/to multiply (増える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "より",
+      "reading": "より",
+      "definition": "more than / comparison",
+      "jlpt": "N4"
+    },
+    {
+      "word": "激しく",
+      "reading": "はげしく",
+      "definition": "violent/furious/tempestuous; extreme/intense/fierce/strong (激しい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "降り",
+      "reading": "おり",
+      "definition": "to descend (e.g. a mountain)/to go down/to come down; to alight (e.g. from bus)/to ge (降りる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "南",
+      "reading": "みなみ",
+      "definition": "south",
+      "jlpt": "-"
+    },
+    {
+      "word": "地域",
+      "reading": "ちいき",
+      "definition": "area/region",
+      "jlpt": "-"
+    },
+    {
+      "word": "雨季",
+      "reading": "うき",
+      "definition": "rainy season",
+      "jlpt": "N2"
+    },
+    {
+      "word": "入り",
+      "reading": "はいり",
+      "definition": "to get in/to go in/to come in/to flow into/to set/to set in (入る)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"すすき\" data-defn=\"Japanese pampas grass (Miscanthus sinensis)/maiden silvergrass/zebra grass\" data-hsk=\"\"><span class=\"si\">芒</span><rt>すすき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"kind/variety; (biological) species\" data-hsk=\"\"><span class=\"si\">種</span><rt>しゅ</rt></ruby>（<ruby class=\"mb-tooltip\" data-py=\"ぼうし\" data-defn=\"one&#x27;s late elder sister\" data-hsk=\"\"><span class=\"si\">ぼうし</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゅ\" data-defn=\"ゅ (word)\" data-hsk=\"\"><span class=\"si\">ゅ</span><rt></rt></ruby>）<ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten; ten years of age\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よん\" data-defn=\"four\" data-hsk=\"\"><span class=\"si\">四</span><rt>よん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"solar term\" data-hsk=\"JLPT N2\"><span class=\"si\">節気</span><rt>せっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だい\" data-defn=\"prefix for forming ordinal numbers\" data-hsk=\"\"><span class=\"si\">第</span><rt>だい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きゅう\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">九</span><rt>きゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんめ\" data-defn=\"indicates position in a sequence; divisions of a kabuki performance\" data-hsk=\"\"><span class=\"si\">番目</span><rt>ばんめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"solar term\" data-hsk=\"JLPT N2\"><span class=\"si\">節気</span><rt>せっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なつ\" data-defn=\"summer\" data-hsk=\"JLPT N5\"><span class=\"si\">夏</span><rt>なつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だい\" data-defn=\"prefix for forming ordinal numbers\" data-hsk=\"\"><span class=\"si\">第</span><rt>だい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さん\" data-defn=\"three; tri-\" data-hsk=\"\"><span class=\"si\">三</span><rt>さん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんめ\" data-defn=\"indicates position in a sequence; divisions of a kabuki performance\" data-hsk=\"\"><span class=\"si\">番目</span><rt>ばんめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"solar term\" data-hsk=\"JLPT N2\"><span class=\"si\">節気</span><rt>せっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"つうじょう\" data-defn=\"usual/ordinary/normal/regular/general/common\" data-hsk=\"\"><span class=\"si\">通常</span><rt>つうじょう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"まいとし\" data-defn=\"every year/yearly/annually\" data-hsk=\"\"><span class=\"si\">毎年</span><rt>まいとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"6がつ\" data-defn=\"6月 (number / counter)\" data-hsk=\"\"><span class=\"si\">6月</span><rt>6がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"5にち\" data-defn=\"5日 (number / counter)\" data-hsk=\"\"><span class=\"si\">5日</span><rt>5にち</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"6にち\" data-defn=\"6日 (number / counter)\" data-hsk=\"\"><span class=\"si\">6日</span><rt>6にち</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"または\" data-defn=\"or/either ... or ...\" data-hsk=\"\"><span class=\"si\">または</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"7にち\" data-defn=\"7日 (number / counter)\" data-hsk=\"\"><span class=\"si\">7日</span><rt>7にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あたり\" data-defn=\"to be hit/to strike; to touch/to be in contact/to be affixed (あたる)\" data-hsk=\"JLPT N5\"><span class=\"si\">あたり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"すすき\" data-defn=\"Japanese pampas grass (Miscanthus sinensis)/maiden silvergrass/zebra grass\" data-hsk=\"\"><span class=\"si\">芒</span><rt>すすき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"kind/variety; (biological) species\" data-hsk=\"\"><span class=\"si\">種</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうらい\" data-defn=\"arrival/coming (e.g. something awaited)/advent\" data-hsk=\"\"><span class=\"si\">到来</span><rt>とうらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"により\" data-defn=\"similarity\" data-hsk=\"\"><span class=\"si\">により</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きおん\" data-defn=\"temperature\" data-hsk=\"JLPT N3\"><span class=\"si\">気温</span><rt>きおん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いちじるしく\" data-defn=\"striking/remarkable/considerable (著しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">著しく</span><rt>いちじるしく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょうしょう\" data-defn=\"rising/ascending/climbing\" data-hsk=\"\"><span class=\"si\">上昇</span><rt>じょうしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あめ\" data-defn=\"rain; rainy day/rainy weather\" data-hsk=\"JLPT N5\"><span class=\"si\">雨</span><rt>あめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふえ\" data-defn=\"to increase/to multiply (増える)\" data-hsk=\"JLPT N5\"><span class=\"si\">増え</span><rt>ふえ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はげしく\" data-defn=\"violent/furious/tempestuous; extreme/intense/fierce/strong (激しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">激しく</span><rt>はげしく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to descend (e.g. a mountain)/to go down/to come down; to alight (e.g. from bus)/to ge (降りる)\" data-hsk=\"JLPT N5\"><span class=\"si\">降り</span><rt>おり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちいき\" data-defn=\"area/region\" data-hsk=\"\"><span class=\"si\">地域</span><rt>ちいき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うき\" data-defn=\"rainy season\" data-hsk=\"JLPT N2\"><span class=\"si\">雨季</span><rt>うき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はいり\" data-defn=\"to get in/to go in/to come in/to flow into/to set/to set in (入る)\" data-hsk=\"JLPT N5\"><span class=\"si\">入り</span><rt>はいり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_1230_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "芒種（ぼうしゅ）は二十四節気の中で第九番目の節気であり、夏の第三番目の節気です。",
+      "text_en": "Grain in Ear (Mangzhong) is the ninth solar term among the twenty-four solar terms and the third solar term of summer.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すすき\" data-defn=\"Japanese pampas grass (Miscanthus sinensis)/maiden silvergrass/zebra grass\" data-hsk=\"\"><span class=\"si\">芒</span><rt>すすき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"kind/variety; (biological) species\" data-hsk=\"\"><span class=\"si\">種</span><rt>しゅ</rt></ruby>（<ruby class=\"mb-tooltip\" data-py=\"ぼうし\" data-defn=\"one&#x27;s late elder sister\" data-hsk=\"\"><span class=\"si\">ぼうし</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゅ\" data-defn=\"ゅ (word)\" data-hsk=\"\"><span class=\"si\">ゅ</span><rt></rt></ruby>）<ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten; ten years of age\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よん\" data-defn=\"four\" data-hsk=\"\"><span class=\"si\">四</span><rt>よん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"24 divisions of the solar year/24 terms used to denote the changing of the seasons\" data-hsk=\"\"><span class=\"si\">節気</span><rt>せっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だい\" data-defn=\"prefix for forming ordinal numbers\" data-hsk=\"\"><span class=\"si\">第</span><rt>だい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きゅう\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">九</span><rt>きゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんめ\" data-defn=\"indicates position in a sequence; divisions of a kabuki performance\" data-hsk=\"\"><span class=\"si\">番目</span><rt>ばんめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"24 divisions of the solar year/24 terms used to denote the changing of the seasons\" data-hsk=\"\"><span class=\"si\">節気</span><rt>せっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なつ\" data-defn=\"summer\" data-hsk=\"JLPT N5\"><span class=\"si\">夏</span><rt>なつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だい\" data-defn=\"prefix for forming ordinal numbers\" data-hsk=\"\"><span class=\"si\">第</span><rt>だい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さん\" data-defn=\"three; tri-\" data-hsk=\"\"><span class=\"si\">三</span><rt>さん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんめ\" data-defn=\"indicates position in a sequence; divisions of a kabuki performance\" data-hsk=\"\"><span class=\"si\">番目</span><rt>ばんめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"24 divisions of the solar year/24 terms used to denote the changing of the seasons\" data-hsk=\"\"><span class=\"si\">節気</span><rt>せっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 8.385,
+      "duration": 8.285
+    },
+    {
+      "id": "story_1230_p1_c0",
+      "chunk_index": 1,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "通常、毎年6月5日、6日、または7日にあたります。",
+      "text_en": "It usually falls on June 5th, 6th, or 7th each year.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"つうじょう\" data-defn=\"usual/ordinary/normal/regular/general/common\" data-hsk=\"\"><span class=\"si\">通常</span><rt>つうじょう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"まいとし\" data-defn=\"every year/yearly/annually\" data-hsk=\"\"><span class=\"si\">毎年</span><rt>まいとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"6がつ\" data-defn=\"6月 (number / counter)\" data-hsk=\"\"><span class=\"si\">6月</span><rt>6がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"5にち\" data-defn=\"5日 (number / counter)\" data-hsk=\"\"><span class=\"si\">5日</span><rt>5にち</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"6にち\" data-defn=\"6日 (number / counter)\" data-hsk=\"\"><span class=\"si\">6日</span><rt>6にち</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"または\" data-defn=\"or/either ... or ...\" data-hsk=\"\"><span class=\"si\">または</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"7にち\" data-defn=\"7日 (number / counter)\" data-hsk=\"\"><span class=\"si\">7日</span><rt>7にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あたり\" data-defn=\"to be hit/to strike; to touch/to be in contact/to be affixed (あたる)\" data-hsk=\"JLPT N5\"><span class=\"si\">あたり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 8.385,
+      "end": 14.609,
+      "duration": 6.224
+    },
+    {
+      "id": "story_1230_p2_c0",
+      "chunk_index": 2,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "芒種の到来により、気温が著しく上昇し、雨も増え、より激しく降ります。",
+      "text_en": "With the arrival of Grain in Ear, temperatures rise significantly, and there is more and heavier rainfall.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すすき\" data-defn=\"Japanese pampas grass (Miscanthus sinensis)/maiden silvergrass/zebra grass\" data-hsk=\"\"><span class=\"si\">芒</span><rt>すすき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"kind/variety; (biological) species\" data-hsk=\"\"><span class=\"si\">種</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうらい\" data-defn=\"arrival/coming (e.g. something awaited)/advent\" data-hsk=\"\"><span class=\"si\">到来</span><rt>とうらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"により\" data-defn=\"similarity\" data-hsk=\"\"><span class=\"si\">により</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きおん\" data-defn=\"air temperature\" data-hsk=\"\"><span class=\"si\">気温</span><rt>きおん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いちじるしく\" data-defn=\"striking/remarkable/considerable (著しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">著しく</span><rt>いちじるしく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょうしょう\" data-defn=\"rising/ascending/climbing\" data-hsk=\"\"><span class=\"si\">上昇</span><rt>じょうしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あめ\" data-defn=\"rain; rainy day/rainy weather\" data-hsk=\"JLPT N5\"><span class=\"si\">雨</span><rt>あめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふえ\" data-defn=\"to increase/to multiply (増える)\" data-hsk=\"JLPT N5\"><span class=\"si\">増え</span><rt>ふえ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はげしく\" data-defn=\"violent/furious/tempestuous; extreme/intense/fierce/strong (激しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">激しく</span><rt>はげしく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to descend (e.g. a mountain)/to go down/to come down; to alight (e.g. from bus)/to ge (降りる)\" data-hsk=\"JLPT N5\"><span class=\"si\">降り</span><rt>おり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 14.609,
+      "end": 22.305,
+      "duration": 7.695
+    },
+    {
+      "id": "story_1230_p2_c1",
+      "chunk_index": 3,
+      "paragraph_index": 2,
+      "sentence_index": 1,
+      "text": "南の地域では雨季に入ります。",
+      "text_en": "The southern regions enter a rainy season.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"みなみ\" data-defn=\"south\" data-hsk=\"\"><span class=\"si\">南</span><rt>みなみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちいき\" data-defn=\"area/region\" data-hsk=\"\"><span class=\"si\">地域</span><rt>ちいき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うき\" data-defn=\"rainy season\" data-hsk=\"\"><span class=\"si\">雨季</span><rt>うき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はいり\" data-defn=\"to get in/to go in/to come in/to flow into/to set/to set in (入る)\" data-hsk=\"JLPT N5\"><span class=\"si\">入り</span><rt>はいり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 22.305,
+      "end": 25.69,
+      "duration": 3.385
+    }
+  ],
+  "total_chunks": 4,
+  "has_chunk_audio": true,
+  "audio_duration": 25.69
+}

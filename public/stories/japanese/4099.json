@@ -1,0 +1,879 @@
+{
+  "id": 4099,
+  "title": "AI Can Prevent Shoplifting",
+  "japanese_title": "AIが万引きを防ぐ",
+  "level": "Advanced",
+  "hsk_tags": [
+    "HSK6"
+  ],
+  "slug": "ai-can-prevent-shoplifting",
+  "audio_url": "/audio/japanese/4099_ai-can-prevent-shoplifting.mp3",
+  "english_paragraphs": [
+    "In the movie, police use superpowers to foresee crimes and arrest criminals in advance. Today, this sci-fi scenario has become a reality.",
+    "A Japanese tech startup, Vaak, claims to have developed an artificial intelligence software that can identify theft in advance by analyzing suspicious, discontinuous actions and behaviors in camera footage. If the algorithm determines that a person has a high likelihood of stealing, it sends an alert through a smartphone app to prevent the crime.",
+    "Vaak is currently testing this software in dozens of stores in the Tokyo area. According to ITMedia, during the testing period that ended on December 12 of last year, this new theft prevention software helped identify at least seven thieves and reduced the number of thefts by 75%. Although Vaak is currently focused on preventing theft, they also plan to enhance the software's functionality. Vaak's founder, Ryo Tanaka, stated, \"We are still exploring the full market potential of the software and hope to continuously expand the company's scope.\""
+  ],
+  "english_full": "In the movie, police use superpowers to foresee crimes and arrest criminals in advance. Today, this sci-fi scenario has become a reality.\n\nA Japanese tech startup, Vaak, claims to have developed an artificial intelligence software that can identify theft in advance by analyzing suspicious, discontinuous actions and behaviors in camera footage. If the algorithm determines that a person has a high likelihood of stealing, it sends an alert through a smartphone app to prevent the crime.\n\nVaak is currently testing this software in dozens of stores in the Tokyo area. According to ITMedia, during the testing period that ended on December 12 of last year, this new theft prevention software helped identify at least seven thieves and reduced the number of thefts by 75%. Although Vaak is currently focused on preventing theft, they also plan to enhance the software's functionality. Vaak's founder, Ryo Tanaka, stated, \"We are still exploring the full market potential of the software and hope to continuously expand the company's scope.\"",
+  "japanese_paragraphs": [
+    "映画の中で、警察は超能力を使って犯罪を予知し、事前に犯人を逮捕します。今や、このSFのシナリオは現実のものとなりました。",
+    "日本のテックスタートアップ、Vaakは、カメラ映像の中で不審な不連続な動作や行動を分析することで、盗難を事前に特定できる人工知能ソフトウェアを開発したと主張しています。アルゴリズムがある人物の盗難の可能性が高いと判断すると、犯罪を防ぐためにスマートフォンアプリを通じて警告を送信します。",
+    "Vaakは現在、東京エリアの数十店舗でこのソフトウェアをテストしています。ITMediaによると、昨年12月12日に終了したテスト期間中に、この新しい盗難防止ソフトウェアは少なくとも7人の泥棒を特定し、盗難件数を75%減少させるのに貢献しました。Vaakは現在、盗難防止に注力していますが、ソフトウェアの機能を強化する計画もあります。Vaakの創業者、田中亮はこう述べています。「私たちはまだこのソフトウェアの市場の可能性を探っており、会社の範囲を継続的に拡大していきたいと考えています。」"
+  ],
+  "reading_paragraphs": [
+    "えいがのなかで、けいさつはちょうりょくをつかってはんざいをよちし、じぜんにはんにんをたいほします。いまや、このSFのしなりおはげんじつのものとなりました。",
+    "にほんのテックスタートアップ、Vaakは、カメラえいぞうのなかでふしんなふれんぞくなどうさやこうどうをぶんせきすることで、とうなんをじぜんにとくていできるじんこうちのうソフトウェアをかいはつしたとしゅちょうしています。アルゴリズムがあるひとのとうなんのかのうせいがたかいとはんだんすると、はんざいをふせぐためにスマートフォンアプリをつうじてけいこくをそうしんします。",
+    "Vaakはげんざい、とうきょうエリアのすうじゅうてんぽでこのソフトウェアをテストしています。ITMediaによると、さくねん12がつ12にしゅうりょうしたテストきかんちゅうに、このあたらしいとうなんぼうしソフトウェアはすくなくとも7にんのどろぼうをとくていし、とうなんけんすうを75%げんしょうさせるのにこうけんしました。Vaakはげんざい、とうなんぼうしにちゅうりょくしていますが、ソフトウェアのきのうをきょうかするけいかくもあります。Vaakのそうぎょうしゃ、たなかりょうはこうのべています。「わたしたちはまだこのソフトウェアのしじょうのかのうせいをさぐっており、かいしゃのはんいをけいぞくてきにかくだいしていきたいとかんがえています。」"
+  ],
+  "vocabulary": [
+    {
+      "word": "映画",
+      "reading": "えいが",
+      "definition": "movie, film",
+      "jlpt": "N5"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "中",
+      "reading": "なか",
+      "definition": "inside/interior/in; among/within",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "警察",
+      "reading": "けいさつ",
+      "definition": "police",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "超",
+      "reading": "ちょう",
+      "definition": "super-/ultra-/hyper-/extreme; extremely/really/totally/absolutely",
+      "jlpt": "-"
+    },
+    {
+      "word": "能力",
+      "reading": "のうりょく",
+      "definition": "ability/faculty",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "使っ",
+      "reading": "つかっ",
+      "definition": "to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "犯罪",
+      "reading": "はんざい",
+      "definition": "crime",
+      "jlpt": "N3"
+    },
+    {
+      "word": "予知",
+      "reading": "よち",
+      "definition": "foresight/foreknowledge/intimation/premonition/prediction",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "事前",
+      "reading": "じぜん",
+      "definition": "prior/beforehand/in advance/before the fact/ex ante",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "犯人",
+      "reading": "はんにん",
+      "definition": "offender/criminal/culprit",
+      "jlpt": "-"
+    },
+    {
+      "word": "逮捕",
+      "reading": "たいほ",
+      "definition": "arrest/apprehension/capture",
+      "jlpt": "-"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "今や",
+      "reading": "いまや",
+      "definition": "now (esp. in contrast to the past)/now at last/at present/right now",
+      "jlpt": "-"
+    },
+    {
+      "word": "この",
+      "reading": "この",
+      "definition": "nine",
+      "jlpt": "-"
+    },
+    {
+      "word": "SF",
+      "reading": "SF",
+      "definition": "science fiction/sci-fi/SF",
+      "jlpt": "-"
+    },
+    {
+      "word": "シナリオ",
+      "reading": "しなりお",
+      "definition": "script/screenplay; scenario",
+      "jlpt": "-"
+    },
+    {
+      "word": "現実",
+      "reading": "げんじつ",
+      "definition": "reality/actuality/hard fact",
+      "jlpt": "-"
+    },
+    {
+      "word": "もの",
+      "reading": "もの",
+      "definition": "thing / object / item",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なり",
+      "reading": "なり",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "日本",
+      "reading": "にっぽん",
+      "definition": "Japan",
+      "jlpt": "-"
+    },
+    {
+      "word": "テック",
+      "reading": "てっく",
+      "definition": "technical center/technical centre",
+      "jlpt": "-"
+    },
+    {
+      "word": "スタート",
+      "reading": "すたーと",
+      "definition": "start",
+      "jlpt": "-"
+    },
+    {
+      "word": "アップ",
+      "reading": "あっぷ",
+      "definition": "increasing; uploading/posting (e.g. content)/putting online",
+      "jlpt": "-"
+    },
+    {
+      "word": "Vaak",
+      "reading": "Vaak",
+      "definition": "Vaak (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "カメラ",
+      "reading": "かめら",
+      "definition": "camera",
+      "jlpt": "-"
+    },
+    {
+      "word": "映像",
+      "reading": "えいぞう",
+      "definition": "image (on a screen)/picture (e.g. on a TV); video/film/footage",
+      "jlpt": "-"
+    },
+    {
+      "word": "不審",
+      "reading": "ふしん",
+      "definition": "suspicious",
+      "jlpt": "N2"
+    },
+    {
+      "word": "な",
+      "reading": "な",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "不連続",
+      "reading": "ふれんぞく",
+      "definition": "discontinuity",
+      "jlpt": "-"
+    },
+    {
+      "word": "動作",
+      "reading": "どうさ",
+      "definition": "action/movements/motions/bearing/behaviour/behavior/execution/actuation/operation/man",
+      "jlpt": "-"
+    },
+    {
+      "word": "や",
+      "reading": "や",
+      "definition": "melting",
+      "jlpt": "-"
+    },
+    {
+      "word": "行動",
+      "reading": "こうどう",
+      "definition": "action/conduct/behaviour/behavior/mobilization/mobilisation",
+      "jlpt": "-"
+    },
+    {
+      "word": "分析",
+      "reading": "ぶんせき",
+      "definition": "analysis",
+      "jlpt": "-"
+    },
+    {
+      "word": "する",
+      "reading": "する",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "盗難",
+      "reading": "とうなん",
+      "definition": "theft",
+      "jlpt": "N3"
+    },
+    {
+      "word": "特定",
+      "reading": "とくてい",
+      "definition": "specific/particular/designated/special; specifying/designating/identifying/pinpointin",
+      "jlpt": "-"
+    },
+    {
+      "word": "できる",
+      "reading": "できる",
+      "definition": "to be out of/to have no more at hand",
+      "jlpt": "N5"
+    },
+    {
+      "word": "人工",
+      "reading": "じんこう",
+      "definition": "artificial/man-made/human work/human skill/artificiality",
+      "jlpt": "-"
+    },
+    {
+      "word": "知能",
+      "reading": "ちのう",
+      "definition": "intelligence/intellect/brains",
+      "jlpt": "-"
+    },
+    {
+      "word": "ソフトウェア",
+      "reading": "そふとうぇあ",
+      "definition": "software",
+      "jlpt": "-"
+    },
+    {
+      "word": "開発",
+      "reading": "かいはつ",
+      "definition": "development/exploitation",
+      "jlpt": "-"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "主張",
+      "reading": "しゅちょう",
+      "definition": "claim/insistence/assertion/advocacy/emphasis/contention/opinion/tenet",
+      "jlpt": "-"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "アルゴリズム",
+      "reading": "あるごりずむ",
+      "definition": "algorithm",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "人物",
+      "reading": "じんぶつ",
+      "definition": "person/character/figure/personage/man/woman; one's character/one's personality",
+      "jlpt": "-"
+    },
+    {
+      "word": "可能",
+      "reading": "かのう",
+      "definition": "possible/potential/practicable/feasible",
+      "jlpt": "-"
+    },
+    {
+      "word": "性",
+      "reading": "せい",
+      "definition": "one's nature/one's destiny; custom/tradition/habit/convention",
+      "jlpt": "-"
+    },
+    {
+      "word": "高い",
+      "reading": "たかい",
+      "definition": "high/tall; expensive/high-priced",
+      "jlpt": "N5"
+    },
+    {
+      "word": "判断",
+      "reading": "はんだん",
+      "definition": "judgment/judgement/decision/conclusion/adjudication; divination",
+      "jlpt": "-"
+    },
+    {
+      "word": "防ぐ",
+      "reading": "ふせぐ",
+      "definition": "to defend against/to protect against; to prevent/to avert/to avoid",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ため",
+      "reading": "ため",
+      "definition": "good/advantage/benefit/welfare; sake/purpose/objective/aim",
+      "jlpt": "-"
+    },
+    {
+      "word": "スマートフォンアプリ",
+      "reading": "すまーとふぉんあぷり",
+      "definition": "スマートフォンアプリ (loanword / name)",
+      "jlpt": "-"
+    },
+    {
+      "word": "を通じて",
+      "reading": "をつうじて",
+      "definition": "をつうじて (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "警告",
+      "reading": "けいこく",
+      "definition": "alert, warning",
+      "jlpt": "N2"
+    },
+    {
+      "word": "送信",
+      "reading": "そうしん",
+      "definition": "transmission/sending",
+      "jlpt": "-"
+    },
+    {
+      "word": "現在",
+      "reading": "げんざい",
+      "definition": "now/current/present/present time/as of",
+      "jlpt": "-"
+    },
+    {
+      "word": "東京",
+      "reading": "とうきょう",
+      "definition": "Tokyo",
+      "jlpt": "-"
+    },
+    {
+      "word": "エリア",
+      "reading": "えりあ",
+      "definition": "area",
+      "jlpt": "-"
+    },
+    {
+      "word": "数",
+      "reading": "すう",
+      "definition": "often/again and again/frequently/repeatedly",
+      "jlpt": "-"
+    },
+    {
+      "word": "十",
+      "reading": "じゅう",
+      "definition": "ten; ten years of age",
+      "jlpt": "-"
+    },
+    {
+      "word": "店舗",
+      "reading": "てんぽ",
+      "definition": "shop/store",
+      "jlpt": "-"
+    },
+    {
+      "word": "テスト",
+      "reading": "てすと",
+      "definition": "test",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ITMedia",
+      "reading": "ITMedia",
+      "definition": "ITMedia (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "よる",
+      "reading": "よる",
+      "definition": "to be due to/to be caused by; to depend on/to turn on",
+      "jlpt": "N5"
+    },
+    {
+      "word": "昨年",
+      "reading": "さくねん",
+      "definition": "last year",
+      "jlpt": "-"
+    },
+    {
+      "word": "12月",
+      "reading": "12がつ",
+      "definition": "12月 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "12日",
+      "reading": "12にち",
+      "definition": "12日 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "終了",
+      "reading": "しゅうりょう",
+      "definition": "end/close/termination",
+      "jlpt": "-"
+    },
+    {
+      "word": "期間",
+      "reading": "きかん",
+      "definition": "period/term/interval",
+      "jlpt": "-"
+    },
+    {
+      "word": "新しい",
+      "reading": "あたらしい",
+      "definition": "new/novel/fresh/recent/latest/up-to-date/modern",
+      "jlpt": "N5"
+    },
+    {
+      "word": "防止",
+      "reading": "ぼうし",
+      "definition": "prevention/check",
+      "jlpt": "-"
+    },
+    {
+      "word": "少なくとも",
+      "reading": "すくなくとも",
+      "definition": "at least",
+      "jlpt": "-"
+    },
+    {
+      "word": "7人",
+      "reading": "7にん",
+      "definition": "7人 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "泥棒",
+      "reading": "どろぼう",
+      "definition": "thief/burglar/robber; theft/burglary/robbery",
+      "jlpt": "-"
+    },
+    {
+      "word": "件数",
+      "reading": "けんすう",
+      "definition": "number of events (e.g. accidents, crimes, meetings, housing starts, hits on a web pag",
+      "jlpt": "-"
+    },
+    {
+      "word": "75",
+      "reading": "75",
+      "definition": "75 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "%",
+      "reading": "%",
+      "definition": "% (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "減少",
+      "reading": "げんしょう",
+      "definition": "decrease/reduction/decline",
+      "jlpt": "-"
+    },
+    {
+      "word": "さ",
+      "reading": "さ",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "せる",
+      "reading": "せる",
+      "definition": "to compete; to bid",
+      "jlpt": "N5"
+    },
+    {
+      "word": "貢献",
+      "reading": "こうけん",
+      "definition": "contribution",
+      "jlpt": "N2"
+    },
+    {
+      "word": "注力",
+      "reading": "ちゅうりょく",
+      "definition": "focus, concentration",
+      "jlpt": "N2"
+    },
+    {
+      "word": "機能",
+      "reading": "きのう",
+      "definition": "function, functionality",
+      "jlpt": "N3"
+    },
+    {
+      "word": "強化",
+      "reading": "きょうか",
+      "definition": "strengthening/intensifying/reinforcement/enhancement/solidification",
+      "jlpt": "-"
+    },
+    {
+      "word": "計画",
+      "reading": "けいかく",
+      "definition": "plan/project/schedule/scheme/program/programme",
+      "jlpt": "-"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "創業",
+      "reading": "そうぎょう",
+      "definition": "establishment (of a business)/founding",
+      "jlpt": "-"
+    },
+    {
+      "word": "者",
+      "reading": "しゃ",
+      "definition": "person",
+      "jlpt": "-"
+    },
+    {
+      "word": "田中",
+      "reading": "たなか",
+      "definition": "たなか (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "亮",
+      "reading": "あきら",
+      "definition": "あきら (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "こう",
+      "reading": "こう",
+      "definition": "in this way/thus/such; uh...",
+      "jlpt": "-"
+    },
+    {
+      "word": "述べ",
+      "reading": "のべ",
+      "definition": "to state/to express/to mention (述べる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "私",
+      "reading": "わたし",
+      "definition": "I/me",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たち",
+      "reading": "たち",
+      "definition": "plural suffix (group, e.g. 私たち: we)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "まだ",
+      "reading": "まだ",
+      "definition": "still/as yet/only; (not) yet",
+      "jlpt": "-"
+    },
+    {
+      "word": "市場",
+      "reading": "しじょう",
+      "definition": "market",
+      "jlpt": "N2"
+    },
+    {
+      "word": "探っ",
+      "reading": "さぐっ",
+      "definition": "to feel around for/to fumble for/to grope for/to search for/to look for; to investiga (探る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "おり",
+      "reading": "おり",
+      "definition": "to weave (おる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "会社",
+      "reading": "かいしゃ",
+      "definition": "company/corporation; workplace",
+      "jlpt": "N5"
+    },
+    {
+      "word": "範囲",
+      "reading": "はんい",
+      "definition": "extent/scope/sphere/range/span",
+      "jlpt": "-"
+    },
+    {
+      "word": "継続",
+      "reading": "けいぞく",
+      "definition": "continuation",
+      "jlpt": "-"
+    },
+    {
+      "word": "的",
+      "reading": "てき",
+      "definition": "-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of",
+      "jlpt": "-"
+    },
+    {
+      "word": "拡大",
+      "reading": "かくだい",
+      "definition": "expansion",
+      "jlpt": "N2"
+    },
+    {
+      "word": "いき",
+      "reading": "いき",
+      "definition": "reverence/awe/fear (いく)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たい",
+      "reading": "たい",
+      "definition": "want to (verbal suffix of desire)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "考え",
+      "reading": "かんがえ",
+      "definition": "to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"えいが\" data-defn=\"movie, film\" data-hsk=\"JLPT N5\"><span class=\"si\">映画</span><rt>えいが</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちょう\" data-defn=\"super-/ultra-/hyper-/extreme; extremely/really/totally/absolutely\" data-hsk=\"\"><span class=\"si\">超</span><rt>ちょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のうりょく\" data-defn=\"ability/faculty\" data-hsk=\"\"><span class=\"si\">能力</span><rt>のうりょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかっ\" data-defn=\"to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)\" data-hsk=\"JLPT N5\"><span class=\"si\">使っ</span><rt>つかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんざい\" data-defn=\"crime\" data-hsk=\"JLPT N3\"><span class=\"si\">犯罪</span><rt>はんざい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よち\" data-defn=\"foresight/foreknowledge/intimation/premonition/prediction\" data-hsk=\"\"><span class=\"si\">予知</span><rt>よち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じぜん\" data-defn=\"prior/beforehand/in advance/before the fact/ex ante\" data-hsk=\"\"><span class=\"si\">事前</span><rt>じぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんにん\" data-defn=\"offender/criminal/culprit\" data-hsk=\"\"><span class=\"si\">犯人</span><rt>はんにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいほ\" data-defn=\"arrest/apprehension/capture\" data-hsk=\"\"><span class=\"si\">逮捕</span><rt>たいほ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"いまや\" data-defn=\"now (esp. in contrast to the past)/now at last/at present/right now\" data-hsk=\"\"><span class=\"si\">今や</span><rt>いまや</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"SF\" data-defn=\"science fiction/sci-fi/SF\" data-hsk=\"\"><span class=\"si\">SF</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しなりお\" data-defn=\"script/screenplay; scenario\" data-hsk=\"\"><span class=\"si\">シナリオ</span><rt>しなりお</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんじつ\" data-defn=\"reality/actuality/hard fact\" data-hsk=\"\"><span class=\"si\">現実</span><rt>げんじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"にっぽん\" data-defn=\"Japan\" data-hsk=\"\"><span class=\"si\">日本</span><rt>にっぽん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てっく\" data-defn=\"technical center/technical centre\" data-hsk=\"\"><span class=\"si\">テック</span><rt>てっく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すたーと\" data-defn=\"start\" data-hsk=\"\"><span class=\"si\">スタート</span><rt>すたーと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あっぷ\" data-defn=\"increasing; uploading/posting (e.g. content)/putting online\" data-hsk=\"\"><span class=\"si\">アップ</span><rt>あっぷ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"Vaak\" data-defn=\"Vaak (word)\" data-hsk=\"\"><span class=\"si\">Vaak</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かめら\" data-defn=\"camera\" data-hsk=\"\"><span class=\"si\">カメラ</span><rt>かめら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えいぞう\" data-defn=\"image (on a screen)/picture (e.g. on a TV); video/film/footage\" data-hsk=\"\"><span class=\"si\">映像</span><rt>えいぞう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふしん\" data-defn=\"suspicious\" data-hsk=\"JLPT N2\"><span class=\"si\">不審</span><rt>ふしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふれんぞく\" data-defn=\"discontinuity\" data-hsk=\"\"><span class=\"si\">不連続</span><rt>ふれんぞく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どうさ\" data-defn=\"action/movements/motions/bearing/behaviour/behavior/execution/actuation/operation/man\" data-hsk=\"\"><span class=\"si\">動作</span><rt>どうさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうどう\" data-defn=\"action/conduct/behaviour/behavior/mobilization/mobilisation\" data-hsk=\"\"><span class=\"si\">行動</span><rt>こうどう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶんせき\" data-defn=\"analysis\" data-hsk=\"\"><span class=\"si\">分析</span><rt>ぶんせき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうなん\" data-defn=\"theft\" data-hsk=\"JLPT N3\"><span class=\"si\">盗難</span><rt>とうなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じぜん\" data-defn=\"prior/beforehand/in advance/before the fact/ex ante\" data-hsk=\"\"><span class=\"si\">事前</span><rt>じぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とくてい\" data-defn=\"specific/particular/designated/special; specifying/designating/identifying/pinpointin\" data-hsk=\"\"><span class=\"si\">特定</span><rt>とくてい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"できる\" data-defn=\"to be out of/to have no more at hand\" data-hsk=\"JLPT N5\"><span class=\"si\">できる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そふとうぇあ\" data-defn=\"software\" data-hsk=\"\"><span class=\"si\">ソフトウェア</span><rt>そふとうぇあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいはつ\" data-defn=\"development/exploitation\" data-hsk=\"\"><span class=\"si\">開発</span><rt>かいはつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅちょう\" data-defn=\"claim/insistence/assertion/advocacy/emphasis/contention/opinion/tenet\" data-hsk=\"\"><span class=\"si\">主張</span><rt>しゅちょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"あるごりずむ\" data-defn=\"algorithm\" data-hsk=\"\"><span class=\"si\">アルゴリズム</span><rt>あるごりずむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんぶつ\" data-defn=\"person/character/figure/personage/man/woman; one&#x27;s character/one&#x27;s personality\" data-hsk=\"\"><span class=\"si\">人物</span><rt>じんぶつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうなん\" data-defn=\"theft\" data-hsk=\"JLPT N3\"><span class=\"si\">盗難</span><rt>とうなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かのう\" data-defn=\"possible/potential/practicable/feasible\" data-hsk=\"\"><span class=\"si\">可能</span><rt>かのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せい\" data-defn=\"one&#x27;s nature/one&#x27;s destiny; custom/tradition/habit/convention\" data-hsk=\"\"><span class=\"si\">性</span><rt>せい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たかい\" data-defn=\"high/tall; expensive/high-priced\" data-hsk=\"JLPT N5\"><span class=\"si\">高い</span><rt>たかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんだん\" data-defn=\"judgment/judgement/decision/conclusion/adjudication; divination\" data-hsk=\"\"><span class=\"si\">判断</span><rt>はんだん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"はんざい\" data-defn=\"crime\" data-hsk=\"JLPT N3\"><span class=\"si\">犯罪</span><rt>はんざい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふせぐ\" data-defn=\"to defend against/to protect against; to prevent/to avert/to avoid\" data-hsk=\"JLPT N5\"><span class=\"si\">防ぐ</span><rt>ふせぐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すまーとふぉんあぷり\" data-defn=\"スマートフォンアプリ (loanword / name)\" data-hsk=\"\"><span class=\"si\">スマートフォンアプリ</span><rt>すまーとふぉんあぷり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"をつうじて\" data-defn=\"をつうじて (word)\" data-hsk=\"\"><span class=\"si\">を通じて</span><rt>をつうじて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいこく\" data-defn=\"alert, warning\" data-hsk=\"JLPT N2\"><span class=\"si\">警告</span><rt>けいこく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そうしん\" data-defn=\"transmission/sending\" data-hsk=\"\"><span class=\"si\">送信</span><rt>そうしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Vaak\" data-defn=\"Vaak (word)\" data-hsk=\"\"><span class=\"si\">Vaak</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんざい\" data-defn=\"now/current/present/present time/as of\" data-hsk=\"\"><span class=\"si\">現在</span><rt>げんざい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうきょう\" data-defn=\"Tokyo\" data-hsk=\"\"><span class=\"si\">東京</span><rt>とうきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えりあ\" data-defn=\"area\" data-hsk=\"\"><span class=\"si\">エリア</span><rt>えりあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すう\" data-defn=\"often/again and again/frequently/repeatedly\" data-hsk=\"\"><span class=\"si\">数</span><rt>すう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten; ten years of age\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てんぽ\" data-defn=\"shop/store\" data-hsk=\"\"><span class=\"si\">店舗</span><rt>てんぽ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そふとうぇあ\" data-defn=\"software\" data-hsk=\"\"><span class=\"si\">ソフトウェア</span><rt>そふとうぇあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てすと\" data-defn=\"test\" data-hsk=\"JLPT N5\"><span class=\"si\">テスト</span><rt>てすと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"ITMedia\" data-defn=\"ITMedia (word)\" data-hsk=\"\"><span class=\"si\">ITMedia</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"to be due to/to be caused by; to depend on/to turn on\" data-hsk=\"JLPT N5\"><span class=\"si\">よる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"さくねん\" data-defn=\"last year\" data-hsk=\"\"><span class=\"si\">昨年</span><rt>さくねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"12がつ\" data-defn=\"12月 (number / counter)\" data-hsk=\"\"><span class=\"si\">12月</span><rt>12がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"12にち\" data-defn=\"12日 (number / counter)\" data-hsk=\"\"><span class=\"si\">12日</span><rt>12にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅうりょう\" data-defn=\"end/close/termination\" data-hsk=\"\"><span class=\"si\">終了</span><rt>しゅうりょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てすと\" data-defn=\"test\" data-hsk=\"JLPT N5\"><span class=\"si\">テスト</span><rt>てすと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きかん\" data-defn=\"period/term/interval\" data-hsk=\"\"><span class=\"si\">期間</span><rt>きかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅう\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>ちゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あたらしい\" data-defn=\"new/novel/fresh/recent/latest/up-to-date/modern\" data-hsk=\"JLPT N5\"><span class=\"si\">新しい</span><rt>あたらしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうなん\" data-defn=\"theft\" data-hsk=\"JLPT N3\"><span class=\"si\">盗難</span><rt>とうなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぼうし\" data-defn=\"prevention/check\" data-hsk=\"\"><span class=\"si\">防止</span><rt>ぼうし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そふとうぇあ\" data-defn=\"software\" data-hsk=\"\"><span class=\"si\">ソフトウェア</span><rt>そふとうぇあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すくなくとも\" data-defn=\"at least\" data-hsk=\"\"><span class=\"si\">少なくとも</span><rt>すくなくとも</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"7にん\" data-defn=\"7人 (number / counter)\" data-hsk=\"\"><span class=\"si\">7人</span><rt>7にん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どろぼう\" data-defn=\"thief/burglar/robber; theft/burglary/robbery\" data-hsk=\"\"><span class=\"si\">泥棒</span><rt>どろぼう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とくてい\" data-defn=\"specific/particular/designated/special; specifying/designating/identifying/pinpointin\" data-hsk=\"\"><span class=\"si\">特定</span><rt>とくてい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうなん\" data-defn=\"theft\" data-hsk=\"JLPT N3\"><span class=\"si\">盗難</span><rt>とうなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けんすう\" data-defn=\"number of events (e.g. accidents, crimes, meetings, housing starts, hits on a web pag\" data-hsk=\"\"><span class=\"si\">件数</span><rt>けんすう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"75\" data-defn=\"75 (number / counter)\" data-hsk=\"\"><span class=\"si\">75</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"%\" data-defn=\"% (word)\" data-hsk=\"\"><span class=\"si\">%</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"decrease/reduction/decline\" data-hsk=\"\"><span class=\"si\">減少</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せる\" data-defn=\"to compete; to bid\" data-hsk=\"JLPT N5\"><span class=\"si\">せる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうけん\" data-defn=\"contribution\" data-hsk=\"JLPT N2\"><span class=\"si\">貢献</span><rt>こうけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"Vaak\" data-defn=\"Vaak (word)\" data-hsk=\"\"><span class=\"si\">Vaak</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんざい\" data-defn=\"now/current/present/present time/as of\" data-hsk=\"\"><span class=\"si\">現在</span><rt>げんざい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうなん\" data-defn=\"theft\" data-hsk=\"JLPT N3\"><span class=\"si\">盗難</span><rt>とうなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぼうし\" data-defn=\"prevention/check\" data-hsk=\"\"><span class=\"si\">防止</span><rt>ぼうし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうりょく\" data-defn=\"focus, concentration\" data-hsk=\"JLPT N2\"><span class=\"si\">注力</span><rt>ちゅうりょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そふとうぇあ\" data-defn=\"software\" data-hsk=\"\"><span class=\"si\">ソフトウェア</span><rt>そふとうぇあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きのう\" data-defn=\"function, functionality\" data-hsk=\"JLPT N3\"><span class=\"si\">機能</span><rt>きのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょうか\" data-defn=\"strengthening/intensifying/reinforcement/enhancement/solidification\" data-hsk=\"\"><span class=\"si\">強化</span><rt>きょうか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいかく\" data-defn=\"plan/project/schedule/scheme/program/programme\" data-hsk=\"\"><span class=\"si\">計画</span><rt>けいかく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"Vaak\" data-defn=\"Vaak (word)\" data-hsk=\"\"><span class=\"si\">Vaak</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そうぎょう\" data-defn=\"establishment (of a business)/founding\" data-hsk=\"\"><span class=\"si\">創業</span><rt>そうぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃ\" data-defn=\"person\" data-hsk=\"\"><span class=\"si\">者</span><rt>しゃ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"たなか\" data-defn=\"たなか (word)\" data-hsk=\"\"><span class=\"si\">田中</span><rt>たなか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あきら\" data-defn=\"あきら (word)\" data-hsk=\"\"><span class=\"si\">亮</span><rt>あきら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こう\" data-defn=\"in this way/thus/such; uh...\" data-hsk=\"\"><span class=\"si\">こう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のべ\" data-defn=\"to state/to express/to mention (述べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">述べ</span><rt>のべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まだ\" data-defn=\"still/as yet/only; (not) yet\" data-hsk=\"\"><span class=\"si\">まだ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そふとうぇあ\" data-defn=\"software\" data-hsk=\"\"><span class=\"si\">ソフトウェア</span><rt>そふとうぇあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しじょう\" data-defn=\"market\" data-hsk=\"JLPT N2\"><span class=\"si\">市場</span><rt>しじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かのう\" data-defn=\"possible/potential/practicable/feasible\" data-hsk=\"\"><span class=\"si\">可能</span><rt>かのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せい\" data-defn=\"one&#x27;s nature/one&#x27;s destiny; custom/tradition/habit/convention\" data-hsk=\"\"><span class=\"si\">性</span><rt>せい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さぐっ\" data-defn=\"to feel around for/to fumble for/to grope for/to search for/to look for; to investiga (探る)\" data-hsk=\"JLPT N5\"><span class=\"si\">探っ</span><rt>さぐっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かいしゃ\" data-defn=\"company/corporation; workplace\" data-hsk=\"JLPT N5\"><span class=\"si\">会社</span><rt>かいしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんい\" data-defn=\"extent/scope/sphere/range/span\" data-hsk=\"\"><span class=\"si\">範囲</span><rt>はんい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいぞく\" data-defn=\"continuation\" data-hsk=\"\"><span class=\"si\">継続</span><rt>けいぞく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくだい\" data-defn=\"expansion\" data-hsk=\"JLPT N2\"><span class=\"si\">拡大</span><rt>かくだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"reverence/awe/fear (いく)\" data-hsk=\"JLPT N5\"><span class=\"si\">いき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たい\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>"
+  ],
+  "chunks": [
+    {
+      "id": "story_4099_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "映画の中で、警察は超能力を使って犯罪を予知し、事前に犯人を逮捕します。",
+      "text_en": "In the movie, police use superpowers to foresee crimes and arrest criminals in advance.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"えいが\" data-defn=\"movie/film\" data-hsk=\"JLPT N5\"><span class=\"si\">映画</span><rt>えいが</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちょう\" data-defn=\"super-/ultra-/hyper-/extreme; extremely/really/totally/absolutely\" data-hsk=\"\"><span class=\"si\">超</span><rt>ちょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のうりょく\" data-defn=\"ability/faculty\" data-hsk=\"\"><span class=\"si\">能力</span><rt>のうりょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかっ\" data-defn=\"to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)\" data-hsk=\"JLPT N5\"><span class=\"si\">使っ</span><rt>つかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんざい\" data-defn=\"crime/offence/offense\" data-hsk=\"\"><span class=\"si\">犯罪</span><rt>はんざい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よち\" data-defn=\"foresight/foreknowledge/intimation/premonition/prediction\" data-hsk=\"\"><span class=\"si\">予知</span><rt>よち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じぜん\" data-defn=\"prior/beforehand/in advance/before the fact/ex ante\" data-hsk=\"\"><span class=\"si\">事前</span><rt>じぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんにん\" data-defn=\"offender/criminal/culprit\" data-hsk=\"\"><span class=\"si\">犯人</span><rt>はんにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいほ\" data-defn=\"arrest/apprehension/capture\" data-hsk=\"\"><span class=\"si\">逮捕</span><rt>たいほ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 8.266,
+      "duration": 8.166
+    },
+    {
+      "id": "story_4099_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "今や、このSFのシナリオは現実のものとなりました。",
+      "text_en": "Today, this sci-fi scenario has become a reality.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"いまや\" data-defn=\"now (esp. in contrast to the past)/now at last/at present/right now\" data-hsk=\"\"><span class=\"si\">今や</span><rt>いまや</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"SF\" data-defn=\"science fiction/sci-fi/SF\" data-hsk=\"\"><span class=\"si\">SF</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しなりお\" data-defn=\"script/screenplay; scenario\" data-hsk=\"\"><span class=\"si\">シナリオ</span><rt>しなりお</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんじつ\" data-defn=\"reality/actuality/hard fact\" data-hsk=\"\"><span class=\"si\">現実</span><rt>げんじつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なり\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 8.216,
+      "end": 13.581,
+      "duration": 5.365
+    },
+    {
+      "id": "story_4099_p1_c0",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "日本のテックスタートアップ、Vaakは、カメラ映像の中で不審な不連続な動作や行動を分析することで、盗難を事前に特定できる人工知能ソフトウェアを開発したと主張しています。",
+      "text_en": "A Japanese tech startup, Vaak, claims to have developed an artificial intelligence software that can identify theft in advance by analyzing suspicious, discontinuous actions and behaviors in camera footage.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"にっぽん\" data-defn=\"Japan\" data-hsk=\"\"><span class=\"si\">日本</span><rt>にっぽん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てっく\" data-defn=\"technical center/technical centre\" data-hsk=\"\"><span class=\"si\">テック</span><rt>てっく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すたーと\" data-defn=\"start\" data-hsk=\"\"><span class=\"si\">スタート</span><rt>すたーと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あっぷ\" data-defn=\"increasing; uploading/posting (e.g. content)/putting online\" data-hsk=\"\"><span class=\"si\">アップ</span><rt>あっぷ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"Vaak\" data-defn=\"Vaak (word)\" data-hsk=\"\"><span class=\"si\">Vaak</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かめら\" data-defn=\"camera\" data-hsk=\"\"><span class=\"si\">カメラ</span><rt>かめら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えいぞう\" data-defn=\"image (on a screen)/picture (e.g. on a TV); video/film/footage\" data-hsk=\"\"><span class=\"si\">映像</span><rt>えいぞう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふしん\" data-defn=\"incomplete understanding/doubt/question/distrust/suspicion/strangeness/infidelity\" data-hsk=\"\"><span class=\"si\">不審</span><rt>ふしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふれんぞく\" data-defn=\"discontinuity\" data-hsk=\"\"><span class=\"si\">不連続</span><rt>ふれんぞく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どうさ\" data-defn=\"action/movements/motions/bearing/behaviour/behavior/execution/actuation/operation/man\" data-hsk=\"\"><span class=\"si\">動作</span><rt>どうさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうどう\" data-defn=\"action/conduct/behaviour/behavior/mobilization/mobilisation\" data-hsk=\"\"><span class=\"si\">行動</span><rt>こうどう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶんせき\" data-defn=\"analysis\" data-hsk=\"\"><span class=\"si\">分析</span><rt>ぶんせき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうなん\" data-defn=\"theft/robbery\" data-hsk=\"\"><span class=\"si\">盗難</span><rt>とうなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じぜん\" data-defn=\"prior/beforehand/in advance/before the fact/ex ante\" data-hsk=\"\"><span class=\"si\">事前</span><rt>じぜん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とくてい\" data-defn=\"specific/particular/designated/special; specifying/designating/identifying/pinpointin\" data-hsk=\"\"><span class=\"si\">特定</span><rt>とくてい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"できる\" data-defn=\"to be out of/to have no more at hand\" data-hsk=\"JLPT N5\"><span class=\"si\">できる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんこう\" data-defn=\"artificial/man-made/human work/human skill/artificiality\" data-hsk=\"\"><span class=\"si\">人工</span><rt>じんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちのう\" data-defn=\"intelligence/intellect/brains\" data-hsk=\"\"><span class=\"si\">知能</span><rt>ちのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そふとうぇあ\" data-defn=\"software\" data-hsk=\"\"><span class=\"si\">ソフトウェア</span><rt>そふとうぇあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいはつ\" data-defn=\"development/exploitation\" data-hsk=\"\"><span class=\"si\">開発</span><rt>かいはつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅちょう\" data-defn=\"claim/insistence/assertion/advocacy/emphasis/contention/opinion/tenet\" data-hsk=\"\"><span class=\"si\">主張</span><rt>しゅちょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 13.581,
+      "end": 28.711,
+      "duration": 15.13
+    },
+    {
+      "id": "story_4099_p1_c1",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "アルゴリズムがある人物の盗難の可能性が高いと判断すると、犯罪を防ぐためにスマートフォンアプリを通じて警告を送信します。",
+      "text_en": "If the algorithm determines that a person has a high likelihood of stealing, it sends an alert through a smartphone app to prevent the crime.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あるごりずむ\" data-defn=\"algorithm\" data-hsk=\"\"><span class=\"si\">アルゴリズム</span><rt>あるごりずむ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じんぶつ\" data-defn=\"person/character/figure/personage/man/woman; one&#x27;s character/one&#x27;s personality\" data-hsk=\"\"><span class=\"si\">人物</span><rt>じんぶつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうなん\" data-defn=\"theft/robbery\" data-hsk=\"\"><span class=\"si\">盗難</span><rt>とうなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かのう\" data-defn=\"possible/potential/practicable/feasible\" data-hsk=\"\"><span class=\"si\">可能</span><rt>かのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せい\" data-defn=\"one&#x27;s nature/one&#x27;s destiny; custom/tradition/habit/convention\" data-hsk=\"\"><span class=\"si\">性</span><rt>せい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たかい\" data-defn=\"high/tall; expensive/high-priced\" data-hsk=\"JLPT N5\"><span class=\"si\">高い</span><rt>たかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんだん\" data-defn=\"judgment/judgement/decision/conclusion/adjudication; divination\" data-hsk=\"\"><span class=\"si\">判断</span><rt>はんだん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"はんざい\" data-defn=\"crime/offence/offense\" data-hsk=\"\"><span class=\"si\">犯罪</span><rt>はんざい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふせぐ\" data-defn=\"to defend against/to protect against; to prevent/to avert/to avoid\" data-hsk=\"JLPT N5\"><span class=\"si\">防ぐ</span><rt>ふせぐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すまーとふぉんあぷり\" data-defn=\"スマートフォンアプリ (loanword / name)\" data-hsk=\"\"><span class=\"si\">スマートフォンアプリ</span><rt>すまーとふぉんあぷり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"をつうじて\" data-defn=\"をつうじて (word)\" data-hsk=\"\"><span class=\"si\">を通じて</span><rt>をつうじて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいこく\" data-defn=\"warning/advice\" data-hsk=\"\"><span class=\"si\">警告</span><rt>けいこく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そうしん\" data-defn=\"transmission/sending\" data-hsk=\"\"><span class=\"si\">送信</span><rt>そうしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 28.711,
+      "end": 39.935,
+      "duration": 11.224
+    },
+    {
+      "id": "story_4099_p2_c0",
+      "chunk_index": 4,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "Vaakは現在、東京エリアの数十店舗でこのソフトウェアをテストしています。",
+      "text_en": "Vaak is currently testing this software in dozens of stores in the Tokyo area.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"Vaak\" data-defn=\"Vaak (word)\" data-hsk=\"\"><span class=\"si\">Vaak</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんざい\" data-defn=\"now/current/present/present time/as of\" data-hsk=\"\"><span class=\"si\">現在</span><rt>げんざい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうきょう\" data-defn=\"Tokyo\" data-hsk=\"\"><span class=\"si\">東京</span><rt>とうきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えりあ\" data-defn=\"area\" data-hsk=\"\"><span class=\"si\">エリア</span><rt>えりあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すう\" data-defn=\"often/again and again/frequently/repeatedly\" data-hsk=\"\"><span class=\"si\">数</span><rt>すう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten; ten years of age\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てんぽ\" data-defn=\"shop/store\" data-hsk=\"\"><span class=\"si\">店舗</span><rt>てんぽ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そふとうぇあ\" data-defn=\"software\" data-hsk=\"\"><span class=\"si\">ソフトウェア</span><rt>そふとうぇあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てすと\" data-defn=\"examination/quiz/test; test/tryout/trial\" data-hsk=\"\"><span class=\"si\">テスト</span><rt>てすと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 39.935,
+      "end": 46.784,
+      "duration": 6.849
+    },
+    {
+      "id": "story_4099_p2_c1",
+      "chunk_index": 5,
+      "paragraph_index": 2,
+      "sentence_index": 1,
+      "text": "ITMediaによると、昨年12月12日に終了したテスト期間中に、この新しい盗難防止ソフトウェアは少なくとも7人の泥棒を特定し、盗難件数を75%減少させるのに貢献しました。",
+      "text_en": "Vaak is currently testing this software in dozens of stores in the Tokyo area.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ITMedia\" data-defn=\"ITMedia (word)\" data-hsk=\"\"><span class=\"si\">ITMedia</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"to be due to/to be caused by; to depend on/to turn on\" data-hsk=\"JLPT N5\"><span class=\"si\">よる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"さくねん\" data-defn=\"last year\" data-hsk=\"\"><span class=\"si\">昨年</span><rt>さくねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"12がつ\" data-defn=\"12月 (number / counter)\" data-hsk=\"\"><span class=\"si\">12月</span><rt>12がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"12にち\" data-defn=\"12日 (number / counter)\" data-hsk=\"\"><span class=\"si\">12日</span><rt>12にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅうりょう\" data-defn=\"end/close/termination\" data-hsk=\"\"><span class=\"si\">終了</span><rt>しゅうりょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てすと\" data-defn=\"examination/quiz/test; test/tryout/trial\" data-hsk=\"\"><span class=\"si\">テスト</span><rt>てすと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きかん\" data-defn=\"period/term/interval\" data-hsk=\"\"><span class=\"si\">期間</span><rt>きかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅう\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>ちゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あたらしい\" data-defn=\"new/novel/fresh/recent/latest/up-to-date/modern\" data-hsk=\"JLPT N5\"><span class=\"si\">新しい</span><rt>あたらしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうなん\" data-defn=\"theft/robbery\" data-hsk=\"\"><span class=\"si\">盗難</span><rt>とうなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぼうし\" data-defn=\"prevention/check\" data-hsk=\"\"><span class=\"si\">防止</span><rt>ぼうし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そふとうぇあ\" data-defn=\"software\" data-hsk=\"\"><span class=\"si\">ソフトウェア</span><rt>そふとうぇあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すくなくとも\" data-defn=\"at least\" data-hsk=\"\"><span class=\"si\">少なくとも</span><rt>すくなくとも</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"7にん\" data-defn=\"7人 (number / counter)\" data-hsk=\"\"><span class=\"si\">7人</span><rt>7にん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どろぼう\" data-defn=\"thief/burglar/robber; theft/burglary/robbery\" data-hsk=\"\"><span class=\"si\">泥棒</span><rt>どろぼう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とくてい\" data-defn=\"specific/particular/designated/special; specifying/designating/identifying/pinpointin\" data-hsk=\"\"><span class=\"si\">特定</span><rt>とくてい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうなん\" data-defn=\"theft/robbery\" data-hsk=\"\"><span class=\"si\">盗難</span><rt>とうなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けんすう\" data-defn=\"number of events (e.g. accidents, crimes, meetings, housing starts, hits on a web pag\" data-hsk=\"\"><span class=\"si\">件数</span><rt>けんすう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"75\" data-defn=\"75 (number / counter)\" data-hsk=\"\"><span class=\"si\">75</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"%\" data-defn=\"% (word)\" data-hsk=\"\"><span class=\"si\">%</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"decrease/reduction/decline\" data-hsk=\"\"><span class=\"si\">減少</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せる\" data-defn=\"to compete; to bid\" data-hsk=\"JLPT N5\"><span class=\"si\">せる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうけん\" data-defn=\"contribution (furthering a goal or cause)/services (to a cause)\" data-hsk=\"\"><span class=\"si\">貢献</span><rt>こうけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 46.784,
+      "end": 64.727,
+      "duration": 17.943
+    },
+    {
+      "id": "story_4099_p2_c2",
+      "chunk_index": 6,
+      "paragraph_index": 2,
+      "sentence_index": 2,
+      "text": "Vaakは現在、盗難防止に注力していますが、ソフトウェアの機能を強化する計画もあります。",
+      "text_en": "According to ITMedia, during the testing period that ended on December 12 of last year, this new theft prevention software helped identify at least seven thieves and reduced the number of thefts by 75%.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"Vaak\" data-defn=\"Vaak (word)\" data-hsk=\"\"><span class=\"si\">Vaak</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんざい\" data-defn=\"now/current/present/present time/as of\" data-hsk=\"\"><span class=\"si\">現在</span><rt>げんざい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうなん\" data-defn=\"theft/robbery\" data-hsk=\"\"><span class=\"si\">盗難</span><rt>とうなん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぼうし\" data-defn=\"prevention/check\" data-hsk=\"\"><span class=\"si\">防止</span><rt>ぼうし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうりょく\" data-defn=\"pouring one&#x27;s energy into/focusing one&#x27;s efforts on/concentrating on/committing onese\" data-hsk=\"\"><span class=\"si\">注力</span><rt>ちゅうりょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そふとうぇあ\" data-defn=\"software\" data-hsk=\"\"><span class=\"si\">ソフトウェア</span><rt>そふとうぇあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きのう\" data-defn=\"function/facility/faculty/feature\" data-hsk=\"\"><span class=\"si\">機能</span><rt>きのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょうか\" data-defn=\"strengthening/intensifying/reinforcement/enhancement/solidification\" data-hsk=\"\"><span class=\"si\">強化</span><rt>きょうか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいかく\" data-defn=\"plan/project/schedule/scheme/program/programme\" data-hsk=\"\"><span class=\"si\">計画</span><rt>けいかく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 64.727,
+      "end": 73.216,
+      "duration": 8.49
+    },
+    {
+      "id": "story_4099_p2_c3",
+      "chunk_index": 7,
+      "paragraph_index": 2,
+      "sentence_index": 3,
+      "text": "Vaakの創業者、田中亮はこう述べています。",
+      "text_en": "Although Vaak is currently focused on preventing theft, they also plan to enhance the software's functionality.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"Vaak\" data-defn=\"Vaak (word)\" data-hsk=\"\"><span class=\"si\">Vaak</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そうぎょう\" data-defn=\"establishment (of a business)/founding\" data-hsk=\"\"><span class=\"si\">創業</span><rt>そうぎょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃ\" data-defn=\"person\" data-hsk=\"\"><span class=\"si\">者</span><rt>しゃ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"たなか\" data-defn=\"たなか (word)\" data-hsk=\"\"><span class=\"si\">田中</span><rt>たなか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あきら\" data-defn=\"あきら (word)\" data-hsk=\"\"><span class=\"si\">亮</span><rt>あきら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こう\" data-defn=\"in this way/thus/such; uh...\" data-hsk=\"\"><span class=\"si\">こう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のべ\" data-defn=\"to state/to express/to mention (述べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">述べ</span><rt>のべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 73.216,
+      "end": 77.695,
+      "duration": 4.479
+    },
+    {
+      "id": "story_4099_p2_c4",
+      "chunk_index": 8,
+      "paragraph_index": 2,
+      "sentence_index": 4,
+      "text": "「私たちはまだこのソフトウェアの市場の可能性を探っており、会社の範囲を継続的に拡大していきたいと考えています。」",
+      "text_en": "Vaak's founder, Ryo Tanaka, stated, \"We are still exploring the full market potential of the software and hope to continuously expand the company's scope.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まだ\" data-defn=\"still/as yet/only; (not) yet\" data-hsk=\"\"><span class=\"si\">まだ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そふとうぇあ\" data-defn=\"software\" data-hsk=\"\"><span class=\"si\">ソフトウェア</span><rt>そふとうぇあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しじょう\" data-defn=\"(town) market/(street) market/marketplace\" data-hsk=\"\"><span class=\"si\">市場</span><rt>しじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かのう\" data-defn=\"possible/potential/practicable/feasible\" data-hsk=\"\"><span class=\"si\">可能</span><rt>かのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せい\" data-defn=\"one&#x27;s nature/one&#x27;s destiny; custom/tradition/habit/convention\" data-hsk=\"\"><span class=\"si\">性</span><rt>せい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さぐっ\" data-defn=\"to feel around for/to fumble for/to grope for/to search for/to look for; to investiga (探る)\" data-hsk=\"JLPT N5\"><span class=\"si\">探っ</span><rt>さぐっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かいしゃ\" data-defn=\"company/corporation; workplace\" data-hsk=\"JLPT N5\"><span class=\"si\">会社</span><rt>かいしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんい\" data-defn=\"extent/scope/sphere/range/span\" data-hsk=\"\"><span class=\"si\">範囲</span><rt>はんい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいぞく\" data-defn=\"continuation\" data-hsk=\"\"><span class=\"si\">継続</span><rt>けいぞく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくだい\" data-defn=\"magnification/enlargement/expansion/amplification\" data-hsk=\"\"><span class=\"si\">拡大</span><rt>かくだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"reverence/awe/fear (いく)\" data-hsk=\"JLPT N5\"><span class=\"si\">いき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たい\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 77.695,
+      "end": 87.721,
+      "duration": 10.026
+    }
+  ],
+  "total_chunks": 9,
+  "has_chunk_audio": true,
+  "audio_duration": 87.721
+}

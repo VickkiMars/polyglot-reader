@@ -1,0 +1,661 @@
+{
+  "id": 15094,
+  "title": "Cut cake",
+  "japanese_title": "ケーキを切る",
+  "level": "Beginner",
+  "hsk_tags": [
+    "HSK2"
+  ],
+  "slug": "cut-cake",
+  "audio_url": "/audio/japanese/15094_cut-cake.mp3",
+  "english_paragraphs": [
+    "Little Long is 7 years old this year, and his sister is 6. Today is their mom's birthday, and dad bought a big cake. When it was time to eat the cake, mom handed the knife to Little Long and said, \"Today you get to cut the cake, and you and your sister can each have a piece.\" Little Long was very happy; it was his first time cutting a cake. Mom then added, \"But you have to act like a gentleman.\" Little Long asked, \"Gentleman? What does a gentleman do?\" Mom replied, \"A gentleman gives the bigger piece to others and takes the smaller piece for himself.\" Little Long thought for a moment and said to his sister, \"Sister, why don't you cut the cake today? You should act like a gentleman.\""
+  ],
+  "english_full": "Little Long is 7 years old this year, and his sister is 6. Today is their mom's birthday, and dad bought a big cake. When it was time to eat the cake, mom handed the knife to Little Long and said, \"Today you get to cut the cake, and you and your sister can each have a piece.\" Little Long was very happy; it was his first time cutting a cake. Mom then added, \"But you have to act like a gentleman.\" Little Long asked, \"Gentleman? What does a gentleman do?\" Mom replied, \"A gentleman gives the bigger piece to others and takes the smaller piece for himself.\" Little Long thought for a moment and said to his sister, \"Sister, why don't you cut the cake today? You should act like a gentleman.\"",
+  "japanese_paragraphs": [
+    "小龍は今年7歳で、妹は6歳です。今日はお母さんの誕生日で、お父さんが大きなケーキを買ってきました。ケーキを食べる時間になると、お母さんは小龍にナイフを渡して、「今日はあなたがケーキを切って、あなたと妹がそれぞれ一切れずつ食べられるわよ」と言いました。小龍はとても嬉しかったです。これは彼にとって初めてのケーキを切る体験でした。お母さんは続けて、「でも、紳士のように振る舞わなければならないわよ」と言いました。小龍は「紳士？紳士は何をするの？」と尋ねました。お母さんは「紳士は大きい方の切れを他の人にあげて、自分は小さい方を食べるのよ」と答えました。小龍は少し考えてから妹に言いました。「妹よ、今日はあなたがケーキを切ったらどう？あなたも紳士のように振る舞ってね。」"
+  ],
+  "reading_paragraphs": [
+    "しょうろんはことし7さいで、いもうとは6さいです。きょうはおかあさんのたんじょうびで、おとうさんがおおきなケーキをかってきました。ケーキをたべるじかんになると、おかあさんはしょうろんにないふをわたして、「きょうはあなたがケーキをきって、あなたといもうとがそれぞれいっきれずつたべられるわよ」といいました。しょうろんはとても嬉しかったです。これはかれにとってはじめてのケーキをきるたいけんでした。おかあさんはつづけて、「でも、しんしのようにふるまわなければならないわよ」といいました。しょうろんは「しんし？しんしはなにをするの？」とたずねました。おかあさんは「しんしはおおきいほうのきれをほかのひとにあげて、じぶんはちいさいほうをたべるのよ」とこたえました。しょうろんはすこしかんがえてからいもうとにいいました。「いもうとよ、きょうはあなたがケーキをきったらどう？あなたもしんしのようにふるまってね。」"
+  ],
+  "vocabulary": [
+    {
+      "word": "小",
+      "reading": "しょう",
+      "definition": "smallness/small item; short month (i.e. having fewer than 31 days)",
+      "jlpt": "-"
+    },
+    {
+      "word": "龍",
+      "reading": "りゅう",
+      "definition": "dragon (esp. a Chinese dragon); naga/semi-divine human-cobra chimera in Hindu and Bud",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "今年",
+      "reading": "ことし",
+      "definition": "this year",
+      "jlpt": "-"
+    },
+    {
+      "word": "7歳",
+      "reading": "7とし",
+      "definition": "7歳 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "妹",
+      "reading": "いもうと",
+      "definition": "younger sister",
+      "jlpt": "N5"
+    },
+    {
+      "word": "6歳",
+      "reading": "6とし",
+      "definition": "6歳 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "今日",
+      "reading": "きょう",
+      "definition": "today/this day; these days/recently/nowadays",
+      "jlpt": "N5"
+    },
+    {
+      "word": "お母さん",
+      "reading": "おかあさん",
+      "definition": "mother/mom/mum/ma; wife",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "誕生",
+      "reading": "たんじょう",
+      "definition": "birth/creation/formation",
+      "jlpt": "-"
+    },
+    {
+      "word": "日",
+      "reading": "び",
+      "definition": "day / date",
+      "jlpt": "N5"
+    },
+    {
+      "word": "お父さん",
+      "reading": "おとうさん",
+      "definition": "father/dad/papa/pa/pop/daddy/dada; husband",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "大きな",
+      "reading": "おおきな",
+      "definition": "big/large/great",
+      "jlpt": "-"
+    },
+    {
+      "word": "ケーキ",
+      "reading": "けーき",
+      "definition": "cake",
+      "jlpt": "N5"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "買っ",
+      "reading": "かっ",
+      "definition": "to buy/to purchase; to value/to have a high opinion (買う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "き",
+      "reading": "き",
+      "definition": "to come (stem of くる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "食べる",
+      "reading": "たべる",
+      "definition": "to eat; to live on (e.g. a salary)/to live off/to subsist on",
+      "jlpt": "N5"
+    },
+    {
+      "word": "時間",
+      "reading": "じかん",
+      "definition": "time; hour",
+      "jlpt": "N5"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なる",
+      "reading": "なる",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ナイフ",
+      "reading": "ないふ",
+      "definition": "knife",
+      "jlpt": "-"
+    },
+    {
+      "word": "渡し",
+      "reading": "わたし",
+      "definition": "to ferry across (e.g. a river)/to carry across/to traverse; to lay across/to build ac (渡す)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "あなた",
+      "reading": "あなた",
+      "definition": "you; dear/honey",
+      "jlpt": "-"
+    },
+    {
+      "word": "切っ",
+      "reading": "きっ",
+      "definition": "to cut/to cut through/to perform (surgery); to sever (connections, ties) (切る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "それぞれ",
+      "reading": "それぞれ",
+      "definition": "each/respectively",
+      "jlpt": "-"
+    },
+    {
+      "word": "一",
+      "reading": "いち",
+      "definition": "one; best",
+      "jlpt": "-"
+    },
+    {
+      "word": "切れ",
+      "reading": "きれ",
+      "definition": "piece/slice/strip/scrap; cloth",
+      "jlpt": "-"
+    },
+    {
+      "word": "ずつ",
+      "reading": "ずつ",
+      "definition": "apiece/each; at a time/piecemeal",
+      "jlpt": "-"
+    },
+    {
+      "word": "食べ",
+      "reading": "たべ",
+      "definition": "to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "られる",
+      "reading": "られる",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form",
+      "jlpt": "N5"
+    },
+    {
+      "word": "わ",
+      "reading": "わ",
+      "definition": "I/me; oneself",
+      "jlpt": "-"
+    },
+    {
+      "word": "よ",
+      "reading": "よ",
+      "definition": "sentence-ending particle (emphasis / you know)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "言い",
+      "reading": "いい",
+      "definition": "to say/to utter/to declare; to name/to call (言う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "とても",
+      "reading": "とても",
+      "definition": "very/awfully/exceedingly; (not) at all/by no means/simply (cannot)",
+      "jlpt": "-"
+    },
+    {
+      "word": "嬉しかっ",
+      "reading": "うれしかっ",
+      "definition": "happy/glad/pleased/delighted/overjoyed; joyful/delightful/gratifying/pleasant (嬉しい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "これ",
+      "reading": "これ",
+      "definition": "this/this one; this person",
+      "jlpt": "-"
+    },
+    {
+      "word": "彼",
+      "reading": "かれ",
+      "definition": "that/that thing; that person",
+      "jlpt": "-"
+    },
+    {
+      "word": "にとって",
+      "reading": "にとって",
+      "definition": "to/for/from the standpoint of/as far as ... is concerned",
+      "jlpt": "-"
+    },
+    {
+      "word": "初めて",
+      "reading": "はじめて",
+      "definition": "for the first time; only after ... is it .../only when ... do you ...",
+      "jlpt": "-"
+    },
+    {
+      "word": "切る",
+      "reading": "きる",
+      "definition": "to cut/to cut through/to perform (surgery); to sever (connections, ties)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "体験",
+      "reading": "たいけん",
+      "definition": "(practical) experience/personal experience/hands-on experience/first-hand experience",
+      "jlpt": "-"
+    },
+    {
+      "word": "でした",
+      "reading": "でした",
+      "definition": "was / were (past polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "続け",
+      "reading": "つづけ",
+      "definition": "to continue/to keep up/to keep on (続ける)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "でも",
+      "reading": "でも",
+      "definition": "even / or something / but",
+      "jlpt": "N5"
+    },
+    {
+      "word": "紳士",
+      "reading": "しんし",
+      "definition": "gentleman",
+      "jlpt": "N4"
+    },
+    {
+      "word": "よう",
+      "reading": "よう",
+      "definition": "like / in the manner of",
+      "jlpt": "N4"
+    },
+    {
+      "word": "振る舞わ",
+      "reading": "ふるまわ",
+      "definition": "to behave/to conduct oneself; to entertain/to treat someone (to a drink)/to make tea  (振る舞う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なけれ",
+      "reading": "なけれ",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ば",
+      "reading": "ば",
+      "definition": "if (conditional)",
+      "jlpt": "N4"
+    },
+    {
+      "word": "なら",
+      "reading": "なら",
+      "definition": "if / in case",
+      "jlpt": "N4"
+    },
+    {
+      "word": "ない",
+      "reading": "ない",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "何",
+      "reading": "なに",
+      "definition": "what; you-know-what/that thing",
+      "jlpt": "-"
+    },
+    {
+      "word": "する",
+      "reading": "する",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "尋ね",
+      "reading": "たずね",
+      "definition": "to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "大きい",
+      "reading": "おおきい",
+      "definition": "big/large/great; loud",
+      "jlpt": "N5"
+    },
+    {
+      "word": "方",
+      "reading": "ほう",
+      "definition": "direction/way; person/lady/gentleman",
+      "jlpt": "-"
+    },
+    {
+      "word": "他",
+      "reading": "た",
+      "definition": "other (place, thing, person)/the rest; outside/beyond",
+      "jlpt": "-"
+    },
+    {
+      "word": "人",
+      "reading": "ひと",
+      "definition": "person / people (counter)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あげ",
+      "reading": "あげ",
+      "definition": "to raise/to elevate; to do up (one's hair) (あげる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "自分",
+      "reading": "じぶん",
+      "definition": "oneself",
+      "jlpt": "N5"
+    },
+    {
+      "word": "小さい",
+      "reading": "ちいさい",
+      "definition": "small/little/tiny; slight/below average (in degree, amount, etc.)/minor/small",
+      "jlpt": "N5"
+    },
+    {
+      "word": "答え",
+      "reading": "こたえ",
+      "definition": "to answer/to reply (答える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "少し",
+      "reading": "すこし",
+      "definition": "small quantity/little/few/something; little while",
+      "jlpt": "-"
+    },
+    {
+      "word": "考え",
+      "reading": "かんがえ",
+      "definition": "to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たら",
+      "reading": "たら",
+      "definition": "if / when (conditional)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "どう",
+      "reading": "どう",
+      "definition": "how/in what way/how about",
+      "jlpt": "-"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "振る舞っ",
+      "reading": "ふるまっ",
+      "definition": "to behave/to conduct oneself; to entertain/to treat someone (to a drink)/to make tea  (振る舞う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ね",
+      "reading": "ね",
+      "definition": "sentence-ending particle (isn't it? / right?)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゅう\" data-defn=\"dragon (esp. a Chinese dragon); naga/semi-divine human-cobra chimera in Hindu and Bud\" data-hsk=\"\"><span class=\"si\">龍</span><rt>りゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ことし\" data-defn=\"this year\" data-hsk=\"\"><span class=\"si\">今年</span><rt>ことし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"7とし\" data-defn=\"7歳 (number / counter)\" data-hsk=\"\"><span class=\"si\">7歳</span><rt>7とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"6とし\" data-defn=\"6歳 (number / counter)\" data-hsk=\"\"><span class=\"si\">6歳</span><rt>6とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たんじょう\" data-defn=\"birth/creation/formation\" data-hsk=\"\"><span class=\"si\">誕生</span><rt>たんじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"び\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>び</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおきな\" data-defn=\"big/large/great\" data-hsk=\"\"><span class=\"si\">大きな</span><rt>おおきな</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"JLPT N5\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かっ\" data-defn=\"to buy/to purchase; to value/to have a high opinion (買う)\" data-hsk=\"JLPT N5\"><span class=\"si\">買っ</span><rt>かっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (stem of くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">き</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"JLPT N5\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべる\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on\" data-hsk=\"JLPT N5\"><span class=\"si\">食べる</span><rt>たべる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じかん\" data-defn=\"time; hour\" data-hsk=\"JLPT N5\"><span class=\"si\">時間</span><rt>じかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be\" data-hsk=\"JLPT N5\"><span class=\"si\">なる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゅう\" data-defn=\"dragon (esp. a Chinese dragon); naga/semi-divine human-cobra chimera in Hindu and Bud\" data-hsk=\"\"><span class=\"si\">龍</span><rt>りゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ないふ\" data-defn=\"knife\" data-hsk=\"\"><span class=\"si\">ナイフ</span><rt>ないふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"to ferry across (e.g. a river)/to carry across/to traverse; to lay across/to build ac (渡す)\" data-hsk=\"JLPT N5\"><span class=\"si\">渡し</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"JLPT N5\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きっ\" data-defn=\"to cut/to cut through/to perform (surgery); to sever (connections, ties) (切る)\" data-hsk=\"JLPT N5\"><span class=\"si\">切っ</span><rt>きっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"それぞれ\" data-defn=\"each/respectively\" data-hsk=\"\"><span class=\"si\">それぞれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きれ\" data-defn=\"piece/slice/strip/scrap; cloth\" data-hsk=\"\"><span class=\"si\">切れ</span><rt>きれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ずつ\" data-defn=\"apiece/each; at a time/piecemeal\" data-hsk=\"\"><span class=\"si\">ずつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"られる\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form\" data-hsk=\"JLPT N5\"><span class=\"si\">られる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わ\" data-defn=\"I/me; oneself\" data-hsk=\"\"><span class=\"si\">わ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゅう\" data-defn=\"dragon (esp. a Chinese dragon); naga/semi-divine human-cobra chimera in Hindu and Bud\" data-hsk=\"\"><span class=\"si\">龍</span><rt>りゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うれしかっ\" data-defn=\"happy/glad/pleased/delighted/overjoyed; joyful/delightful/gratifying/pleasant (嬉しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">嬉しかっ</span><rt>うれしかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にとって\" data-defn=\"to/for/from the standpoint of/as far as ... is concerned\" data-hsk=\"\"><span class=\"si\">にとって</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじめて\" data-defn=\"for the first time; only after ... is it .../only when ... do you ...\" data-hsk=\"\"><span class=\"si\">初めて</span><rt>はじめて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"JLPT N5\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きる\" data-defn=\"to cut/to cut through/to perform (surgery); to sever (connections, ties)\" data-hsk=\"JLPT N5\"><span class=\"si\">切る</span><rt>きる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいけん\" data-defn=\"(practical) experience/personal experience/hands-on experience/first-hand experience\" data-hsk=\"\"><span class=\"si\">体験</span><rt>たいけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でした\" data-defn=\"was / were (past polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でした</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つづけ\" data-defn=\"to continue/to keep up/to keep on (続ける)\" data-hsk=\"JLPT N5\"><span class=\"si\">続け</span><rt>つづけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でも\" data-defn=\"even / or something / but\" data-hsk=\"JLPT N5\"><span class=\"si\">でも</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しんし\" data-defn=\"gentleman\" data-hsk=\"JLPT N4\"><span class=\"si\">紳士</span><rt>しんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふるまわ\" data-defn=\"to behave/to conduct oneself; to entertain/to treat someone (to a drink)/to make tea  (振る舞う)\" data-hsk=\"JLPT N5\"><span class=\"si\">振る舞わ</span><rt>ふるまわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なけれ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なけれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ば\" data-defn=\"if (conditional)\" data-hsk=\"JLPT N4\"><span class=\"si\">ば</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なら\" data-defn=\"if / in case\" data-hsk=\"JLPT N4\"><span class=\"si\">なら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わ\" data-defn=\"I/me; oneself\" data-hsk=\"\"><span class=\"si\">わ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゅう\" data-defn=\"dragon (esp. a Chinese dragon); naga/semi-divine human-cobra chimera in Hindu and Bud\" data-hsk=\"\"><span class=\"si\">龍</span><rt>りゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんし\" data-defn=\"gentleman\" data-hsk=\"JLPT N4\"><span class=\"si\">紳士</span><rt>しんし</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"しんし\" data-defn=\"gentleman\" data-hsk=\"JLPT N4\"><span class=\"si\">紳士</span><rt>しんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんし\" data-defn=\"gentleman\" data-hsk=\"JLPT N4\"><span class=\"si\">紳士</span><rt>しんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおきい\" data-defn=\"big/large/great; loud\" data-hsk=\"JLPT N5\"><span class=\"si\">大きい</span><rt>おおきい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きれ\" data-defn=\"piece/slice/strip/scrap; cloth\" data-hsk=\"\"><span class=\"si\">切れ</span><rt>きれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>た</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひと\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>ひと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あげ\" data-defn=\"to raise/to elevate; to do up (one&#x27;s hair) (あげる)\" data-hsk=\"JLPT N5\"><span class=\"si\">あげ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"oneself\" data-hsk=\"JLPT N5\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちいさい\" data-defn=\"small/little/tiny; slight/below average (in degree, amount, etc.)/minor/small\" data-hsk=\"JLPT N5\"><span class=\"si\">小さい</span><rt>ちいさい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべる\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on\" data-hsk=\"JLPT N5\"><span class=\"si\">食べる</span><rt>たべる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゅう\" data-defn=\"dragon (esp. a Chinese dragon); naga/semi-divine human-cobra chimera in Hindu and Bud\" data-hsk=\"\"><span class=\"si\">龍</span><rt>りゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すこし\" data-defn=\"small quantity/little/few/something; little while\" data-hsk=\"\"><span class=\"si\">少し</span><rt>すこし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"JLPT N5\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きっ\" data-defn=\"to cut/to cut through/to perform (surgery); to sever (connections, ties) (切る)\" data-hsk=\"JLPT N5\"><span class=\"si\">切っ</span><rt>きっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たら\" data-defn=\"if / when (conditional)\" data-hsk=\"JLPT N5\"><span class=\"si\">たら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんし\" data-defn=\"gentleman\" data-hsk=\"JLPT N4\"><span class=\"si\">紳士</span><rt>しんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふるまっ\" data-defn=\"to behave/to conduct oneself; to entertain/to treat someone (to a drink)/to make tea  (振る舞う)\" data-hsk=\"JLPT N5\"><span class=\"si\">振る舞っ</span><rt>ふるまっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>"
+  ],
+  "chunks": [
+    {
+      "id": "story_15094_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "小龍は今年7歳で、妹は6歳です。",
+      "text_en": "Little Long is 7 years old this year, and his sister is 6.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゅう\" data-defn=\"dragon (esp. a Chinese dragon); naga/semi-divine human-cobra chimera in Hindu and Bud\" data-hsk=\"\"><span class=\"si\">龍</span><rt>りゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ことし\" data-defn=\"this year\" data-hsk=\"\"><span class=\"si\">今年</span><rt>ことし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"7とし\" data-defn=\"7歳 (number / counter)\" data-hsk=\"\"><span class=\"si\">7歳</span><rt>7とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"6とし\" data-defn=\"6歳 (number / counter)\" data-hsk=\"\"><span class=\"si\">6歳</span><rt>6とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 4.738,
+      "duration": 4.638
+    },
+    {
+      "id": "story_15094_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "今日はお母さんの誕生日で、お父さんが大きなケーキを買ってきました。",
+      "text_en": "Little Long is 7 years old this year, and his sister is 6.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たんじょう\" data-defn=\"birth/creation/formation\" data-hsk=\"\"><span class=\"si\">誕生</span><rt>たんじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"び\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>び</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおきな\" data-defn=\"big/large/great\" data-hsk=\"\"><span class=\"si\">大きな</span><rt>おおきな</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かっ\" data-defn=\"to buy/to purchase; to value/to have a high opinion (買う)\" data-hsk=\"JLPT N5\"><span class=\"si\">買っ</span><rt>かっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (stem of くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">き</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 4.688,
+      "end": 10.794,
+      "duration": 6.107
+    },
+    {
+      "id": "story_15094_p0_c2",
+      "chunk_index": 2,
+      "paragraph_index": 0,
+      "sentence_index": 2,
+      "text": "ケーキを食べる時間になると、お母さんは小龍にナイフを渡して、「今日はあなたがケーキを切って、あなたと妹がそれぞれ一切れずつ食べられるわよ」と言いました。",
+      "text_en": "Today is their mom's birthday, and dad bought a big cake.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべる\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on\" data-hsk=\"JLPT N5\"><span class=\"si\">食べる</span><rt>たべる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じかん\" data-defn=\"time; hour\" data-hsk=\"JLPT N5\"><span class=\"si\">時間</span><rt>じかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be\" data-hsk=\"JLPT N5\"><span class=\"si\">なる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゅう\" data-defn=\"dragon (esp. a Chinese dragon); naga/semi-divine human-cobra chimera in Hindu and Bud\" data-hsk=\"\"><span class=\"si\">龍</span><rt>りゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ないふ\" data-defn=\"knife\" data-hsk=\"\"><span class=\"si\">ナイフ</span><rt>ないふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"to ferry across (e.g. a river)/to carry across/to traverse; to lay across/to build ac (渡す)\" data-hsk=\"JLPT N5\"><span class=\"si\">渡し</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きっ\" data-defn=\"to cut/to cut through/to perform (surgery); to sever (connections, ties) (切る)\" data-hsk=\"JLPT N5\"><span class=\"si\">切っ</span><rt>きっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"それぞれ\" data-defn=\"each/respectively\" data-hsk=\"\"><span class=\"si\">それぞれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きれ\" data-defn=\"piece/slice/strip/scrap; cloth\" data-hsk=\"\"><span class=\"si\">切れ</span><rt>きれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ずつ\" data-defn=\"apiece/each; at a time/piecemeal\" data-hsk=\"\"><span class=\"si\">ずつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"られる\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form\" data-hsk=\"JLPT N5\"><span class=\"si\">られる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わ\" data-defn=\"I/me; oneself\" data-hsk=\"\"><span class=\"si\">わ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 10.794,
+      "end": 24.128,
+      "duration": 13.333
+    },
+    {
+      "id": "story_15094_p0_c3",
+      "chunk_index": 3,
+      "paragraph_index": 0,
+      "sentence_index": 3,
+      "text": "小龍はとても嬉しかったです。",
+      "text_en": "Today is their mom's birthday, and dad bought a big cake.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゅう\" data-defn=\"dragon (esp. a Chinese dragon); naga/semi-divine human-cobra chimera in Hindu and Bud\" data-hsk=\"\"><span class=\"si\">龍</span><rt>りゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うれしかっ\" data-defn=\"happy/glad/pleased/delighted/overjoyed; joyful/delightful/gratifying/pleasant (嬉しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">嬉しかっ</span><rt>うれしかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 24.128,
+      "end": 27.305,
+      "duration": 3.177
+    },
+    {
+      "id": "story_15094_p0_c4",
+      "chunk_index": 4,
+      "paragraph_index": 0,
+      "sentence_index": 4,
+      "text": "これは彼にとって初めてのケーキを切る体験でした。",
+      "text_en": "When it was time to eat the cake, mom handed the knife to Little Long and said, \"Today you get to cut the cake, and you and your sister can each have a piece.\" Little Long was very happy; it was his first time cutting a cake.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にとって\" data-defn=\"to/for/from the standpoint of/as far as ... is concerned\" data-hsk=\"\"><span class=\"si\">にとって</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじめて\" data-defn=\"for the first time; only after ... is it .../only when ... do you ...\" data-hsk=\"\"><span class=\"si\">初めて</span><rt>はじめて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きる\" data-defn=\"to cut/to cut through/to perform (surgery); to sever (connections, ties)\" data-hsk=\"JLPT N5\"><span class=\"si\">切る</span><rt>きる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいけん\" data-defn=\"(practical) experience/personal experience/hands-on experience/first-hand experience\" data-hsk=\"\"><span class=\"si\">体験</span><rt>たいけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でした\" data-defn=\"was / were (past polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でした</span><rt></rt></ruby>。",
+      "start": 27.305,
+      "end": 32.005,
+      "duration": 4.701
+    },
+    {
+      "id": "story_15094_p0_c5",
+      "chunk_index": 5,
+      "paragraph_index": 0,
+      "sentence_index": 5,
+      "text": "お母さんは続けて、「でも、紳士のように振る舞わなければならないわよ」と言いました。",
+      "text_en": "When it was time to eat the cake, mom handed the knife to Little Long and said, \"Today you get to cut the cake, and you and your sister can each have a piece.\" Little Long was very happy; it was his first time cutting a cake.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つづけ\" data-defn=\"to continue/to keep up/to keep on (続ける)\" data-hsk=\"JLPT N5\"><span class=\"si\">続け</span><rt>つづけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でも\" data-defn=\"even / or something / but\" data-hsk=\"JLPT N5\"><span class=\"si\">でも</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しんし\" data-defn=\"gentleman\" data-hsk=\"\"><span class=\"si\">紳士</span><rt>しんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふるまわ\" data-defn=\"to behave/to conduct oneself; to entertain/to treat someone (to a drink)/to make tea  (振る舞う)\" data-hsk=\"JLPT N5\"><span class=\"si\">振る舞わ</span><rt>ふるまわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なけれ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なけれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ば\" data-defn=\"if (conditional)\" data-hsk=\"JLPT N4\"><span class=\"si\">ば</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なら\" data-defn=\"if / in case\" data-hsk=\"JLPT N4\"><span class=\"si\">なら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わ\" data-defn=\"I/me; oneself\" data-hsk=\"\"><span class=\"si\">わ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 32.005,
+      "end": 39.414,
+      "duration": 7.409
+    },
+    {
+      "id": "story_15094_p0_c6",
+      "chunk_index": 6,
+      "paragraph_index": 0,
+      "sentence_index": 6,
+      "text": "小龍は「紳士？",
+      "text_en": "Mom then added, \"But you have to act like a gentleman.\" Little Long asked, \"Gentleman?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゅう\" data-defn=\"dragon (esp. a Chinese dragon); naga/semi-divine human-cobra chimera in Hindu and Bud\" data-hsk=\"\"><span class=\"si\">龍</span><rt>りゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんし\" data-defn=\"gentleman\" data-hsk=\"\"><span class=\"si\">紳士</span><rt>しんし</rt></ruby>？",
+      "start": 39.414,
+      "end": 41.953,
+      "duration": 2.539
+    },
+    {
+      "id": "story_15094_p0_c7",
+      "chunk_index": 7,
+      "paragraph_index": 0,
+      "sentence_index": 7,
+      "text": "紳士は何をするの？」と尋ねました。",
+      "text_en": "Mom then added, \"But you have to act like a gentleman.\" Little Long asked, \"Gentleman?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"しんし\" data-defn=\"gentleman\" data-hsk=\"\"><span class=\"si\">紳士</span><rt>しんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 41.953,
+      "end": 45.495,
+      "duration": 3.542
+    },
+    {
+      "id": "story_15094_p0_c8",
+      "chunk_index": 8,
+      "paragraph_index": 0,
+      "sentence_index": 8,
+      "text": "お母さんは「紳士は大きい方の切れを他の人にあげて、自分は小さい方を食べるのよ」と答えました。",
+      "text_en": "What does a gentleman do?\" Mom replied, \"A gentleman gives the bigger piece to others and takes the smaller piece for himself.\" Little Long thought for a moment and said to his sister, \"Sister, why don't you cut the cake today?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんし\" data-defn=\"gentleman\" data-hsk=\"\"><span class=\"si\">紳士</span><rt>しんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおきい\" data-defn=\"big/large/great; loud\" data-hsk=\"JLPT N5\"><span class=\"si\">大きい</span><rt>おおきい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きれ\" data-defn=\"piece/slice/strip/scrap; cloth\" data-hsk=\"\"><span class=\"si\">切れ</span><rt>きれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>た</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひと\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>ひと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あげ\" data-defn=\"to raise/to elevate; to do up (one&#x27;s hair) (あげる)\" data-hsk=\"JLPT N5\"><span class=\"si\">あげ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちいさい\" data-defn=\"small/little/tiny; slight/below average (in degree, amount, etc.)/minor/small\" data-hsk=\"JLPT N5\"><span class=\"si\">小さい</span><rt>ちいさい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべる\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on\" data-hsk=\"JLPT N5\"><span class=\"si\">食べる</span><rt>たべる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 45.495,
+      "end": 54.609,
+      "duration": 9.115
+    },
+    {
+      "id": "story_15094_p0_c9",
+      "chunk_index": 9,
+      "paragraph_index": 0,
+      "sentence_index": 9,
+      "text": "小龍は少し考えてから妹に言いました。",
+      "text_en": "What does a gentleman do?\" Mom replied, \"A gentleman gives the bigger piece to others and takes the smaller piece for himself.\" Little Long thought for a moment and said to his sister, \"Sister, why don't you cut the cake today?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"smallness/small item; short month (i.e. having fewer than 31 days)\" data-hsk=\"\"><span class=\"si\">小</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゅう\" data-defn=\"dragon (esp. a Chinese dragon); naga/semi-divine human-cobra chimera in Hindu and Bud\" data-hsk=\"\"><span class=\"si\">龍</span><rt>りゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すこし\" data-defn=\"small quantity/little/few/something; little while\" data-hsk=\"\"><span class=\"si\">少し</span><rt>すこし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 54.609,
+      "end": 58.906,
+      "duration": 4.297
+    },
+    {
+      "id": "story_15094_p0_c10",
+      "chunk_index": 10,
+      "paragraph_index": 0,
+      "sentence_index": 10,
+      "text": "「妹よ、今日はあなたがケーキを切ったらどう？",
+      "text_en": "You should act like a gentleman.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きっ\" data-defn=\"to cut/to cut through/to perform (surgery); to sever (connections, ties) (切る)\" data-hsk=\"JLPT N5\"><span class=\"si\">切っ</span><rt>きっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たら\" data-defn=\"if / when (conditional)\" data-hsk=\"JLPT N5\"><span class=\"si\">たら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby>？",
+      "start": 58.906,
+      "end": 63.477,
+      "duration": 4.57
+    },
+    {
+      "id": "story_15094_p0_c11",
+      "chunk_index": 11,
+      "paragraph_index": 0,
+      "sentence_index": 11,
+      "text": "あなたも紳士のように振る舞ってね。」",
+      "text_en": "You should act like a gentleman.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんし\" data-defn=\"gentleman\" data-hsk=\"\"><span class=\"si\">紳士</span><rt>しんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふるまっ\" data-defn=\"to behave/to conduct oneself; to entertain/to treat someone (to a drink)/to make tea  (振る舞う)\" data-hsk=\"JLPT N5\"><span class=\"si\">振る舞っ</span><rt>ふるまっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 63.477,
+      "end": 66.836,
+      "duration": 3.359
+    }
+  ],
+  "total_chunks": 12,
+  "has_chunk_audio": true,
+  "audio_duration": 66.836
+}

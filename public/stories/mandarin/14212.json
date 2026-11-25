@@ -1,0 +1,902 @@
+{
+  "id": 14212,
+  "title": "Hot! Hot! Hot!",
+  "slug": "hot-hot-hot",
+  "url": "/story/hot-hot-hot",
+  "date": "2022-09-11T20:39:00",
+  "level": "Advanced",
+  "categories": [
+    "Advanced"
+  ],
+  "tags": [
+    "News",
+    "HSK6"
+  ],
+  "hsk_tags": [
+    "HSK6"
+  ],
+  "audio_url": "/audio/mandarin/14212_hot-hot-hot.mp3",
+  "original_audio_url": "https://traffic.libsyn.com/secure/learnchinese/6112.mp3",
+  "simplified_paragraphs": [
+    "今年进入六月以来，全球多个国家和地区都遭遇了极端高温天气，导致缺水、停电、汽车自燃、森林火灾事故上升等。",
+    "近期中国多地也都出现了热射病的病例。热射病是最危险最严重的中暑，患者体温严重升高达到四十多摄氏度，会导致神经系统、肌肉组织、凝血功能、肝肾功能、呼吸功能、心血管功能等全身性问题，有很高的病死率。",
+    "气候专家表示，长时间的高温对电力保障、公共生产活动和身体健康都会造成一定影响，大家应当尽量避免在高温时段进行户外活动，高温下工作的人员应当缩短连续工作时间。在高温高湿环境中，如果出现心跳加速、头晕、头痛、呼吸不畅等中暑症状，要尽快转移至阴凉、通风处休息。",
+    "近些年全球气候出现极端天气的次数越来越多。北极冰川融化、厄尔尼诺等现象的出现都与全球变暖因素有关。数据显示，最近50年全球变暖正以前所未有的速度发生。"
+  ],
+  "traditional_paragraphs": [
+    "今年進入六月以來，全球多個國家和地區都遭遇了極端高溫天氣，導致缺水、停電、汽車自燃、森林火災事故上升等。",
+    "近期中國多地也都出現了熱射病的病例。熱射病是最危險最嚴重的中暑，患者體溫嚴重升高達到四十多攝氏度，會導致神經系統、肌肉組織、凝血功能、肝腎功能、呼吸功能、心血管功能等全身性問題，有很高的病死率。",
+    "氣候專家表示，長時間的高溫對電力保障、公共生產活動和身體健康都會造成一定影響，大家應當儘量避免在高溫時段進行戶外活動，高溫下工作的人員應當縮短連續工作時間。在高溫高濕環境中，如果出現心跳加速、頭暈、頭痛、呼吸不暢等中暑症狀，要儘快轉移至陰涼、通風處休息。",
+    "近些年全球氣候出現極端天氣的次數越來越多。北極冰川融化、厄爾尼諾等現象的出現都與全球變暖因素有關。數據顯示，最近50年全球變暖正以前所未有的速度發生。"
+  ],
+  "pinyin_paragraphs": [
+    "jīn nián jìn rù Liù yuè yǐ lái， quán qiú duō gè guó jiā hé dì qū dōu zāo yù le jí duān gāo wēn tiān qì， dǎo zhì quē shuǐ、 tíng diàn、 qì chē zì rán、 sēn lín huǒ zāi shì gù shàng shēng děng。",
+    "jìn qī Zhōng guó duō dì yě dōu chū xiàn le rè shè bìng de bìng lì。 rè shè bìng shì zuì wēi xiǎn zuì yán zhòng de zhòng shǔ， huàn zhě tǐ wēn yán zhòng shēng gāo dá dào sì shí duō Shè shì dù， huì dǎo zhì shén jīng xì tǒng、 jī ròu zǔ zhī、 níng xuè gōng néng、 gān shèn gōng néng、 hū xī gōng néng、 xīn xuè guǎn gōng néng děng quán shēn xìng wèn tí， yǒu hěn gāo de bìng sǐ lǜ。",
+    "qì hòu zhuān jiā biǎo shì， cháng shí jiān de gāo wēn duì diàn lì bǎo zhàng、 gōng gòng shēng chǎn huó dòng hé shēn tǐ jiàn kāng dōu huì zào chéng yī dìng yǐng xiǎng， dà jiā yīng dāng jǐn liàng bì miǎn zài gāo wēn shí duàn jìn xíng hù wài huó dòng， gāo wēn xià gōng zuò de rén yuán yīng dāng suō duǎn lián xù gōng zuò shí jiān。 zài gāo wēn gāo shī huán jìng zhōng， rú guǒ chū xiàn xīn tiào jiā sù、 tóu yūn、 tóu tòng、 hū xī bù chàng děng zhòng shǔ zhèng zhuàng， yào jǐn kuài zhuǎn yí zhì yīn liáng、 tōng fēng chù xiū xi。",
+    "jìn xiē nián quán qiú qì hòu chū xiàn jí duān tiān qì de cì shù yuè lái yuè duō。 běi jí bīng chuān róng huà、 è ěr ní nuò děng xiàn xiàng de chū xiàn dōu yǔ quán qiú biàn nuǎn yīn sù yǒu guān。 shù jù xiǎn shì， zuì jìn 50 nián quán qiú biàn nuǎn zhèng yǐ qián suǒ wèi yǒu de sù dù fā shēng。"
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"jīn nián\" data-defn=\"this year\" data-hsk=\"HSK 1\"><span class=\"si\">今年</span><span class=\"tr\">今年</span><rt>jīn nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn rù\" data-defn=\"to enter / to join / to go into\" data-hsk=\"HSK 4\"><span class=\"si\">进入</span><span class=\"tr\">進入</span><rt>jìn rù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Liù yuè\" data-defn=\"June / sixth month (of the lunar year)\" data-hsk=\"\"><span class=\"si\">六月</span><span class=\"tr\">六月</span><rt>Liù yuè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐ lái\" data-defn=\"since (used after a specified time or event)\" data-hsk=\"HSK 5\"><span class=\"si\">以来</span><span class=\"tr\">以來</span><rt>yǐ lái</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"quán\" data-defn=\"all / whole / entire / every / complete\" data-hsk=\"HSK 4\"><span class=\"si\">全</span><span class=\"tr\">全</span><rt>quán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qiú\" data-defn=\"ball / sphere / globe / ball game / match\" data-hsk=\"HSK 2\"><span class=\"si\">球</span><span class=\"tr\">球</span><rt>qiú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"many; much; more; a lot of\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guó jiā\" data-defn=\"country; nation; state\" data-hsk=\"HSK 3\"><span class=\"si\">国家</span><span class=\"tr\">國家</span><rt>guó jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì qū\" data-defn=\"region; area (informal or geographical term)\" data-hsk=\"HSK 5\"><span class=\"si\">地区</span><span class=\"tr\">地區</span><rt>dì qū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zāo yù\" data-defn=\"to meet with; to encounter (esp. misfortune or hardship)\" data-hsk=\"HSK 6\"><span class=\"si\">遭遇</span><span class=\"tr\">遭遇</span><rt>zāo yù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jí duān\" data-defn=\"extreme\" data-hsk=\"HSK 6\"><span class=\"si\">极端</span><span class=\"tr\">極端</span><rt>jí duān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gāo\" data-defn=\"high / tall / above average / loud\" data-hsk=\"HSK 2\"><span class=\"si\">高</span><span class=\"tr\">高</span><rt>gāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wēn\" data-defn=\"(bound form) temperature / (TCM) fever / epidemic; pestilence\" data-hsk=\"\"><span class=\"si\">温</span><span class=\"tr\">溫</span><rt>wēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiān qì\" data-defn=\"weather\" data-hsk=\"HSK 1\"><span class=\"si\">天气</span><span class=\"tr\">天氣</span><rt>tiān qì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dǎo zhì\" data-defn=\"to lead to; to create; to cause; to bring about\" data-hsk=\"HSK 5\"><span class=\"si\">导致</span><span class=\"tr\">導致</span><rt>dǎo zhì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"quē\" data-defn=\"to run short of\" data-hsk=\"HSK 4\"><span class=\"si\">缺</span><span class=\"tr\">缺</span><rt>quē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuǐ\" data-defn=\"water / (after a name) ... River / (bound form) additional cost; extra income\" data-hsk=\"HSK 1\"><span class=\"si\">水</span><span class=\"tr\">水</span><rt>shuǐ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"tíng\" data-defn=\"to stop / to halt\" data-hsk=\"HSK 4\"><span class=\"si\">停</span><span class=\"tr\">停</span><rt>tíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diàn\" data-defn=\"lightning / electricity / phone call or telegram etc\" data-hsk=\"HSK 3(5)\"><span class=\"si\">电</span><span class=\"tr\">電</span><rt>diàn</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"qì chē\" data-defn=\"car / automobile / bus\" data-hsk=\"HSK 3\"><span class=\"si\">汽车</span><span class=\"tr\">汽車</span><rt>qì chē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì rán\" data-defn=\"spontaneous combustion\" data-hsk=\"\"><span class=\"si\">自燃</span><span class=\"tr\">自燃</span><rt>zì rán</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"sēn lín\" data-defn=\"forest\" data-hsk=\"HSK 4\"><span class=\"si\">森林</span><span class=\"tr\">森林</span><rt>sēn lín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huǒ zāi\" data-defn=\"serious fire (in a city or a forest etc)\" data-hsk=\"HSK 6\"><span class=\"si\">火灾</span><span class=\"tr\">火災</span><rt>huǒ zāi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì gù\" data-defn=\"accident\" data-hsk=\"HSK 5\"><span class=\"si\">事故</span><span class=\"tr\">事故</span><rt>shì gù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shàng shēng\" data-defn=\"to rise / to go up / to ascend\" data-hsk=\"HSK 5\"><span class=\"si\">上升</span><span class=\"tr\">上升</span><rt>shàng shēng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"and so on; etc.; et al. / (used to end an enumeration)\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"jìn qī\" data-defn=\"near in time / recent\" data-hsk=\"HSK 5\"><span class=\"si\">近期</span><span class=\"tr\">近期</span><rt>jìn qī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Zhōng guó\" data-defn=\"China\" data-hsk=\"HSK 1\"><span class=\"si\">中国</span><span class=\"tr\">中國</span><rt>Zhōng guó</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"many; much; more; a lot of\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì\" data-defn=\"earth / ground / field / place / land\" data-hsk=\"HSK 3\"><span class=\"si\">地</span><span class=\"tr\">地</span><rt>dì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"also; too; as well; (not ...) either\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chū xiàn\" data-defn=\"to appear / to arise / to emerge / to show up\" data-hsk=\"HSK 4\"><span class=\"si\">出现</span><span class=\"tr\">出現</span><rt>chū xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rè shè bìng\" data-defn=\"heatstroke\" data-hsk=\"\"><span class=\"si\">热射病</span><span class=\"tr\">熱射病</span><rt>rè shè bìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bìng lì\" data-defn=\"(medical) case / occurrence of illness\" data-hsk=\"\"><span class=\"si\">病例</span><span class=\"tr\">病例</span><rt>bìng lì</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"rè shè bìng\" data-defn=\"heatstroke\" data-hsk=\"\"><span class=\"si\">热射病</span><span class=\"tr\">熱射病</span><rt>rè shè bìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuì\" data-defn=\"(before an adjective or verb) to the highest degree; (the) most ...; -est\" data-hsk=\"HSK 2\"><span class=\"si\">最</span><span class=\"tr\">最</span><rt>zuì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wēi xiǎn\" data-defn=\"dangerous\" data-hsk=\"HSK 4\"><span class=\"si\">危险</span><span class=\"tr\">危險</span><rt>wēi xiǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuì\" data-defn=\"(before an adjective or verb) to the highest degree; (the) most ...; -est\" data-hsk=\"HSK 2\"><span class=\"si\">最</span><span class=\"tr\">最</span><rt>zuì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yán zhòng\" data-defn=\"grave; serious; severe; critical\" data-hsk=\"HSK 4\"><span class=\"si\">严重</span><span class=\"tr\">嚴重</span><rt>yán zhòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhòng shǔ\" data-defn=\"sunstroke; heatstroke\" data-hsk=\"HSK 6\"><span class=\"si\">中暑</span><span class=\"tr\">中暑</span><rt>zhòng shǔ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"huàn zhě\" data-defn=\"patient; sufferer\" data-hsk=\"HSK 6\"><span class=\"si\">患者</span><span class=\"tr\">患者</span><rt>huàn zhě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tǐ wēn\" data-defn=\"(body) temperature\" data-hsk=\"HSK 4\"><span class=\"si\">体温</span><span class=\"tr\">體溫</span><rt>tǐ wēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yán zhòng\" data-defn=\"grave; serious; severe; critical\" data-hsk=\"HSK 4\"><span class=\"si\">严重</span><span class=\"tr\">嚴重</span><rt>yán zhòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēng gāo\" data-defn=\"to raise / to ascend\" data-hsk=\"\"><span class=\"si\">升高</span><span class=\"tr\">升高</span><rt>shēng gāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dá dào\" data-defn=\"to reach; to achieve; to attain\" data-hsk=\"HSK 4\"><span class=\"si\">达到</span><span class=\"tr\">達到</span><rt>dá dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sì shí\" data-defn=\"forty / 40\" data-hsk=\"\"><span class=\"si\">四十</span><span class=\"tr\">四十</span><rt>sì shí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"(after a numeral) ... odd\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Shè shì dù\" data-defn=\"°C (degrees Celsius)\" data-hsk=\"HSK 4\"><span class=\"si\">摄氏度</span><span class=\"tr\">攝氏度</span><rt>Shè shì dù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dǎo zhì\" data-defn=\"to lead to; to create; to cause; to bring about\" data-hsk=\"HSK 5\"><span class=\"si\">导致</span><span class=\"tr\">導致</span><rt>dǎo zhì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén jīng\" data-defn=\"nerve / mental state / nutjob\" data-hsk=\"HSK 6\"><span class=\"si\">神经</span><span class=\"tr\">神經</span><rt>shén jīng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xì tǒng\" data-defn=\"system\" data-hsk=\"HSK 5\"><span class=\"si\">系统</span><span class=\"tr\">系統</span><rt>xì tǒng</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"jī ròu\" data-defn=\"muscle / flesh\" data-hsk=\"HSK 5\"><span class=\"si\">肌肉</span><span class=\"tr\">肌肉</span><rt>jī ròu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zǔ zhī\" data-defn=\"(biology) tissue\" data-hsk=\"HSK 5\"><span class=\"si\">组织</span><span class=\"tr\">組織</span><rt>zǔ zhī</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"níng xuè\" data-defn=\"blood clot\" data-hsk=\"\"><span class=\"si\">凝血</span><span class=\"tr\">凝血</span><rt>níng xuè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng néng\" data-defn=\"function; capability\" data-hsk=\"HSK 5\"><span class=\"si\">功能</span><span class=\"tr\">功能</span><rt>gōng néng</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"gān\" data-defn=\"liver\" data-hsk=\"HSK 6\"><span class=\"si\">肝</span><span class=\"tr\">肝</span><rt>gān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shèn\" data-defn=\"kidney\" data-hsk=\"HSK 7-9\"><span class=\"si\">肾</span><span class=\"tr\">腎</span><rt>shèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng néng\" data-defn=\"function; capability\" data-hsk=\"HSK 5\"><span class=\"si\">功能</span><span class=\"tr\">功能</span><rt>gōng néng</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"hū xī\" data-defn=\"to breathe\" data-hsk=\"HSK 5\"><span class=\"si\">呼吸</span><span class=\"tr\">呼吸</span><rt>hū xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng néng\" data-defn=\"function; capability\" data-hsk=\"HSK 5\"><span class=\"si\">功能</span><span class=\"tr\">功能</span><rt>gōng néng</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"xīn xuè guǎn\" data-defn=\"(anatomy) heart and blood vessels; cardiovascular\" data-hsk=\"\"><span class=\"si\">心血管</span><span class=\"tr\">心血管</span><rt>xīn xuè guǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng néng\" data-defn=\"function; capability\" data-hsk=\"HSK 5\"><span class=\"si\">功能</span><span class=\"tr\">功能</span><rt>gōng néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"and so on; etc.; et al. / (used to end an enumeration)\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"quán shēn\" data-defn=\"the whole body\" data-hsk=\"HSK 4\"><span class=\"si\">全身</span><span class=\"tr\">全身</span><rt>quán shēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xìng\" data-defn=\"suffix forming adjective from verb / suffix forming noun from adjective, corresponding to -ness or -ity\" data-hsk=\"HSK 4\"><span class=\"si\">性</span><span class=\"tr\">性</span><rt>xìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèn tí\" data-defn=\"question / problem / issue / topic\" data-hsk=\"HSK 1\"><span class=\"si\">问题</span><span class=\"tr\">問題</span><rt>wèn tí</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gāo\" data-defn=\"high / tall / above average / loud\" data-hsk=\"HSK 2\"><span class=\"si\">高</span><span class=\"tr\">高</span><rt>gāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bìng\" data-defn=\"illness / disease / defect\" data-hsk=\"HSK 1\"><span class=\"si\">病</span><span class=\"tr\">病</span><rt>bìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sǐ\" data-defn=\"to die\" data-hsk=\"HSK 4(5)\"><span class=\"si\">死</span><span class=\"tr\">死</span><rt>sǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǜ\" data-defn=\"(bound form) ratio; rate; proportion\" data-hsk=\"HSK 6\"><span class=\"si\">率</span><span class=\"tr\">率</span><rt>lǜ</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"qì hòu\" data-defn=\"(meteorology) climate / (fig.) climate; prevailing conditions (in human affairs)\" data-hsk=\"HSK 4\"><span class=\"si\">气候</span><span class=\"tr\">氣候</span><rt>qì hòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhuān jiā\" data-defn=\"expert; specialist\" data-hsk=\"HSK 5\"><span class=\"si\">专家</span><span class=\"tr\">專家</span><rt>zhuān jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"biǎo shì\" data-defn=\"(of sb) to express; to state; to show / (of sth) to indicate; to signify; to show\" data-hsk=\"HSK 4\"><span class=\"si\">表示</span><span class=\"tr\">表示</span><rt>biǎo shì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"cháng\" data-defn=\"long\" data-hsk=\"HSK 2\"><span class=\"si\">长</span><span class=\"tr\">長</span><rt>cháng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí jiān\" data-defn=\"time\" data-hsk=\"HSK 1\"><span class=\"si\">时间</span><span class=\"tr\">時間</span><rt>shí jiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gāo\" data-defn=\"high / tall / above average / loud\" data-hsk=\"HSK 2\"><span class=\"si\">高</span><span class=\"tr\">高</span><rt>gāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wēn\" data-defn=\"(bound form) temperature / (TCM) fever / epidemic; pestilence\" data-hsk=\"\"><span class=\"si\">温</span><span class=\"tr\">溫</span><rt>wēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"towards; at; for / concerning; regarding\" data-hsk=\"HSK 1(4)\"><span class=\"si\">对</span><span class=\"tr\">對</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diàn lì\" data-defn=\"electrical power / electricity\" data-hsk=\"HSK 6\"><span class=\"si\">电力</span><span class=\"tr\">電力</span><rt>diàn lì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎo zhàng\" data-defn=\"to ensure / to guarantee / to safeguard\" data-hsk=\"HSK 6\"><span class=\"si\">保障</span><span class=\"tr\">保障</span><rt>bǎo zhàng</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"gōng gòng\" data-defn=\"public; common; communal\" data-hsk=\"HSK 4\"><span class=\"si\">公共</span><span class=\"tr\">公共</span><rt>gōng gòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēng chǎn\" data-defn=\"to produce; to manufacture\" data-hsk=\"HSK 5\"><span class=\"si\">生产</span><span class=\"tr\">生產</span><rt>shēng chǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huó dòng\" data-defn=\"(volcanic, seismic, economic etc) activity / (outdoor etc) activity; event; (political) campaign; (military) maneuver\" data-hsk=\"HSK 4\"><span class=\"si\">活动</span><span class=\"tr\">活動</span><rt>huó dòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēn tǐ\" data-defn=\"one&#x27;s health\" data-hsk=\"HSK 2\"><span class=\"si\">身体</span><span class=\"tr\">身體</span><rt>shēn tǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiàn kāng\" data-defn=\"health\" data-hsk=\"HSK 3\"><span class=\"si\">健康</span><span class=\"tr\">健康</span><rt>jiàn kāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zào chéng\" data-defn=\"to bring about; to create; to cause\" data-hsk=\"HSK 5\"><span class=\"si\">造成</span><span class=\"tr\">造成</span><rt>zào chéng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī dìng\" data-defn=\"a certain ...; a given ...\" data-hsk=\"HSK 3\"><span class=\"si\">一定</span><span class=\"tr\">一定</span><rt>yī dìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐng xiǎng\" data-defn=\"influence / effect\" data-hsk=\"HSK 3\"><span class=\"si\">影响</span><span class=\"tr\">影響</span><rt>yǐng xiǎng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dà jiā\" data-defn=\"everyone\" data-hsk=\"HSK 1\"><span class=\"si\">大家</span><span class=\"tr\">大家</span><rt>dà jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yīng dāng\" data-defn=\"should; ought to\" data-hsk=\"HSK 5\"><span class=\"si\">应当</span><span class=\"tr\">應當</span><rt>yīng dāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jǐn liàng\" data-defn=\"as much as possible\" data-hsk=\"HSK 5\"><span class=\"si\">尽量</span><span class=\"tr\">儘量</span><rt>jǐn liàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bì miǎn\" data-defn=\"to avert / to prevent / to avoid / to refrain from\" data-hsk=\"HSK 5\"><span class=\"si\">避免</span><span class=\"tr\">避免</span><rt>bì miǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gāo wēn\" data-defn=\"high temperature\" data-hsk=\"HSK 4\"><span class=\"si\">高温</span><span class=\"tr\">高溫</span><rt>gāo wēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí duàn\" data-defn=\"time interval / work shift / time slot / the twelve two-hour divisions of the day\" data-hsk=\"HSK 7-9\"><span class=\"si\">时段</span><span class=\"tr\">時段</span><rt>shí duàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìn xíng\" data-defn=\"(of people) to carry out; to conduct (an investigation or discussion etc)\" data-hsk=\"HSK 4\"><span class=\"si\">进行</span><span class=\"tr\">進行</span><rt>jìn xíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hù wài\" data-defn=\"outdoor\" data-hsk=\"HSK 5\"><span class=\"si\">户外</span><span class=\"tr\">戶外</span><rt>hù wài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huó dòng\" data-defn=\"(volcanic, seismic, economic etc) activity / (outdoor etc) activity; event; (political) campaign; (military) maneuver\" data-hsk=\"HSK 4\"><span class=\"si\">活动</span><span class=\"tr\">活動</span><rt>huó dòng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"gāo\" data-defn=\"high / tall / above average / loud\" data-hsk=\"HSK 2\"><span class=\"si\">高</span><span class=\"tr\">高</span><rt>gāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wēn\" data-defn=\"(bound form) temperature / (TCM) fever / epidemic; pestilence\" data-hsk=\"\"><span class=\"si\">温</span><span class=\"tr\">溫</span><rt>wēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xià\" data-defn=\"down / downwards / below\" data-hsk=\"HSK 1\"><span class=\"si\">下</span><span class=\"tr\">下</span><rt>xià</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng zuò\" data-defn=\"to work / (of a machine) to operate\" data-hsk=\"HSK 1\"><span class=\"si\">工作</span><span class=\"tr\">工作</span><rt>gōng zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén yuán\" data-defn=\"staff / crew / personnel\" data-hsk=\"HSK 4\"><span class=\"si\">人员</span><span class=\"tr\">人員</span><rt>rén yuán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yīng dāng\" data-defn=\"should; ought to\" data-hsk=\"HSK 5\"><span class=\"si\">应当</span><span class=\"tr\">應當</span><rt>yīng dāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"suō duǎn\" data-defn=\"to shorten; to reduce; to curtail\" data-hsk=\"HSK 5\"><span class=\"si\">缩短</span><span class=\"tr\">縮短</span><rt>suō duǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lián xù\" data-defn=\"continuous / serial / consecutive\" data-hsk=\"HSK 5\"><span class=\"si\">连续</span><span class=\"tr\">連續</span><rt>lián xù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng zuò\" data-defn=\"to work / (of a machine) to operate\" data-hsk=\"HSK 1\"><span class=\"si\">工作</span><span class=\"tr\">工作</span><rt>gōng zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí jiān\" data-defn=\"time\" data-hsk=\"HSK 1\"><span class=\"si\">时间</span><span class=\"tr\">時間</span><rt>shí jiān</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gāo\" data-defn=\"high / tall / above average / loud\" data-hsk=\"HSK 2\"><span class=\"si\">高</span><span class=\"tr\">高</span><rt>gāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wēn\" data-defn=\"(bound form) temperature / (TCM) fever / epidemic; pestilence\" data-hsk=\"\"><span class=\"si\">温</span><span class=\"tr\">溫</span><rt>wēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gāo\" data-defn=\"high / tall / above average / loud\" data-hsk=\"HSK 2\"><span class=\"si\">高</span><span class=\"tr\">高</span><rt>gāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shī\" data-defn=\"moist / wet\" data-hsk=\"HSK 5\"><span class=\"si\">湿</span><span class=\"tr\">濕</span><rt>shī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huán jìng\" data-defn=\"environment / circumstances / surroundings\" data-hsk=\"HSK 3\"><span class=\"si\">环境</span><span class=\"tr\">環境</span><rt>huán jìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhōng\" data-defn=\"within; among; in\" data-hsk=\"HSK 3\"><span class=\"si\">中</span><span class=\"tr\">中</span><rt>zhōng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"rú guǒ\" data-defn=\"if; in case; in the event that\" data-hsk=\"HSK 3\"><span class=\"si\">如果</span><span class=\"tr\">如果</span><rt>rú guǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chū xiàn\" data-defn=\"to appear / to arise / to emerge / to show up\" data-hsk=\"HSK 4\"><span class=\"si\">出现</span><span class=\"tr\">出現</span><rt>chū xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xīn tiào\" data-defn=\"heartbeat / pulse\" data-hsk=\"\"><span class=\"si\">心跳</span><span class=\"tr\">心跳</span><rt>xīn tiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā sù\" data-defn=\"to accelerate; to speed up; to expedite\" data-hsk=\"HSK 5\"><span class=\"si\">加速</span><span class=\"tr\">加速</span><rt>jiā sù</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"tóu\" data-defn=\"head / the top / end / beginning or end / chief / boss / side / aspect\" data-hsk=\"HSK 2(3)(5)\"><span class=\"si\">头</span><span class=\"tr\">頭</span><rt>tóu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yūn\" data-defn=\"confused / dizzy / giddy\" data-hsk=\"HSK 6\"><span class=\"si\">晕</span><span class=\"tr\">暈</span><rt>yūn</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"tóu\" data-defn=\"head / the top / end / beginning or end / chief / boss / side / aspect\" data-hsk=\"HSK 2(3)(5)\"><span class=\"si\">头</span><span class=\"tr\">頭</span><rt>tóu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tòng\" data-defn=\"ache / pain / sorrow\" data-hsk=\"HSK 4(7-9)\"><span class=\"si\">痛</span><span class=\"tr\">痛</span><rt>tòng</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"hū xī\" data-defn=\"to breathe\" data-hsk=\"HSK 5\"><span class=\"si\">呼吸</span><span class=\"tr\">呼吸</span><rt>hū xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chàng\" data-defn=\"free / unimpeded / smooth / at ease / free from worry / fluent\" data-hsk=\"\"><span class=\"si\">畅</span><span class=\"tr\">暢</span><rt>chàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"and so on; etc.; et al. / (used to end an enumeration)\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhòng shǔ\" data-defn=\"sunstroke; heatstroke\" data-hsk=\"HSK 6\"><span class=\"si\">中暑</span><span class=\"tr\">中暑</span><rt>zhòng shǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhèng zhuàng\" data-defn=\"symptom (of an illness)\" data-hsk=\"HSK 6\"><span class=\"si\">症状</span><span class=\"tr\">症狀</span><rt>zhèng zhuàng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yào\" data-defn=\"will; shall; about to / need to; should / if\" data-hsk=\"HSK 1\"><span class=\"si\">要</span><span class=\"tr\">要</span><rt>yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jǐn kuài\" data-defn=\"as quickly as possible; as soon as possible\" data-hsk=\"HSK 5\"><span class=\"si\">尽快</span><span class=\"tr\">儘快</span><rt>jǐn kuài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhuǎn yí\" data-defn=\"to shift; to relocate; to transfer / (fig.) to shift (attention); to change (the subject etc) / (medicine) to metastasize\" data-hsk=\"HSK 6\"><span class=\"si\">转移</span><span class=\"tr\">轉移</span><rt>zhuǎn yí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhì\" data-defn=\"to / until\" data-hsk=\"HSK 5\"><span class=\"si\">至</span><span class=\"tr\">至</span><rt>zhì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yīn liáng\" data-defn=\"shady\" data-hsk=\"\"><span class=\"si\">阴凉</span><span class=\"tr\">陰涼</span><rt>yīn liáng</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"tōng fēng\" data-defn=\"airy\" data-hsk=\"HSK 6\"><span class=\"si\">通风</span><span class=\"tr\">通風</span><rt>tōng fēng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chù\" data-defn=\"(bound form) place; locality / (bound form) part; aspect / (bound form) office; department; bureau\" data-hsk=\"HSK 5\"><span class=\"si\">处</span><span class=\"tr\">處</span><rt>chù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiū xi\" data-defn=\"to rest\" data-hsk=\"HSK 1\"><span class=\"si\">休息</span><span class=\"tr\">休息</span><rt>xiū xi</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"jìn\" data-defn=\"near / close to\" data-hsk=\"HSK 2\"><span class=\"si\">近</span><span class=\"tr\">近</span><rt>jìn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiē\" data-defn=\"classifier indicating a small amount or small number greater than 1: some, a few, several\" data-hsk=\"HSK 1\"><span class=\"si\">些</span><span class=\"tr\">些</span><rt>xiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nián\" data-defn=\"year\" data-hsk=\"HSK 1\"><span class=\"si\">年</span><span class=\"tr\">年</span><rt>nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"quán\" data-defn=\"all / whole / entire / every / complete\" data-hsk=\"HSK 4\"><span class=\"si\">全</span><span class=\"tr\">全</span><rt>quán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qiú\" data-defn=\"ball / sphere / globe / ball game / match\" data-hsk=\"HSK 2\"><span class=\"si\">球</span><span class=\"tr\">球</span><rt>qiú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qì hòu\" data-defn=\"(meteorology) climate / (fig.) climate; prevailing conditions (in human affairs)\" data-hsk=\"HSK 4\"><span class=\"si\">气候</span><span class=\"tr\">氣候</span><rt>qì hòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chū xiàn\" data-defn=\"to appear / to arise / to emerge / to show up\" data-hsk=\"HSK 4\"><span class=\"si\">出现</span><span class=\"tr\">出現</span><rt>chū xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jí duān\" data-defn=\"extreme\" data-hsk=\"HSK 6\"><span class=\"si\">极端</span><span class=\"tr\">極端</span><rt>jí duān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiān qì\" data-defn=\"weather\" data-hsk=\"HSK 1\"><span class=\"si\">天气</span><span class=\"tr\">天氣</span><rt>tiān qì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cì shù\" data-defn=\"number of times / frequency / order number (in a series) / power (math.) / degree of a polynomial (math.)\" data-hsk=\"HSK 6\"><span class=\"si\">次数</span><span class=\"tr\">次數</span><rt>cì shù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yuè lái yuè\" data-defn=\"more and more\" data-hsk=\"\"><span class=\"si\">越来越</span><span class=\"tr\">越來越</span><rt>yuè lái yuè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"many; much; more; a lot of\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"běi jí\" data-defn=\"the North Pole / the north magnetic pole\" data-hsk=\"HSK 6\"><span class=\"si\">北极</span><span class=\"tr\">北極</span><rt>běi jí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bīng chuān\" data-defn=\"glacier\" data-hsk=\"\"><span class=\"si\">冰川</span><span class=\"tr\">冰川</span><rt>bīng chuān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"róng huà\" data-defn=\"to melt / to thaw / to dissolve / to blend into / to combine / to fuse\" data-hsk=\"HSK 6\"><span class=\"si\">融化</span><span class=\"tr\">融化</span><rt>róng huà</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"è ěr ní nuò\" data-defn=\"(meteorology) El Niño\" data-hsk=\"\"><span class=\"si\">厄尔尼诺</span><span class=\"tr\">厄爾尼諾</span><rt>è ěr ní nuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"and so on; etc.; et al. / (used to end an enumeration)\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiàn xiàng\" data-defn=\"phenomenon / appearance\" data-hsk=\"HSK 5\"><span class=\"si\">现象</span><span class=\"tr\">現象</span><rt>xiàn xiàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chū xiàn\" data-defn=\"to appear / to arise / to emerge / to show up\" data-hsk=\"HSK 4\"><span class=\"si\">出现</span><span class=\"tr\">出現</span><rt>chū xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǔ\" data-defn=\"(formal) with; from (marking the other participant in an interaction, comparison, or contrast)\" data-hsk=\"HSK 4\"><span class=\"si\">与</span><span class=\"tr\">與</span><rt>yǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"quán\" data-defn=\"all / whole / entire / every / complete\" data-hsk=\"HSK 4\"><span class=\"si\">全</span><span class=\"tr\">全</span><rt>quán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qiú\" data-defn=\"ball / sphere / globe / ball game / match\" data-hsk=\"HSK 2\"><span class=\"si\">球</span><span class=\"tr\">球</span><rt>qiú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"biàn\" data-defn=\"to change / to become different / to transform / to vary\" data-hsk=\"HSK 3\"><span class=\"si\">变</span><span class=\"tr\">變</span><rt>biàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nuǎn\" data-defn=\"warm\" data-hsk=\"HSK 6\"><span class=\"si\">暖</span><span class=\"tr\">暖</span><rt>nuǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yīn sù\" data-defn=\"element / factor\" data-hsk=\"HSK 5\"><span class=\"si\">因素</span><span class=\"tr\">因素</span><rt>yīn sù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu guān\" data-defn=\"to have sth to do with / to relate to / to concern\" data-hsk=\"HSK 3\"><span class=\"si\">有关</span><span class=\"tr\">有關</span><rt>yǒu guān</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"shù jù\" data-defn=\"data\" data-hsk=\"HSK 5\"><span class=\"si\">数据</span><span class=\"tr\">數據</span><rt>shù jù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎn shì\" data-defn=\"to show / to illustrate / to display / to demonstrate\" data-hsk=\"HSK 5\"><span class=\"si\">显示</span><span class=\"tr\">顯示</span><rt>xiǎn shì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zuì jìn\" data-defn=\"recently\" data-hsk=\"HSK 3\"><span class=\"si\">最近</span><span class=\"tr\">最近</span><rt>zuì jìn</rt></ruby>50<ruby class=\"mb-tooltip\" data-py=\"nián\" data-defn=\"year\" data-hsk=\"HSK 1\"><span class=\"si\">年</span><span class=\"tr\">年</span><rt>nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"quán\" data-defn=\"all / whole / entire / every / complete\" data-hsk=\"HSK 4\"><span class=\"si\">全</span><span class=\"tr\">全</span><rt>quán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qiú\" data-defn=\"ball / sphere / globe / ball game / match\" data-hsk=\"HSK 2\"><span class=\"si\">球</span><span class=\"tr\">球</span><rt>qiú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"biàn\" data-defn=\"to change / to become different / to transform / to vary\" data-hsk=\"HSK 3\"><span class=\"si\">变</span><span class=\"tr\">變</span><rt>biàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nuǎn\" data-defn=\"warm\" data-hsk=\"HSK 6\"><span class=\"si\">暖</span><span class=\"tr\">暖</span><rt>nuǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhèng\" data-defn=\"exactly / just (at that time) / right (in that place)\" data-hsk=\"HSK 2(5)\"><span class=\"si\">正</span><span class=\"tr\">正</span><rt>zhèng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐ\" data-defn=\"by means of / according to / in order to / because of / at\" data-hsk=\"HSK 5(7-9)\"><span class=\"si\">以</span><span class=\"tr\">以</span><rt>yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qián suǒ wèi yǒu\" data-defn=\"(idiom) unprecedented\" data-hsk=\"HSK 7-9\"><span class=\"si\">前所未有</span><span class=\"tr\">前所未有</span><rt>qián suǒ wèi yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sù dù\" data-defn=\"speed; rate; velocity; (music) tempo\" data-hsk=\"HSK 4\"><span class=\"si\">速度</span><span class=\"tr\">速度</span><rt>sù dù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fā shēng\" data-defn=\"to happen; to occur; to take place; to break out\" data-hsk=\"HSK 3\"><span class=\"si\">发生</span><span class=\"tr\">發生</span><rt>fā shēng</rt></ruby>。"
+  ],
+  "english_paragraphs": [
+    "Since entering June this year, many countries and regions around the world have experienced extreme high temperatures, leading to issues such as water shortages, power outages, spontaneous car fires, and an increase in forest fire incidents.",
+    "Recently, several areas in China have reported cases of heat stroke. Heat stroke is the most dangerous and severe form of heat-related illness, where the patient's body temperature rises significantly, exceeding 40 degrees Celsius. This can lead to systemic issues affecting the nervous system, muscle tissue, coagulation function, liver and kidney function, respiratory function, and cardiovascular function, with a high mortality rate.",
+    "Climate experts indicate that prolonged high temperatures can impact power supply, public production activities, and physical health. It is advised that people avoid outdoor activities during peak heat hours, and those working in high temperatures should shorten their continuous working time. In high-temperature and high-humidity environments, if symptoms of heat stroke such as rapid heartbeat, dizziness, headache, or difficulty breathing occur, individuals should quickly move to a cool, ventilated area to rest.",
+    "In recent years, the frequency of extreme weather events due to global climate change has been increasing. The melting of Arctic glaciers and phenomena like El Niño are related to global warming. Data shows that global warming is occurring at an unprecedented rate over the past 50 years."
+  ],
+  "simplified_full": "今年进入六月以来，全球多个国家和地区都遭遇了极端高温天气，导致缺水、停电、汽车自燃、森林火灾事故上升等。\n\n近期中国多地也都出现了热射病的病例。热射病是最危险最严重的中暑，患者体温严重升高达到四十多摄氏度，会导致神经系统、肌肉组织、凝血功能、肝肾功能、呼吸功能、心血管功能等全身性问题，有很高的病死率。\n\n气候专家表示，长时间的高温对电力保障、公共生产活动和身体健康都会造成一定影响，大家应当尽量避免在高温时段进行户外活动，高温下工作的人员应当缩短连续工作时间。在高温高湿环境中，如果出现心跳加速、头晕、头痛、呼吸不畅等中暑症状，要尽快转移至阴凉、通风处休息。\n\n近些年全球气候出现极端天气的次数越来越多。北极冰川融化、厄尔尼诺等现象的出现都与全球变暖因素有关。数据显示，最近50年全球变暖正以前所未有的速度发生。",
+  "traditional_full": "今年進入六月以來，全球多個國家和地區都遭遇了極端高溫天氣，導致缺水、停電、汽車自燃、森林火災事故上升等。\n\n近期中國多地也都出現了熱射病的病例。熱射病是最危險最嚴重的中暑，患者體溫嚴重升高達到四十多攝氏度，會導致神經系統、肌肉組織、凝血功能、肝腎功能、呼吸功能、心血管功能等全身性問題，有很高的病死率。\n\n氣候專家表示，長時間的高溫對電力保障、公共生產活動和身體健康都會造成一定影響，大家應當儘量避免在高溫時段進行戶外活動，高溫下工作的人員應當縮短連續工作時間。在高溫高濕環境中，如果出現心跳加速、頭暈、頭痛、呼吸不暢等中暑症狀，要儘快轉移至陰涼、通風處休息。\n\n近些年全球氣候出現極端天氣的次數越來越多。北極冰川融化、厄爾尼諾等現象的出現都與全球變暖因素有關。數據顯示，最近50年全球變暖正以前所未有的速度發生。",
+  "pinyin_full": "jīn nián jìn rù Liù yuè yǐ lái， quán qiú duō gè guó jiā hé dì qū dōu zāo yù le jí duān gāo wēn tiān qì， dǎo zhì quē shuǐ、 tíng diàn、 qì chē zì rán、 sēn lín huǒ zāi shì gù shàng shēng děng。\n\njìn qī Zhōng guó duō dì yě dōu chū xiàn le rè shè bìng de bìng lì。 rè shè bìng shì zuì wēi xiǎn zuì yán zhòng de zhòng shǔ， huàn zhě tǐ wēn yán zhòng shēng gāo dá dào sì shí duō Shè shì dù， huì dǎo zhì shén jīng xì tǒng、 jī ròu zǔ zhī、 níng xuè gōng néng、 gān shèn gōng néng、 hū xī gōng néng、 xīn xuè guǎn gōng néng děng quán shēn xìng wèn tí， yǒu hěn gāo de bìng sǐ lǜ。\n\nqì hòu zhuān jiā biǎo shì， cháng shí jiān de gāo wēn duì diàn lì bǎo zhàng、 gōng gòng shēng chǎn huó dòng hé shēn tǐ jiàn kāng dōu huì zào chéng yī dìng yǐng xiǎng， dà jiā yīng dāng jǐn liàng bì miǎn zài gāo wēn shí duàn jìn xíng hù wài huó dòng， gāo wēn xià gōng zuò de rén yuán yīng dāng suō duǎn lián xù gōng zuò shí jiān。 zài gāo wēn gāo shī huán jìng zhōng， rú guǒ chū xiàn xīn tiào jiā sù、 tóu yūn、 tóu tòng、 hū xī bù chàng děng zhòng shǔ zhèng zhuàng， yào jǐn kuài zhuǎn yí zhì yīn liáng、 tōng fēng chù xiū xi。\n\njìn xiē nián quán qiú qì hòu chū xiàn jí duān tiān qì de cì shù yuè lái yuè duō。 běi jí bīng chuān róng huà、 è ěr ní nuò děng xiàn xiàng de chū xiàn dōu yǔ quán qiú biàn nuǎn yīn sù yǒu guān。 shù jù xiǎn shì， zuì jìn 50 nián quán qiú biàn nuǎn zhèng yǐ qián suǒ wèi yǒu de sù dù fā shēng。",
+  "english_full": "Since entering June this year, many countries and regions around the world have experienced extreme high temperatures, leading to issues such as water shortages, power outages, spontaneous car fires, and an increase in forest fire incidents.\n\nRecently, several areas in China have reported cases of heat stroke. Heat stroke is the most dangerous and severe form of heat-related illness, where the patient's body temperature rises significantly, exceeding 40 degrees Celsius. This can lead to systemic issues affecting the nervous system, muscle tissue, coagulation function, liver and kidney function, respiratory function, and cardiovascular function, with a high mortality rate.\n\nClimate experts indicate that prolonged high temperatures can impact power supply, public production activities, and physical health. It is advised that people avoid outdoor activities during peak heat hours, and those working in high temperatures should shorten their continuous working time. In high-temperature and high-humidity environments, if symptoms of heat stroke such as rapid heartbeat, dizziness, headache, or difficulty breathing occur, individuals should quickly move to a cool, ventilated area to rest.\n\nIn recent years, the frequency of extreme weather events due to global climate change has been increasing. The melting of Arctic glaciers and phenomena like El Niño are related to global warming. Data shows that global warming is occurring at an unprecedented rate over the past 50 years.",
+  "vocabulary": [
+    {
+      "word": "今年",
+      "pinyin": "jīn nián",
+      "translation": "this year",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "进入",
+      "pinyin": "jìn rù",
+      "translation": "to enter / to join / to go into",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "六月",
+      "pinyin": "Liù yuè",
+      "translation": "June / sixth month (of the lunar year)",
+      "hsk": ""
+    },
+    {
+      "word": "以来",
+      "pinyin": "yǐ lái",
+      "translation": "since (used after a specified time or event)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "全",
+      "pinyin": "quán",
+      "translation": "all / whole / entire / every / complete",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "球",
+      "pinyin": "qiú",
+      "translation": "ball / sphere / globe / ball game / match",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "多",
+      "pinyin": "duō",
+      "translation": "many; much; more; a lot of",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "个",
+      "pinyin": "gè",
+      "translation": "classifier for people or objects in general",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "国家",
+      "pinyin": "guó jiā",
+      "translation": "country; nation; state",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "translation": "and; together with",
+      "hsk": "HSK 1(7-9)"
+    },
+    {
+      "word": "地区",
+      "pinyin": "dì qū",
+      "translation": "region; area (informal or geographical term)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "都",
+      "pinyin": "dōu",
+      "translation": "all; both; entirely",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "遭遇",
+      "pinyin": "zāo yù",
+      "translation": "to meet with; to encounter (esp. misfortune or hardship)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "translation": "(completed action marker) / (modal particle indicating change of state, situation now)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "极端",
+      "pinyin": "jí duān",
+      "translation": "extreme",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "高",
+      "pinyin": "gāo",
+      "translation": "high / tall / above average / loud",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "温",
+      "pinyin": "wēn",
+      "translation": "(bound form) temperature / (TCM) fever / epidemic; pestilence",
+      "hsk": ""
+    },
+    {
+      "word": "天气",
+      "pinyin": "tiān qì",
+      "translation": "weather",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "导致",
+      "pinyin": "dǎo zhì",
+      "translation": "to lead to; to create; to cause; to bring about",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "缺",
+      "pinyin": "quē",
+      "translation": "to run short of",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "水",
+      "pinyin": "shuǐ",
+      "translation": "water / (after a name) ... River / (bound form) additional cost; extra income",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "停",
+      "pinyin": "tíng",
+      "translation": "to stop / to halt",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "电",
+      "pinyin": "diàn",
+      "translation": "lightning / electricity / phone call or telegram etc",
+      "hsk": "HSK 3(5)"
+    },
+    {
+      "word": "汽车",
+      "pinyin": "qì chē",
+      "translation": "car / automobile / bus",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "自燃",
+      "pinyin": "zì rán",
+      "translation": "spontaneous combustion",
+      "hsk": ""
+    },
+    {
+      "word": "森林",
+      "pinyin": "sēn lín",
+      "translation": "forest",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "火灾",
+      "pinyin": "huǒ zāi",
+      "translation": "serious fire (in a city or a forest etc)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "事故",
+      "pinyin": "shì gù",
+      "translation": "accident",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "上升",
+      "pinyin": "shàng shēng",
+      "translation": "to rise / to go up / to ascend",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "等",
+      "pinyin": "děng",
+      "translation": "and so on; etc.; et al. / (used to end an enumeration)",
+      "hsk": "HSK 2(4)(5)"
+    },
+    {
+      "word": "近期",
+      "pinyin": "jìn qī",
+      "translation": "near in time / recent",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "中国",
+      "pinyin": "Zhōng guó",
+      "translation": "China",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "地",
+      "pinyin": "dì",
+      "translation": "earth / ground / field / place / land",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "translation": "also; too; as well; (not ...) either",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "出现",
+      "pinyin": "chū xiàn",
+      "translation": "to appear / to arise / to emerge / to show up",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "热射病",
+      "pinyin": "rè shè bìng",
+      "translation": "heatstroke",
+      "hsk": ""
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "translation": "possessive particle (of; 's) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "病例",
+      "pinyin": "bìng lì",
+      "translation": "(medical) case / occurrence of illness",
+      "hsk": ""
+    },
+    {
+      "word": "是",
+      "pinyin": "shì",
+      "translation": "to be (followed by substantives only)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "最",
+      "pinyin": "zuì",
+      "translation": "(before an adjective or verb) to the highest degree; (the) most ...; -est",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "危险",
+      "pinyin": "wēi xiǎn",
+      "translation": "dangerous",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "严重",
+      "pinyin": "yán zhòng",
+      "translation": "grave; serious; severe; critical",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "中暑",
+      "pinyin": "zhòng shǔ",
+      "translation": "sunstroke; heatstroke",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "患者",
+      "pinyin": "huàn zhě",
+      "translation": "patient; sufferer",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "体温",
+      "pinyin": "tǐ wēn",
+      "translation": "(body) temperature",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "升高",
+      "pinyin": "shēng gāo",
+      "translation": "to raise / to ascend",
+      "hsk": ""
+    },
+    {
+      "word": "达到",
+      "pinyin": "dá dào",
+      "translation": "to reach; to achieve; to attain",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "四十",
+      "pinyin": "sì shí",
+      "translation": "forty / 40",
+      "hsk": ""
+    },
+    {
+      "word": "摄氏度",
+      "pinyin": "Shè shì dù",
+      "translation": "°C (degrees Celsius)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "会",
+      "pinyin": "huì",
+      "translation": "to be likely to; to be sure to",
+      "hsk": "HSK 1(3)"
+    },
+    {
+      "word": "神经",
+      "pinyin": "shén jīng",
+      "translation": "nerve / mental state / nutjob",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "系统",
+      "pinyin": "xì tǒng",
+      "translation": "system",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "肌肉",
+      "pinyin": "jī ròu",
+      "translation": "muscle / flesh",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "组织",
+      "pinyin": "zǔ zhī",
+      "translation": "(biology) tissue",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "凝血",
+      "pinyin": "níng xuè",
+      "translation": "blood clot",
+      "hsk": ""
+    },
+    {
+      "word": "功能",
+      "pinyin": "gōng néng",
+      "translation": "function; capability",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "肝",
+      "pinyin": "gān",
+      "translation": "liver",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "肾",
+      "pinyin": "shèn",
+      "translation": "kidney",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "呼吸",
+      "pinyin": "hū xī",
+      "translation": "to breathe",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "心血管",
+      "pinyin": "xīn xuè guǎn",
+      "translation": "(anatomy) heart and blood vessels; cardiovascular",
+      "hsk": ""
+    },
+    {
+      "word": "全身",
+      "pinyin": "quán shēn",
+      "translation": "the whole body",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "性",
+      "pinyin": "xìng",
+      "translation": "suffix forming adjective from verb / suffix forming noun from adjective, corresponding to -ness or -ity",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "问题",
+      "pinyin": "wèn tí",
+      "translation": "question / problem / issue / topic",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "有",
+      "pinyin": "yǒu",
+      "translation": "to have; there is",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "很",
+      "pinyin": "hěn",
+      "translation": "very; quite",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "病",
+      "pinyin": "bìng",
+      "translation": "illness / disease / defect",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "死",
+      "pinyin": "sǐ",
+      "translation": "to die",
+      "hsk": "HSK 4(5)"
+    },
+    {
+      "word": "率",
+      "pinyin": "lǜ",
+      "translation": "(bound form) ratio; rate; proportion",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "气候",
+      "pinyin": "qì hòu",
+      "translation": "(meteorology) climate / (fig.) climate; prevailing conditions (in human affairs)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "专家",
+      "pinyin": "zhuān jiā",
+      "translation": "expert; specialist",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "表示",
+      "pinyin": "biǎo shì",
+      "translation": "(of sb) to express; to state; to show / (of sth) to indicate; to signify; to show",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "长",
+      "pinyin": "cháng",
+      "translation": "long",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "时间",
+      "pinyin": "shí jiān",
+      "translation": "time",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "对",
+      "pinyin": "duì",
+      "translation": "towards; at; for / concerning; regarding",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "电力",
+      "pinyin": "diàn lì",
+      "translation": "electrical power / electricity",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "保障",
+      "pinyin": "bǎo zhàng",
+      "translation": "to ensure / to guarantee / to safeguard",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "公共",
+      "pinyin": "gōng gòng",
+      "translation": "public; common; communal",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "生产",
+      "pinyin": "shēng chǎn",
+      "translation": "to produce; to manufacture",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "活动",
+      "pinyin": "huó dòng",
+      "translation": "(volcanic, seismic, economic etc) activity / (outdoor etc) activity; event; (political) campaign; (military) maneuver",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "身体",
+      "pinyin": "shēn tǐ",
+      "translation": "one's health",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "健康",
+      "pinyin": "jiàn kāng",
+      "translation": "health",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "造成",
+      "pinyin": "zào chéng",
+      "translation": "to bring about; to create; to cause",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "一定",
+      "pinyin": "yī dìng",
+      "translation": "a certain ...; a given ...",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "影响",
+      "pinyin": "yǐng xiǎng",
+      "translation": "influence / effect",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "大家",
+      "pinyin": "dà jiā",
+      "translation": "everyone",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "应当",
+      "pinyin": "yīng dāng",
+      "translation": "should; ought to",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "尽量",
+      "pinyin": "jǐn liàng",
+      "translation": "as much as possible",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "避免",
+      "pinyin": "bì miǎn",
+      "translation": "to avert / to prevent / to avoid / to refrain from",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "translation": "(of sb or sth) to be (located) at",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "高温",
+      "pinyin": "gāo wēn",
+      "translation": "high temperature",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "时段",
+      "pinyin": "shí duàn",
+      "translation": "time interval / work shift / time slot / the twelve two-hour divisions of the day",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "进行",
+      "pinyin": "jìn xíng",
+      "translation": "(of people) to carry out; to conduct (an investigation or discussion etc)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "户外",
+      "pinyin": "hù wài",
+      "translation": "outdoor",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "下",
+      "pinyin": "xià",
+      "translation": "down / downwards / below",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "工作",
+      "pinyin": "gōng zuò",
+      "translation": "to work / (of a machine) to operate",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "人员",
+      "pinyin": "rén yuán",
+      "translation": "staff / crew / personnel",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "缩短",
+      "pinyin": "suō duǎn",
+      "translation": "to shorten; to reduce; to curtail",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "连续",
+      "pinyin": "lián xù",
+      "translation": "continuous / serial / consecutive",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "湿",
+      "pinyin": "shī",
+      "translation": "moist / wet",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "环境",
+      "pinyin": "huán jìng",
+      "translation": "environment / circumstances / surroundings",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "中",
+      "pinyin": "zhōng",
+      "translation": "within; among; in",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "如果",
+      "pinyin": "rú guǒ",
+      "translation": "if; in case; in the event that",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "心跳",
+      "pinyin": "xīn tiào",
+      "translation": "heartbeat / pulse",
+      "hsk": ""
+    },
+    {
+      "word": "加速",
+      "pinyin": "jiā sù",
+      "translation": "to accelerate; to speed up; to expedite",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "头",
+      "pinyin": "tóu",
+      "translation": "head / the top / end / beginning or end / chief / boss / side / aspect",
+      "hsk": "HSK 2(3)(5)"
+    },
+    {
+      "word": "晕",
+      "pinyin": "yūn",
+      "translation": "confused / dizzy / giddy",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "痛",
+      "pinyin": "tòng",
+      "translation": "ache / pain / sorrow",
+      "hsk": "HSK 4(7-9)"
+    },
+    {
+      "word": "不",
+      "pinyin": "bù",
+      "translation": "no; not so",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "畅",
+      "pinyin": "chàng",
+      "translation": "free / unimpeded / smooth / at ease / free from worry / fluent",
+      "hsk": ""
+    },
+    {
+      "word": "症状",
+      "pinyin": "zhèng zhuàng",
+      "translation": "symptom (of an illness)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "要",
+      "pinyin": "yào",
+      "translation": "will; shall; about to / need to; should / if",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "尽快",
+      "pinyin": "jǐn kuài",
+      "translation": "as quickly as possible; as soon as possible",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "转移",
+      "pinyin": "zhuǎn yí",
+      "translation": "to shift; to relocate; to transfer / (fig.) to shift (attention); to change (the subject etc) / (medicine) to metastasize",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "至",
+      "pinyin": "zhì",
+      "translation": "to / until",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "阴凉",
+      "pinyin": "yīn liáng",
+      "translation": "shady",
+      "hsk": ""
+    },
+    {
+      "word": "通风",
+      "pinyin": "tōng fēng",
+      "translation": "airy",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "处",
+      "pinyin": "chù",
+      "translation": "(bound form) place; locality / (bound form) part; aspect / (bound form) office; department; bureau",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "休息",
+      "pinyin": "xiū xi",
+      "translation": "to rest",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "近",
+      "pinyin": "jìn",
+      "translation": "near / close to",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "些",
+      "pinyin": "xiē",
+      "translation": "classifier indicating a small amount or small number greater than 1: some, a few, several",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "年",
+      "pinyin": "nián",
+      "translation": "year",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "次数",
+      "pinyin": "cì shù",
+      "translation": "number of times / frequency / order number (in a series) / power (math.) / degree of a polynomial (math.)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "越来越",
+      "pinyin": "yuè lái yuè",
+      "translation": "more and more",
+      "hsk": ""
+    },
+    {
+      "word": "北极",
+      "pinyin": "běi jí",
+      "translation": "the North Pole / the north magnetic pole",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "冰川",
+      "pinyin": "bīng chuān",
+      "translation": "glacier",
+      "hsk": ""
+    },
+    {
+      "word": "融化",
+      "pinyin": "róng huà",
+      "translation": "to melt / to thaw / to dissolve / to blend into / to combine / to fuse",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "厄尔尼诺",
+      "pinyin": "è ěr ní nuò",
+      "translation": "(meteorology) El Niño",
+      "hsk": ""
+    },
+    {
+      "word": "现象",
+      "pinyin": "xiàn xiàng",
+      "translation": "phenomenon / appearance",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "与",
+      "pinyin": "yǔ",
+      "translation": "(formal) with; from (marking the other participant in an interaction, comparison, or contrast)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "变",
+      "pinyin": "biàn",
+      "translation": "to change / to become different / to transform / to vary",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "暖",
+      "pinyin": "nuǎn",
+      "translation": "warm",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "因素",
+      "pinyin": "yīn sù",
+      "translation": "element / factor",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "有关",
+      "pinyin": "yǒu guān",
+      "translation": "to have sth to do with / to relate to / to concern",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "数据",
+      "pinyin": "shù jù",
+      "translation": "data",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "显示",
+      "pinyin": "xiǎn shì",
+      "translation": "to show / to illustrate / to display / to demonstrate",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "最近",
+      "pinyin": "zuì jìn",
+      "translation": "recently",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "正",
+      "pinyin": "zhèng",
+      "translation": "exactly / just (at that time) / right (in that place)",
+      "hsk": "HSK 2(5)"
+    },
+    {
+      "word": "以",
+      "pinyin": "yǐ",
+      "translation": "by means of / according to / in order to / because of / at",
+      "hsk": "HSK 5(7-9)"
+    },
+    {
+      "word": "前所未有",
+      "pinyin": "qián suǒ wèi yǒu",
+      "translation": "(idiom) unprecedented",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "速度",
+      "pinyin": "sù dù",
+      "translation": "speed; rate; velocity; (music) tempo",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "发生",
+      "pinyin": "fā shēng",
+      "translation": "to happen; to occur; to take place; to break out",
+      "hsk": "HSK 3"
+    }
+  ]
+}

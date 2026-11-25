@@ -1,0 +1,417 @@
+{
+  "id": 2384,
+  "title": "One Dollar",
+  "japanese_title": "一ドル",
+  "level": "Beginner",
+  "hsk_tags": [
+    "HSK1"
+  ],
+  "slug": "one-dollar",
+  "audio_url": "/audio/japanese/2384_one-dollar.mp3",
+  "english_paragraphs": [
+    "One day, the daughter was playing at her friend Mingming's house. When she got home, she said to her mom, \"Mom, Mingming's family must be very poor.\"",
+    "Her mom asked, \"How do you know?\"",
+    "The daughter replied, \"Today, when Mingming only ate one dollar, his mom and dad got really anxious.\""
+  ],
+  "english_full": "One day, the daughter was playing at her friend Mingming's house. When she got home, she said to her mom, \"Mom, Mingming's family must be very poor.\"\n\nHer mom asked, \"How do you know?\"\n\nThe daughter replied, \"Today, when Mingming only ate one dollar, his mom and dad got really anxious.\"",
+  "japanese_paragraphs": [
+    "ある日、娘は友達のミンミンの家で遊んでいました。帰宅すると、彼女は母親に言いました。「お母さん、ミンミンの家はきっととても貧しいんだ。」",
+    "母親は尋ねました。「どうしてそう思うの？」",
+    "娘は答えました。「今日はミンミンがたった一ドルしか食べなかったから、彼のお父さんとお母さんはすごく心配してた。」"
+  ],
+  "reading_paragraphs": [
+    "あるひ、むすめはともだちのミンミンのいえであそんでいました。きたくすると、かのじょはははおやにいいました。「おかあさん、ミンミンのいえはきっととてもまずしいんだ。」",
+    "ははおやはたずねました。「どうしてそうおもうの？」",
+    "むすめはこたえました。「きょうはミンミンがたったいちドルしかたべなかったから、かれのおとうさんとおかあさんはすごくしんぱいしてた。」"
+  ],
+  "vocabulary": [
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "日",
+      "reading": "ひ",
+      "definition": "day / date",
+      "jlpt": "N5"
+    },
+    {
+      "word": "娘",
+      "reading": "むすめ",
+      "definition": "unmarried woman; Miss",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "友達",
+      "reading": "ともだち",
+      "definition": "friend",
+      "jlpt": "N5"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ミンミン",
+      "reading": "みんみん",
+      "definition": "ミンミン (loanword / name)",
+      "jlpt": "-"
+    },
+    {
+      "word": "家",
+      "reading": "いえ",
+      "definition": "house, home",
+      "jlpt": "N5"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "遊ん",
+      "reading": "あそん",
+      "definition": "to play (games, sports)/to enjoy oneself/to have a good time; to mess about (with alc (遊ぶ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "帰宅",
+      "reading": "きたく",
+      "definition": "returning home",
+      "jlpt": "-"
+    },
+    {
+      "word": "する",
+      "reading": "する",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "彼女",
+      "reading": "かのじょ",
+      "definition": "she/her; girlfriend",
+      "jlpt": "-"
+    },
+    {
+      "word": "母親",
+      "reading": "ははおや",
+      "definition": "mother",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "言い",
+      "reading": "いい",
+      "definition": "to say/to utter/to declare; to name/to call (言う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "お母さん",
+      "reading": "おかあさん",
+      "definition": "mother",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ミン",
+      "reading": "みん",
+      "definition": "ミン (loanword / name)",
+      "jlpt": "-"
+    },
+    {
+      "word": "きっと",
+      "reading": "きっと",
+      "definition": "surely/undoubtedly/almost certainly/most likely (e.g. 90 percent); sternly/severely",
+      "jlpt": "-"
+    },
+    {
+      "word": "とても",
+      "reading": "とても",
+      "definition": "very/awfully/exceedingly; (not) at all/by no means/simply (cannot)",
+      "jlpt": "-"
+    },
+    {
+      "word": "貧しい",
+      "reading": "まずしい",
+      "definition": "poor/needy; lacking (quantity and quality-wise)/poor/scanty/skimpy/slight/inadequate",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ん",
+      "reading": "ん",
+      "definition": "negative suffix (not) / explanatory",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だ",
+      "reading": "だ",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "尋ね",
+      "reading": "たずね",
+      "definition": "to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "どうして",
+      "reading": "どうして",
+      "definition": "why",
+      "jlpt": "N5"
+    },
+    {
+      "word": "そう",
+      "reading": "そう",
+      "definition": "appearing that/seeming that/looking like/having the appearance of",
+      "jlpt": "-"
+    },
+    {
+      "word": "思う",
+      "reading": "おもう",
+      "definition": "to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "答え",
+      "reading": "こたえ",
+      "definition": "to answer/to reply (答える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "今日",
+      "reading": "きょう",
+      "definition": "today",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たった",
+      "reading": "たった",
+      "definition": "only/merely/but/no more than",
+      "jlpt": "-"
+    },
+    {
+      "word": "一",
+      "reading": "いち",
+      "definition": "one; best",
+      "jlpt": "-"
+    },
+    {
+      "word": "ドル",
+      "reading": "どる",
+      "definition": "dollar",
+      "jlpt": "N5"
+    },
+    {
+      "word": "しか",
+      "reading": "しか",
+      "definition": "only/nothing but",
+      "jlpt": "-"
+    },
+    {
+      "word": "食べ",
+      "reading": "たべ",
+      "definition": "to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なかっ",
+      "reading": "なかっ",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    },
+    {
+      "word": "彼",
+      "reading": "かれ",
+      "definition": "that/that thing; that person",
+      "jlpt": "-"
+    },
+    {
+      "word": "お父さん",
+      "reading": "おとうさん",
+      "definition": "father",
+      "jlpt": "N5"
+    },
+    {
+      "word": "すごく",
+      "reading": "すごく",
+      "definition": "terrible/dreadful; amazing (e.g. of strength)/great (e.g. of skills)/wonderful/terrif (すごい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "心配",
+      "reading": "しんぱい",
+      "definition": "worry, concern",
+      "jlpt": "N5"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"むすめ\" data-defn=\"unmarried woman; Miss\" data-hsk=\"\"><span class=\"si\">娘</span><rt>むすめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みんみん\" data-defn=\"ミンミン (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミンミン</span><rt>みんみん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house, home\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あそん\" data-defn=\"to play (games, sports)/to enjoy oneself/to have a good time; to mess about (with alc (遊ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">遊ん</span><rt>あそん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"きたく\" data-defn=\"returning home\" data-hsk=\"\"><span class=\"si\">帰宅</span><rt>きたく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ははおや\" data-defn=\"mother\" data-hsk=\"\"><span class=\"si\">母親</span><rt>ははおや</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother\" data-hsk=\"JLPT N5\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みん\" data-defn=\"ミン (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミン</span><rt>みん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みん\" data-defn=\"ミン (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミン</span><rt>みん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house, home\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きっと\" data-defn=\"surely/undoubtedly/almost certainly/most likely (e.g. 90 percent); sternly/severely\" data-hsk=\"\"><span class=\"si\">きっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まずしい\" data-defn=\"poor/needy; lacking (quantity and quality-wise)/poor/scanty/skimpy/slight/inadequate\" data-hsk=\"JLPT N5\"><span class=\"si\">貧しい</span><rt>まずしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+    "<ruby class=\"mb-tooltip\" data-py=\"ははおや\" data-defn=\"mother\" data-hsk=\"\"><span class=\"si\">母親</span><rt>ははおや</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どうして\" data-defn=\"why\" data-hsk=\"JLPT N5\"><span class=\"si\">どうして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもう\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do)\" data-hsk=\"JLPT N5\"><span class=\"si\">思う</span><rt>おもう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+    "<ruby class=\"mb-tooltip\" data-py=\"むすめ\" data-defn=\"unmarried woman; Miss\" data-hsk=\"\"><span class=\"si\">娘</span><rt>むすめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みん\" data-defn=\"ミン (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミン</span><rt>みん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みん\" data-defn=\"ミン (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミン</span><rt>みん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たった\" data-defn=\"only/merely/but/no more than\" data-hsk=\"\"><span class=\"si\">たった</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どる\" data-defn=\"dollar\" data-hsk=\"JLPT N5\"><span class=\"si\">ドル</span><rt>どる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しか\" data-defn=\"only/nothing but\" data-hsk=\"\"><span class=\"si\">しか</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なかっ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father\" data-hsk=\"JLPT N5\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother\" data-hsk=\"JLPT N5\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すごく\" data-defn=\"terrible/dreadful; amazing (e.g. of strength)/great (e.g. of skills)/wonderful/terrif (すごい)\" data-hsk=\"JLPT N5\"><span class=\"si\">すごく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんぱい\" data-defn=\"worry, concern\" data-hsk=\"JLPT N5\"><span class=\"si\">心配</span><rt>しんぱい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>"
+  ],
+  "chunks": [
+    {
+      "id": "story_2384_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "ある日、娘は友達のミンミンの家で遊んでいました。",
+      "text_en": "One day, the daughter was playing at her friend Mingming's house.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"むすめ\" data-defn=\"unmarried woman; Miss\" data-hsk=\"\"><span class=\"si\">娘</span><rt>むすめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend/companion\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みんみん\" data-defn=\"ミンミン (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミンミン</span><rt>みんみん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あそん\" data-defn=\"to play (games, sports)/to enjoy oneself/to have a good time; to mess about (with alc (遊ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">遊ん</span><rt>あそん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 5.245,
+      "duration": 5.145
+    },
+    {
+      "id": "story_2384_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "帰宅すると、彼女は母親に言いました。",
+      "text_en": "One day, the daughter was playing at her friend Mingming's house.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きたく\" data-defn=\"returning home\" data-hsk=\"\"><span class=\"si\">帰宅</span><rt>きたく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かのじょ\" data-defn=\"she/her; girlfriend\" data-hsk=\"\"><span class=\"si\">彼女</span><rt>かのじょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ははおや\" data-defn=\"mother\" data-hsk=\"\"><span class=\"si\">母親</span><rt>ははおや</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 5.195,
+      "end": 9.323,
+      "duration": 4.128
+    },
+    {
+      "id": "story_2384_p0_c2",
+      "chunk_index": 2,
+      "paragraph_index": 0,
+      "sentence_index": 2,
+      "text": "「お母さん、ミンミンの家はきっととても貧しいんだ。」",
+      "text_en": "When she got home, she said to her mom, \"Mom, Mingming's family must be very poor.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みん\" data-defn=\"ミン (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミン</span><rt>みん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みん\" data-defn=\"ミン (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミン</span><rt>みん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いえ\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>いえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きっと\" data-defn=\"surely/undoubtedly/almost certainly/most likely (e.g. 90 percent); sternly/severely\" data-hsk=\"\"><span class=\"si\">きっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まずしい\" data-defn=\"poor/needy; lacking (quantity and quality-wise)/poor/scanty/skimpy/slight/inadequate\" data-hsk=\"JLPT N5\"><span class=\"si\">貧しい</span><rt>まずしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 9.323,
+      "end": 14.023,
+      "duration": 4.701
+    },
+    {
+      "id": "story_2384_p1_c0",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "母親は尋ねました。",
+      "text_en": "Her mom asked, \"How do you know?\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ははおや\" data-defn=\"mother\" data-hsk=\"\"><span class=\"si\">母親</span><rt>ははおや</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 14.023,
+      "end": 16.549,
+      "duration": 2.526
+    },
+    {
+      "id": "story_2384_p1_c1",
+      "chunk_index": 4,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "「どうしてそう思うの？」",
+      "text_en": "Her mom asked, \"How do you know?\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どうして\" data-defn=\"how/in what way/by what means; why/for what reason/for what purpose/what for\" data-hsk=\"\"><span class=\"si\">どうして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもう\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do)\" data-hsk=\"JLPT N5\"><span class=\"si\">思う</span><rt>おもう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 16.549,
+      "end": 18.984,
+      "duration": 2.435
+    },
+    {
+      "id": "story_2384_p2_c0",
+      "chunk_index": 5,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "娘は答えました。",
+      "text_en": "The daughter replied, \"Today, when Mingming only ate one dollar, his mom and dad got really anxious.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"むすめ\" data-defn=\"unmarried woman; Miss\" data-hsk=\"\"><span class=\"si\">娘</span><rt>むすめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 18.984,
+      "end": 21.445,
+      "duration": 2.461
+    },
+    {
+      "id": "story_2384_p2_c1",
+      "chunk_index": 6,
+      "paragraph_index": 2,
+      "sentence_index": 1,
+      "text": "「今日はミンミンがたった一ドルしか食べなかったから、彼のお父さんとお母さんはすごく心配してた。」",
+      "text_en": "The daughter replied, \"Today, when Mingming only ate one dollar, his mom and dad got really anxious.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みん\" data-defn=\"ミン (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミン</span><rt>みん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みん\" data-defn=\"ミン (loanword / name)\" data-hsk=\"\"><span class=\"si\">ミン</span><rt>みん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たった\" data-defn=\"only/merely/but/no more than\" data-hsk=\"\"><span class=\"si\">たった</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どる\" data-defn=\"dollar; money/cash\" data-hsk=\"\"><span class=\"si\">ドル</span><rt>どる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しか\" data-defn=\"only/nothing but\" data-hsk=\"\"><span class=\"si\">しか</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なかっ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかあさん\" data-defn=\"mother/mom/mum/ma; wife\" data-hsk=\"\"><span class=\"si\">お母さん</span><rt>おかあさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すごく\" data-defn=\"terrible/dreadful; amazing (e.g. of strength)/great (e.g. of skills)/wonderful/terrif (すごい)\" data-hsk=\"JLPT N5\"><span class=\"si\">すごく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しんぱい\" data-defn=\"worry/concern/anxiety/uneasiness/fear; care/help/aid/assistance\" data-hsk=\"\"><span class=\"si\">心配</span><rt>しんぱい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 21.445,
+      "end": 29.544,
+      "duration": 8.099
+    }
+  ],
+  "total_chunks": 7,
+  "has_chunk_audio": true,
+  "audio_duration": 29.544
+}

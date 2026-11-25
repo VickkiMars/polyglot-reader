@@ -1,0 +1,979 @@
+{
+  "id": 16286,
+  "title": "What do you want to eat? (1)",
+  "slug": "what-do-you-want-to-eat-1",
+  "url": "/story/what-do-you-want-to-eat-1",
+  "date": "2023-11-05T21:38:03",
+  "level": "Intermediate",
+  "categories": [
+    "Intermediate"
+  ],
+  "tags": [
+    "HSK4",
+    "Live in China"
+  ],
+  "hsk_tags": [
+    "HSK4"
+  ],
+  "audio_url": "/audio/mandarin/16286_what-do-you-want-to-eat-1.mp3",
+  "original_audio_url": "https://traffic.libsyn.com/secure/learnchinese/4148.mp3",
+  "simplified_paragraphs": [
+    "服务员：欢迎光临，请问几位？",
+    "吴小咪：四位。",
+    "苏南：这家店看起来不错，环境很好。",
+    "铃美：听说菜也很好吃。",
+    "大龙：我们坐这儿吧！",
+    "服务员：您好，这是菜单。",
+    "大龙：今天我请客，你们想吃什么口味的菜？",
+    "吴小咪：我吃什么都可以。",
+    "苏南：我喜欢吃辣的。",
+    "大龙：那点一个水煮鱼吧，又麻又辣。",
+    "铃美：我前几天感冒了，医生说别吃辣的，不然我的嗓子会疼的。",
+    "大龙：那我们来一个清淡的，番茄炒蛋怎么样？",
+    "铃美：我喜欢番茄炒蛋，酸酸甜甜的，来个大份的吧。",
+    "大龙：点个凉菜吧，凉拌黄瓜怎么样？",
+    "苏南：再来个凉拌皮蛋！",
+    "大龙：苏南，你竟然敢吃皮蛋！我觉得皮蛋的味道很奇怪。",
+    "铃美：萝卜青菜，各有所爱。你看，你爱吃榴莲，我们就不爱吃。",
+    "大龙：哈哈，你说得对，我们来一份皮蛋吧。再点一个糖醋排骨怎么样？",
+    "吴小咪：我觉得不错。对了，我们还没点汤。我想喝酸辣汤。",
+    "铃美：点蔬菜汤吧，我们有辣的菜，喝点清淡的。",
+    "苏南：那也行，主食呢？炒面还是米饭？",
+    "吴小咪：炒面和米饭都点一些，你们还想吃什么？",
+    "铃美：我觉得差不多了，不够吃再点吧，别浪费食物。",
+    "大龙：好。服务员！我们要点菜。",
+    "服务员：您请说。",
+    "大龙：一份凉拌黄瓜、一份凉拌皮蛋，热菜要水煮鱼、番茄炒蛋和糖醋排骨，汤就要西湖牛肉羹，主食要一大份炒面和四碗米饭。",
+    "服务员：好的。需要饮料吗？",
+    "吴小咪：就喝茉莉花茶吧。",
+    "服务员：好的，您稍等。这是我们送的西瓜，几位可以边吃边等。"
+  ],
+  "traditional_paragraphs": [
+    "服務員：歡迎光臨，請問幾位？",
+    "吳小咪：四位。",
+    "蘇南：這家店看起來不錯，環境很好。",
+    "鈴美：聽說菜也很好吃。",
+    "大龍：我們坐這兒吧！",
+    "服務員：您好，這是菜單。",
+    "大龍：今天我請客，你們想吃什麼口味的菜？",
+    "吳小咪：我吃什麼都可以。",
+    "蘇南：我喜歡吃辣的。",
+    "大龍：那點一個水煮魚吧，又麻又辣。",
+    "鈴美：我前幾天感冒了，醫生說別吃辣的，不然我的嗓子會疼的。",
+    "大龍：那我們來一個清淡的，番茄炒蛋怎麼樣？",
+    "鈴美：我喜歡番茄炒蛋，酸酸甜甜的，來個大份的吧。",
+    "大龍：點個涼菜吧，涼拌黃瓜怎麼樣？",
+    "蘇南：再來個涼拌皮蛋！",
+    "大龍：蘇南，你竟然敢吃皮蛋！我覺得皮蛋的味道很奇怪。",
+    "鈴美：蘿蔔青菜，各有所愛。你看，你愛吃榴蓮，我們就不愛吃。",
+    "大龍：哈哈，你說得對，我們來一份皮蛋吧。再點一個糖醋排骨怎麼樣？",
+    "吳小咪：我覺得不錯。對了，我們還沒點湯。我想喝酸辣湯。",
+    "鈴美：點蔬菜湯吧，我們有辣的菜，喝點清淡的。",
+    "蘇南：那也行，主食呢？炒麵還是米飯？",
+    "吳小咪：炒麵和米飯都點一些，你們還想吃什麼？",
+    "鈴美：我覺得差不多了，不夠吃再點吧，別浪費食物。",
+    "大龍：好。服務員！我們要點菜。",
+    "服務員：您請說。",
+    "大龍：一份涼拌黃瓜、一份涼拌皮蛋，熱菜要水煮魚、番茄炒蛋和糖醋排骨，湯就要西湖牛肉羹，主食要一大份炒麵和四碗米飯。",
+    "服務員：好的。需要飲料嗎？",
+    "吳小咪：就喝茉莉花茶吧。",
+    "服務員：好的，您稍等。這是我們送的西瓜，幾位可以邊吃邊等。"
+  ],
+  "pinyin_paragraphs": [
+    "fú wù yuán： huān yíng guāng lín， qǐng wèn jǐ wèi？",
+    "Wú Xiǎo mī： sì wèi。",
+    "Sūn án： zhè jiā diàn kàn qǐ lái bù cuò， huán jìng hěn hǎo。",
+    "Líng měi： tīng shuō cài yě hěn hǎo chī。",
+    "Dà lóng： wǒ men zuò zhè r ba！",
+    "fú wù yuán： nín hǎo， zhè shì cài dān。",
+    "Dà lóng： jīn tiān wǒ qǐng kè， nǐ men xiǎng chī shén me kǒu wèi de cài？",
+    "Wú Xiǎo mī： wǒ chī shén me dōu kě yǐ。",
+    "Sūn án： wǒ xǐ huan chī là de。",
+    "Dà lóng： nà diǎn yī gè shuǐ zhǔ yú ba， yòu má yòu là。",
+    "Líng měi： wǒ qián jǐ tiān gǎn mào le， yī shēng shuō bié chī là de， bù rán wǒ de sǎng zi huì téng de。",
+    "Dà lóng： nà wǒ men lái yī gè qīng dàn de， fān qié chǎo dàn zěn me yàng？",
+    "Líng měi： wǒ xǐ huan fān qié chǎo dàn， suān suān tián tián de， lái gè dà fèn de ba。",
+    "Dà lóng： diǎn gè liáng cài ba， liáng bàn huáng guā zěn me yàng？",
+    "Sūn án： zài lái gè liáng bàn pí dàn！",
+    "Dà lóng： Sūn án， nǐ jìng rán gǎn chī pí dàn！ wǒ jué de pí dàn de wèi dào hěn qí guài。",
+    "Líng měi： luobó qīng cài gè yǒu suǒ ài。 nǐ kàn， nǐ ài chī liú lián， wǒ men jiù bù ài chī。",
+    "Dà lóng： hā hā， nǐ shuō de duì， wǒ men lái yī fèn pí dàn ba。 zài diǎn yī gè táng cù pái gǔ zěn me yàng？",
+    "Wú Xiǎo mī： wǒ jué de bù cuò。 duì le， wǒ men hái méi diǎn tāng。 wǒ xiǎng hē suān là tāng。",
+    "Líng měi： diǎn shū cài tāng ba， wǒ men yǒu là de cài， hē diǎn qīng dàn de。",
+    "Sūn án： nà yě xíng， zhǔ shí ne？ chǎo miàn hái shi mǐ fàn？",
+    "Wú Xiǎo mī： chǎo miàn hé mǐ fàn dōu diǎn yī xiē， nǐ men hái xiǎng chī shén me？",
+    "Líng měi： wǒ jué de chà bu duō le， bù gòu chī zài diǎn ba， bié làng fèi shí wù。",
+    "Dà lóng： hǎo。 fú wù yuán！ wǒ men yào diǎn cài。",
+    "fú wù yuán： nín qǐng shuō。",
+    "Dà lóng： yī fèn liáng bàn huáng guā、 yī fèn liáng bàn pí dàn， rè cài yào shuǐ zhǔ yú、 fān qié chǎo dàn hé táng cù pái gǔ， tāng jiù yào Xī hú niú ròu gēng， zhǔ shí yào yī dà fèn chǎo miàn hé sì wǎn mǐ fàn。",
+    "fú wù yuán： hǎo de。 xū yào yǐn liào ma？",
+    "Wú Xiǎo mī： jiù hē mò li huā chá ba。",
+    "fú wù yuán： hǎo de， nín shāo děng。 zhè shì wǒ men sòng de xī guā， jǐ wèi kě yǐ biān chī biān děng。"
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"huān yíng\" data-defn=\"welcome\" data-hsk=\"HSK 3\"><span class=\"si\">欢迎</span><span class=\"tr\">歡迎</span><rt>huān yíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guāng lín\" data-defn=\"(formal) to honor with one&#x27;s presence / to attend\" data-hsk=\"HSK 5\"><span class=\"si\">光临</span><span class=\"tr\">光臨</span><rt>guāng lín</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"qǐng\" data-defn=\"please (do sth)\" data-hsk=\"HSK 1\"><span class=\"si\">请</span><span class=\"tr\">請</span><rt>qǐng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèn\" data-defn=\"to ask; to inquire\" data-hsk=\"HSK 1\"><span class=\"si\">问</span><span class=\"tr\">問</span><rt>wèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jǐ\" data-defn=\"how much / how many\" data-hsk=\"HSK 1\"><span class=\"si\">几</span><span class=\"tr\">幾</span><rt>jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèi\" data-defn=\"classifier for people (honorific)\" data-hsk=\"HSK 2\"><span class=\"si\">位</span><span class=\"tr\">位</span><rt>wèi</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"sì\" data-defn=\"four / 4\" data-hsk=\"HSK 1\"><span class=\"si\">四</span><span class=\"tr\">四</span><rt>sì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèi\" data-defn=\"classifier for people (honorific)\" data-hsk=\"HSK 2\"><span class=\"si\">位</span><span class=\"tr\">位</span><rt>wèi</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Sūn án\" data-defn=\"southern Jiangsu; the southern part of Jiangsu Province, China\" data-hsk=\"\"><span class=\"si\">苏南</span><span class=\"tr\">蘇南</span><rt>Sūn án</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā\" data-defn=\"classifier for families or businesses\" data-hsk=\"HSK 1(3)\"><span class=\"si\">家</span><span class=\"tr\">家</span><rt>jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diàn\" data-defn=\"(bound form) shop; store\" data-hsk=\"HSK 1\"><span class=\"si\">店</span><span class=\"tr\">店</span><rt>diàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qǐ lái\" data-defn=\"indicating the beginning and continuation of an action or a state / indicating an upward movement / indicating completion / expressing preliminary judgment\" data-hsk=\"HSK 2\"><span class=\"si\">起来</span><span class=\"tr\">起來</span><rt>qǐ lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù cuò\" data-defn=\"not bad / pretty good\" data-hsk=\"HSK 2\"><span class=\"si\">不错</span><span class=\"tr\">不錯</span><rt>bù cuò</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"huán jìng\" data-defn=\"environment / circumstances / surroundings\" data-hsk=\"HSK 3\"><span class=\"si\">环境</span><span class=\"tr\">環境</span><rt>huán jìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"good / appropriate; proper\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"tīng shuō\" data-defn=\"to hear (sth said) / one hears (that)\" data-hsk=\"HSK 3\"><span class=\"si\">听说</span><span class=\"tr\">聽說</span><rt>tīng shuō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cài\" data-defn=\"dish (of food)\" data-hsk=\"HSK 1\"><span class=\"si\">菜</span><span class=\"tr\">菜</span><rt>cài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"also; too; as well; (not ...) either\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hǎo chī\" data-defn=\"tasty; delicious\" data-hsk=\"HSK 1\"><span class=\"si\">好吃</span><span class=\"tr\">好吃</span><rt>hǎo chī</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to sit / to take a seat / to take (a bus, airplane etc) / to bear fruit\" data-hsk=\"HSK 1\"><span class=\"si\">坐</span><span class=\"tr\">坐</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè r\" data-defn=\"here\" data-hsk=\"HSK 1\"><span class=\"si\">这儿</span><span class=\"tr\">這兒</span><rt>zhè r</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ba\" data-defn=\"(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.\" data-hsk=\"HSK 1\"><span class=\"si\">吧</span><span class=\"tr\">吧</span><rt>ba</rt></ruby>！",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nín hǎo\" data-defn=\"hello (polite)\" data-hsk=\"\"><span class=\"si\">您好</span><span class=\"tr\">您好</span><rt>nín hǎo</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cài dān\" data-defn=\"menu\" data-hsk=\"HSK 3\"><span class=\"si\">菜单</span><span class=\"tr\">菜單</span><rt>cài dān</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"jīn tiān\" data-defn=\"today\" data-hsk=\"HSK 1\"><span class=\"si\">今天</span><span class=\"tr\">今天</span><rt>jīn tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qǐng kè\" data-defn=\"to give a dinner party / to entertain guests / to invite to dinner\" data-hsk=\"HSK 3\"><span class=\"si\">请客</span><span class=\"tr\">請客</span><rt>qǐng kè</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ men\" data-defn=\"you (plural)\" data-hsk=\"HSK 1\"><span class=\"si\">你们</span><span class=\"tr\">你們</span><rt>nǐ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎng\" data-defn=\"to desire; to want (to)\" data-hsk=\"HSK 1\"><span class=\"si\">想</span><span class=\"tr\">想</span><rt>xiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chī\" data-defn=\"to eat; to consume / to eat at\" data-hsk=\"HSK 1\"><span class=\"si\">吃</span><span class=\"tr\">吃</span><rt>chī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"what?\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kǒu wèi\" data-defn=\"a person&#x27;s preferences / tastes (in food) / flavor\" data-hsk=\"HSK 5\"><span class=\"si\">口味</span><span class=\"tr\">口味</span><rt>kǒu wèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cài\" data-defn=\"dish (of food)\" data-hsk=\"HSK 1\"><span class=\"si\">菜</span><span class=\"tr\">菜</span><rt>cài</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chī\" data-defn=\"to eat; to consume / to eat at\" data-hsk=\"HSK 1\"><span class=\"si\">吃</span><span class=\"tr\">吃</span><rt>chī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"something; anything\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Sūn án\" data-defn=\"southern Jiangsu; the southern part of Jiangsu Province, China\" data-hsk=\"\"><span class=\"si\">苏南</span><span class=\"tr\">蘇南</span><rt>Sūn án</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xǐ huan\" data-defn=\"to like; to be fond of\" data-hsk=\"HSK 1\"><span class=\"si\">喜欢</span><span class=\"tr\">喜歡</span><rt>xǐ huan</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chī\" data-defn=\"to eat; to consume / to eat at\" data-hsk=\"HSK 1\"><span class=\"si\">吃</span><span class=\"tr\">吃</span><rt>chī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"là\" data-defn=\"hot (spicy) / pungent\" data-hsk=\"HSK 4\"><span class=\"si\">辣</span><span class=\"tr\">辣</span><rt>là</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"then (in that case)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"to touch briefly; to tap / to mark with a dot; to check off (on a list) / to order (food etc); to select / to mention; to bring up (a topic or person) / to hint at; to imply / to administer (eye medicine etc) in drops / to light (a fire, a lamp etc); to ignite / to nod (one&#x27;s head) in agreement; to beckon by moving (one&#x27;s hand) up and down\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuǐ zhǔ\" data-defn=\"cooked by boiling in water\" data-hsk=\"\"><span class=\"si\">水煮</span><span class=\"tr\">水煮</span><rt>shuǐ zhǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yú\" data-defn=\"fish\" data-hsk=\"HSK 2\"><span class=\"si\">鱼</span><span class=\"tr\">魚</span><rt>yú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ba\" data-defn=\"(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.\" data-hsk=\"HSK 1\"><span class=\"si\">吧</span><span class=\"tr\">吧</span><rt>ba</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yòu\" data-defn=\"both... and...\" data-hsk=\"HSK 3\"><span class=\"si\">又</span><span class=\"tr\">又</span><rt>yòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"má\" data-defn=\"to have pins and needles or tingling / to feel numb\" data-hsk=\"HSK 7-9\"><span class=\"si\">麻</span><span class=\"tr\">麻</span><rt>má</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yòu\" data-defn=\"both... and...\" data-hsk=\"HSK 3\"><span class=\"si\">又</span><span class=\"tr\">又</span><rt>yòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"là\" data-defn=\"hot (spicy) / pungent\" data-hsk=\"HSK 4\"><span class=\"si\">辣</span><span class=\"tr\">辣</span><rt>là</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qián\" data-defn=\"ago / before / BC / former / formerly\" data-hsk=\"HSK 1\"><span class=\"si\">前</span><span class=\"tr\">前</span><rt>qián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jǐ\" data-defn=\"several / a few\" data-hsk=\"HSK 1\"><span class=\"si\">几</span><span class=\"tr\">幾</span><rt>jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiān\" data-defn=\"day\" data-hsk=\"HSK 1\"><span class=\"si\">天</span><span class=\"tr\">天</span><rt>tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn mào\" data-defn=\"to catch cold\" data-hsk=\"HSK 3\"><span class=\"si\">感冒</span><span class=\"tr\">感冒</span><rt>gǎn mào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yī shēng\" data-defn=\"doctor\" data-hsk=\"HSK 1\"><span class=\"si\">医生</span><span class=\"tr\">醫生</span><rt>yī shēng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō\" data-defn=\"to speak; to talk; to say\" data-hsk=\"HSK 1\"><span class=\"si\">说</span><span class=\"tr\">說</span><rt>shuō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bié\" data-defn=\"don&#x27;t ...! / (noun suffix) category\" data-hsk=\"HSK 2(5)\"><span class=\"si\">别</span><span class=\"tr\">別</span><rt>bié</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chī\" data-defn=\"to eat; to consume / to eat at\" data-hsk=\"HSK 1\"><span class=\"si\">吃</span><span class=\"tr\">吃</span><rt>chī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"là\" data-defn=\"hot (spicy) / pungent\" data-hsk=\"HSK 4\"><span class=\"si\">辣</span><span class=\"tr\">辣</span><rt>là</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bù rán\" data-defn=\"or else / otherwise / if not / How about ...?\" data-hsk=\"HSK 5(7-9)\"><span class=\"si\">不然</span><span class=\"tr\">不然</span><rt>bù rán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sǎng zi\" data-defn=\"throat / voice\" data-hsk=\"HSK 6\"><span class=\"si\">嗓子</span><span class=\"tr\">嗓子</span><rt>sǎng zi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"téng\" data-defn=\"(it) hurts; sore\" data-hsk=\"HSK 2(6)\"><span class=\"si\">疼</span><span class=\"tr\">疼</span><rt>téng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"emphatic particle (used at the end of a declarative sentence for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"then (in that case)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lái\" data-defn=\"(used as a substitute for a more specific verb)\" data-hsk=\"HSK 1\"><span class=\"si\">来</span><span class=\"tr\">來</span><rt>lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qīng dàn\" data-defn=\"light (of food, not greasy or strongly flavored) / insipid / slack (sales)\" data-hsk=\"HSK 6\"><span class=\"si\">清淡</span><span class=\"tr\">清淡</span><rt>qīng dàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"fān qié\" data-defn=\"tomato\" data-hsk=\"HSK 5\"><span class=\"si\">番茄</span><span class=\"tr\">番茄</span><rt>fān qié</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chǎo\" data-defn=\"to sauté; to stir-fry / to speculate (in real estate etc); to scalp / to hype up / to sack; to fire (sb)\" data-hsk=\"HSK 5\"><span class=\"si\">炒</span><span class=\"tr\">炒</span><rt>chǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dàn\" data-defn=\"egg / oval-shaped thing\" data-hsk=\"\"><span class=\"si\">蛋</span><span class=\"tr\">蛋</span><rt>dàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zěn me yàng\" data-defn=\"how? / how about? / how was it? / how are things?\" data-hsk=\"HSK 1\"><span class=\"si\">怎么样</span><span class=\"tr\">怎麼樣</span><rt>zěn me yàng</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xǐ huan\" data-defn=\"to like; to be fond of\" data-hsk=\"HSK 1\"><span class=\"si\">喜欢</span><span class=\"tr\">喜歡</span><rt>xǐ huan</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fān qié\" data-defn=\"tomato\" data-hsk=\"HSK 5\"><span class=\"si\">番茄</span><span class=\"tr\">番茄</span><rt>fān qié</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chǎo\" data-defn=\"to sauté; to stir-fry / to speculate (in real estate etc); to scalp / to hype up / to sack; to fire (sb)\" data-hsk=\"HSK 5\"><span class=\"si\">炒</span><span class=\"tr\">炒</span><rt>chǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dàn\" data-defn=\"egg / oval-shaped thing\" data-hsk=\"\"><span class=\"si\">蛋</span><span class=\"tr\">蛋</span><rt>dàn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"suān suān\" data-defn=\"sour\" data-hsk=\"\"><span class=\"si\">酸酸</span><span class=\"tr\">酸酸</span><rt>suān suān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tián tián\" data-defn=\"sweet; sugary; delightful and pleasant-tasting\" data-hsk=\"\"><span class=\"si\">甜甜</span><span class=\"tr\">甜甜</span><rt>tián tián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"lái\" data-defn=\"(used as a substitute for a more specific verb)\" data-hsk=\"HSK 1\"><span class=\"si\">来</span><span class=\"tr\">來</span><rt>lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fèn\" data-defn=\"classifier for gifts, newspaper, magazine, papers, reports, contracts etc\" data-hsk=\"HSK 4\"><span class=\"si\">份</span><span class=\"tr\">份</span><rt>fèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ba\" data-defn=\"(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.\" data-hsk=\"HSK 1\"><span class=\"si\">吧</span><span class=\"tr\">吧</span><rt>ba</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"to touch briefly; to tap / to mark with a dot; to check off (on a list) / to order (food etc); to select / to mention; to bring up (a topic or person) / to hint at; to imply / to administer (eye medicine etc) in drops / to light (a fire, a lamp etc); to ignite / to nod (one&#x27;s head) in agreement; to beckon by moving (one&#x27;s hand) up and down\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liáng\" data-defn=\"cool / cold\" data-hsk=\"HSK 4\"><span class=\"si\">凉</span><span class=\"tr\">涼</span><rt>liáng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cài\" data-defn=\"dish (of food)\" data-hsk=\"HSK 1\"><span class=\"si\">菜</span><span class=\"tr\">菜</span><rt>cài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ba\" data-defn=\"(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.\" data-hsk=\"HSK 1\"><span class=\"si\">吧</span><span class=\"tr\">吧</span><rt>ba</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"liáng bàn\" data-defn=\"to dress cold food with sauce\" data-hsk=\"\"><span class=\"si\">凉拌</span><span class=\"tr\">涼拌</span><rt>liáng bàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huáng guā\" data-defn=\"cucumber\" data-hsk=\"HSK 5\"><span class=\"si\">黄瓜</span><span class=\"tr\">黃瓜</span><rt>huáng guā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zěn me yàng\" data-defn=\"how? / how about? / how was it? / how are things?\" data-hsk=\"HSK 1\"><span class=\"si\">怎么样</span><span class=\"tr\">怎麼樣</span><rt>zěn me yàng</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Sūn án\" data-defn=\"southern Jiangsu; the southern part of Jiangsu Province, China\" data-hsk=\"\"><span class=\"si\">苏南</span><span class=\"tr\">蘇南</span><rt>Sūn án</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"again; once more; re-\" data-hsk=\"HSK 1\"><span class=\"si\">再</span><span class=\"tr\">再</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lái\" data-defn=\"(used as a substitute for a more specific verb)\" data-hsk=\"HSK 1\"><span class=\"si\">来</span><span class=\"tr\">來</span><rt>lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liáng bàn\" data-defn=\"to dress cold food with sauce\" data-hsk=\"\"><span class=\"si\">凉拌</span><span class=\"tr\">涼拌</span><rt>liáng bàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pí dàn\" data-defn=\"century egg; preserved egg\" data-hsk=\"\"><span class=\"si\">皮蛋</span><span class=\"tr\">皮蛋</span><rt>pí dàn</rt></ruby>！",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"Sūn án\" data-defn=\"southern Jiangsu; the southern part of Jiangsu Province, China\" data-hsk=\"\"><span class=\"si\">苏南</span><span class=\"tr\">蘇南</span><rt>Sūn án</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jìng rán\" data-defn=\"to one&#x27;s surprise / to go as far as to\" data-hsk=\"HSK 4\"><span class=\"si\">竟然</span><span class=\"tr\">竟然</span><rt>jìng rán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn\" data-defn=\"to dare\" data-hsk=\"HSK 4\"><span class=\"si\">敢</span><span class=\"tr\">敢</span><rt>gǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chī\" data-defn=\"to eat; to consume / to eat at\" data-hsk=\"HSK 1\"><span class=\"si\">吃</span><span class=\"tr\">吃</span><rt>chī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pí dàn\" data-defn=\"century egg; preserved egg\" data-hsk=\"\"><span class=\"si\">皮蛋</span><span class=\"tr\">皮蛋</span><rt>pí dàn</rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jué de\" data-defn=\"to think that ...; to feel that ...\" data-hsk=\"HSK 1\"><span class=\"si\">觉得</span><span class=\"tr\">覺得</span><rt>jué de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pí dàn\" data-defn=\"century egg; preserved egg\" data-hsk=\"\"><span class=\"si\">皮蛋</span><span class=\"tr\">皮蛋</span><rt>pí dàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèi dào\" data-defn=\"flavor; taste\" data-hsk=\"HSK 4\"><span class=\"si\">味道</span><span class=\"tr\">味道</span><rt>wèi dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qí guài\" data-defn=\"strange / odd\" data-hsk=\"HSK 3\"><span class=\"si\">奇怪</span><span class=\"tr\">奇怪</span><rt>qí guài</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"luobó qīng cài gè yǒu suǒ ài\" data-defn=\"Different people like different things; to each their own.\" data-hsk=\"\"><span class=\"si\">萝卜青菜，各有所爱</span><span class=\"tr\">蘿蔔青菜，各有所愛</span><rt>luobó qīng cài gè yǒu suǒ ài</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ài\" data-defn=\"to love; to be fond of; to like\" data-hsk=\"HSK 1\"><span class=\"si\">爱</span><span class=\"tr\">愛</span><rt>ài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chī\" data-defn=\"to eat; to consume / to eat at\" data-hsk=\"HSK 1\"><span class=\"si\">吃</span><span class=\"tr\">吃</span><rt>chī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liú lián\" data-defn=\"durian fruit / Durio zibethinus\" data-hsk=\"\"><span class=\"si\">榴莲</span><span class=\"tr\">榴蓮</span><rt>liú lián</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"merely; nothing else but; simply; just; precisely; exactly\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ài\" data-defn=\"to love; to be fond of; to like\" data-hsk=\"HSK 1\"><span class=\"si\">爱</span><span class=\"tr\">愛</span><rt>ài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chī\" data-defn=\"to eat; to consume / to eat at\" data-hsk=\"HSK 1\"><span class=\"si\">吃</span><span class=\"tr\">吃</span><rt>chī</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"hā hā\" data-defn=\"(onom.) laughing out loud\" data-hsk=\"\"><span class=\"si\">哈哈</span><span class=\"tr\">哈哈</span><rt>hā hā</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō\" data-defn=\"to speak; to talk; to say\" data-hsk=\"HSK 1\"><span class=\"si\">说</span><span class=\"tr\">說</span><rt>shuō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc\" data-hsk=\"HSK 2\"><span class=\"si\">得</span><span class=\"tr\">得</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"right; correct\" data-hsk=\"HSK 1(4)\"><span class=\"si\">对</span><span class=\"tr\">對</span><rt>duì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lái\" data-defn=\"(used as a substitute for a more specific verb)\" data-hsk=\"HSK 1\"><span class=\"si\">来</span><span class=\"tr\">來</span><rt>lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fèn\" data-defn=\"classifier for gifts, newspaper, magazine, papers, reports, contracts etc\" data-hsk=\"HSK 4\"><span class=\"si\">份</span><span class=\"tr\">份</span><rt>fèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pí dàn\" data-defn=\"century egg; preserved egg\" data-hsk=\"\"><span class=\"si\">皮蛋</span><span class=\"tr\">皮蛋</span><rt>pí dàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ba\" data-defn=\"(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.\" data-hsk=\"HSK 1\"><span class=\"si\">吧</span><span class=\"tr\">吧</span><rt>ba</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"again; once more; re-\" data-hsk=\"HSK 1\"><span class=\"si\">再</span><span class=\"tr\">再</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"to touch briefly; to tap / to mark with a dot; to check off (on a list) / to order (food etc); to select / to mention; to bring up (a topic or person) / to hint at; to imply / to administer (eye medicine etc) in drops / to light (a fire, a lamp etc); to ignite / to nod (one&#x27;s head) in agreement; to beckon by moving (one&#x27;s hand) up and down\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"táng cù\" data-defn=\"sweet and sour\" data-hsk=\"\"><span class=\"si\">糖醋</span><span class=\"tr\">糖醋</span><rt>táng cù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pái gǔ\" data-defn=\"pork chop / pork cutlet / spare ribs / (coll.) skinny person\" data-hsk=\"\"><span class=\"si\">排骨</span><span class=\"tr\">排骨</span><rt>pái gǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zěn me yàng\" data-defn=\"how? / how about? / how was it? / how are things?\" data-hsk=\"HSK 1\"><span class=\"si\">怎么样</span><span class=\"tr\">怎麼樣</span><rt>zěn me yàng</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jué de\" data-defn=\"to think that ...; to feel that ...\" data-hsk=\"HSK 1\"><span class=\"si\">觉得</span><span class=\"tr\">覺得</span><rt>jué de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù cuò\" data-defn=\"not bad / pretty good\" data-hsk=\"HSK 2\"><span class=\"si\">不错</span><span class=\"tr\">不錯</span><rt>bù cuò</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"duì le\" data-defn=\"Oh, that&#x27;s right, ... (when one suddenly remembers sth one wanted to mention) / Oh, by the way, ...\" data-hsk=\"\"><span class=\"si\">对了</span><span class=\"tr\">對了</span><rt>duì le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"still, still in progress, yet\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi\" data-defn=\"(negative prefix for verbs) have not; not\" data-hsk=\"HSK 1\"><span class=\"si\">没</span><span class=\"tr\">沒</span><rt>méi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"to touch briefly; to tap / to mark with a dot; to check off (on a list) / to order (food etc); to select / to mention; to bring up (a topic or person) / to hint at; to imply / to administer (eye medicine etc) in drops / to light (a fire, a lamp etc); to ignite / to nod (one&#x27;s head) in agreement; to beckon by moving (one&#x27;s hand) up and down\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tāng\" data-defn=\"soup / hot or boiling water / decoction of medicinal herbs / water in which sth has been boiled\" data-hsk=\"HSK 4\"><span class=\"si\">汤</span><span class=\"tr\">湯</span><rt>tāng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎng\" data-defn=\"to desire; to want (to)\" data-hsk=\"HSK 1\"><span class=\"si\">想</span><span class=\"tr\">想</span><rt>xiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hē\" data-defn=\"to drink\" data-hsk=\"HSK 1\"><span class=\"si\">喝</span><span class=\"tr\">喝</span><rt>hē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"suān\" data-defn=\"sour / tart / sick at heart / grieved / sore / aching / pedantic / impractical\" data-hsk=\"HSK 4\"><span class=\"si\">酸</span><span class=\"tr\">酸</span><rt>suān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"là\" data-defn=\"hot (spicy) / pungent\" data-hsk=\"HSK 4\"><span class=\"si\">辣</span><span class=\"tr\">辣</span><rt>là</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tāng\" data-defn=\"soup / hot or boiling water / decoction of medicinal herbs / water in which sth has been boiled\" data-hsk=\"HSK 4\"><span class=\"si\">汤</span><span class=\"tr\">湯</span><rt>tāng</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"to touch briefly; to tap / to mark with a dot; to check off (on a list) / to order (food etc); to select / to mention; to bring up (a topic or person) / to hint at; to imply / to administer (eye medicine etc) in drops / to light (a fire, a lamp etc); to ignite / to nod (one&#x27;s head) in agreement; to beckon by moving (one&#x27;s hand) up and down\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shū cài\" data-defn=\"vegetables\" data-hsk=\"HSK 5\"><span class=\"si\">蔬菜</span><span class=\"tr\">蔬菜</span><rt>shū cài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tāng\" data-defn=\"soup / hot or boiling water / decoction of medicinal herbs / water in which sth has been boiled\" data-hsk=\"HSK 4\"><span class=\"si\">汤</span><span class=\"tr\">湯</span><rt>tāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ba\" data-defn=\"(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.\" data-hsk=\"HSK 1\"><span class=\"si\">吧</span><span class=\"tr\">吧</span><rt>ba</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"là\" data-defn=\"hot (spicy) / pungent\" data-hsk=\"HSK 4\"><span class=\"si\">辣</span><span class=\"tr\">辣</span><rt>là</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cài\" data-defn=\"dish (of food)\" data-hsk=\"HSK 1\"><span class=\"si\">菜</span><span class=\"tr\">菜</span><rt>cài</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"hē\" data-defn=\"to drink\" data-hsk=\"HSK 1\"><span class=\"si\">喝</span><span class=\"tr\">喝</span><rt>hē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"a small amount; a bit; (after a verb or adjective) a bit more\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qīng dàn\" data-defn=\"light (of food, not greasy or strongly flavored) / insipid / slack (sales)\" data-hsk=\"HSK 6\"><span class=\"si\">清淡</span><span class=\"tr\">清淡</span><rt>qīng dàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Sūn án\" data-defn=\"southern Jiangsu; the southern part of Jiangsu Province, China\" data-hsk=\"\"><span class=\"si\">苏南</span><span class=\"tr\">蘇南</span><rt>Sūn án</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"then (in that case)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"also; too; as well; (not ...) either\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xíng\" data-defn=\"capable; competent / all right; OK!; will do\" data-hsk=\"HSK 3\"><span class=\"si\">行</span><span class=\"tr\">行</span><rt>xíng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhǔ shí\" data-defn=\"staple food\" data-hsk=\"HSK 5\"><span class=\"si\">主食</span><span class=\"tr\">主食</span><rt>zhǔ shí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ne\" data-defn=\"(sentence-final particle) used in questions to link back to prior discourse or context (&quot;what about...?&quot;, &quot;and...?&quot;)\" data-hsk=\"HSK 1\"><span class=\"si\">呢</span><span class=\"tr\">呢</span><rt>ne</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"chǎo miàn\" data-defn=\"stir-fried noodles / &quot;chow mein&quot;\" data-hsk=\"\"><span class=\"si\">炒面</span><span class=\"tr\">炒麵</span><rt>chǎo miàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái shi\" data-defn=\"or\" data-hsk=\"HSK 2\"><span class=\"si\">还是</span><span class=\"tr\">還是</span><rt>hái shi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǐ fàn\" data-defn=\"(cooked) rice\" data-hsk=\"HSK 1\"><span class=\"si\">米饭</span><span class=\"tr\">米飯</span><rt>mǐ fàn</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"chǎo miàn\" data-defn=\"stir-fried noodles / &quot;chow mein&quot;\" data-hsk=\"\"><span class=\"si\">炒面</span><span class=\"tr\">炒麵</span><rt>chǎo miàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǐ fàn\" data-defn=\"(cooked) rice\" data-hsk=\"HSK 1\"><span class=\"si\">米饭</span><span class=\"tr\">米飯</span><rt>mǐ fàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"to touch briefly; to tap / to mark with a dot; to check off (on a list) / to order (food etc); to select / to mention; to bring up (a topic or person) / to hint at; to imply / to administer (eye medicine etc) in drops / to light (a fire, a lamp etc); to ignite / to nod (one&#x27;s head) in agreement; to beckon by moving (one&#x27;s hand) up and down\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī xiē\" data-defn=\"some; a few; a little; (following an adjective) slightly ...er\" data-hsk=\"HSK 1\"><span class=\"si\">一些</span><span class=\"tr\">一些</span><rt>yī xiē</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ men\" data-defn=\"you (plural)\" data-hsk=\"HSK 1\"><span class=\"si\">你们</span><span class=\"tr\">你們</span><rt>nǐ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"in addition, also, else, even\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎng\" data-defn=\"to desire; to want (to)\" data-hsk=\"HSK 1\"><span class=\"si\">想</span><span class=\"tr\">想</span><rt>xiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chī\" data-defn=\"to eat; to consume / to eat at\" data-hsk=\"HSK 1\"><span class=\"si\">吃</span><span class=\"tr\">吃</span><rt>chī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"what?\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Líng měi\" data-defn=\"Suzumi (a name)\" data-hsk=\"\"><span class=\"si\">铃美</span><span class=\"tr\">鈴美</span><rt>Líng měi</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"wǒ\" data-defn=\"I; me; my\" data-hsk=\"HSK 1\"><span class=\"si\">我</span><span class=\"tr\">我</span><rt>wǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jué de\" data-defn=\"to think that ...; to feel that ...\" data-hsk=\"HSK 1\"><span class=\"si\">觉得</span><span class=\"tr\">覺得</span><rt>jué de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chà bu duō\" data-defn=\"about the same / good enough / not bad\" data-hsk=\"HSK 3\"><span class=\"si\">差不多</span><span class=\"tr\">差不多</span><rt>chà bu duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gòu\" data-defn=\"enough (sufficient) / enough (too much)\" data-hsk=\"HSK 4\"><span class=\"si\">够</span><span class=\"tr\">夠</span><rt>gòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chī\" data-defn=\"to eat; to consume / to eat at\" data-hsk=\"HSK 1\"><span class=\"si\">吃</span><span class=\"tr\">吃</span><rt>chī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"then (after sth, and not until then)\" data-hsk=\"HSK 1\"><span class=\"si\">再</span><span class=\"tr\">再</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"to touch briefly; to tap / to mark with a dot; to check off (on a list) / to order (food etc); to select / to mention; to bring up (a topic or person) / to hint at; to imply / to administer (eye medicine etc) in drops / to light (a fire, a lamp etc); to ignite / to nod (one&#x27;s head) in agreement; to beckon by moving (one&#x27;s hand) up and down\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ba\" data-defn=\"(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.\" data-hsk=\"HSK 1\"><span class=\"si\">吧</span><span class=\"tr\">吧</span><rt>ba</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bié\" data-defn=\"don&#x27;t ...! / (noun suffix) category\" data-hsk=\"HSK 2(5)\"><span class=\"si\">别</span><span class=\"tr\">別</span><rt>bié</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"làng fèi\" data-defn=\"to waste / to squander\" data-hsk=\"HSK 4\"><span class=\"si\">浪费</span><span class=\"tr\">浪費</span><rt>làng fèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí wù\" data-defn=\"food\" data-hsk=\"HSK 4\"><span class=\"si\">食物</span><span class=\"tr\">食物</span><rt>shí wù</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"all right!\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yào\" data-defn=\"to want; to need; to ask for\" data-hsk=\"HSK 1\"><span class=\"si\">要</span><span class=\"tr\">要</span><rt>yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"diǎn\" data-defn=\"to touch briefly; to tap / to mark with a dot; to check off (on a list) / to order (food etc); to select / to mention; to bring up (a topic or person) / to hint at; to imply / to administer (eye medicine etc) in drops / to light (a fire, a lamp etc); to ignite / to nod (one&#x27;s head) in agreement; to beckon by moving (one&#x27;s hand) up and down\" data-hsk=\"HSK 1(2)(3)(4)\"><span class=\"si\">点</span><span class=\"tr\">點</span><rt>diǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cài\" data-defn=\"dish (of food)\" data-hsk=\"HSK 1\"><span class=\"si\">菜</span><span class=\"tr\">菜</span><rt>cài</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qǐng\" data-defn=\"please (do sth)\" data-hsk=\"HSK 1\"><span class=\"si\">请</span><span class=\"tr\">請</span><rt>qǐng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō\" data-defn=\"to speak; to talk; to say\" data-hsk=\"HSK 1\"><span class=\"si\">说</span><span class=\"tr\">說</span><rt>shuō</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"Dà lóng\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">大龙</span><span class=\"tr\">大龍</span><rt>Dà lóng</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fèn\" data-defn=\"classifier for gifts, newspaper, magazine, papers, reports, contracts etc\" data-hsk=\"HSK 4\"><span class=\"si\">份</span><span class=\"tr\">份</span><rt>fèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liáng bàn\" data-defn=\"to dress cold food with sauce\" data-hsk=\"\"><span class=\"si\">凉拌</span><span class=\"tr\">涼拌</span><rt>liáng bàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huáng guā\" data-defn=\"cucumber\" data-hsk=\"HSK 5\"><span class=\"si\">黄瓜</span><span class=\"tr\">黃瓜</span><rt>huáng guā</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fèn\" data-defn=\"classifier for gifts, newspaper, magazine, papers, reports, contracts etc\" data-hsk=\"HSK 4\"><span class=\"si\">份</span><span class=\"tr\">份</span><rt>fèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liáng bàn\" data-defn=\"to dress cold food with sauce\" data-hsk=\"\"><span class=\"si\">凉拌</span><span class=\"tr\">涼拌</span><rt>liáng bàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pí dàn\" data-defn=\"century egg; preserved egg\" data-hsk=\"\"><span class=\"si\">皮蛋</span><span class=\"tr\">皮蛋</span><rt>pí dàn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"rè cài\" data-defn=\"hot dish; a cooked savory dish served warm\" data-hsk=\"\"><span class=\"si\">热菜</span><span class=\"tr\">熱菜</span><rt>rè cài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yào\" data-defn=\"to want; to need; to ask for\" data-hsk=\"HSK 1\"><span class=\"si\">要</span><span class=\"tr\">要</span><rt>yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuǐ zhǔ\" data-defn=\"cooked by boiling in water\" data-hsk=\"\"><span class=\"si\">水煮</span><span class=\"tr\">水煮</span><rt>shuǐ zhǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yú\" data-defn=\"fish\" data-hsk=\"HSK 2\"><span class=\"si\">鱼</span><span class=\"tr\">魚</span><rt>yú</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"fān qié\" data-defn=\"tomato\" data-hsk=\"HSK 5\"><span class=\"si\">番茄</span><span class=\"tr\">番茄</span><rt>fān qié</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chǎo\" data-defn=\"to sauté; to stir-fry / to speculate (in real estate etc); to scalp / to hype up / to sack; to fire (sb)\" data-hsk=\"HSK 5\"><span class=\"si\">炒</span><span class=\"tr\">炒</span><rt>chǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dàn\" data-defn=\"egg / oval-shaped thing\" data-hsk=\"\"><span class=\"si\">蛋</span><span class=\"tr\">蛋</span><rt>dàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"táng cù\" data-defn=\"sweet and sour\" data-hsk=\"\"><span class=\"si\">糖醋</span><span class=\"tr\">糖醋</span><rt>táng cù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pái gǔ\" data-defn=\"pork chop / pork cutlet / spare ribs / (coll.) skinny person\" data-hsk=\"\"><span class=\"si\">排骨</span><span class=\"tr\">排骨</span><rt>pái gǔ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"tāng\" data-defn=\"soup / hot or boiling water / decoction of medicinal herbs / water in which sth has been boiled\" data-hsk=\"HSK 4\"><span class=\"si\">汤</span><span class=\"tr\">湯</span><rt>tāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"merely; nothing else but; simply; just; precisely; exactly\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yào\" data-defn=\"to want; to need; to ask for\" data-hsk=\"HSK 1\"><span class=\"si\">要</span><span class=\"tr\">要</span><rt>yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Xī hú\" data-defn=\"Xihu or West lake (place name) / West Lake in Hangzhou, Zhejiang\" data-hsk=\"\"><span class=\"si\">西湖</span><span class=\"tr\">西湖</span><rt>Xī hú</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"niú ròu\" data-defn=\"beef\" data-hsk=\"\"><span class=\"si\">牛肉</span><span class=\"tr\">牛肉</span><rt>niú ròu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gēng\" data-defn=\"thick soup\" data-hsk=\"\"><span class=\"si\">羹</span><span class=\"tr\">羹</span><rt>gēng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhǔ shí\" data-defn=\"staple food\" data-hsk=\"HSK 5\"><span class=\"si\">主食</span><span class=\"tr\">主食</span><rt>zhǔ shí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yào\" data-defn=\"to want; to need; to ask for\" data-hsk=\"HSK 1\"><span class=\"si\">要</span><span class=\"tr\">要</span><rt>yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fèn\" data-defn=\"classifier for gifts, newspaper, magazine, papers, reports, contracts etc\" data-hsk=\"HSK 4\"><span class=\"si\">份</span><span class=\"tr\">份</span><rt>fèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chǎo\" data-defn=\"to sauté; to stir-fry / to speculate (in real estate etc); to scalp / to hype up / to sack; to fire (sb)\" data-hsk=\"HSK 5\"><span class=\"si\">炒</span><span class=\"tr\">炒</span><rt>chǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"miàn\" data-defn=\"flour / noodles\" data-hsk=\"HSK 2(5)\"><span class=\"si\">面</span><span class=\"tr\">麵</span><rt>miàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sì\" data-defn=\"four / 4\" data-hsk=\"HSK 1\"><span class=\"si\">四</span><span class=\"tr\">四</span><rt>sì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǎn\" data-defn=\"bowl / cup\" data-hsk=\"HSK 3\"><span class=\"si\">碗</span><span class=\"tr\">碗</span><rt>wǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǐ fàn\" data-defn=\"(cooked) rice\" data-hsk=\"HSK 1\"><span class=\"si\">米饭</span><span class=\"tr\">米飯</span><rt>mǐ fàn</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"all right!\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"emphatic particle (used at the end of a declarative sentence for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"xū yào\" data-defn=\"to need; to want; to demand; to require\" data-hsk=\"HSK 3\"><span class=\"si\">需要</span><span class=\"tr\">需要</span><rt>xū yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐn liào\" data-defn=\"drink / beverage\" data-hsk=\"HSK 3\"><span class=\"si\">饮料</span><span class=\"tr\">飲料</span><rt>yǐn liào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"Wú Xiǎo mī\" data-defn=\"a name\" data-hsk=\"\"><span class=\"si\">吴小咪</span><span class=\"tr\">吳小咪</span><rt>Wú Xiǎo mī</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"merely; nothing else but; simply; just; precisely; exactly\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hē\" data-defn=\"to drink\" data-hsk=\"HSK 1\"><span class=\"si\">喝</span><span class=\"tr\">喝</span><rt>hē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mò li huā\" data-defn=\"jasmine\" data-hsk=\"\"><span class=\"si\">茉莉花</span><span class=\"tr\">茉莉花</span><rt>mò li huā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chá\" data-defn=\"tea / tea plant\" data-hsk=\"HSK 1\"><span class=\"si\">茶</span><span class=\"tr\">茶</span><rt>chá</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ba\" data-defn=\"(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.\" data-hsk=\"HSK 1\"><span class=\"si\">吧</span><span class=\"tr\">吧</span><rt>ba</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"fú wù yuán\" data-defn=\"waiter / waitress / attendant / customer service personnel\" data-hsk=\"HSK 2\"><span class=\"si\">服务员</span><span class=\"tr\">服務員</span><rt>fú wù yuán</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"all right!\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"emphatic particle (used at the end of a declarative sentence for emphasis)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nín\" data-defn=\"you (courteous, as opposed to informal 你[ni3])\" data-hsk=\"HSK 1\"><span class=\"si\">您</span><span class=\"tr\">您</span><rt>nín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shāo\" data-defn=\"somewhat / a little\" data-hsk=\"HSK 4\"><span class=\"si\">稍</span><span class=\"tr\">稍</span><rt>shāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"to wait for; to await\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sòng\" data-defn=\"to give (as a present)\" data-hsk=\"HSK 2\"><span class=\"si\">送</span><span class=\"tr\">送</span><rt>sòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī guā\" data-defn=\"watermelon\" data-hsk=\"HSK 3\"><span class=\"si\">西瓜</span><span class=\"tr\">西瓜</span><rt>xī guā</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jǐ\" data-defn=\"several / a few\" data-hsk=\"HSK 1\"><span class=\"si\">几</span><span class=\"tr\">幾</span><rt>jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèi\" data-defn=\"classifier for people (honorific)\" data-hsk=\"HSK 2\"><span class=\"si\">位</span><span class=\"tr\">位</span><rt>wèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"biān\" data-defn=\"simultaneously\" data-hsk=\"HSK 1\"><span class=\"si\">边</span><span class=\"tr\">邊</span><rt>biān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chī\" data-defn=\"to eat; to consume / to eat at\" data-hsk=\"HSK 1\"><span class=\"si\">吃</span><span class=\"tr\">吃</span><rt>chī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"biān\" data-defn=\"simultaneously\" data-hsk=\"HSK 1\"><span class=\"si\">边</span><span class=\"tr\">邊</span><rt>biān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"to wait for; to await\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby>。"
+  ],
+  "english_paragraphs": [
+    "Waiter: Welcome, how many are there?",
+    "Wu Xiaomi: Four.",
+    "Su Nan: This store looks good and the environment is very good.",
+    "Suzumi: I heard the food is also delicious.",
+    "Dalong: Let’s sit here!",
+    "Waiter: Hello, this is the menu.",
+    "Dalong: I’m treating you today. What kind of food do you want to eat?",
+    "Wu Xiaomi: I can eat anything.",
+    "Sunan: I like spicy food.",
+    "Dalong: Let’s order some boiled fish. It’s numb and spicy.",
+    "Suzumi: I caught a cold a few days ago, and the doctor said not to eat spicy food, otherwise my throat will hurt.",
+    "Dalong: How about we have something light, tomato scrambled eggs?",
+    "Suzumi: I like tomato scrambled eggs, sour and sweet. Let’s have a big one.",
+    "Dalong: Let’s order a cold dish. How about the cucumber salad?",
+    "Su Nan: Another cold preserved egg!",
+    "Dalong: Sunan, how dare you eat preserved eggs! I think the preserved egg tastes weird.",
+    "Suzumi: Everyone has their own preferences for radish and greens. You see, you like to eat durian, but we don’t.",
+    "Dalong: Haha, you are right, let’s have some preserved eggs. How about ordering another sweet and sour pork ribs?",
+    "Wu Xiaomi: I think it’s good. By the way, we haven't ordered soup yet. I want to drink hot and sour soup.",
+    "Suzumi: Let’s order vegetable soup. We have spicy dishes. Have something light.",
+    "Sunan: That’s okay. What about the staple food? Fried noodles or rice?",
+    "Wu Xiaomi: I ordered some fried noodles and rice. What else do you want to eat?",
+    "Suzumi: I think it’s almost done. If it’s not enough, just order more. Don’t waste food.",
+    "Dalong: OK. waiter! We'll order a la carte.",
+    "Waiter: Please tell me.",
+    "Dalong: One portion of cold cucumber, one portion of cold preserved egg, the hot dishes are boiled fish, tomato scrambled eggs and sweet and sour pork ribs, the soup is West Lake beef soup, and the staple food is a large portion of fried noodles and four bowls of rice.",
+    "Waiter: OK. Need a drink?",
+    "Wu Xiaomi: Just drink jasmine tea.",
+    "Waiter: OK, please wait a moment. This is the watermelon we sent, you can eat it while you wait."
+  ],
+  "simplified_full": "服务员：欢迎光临，请问几位？\n\n吴小咪：四位。\n\n苏南：这家店看起来不错，环境很好。\n\n铃美：听说菜也很好吃。\n\n大龙：我们坐这儿吧！\n\n服务员：您好，这是菜单。\n\n大龙：今天我请客，你们想吃什么口味的菜？\n\n吴小咪：我吃什么都可以。\n\n苏南：我喜欢吃辣的。\n\n大龙：那点一个水煮鱼吧，又麻又辣。\n\n铃美：我前几天感冒了，医生说别吃辣的，不然我的嗓子会疼的。\n\n大龙：那我们来一个清淡的，番茄炒蛋怎么样？\n\n铃美：我喜欢番茄炒蛋，酸酸甜甜的，来个大份的吧。\n\n大龙：点个凉菜吧，凉拌黄瓜怎么样？\n\n苏南：再来个凉拌皮蛋！\n\n大龙：苏南，你竟然敢吃皮蛋！我觉得皮蛋的味道很奇怪。\n\n铃美：萝卜青菜，各有所爱。你看，你爱吃榴莲，我们就不爱吃。\n\n大龙：哈哈，你说得对，我们来一份皮蛋吧。再点一个糖醋排骨怎么样？\n\n吴小咪：我觉得不错。对了，我们还没点汤。我想喝酸辣汤。\n\n铃美：点蔬菜汤吧，我们有辣的菜，喝点清淡的。\n\n苏南：那也行，主食呢？炒面还是米饭？\n\n吴小咪：炒面和米饭都点一些，你们还想吃什么？\n\n铃美：我觉得差不多了，不够吃再点吧，别浪费食物。\n\n大龙：好。服务员！我们要点菜。\n\n服务员：您请说。\n\n大龙：一份凉拌黄瓜、一份凉拌皮蛋，热菜要水煮鱼、番茄炒蛋和糖醋排骨，汤就要西湖牛肉羹，主食要一大份炒面和四碗米饭。\n\n服务员：好的。需要饮料吗？\n\n吴小咪：就喝茉莉花茶吧。\n\n服务员：好的，您稍等。这是我们送的西瓜，几位可以边吃边等。",
+  "traditional_full": "服務員：歡迎光臨，請問幾位？\n\n吳小咪：四位。\n\n蘇南：這家店看起來不錯，環境很好。\n\n鈴美：聽說菜也很好吃。\n\n大龍：我們坐這兒吧！\n\n服務員：您好，這是菜單。\n\n大龍：今天我請客，你們想吃什麼口味的菜？\n\n吳小咪：我吃什麼都可以。\n\n蘇南：我喜歡吃辣的。\n\n大龍：那點一個水煮魚吧，又麻又辣。\n\n鈴美：我前幾天感冒了，醫生說別吃辣的，不然我的嗓子會疼的。\n\n大龍：那我們來一個清淡的，番茄炒蛋怎麼樣？\n\n鈴美：我喜歡番茄炒蛋，酸酸甜甜的，來個大份的吧。\n\n大龍：點個涼菜吧，涼拌黃瓜怎麼樣？\n\n蘇南：再來個涼拌皮蛋！\n\n大龍：蘇南，你竟然敢吃皮蛋！我覺得皮蛋的味道很奇怪。\n\n鈴美：蘿蔔青菜，各有所愛。你看，你愛吃榴蓮，我們就不愛吃。\n\n大龍：哈哈，你說得對，我們來一份皮蛋吧。再點一個糖醋排骨怎麼樣？\n\n吳小咪：我覺得不錯。對了，我們還沒點湯。我想喝酸辣湯。\n\n鈴美：點蔬菜湯吧，我們有辣的菜，喝點清淡的。\n\n蘇南：那也行，主食呢？炒麵還是米飯？\n\n吳小咪：炒麵和米飯都點一些，你們還想吃什麼？\n\n鈴美：我覺得差不多了，不夠吃再點吧，別浪費食物。\n\n大龍：好。服務員！我們要點菜。\n\n服務員：您請說。\n\n大龍：一份涼拌黃瓜、一份涼拌皮蛋，熱菜要水煮魚、番茄炒蛋和糖醋排骨，湯就要西湖牛肉羹，主食要一大份炒麵和四碗米飯。\n\n服務員：好的。需要飲料嗎？\n\n吳小咪：就喝茉莉花茶吧。\n\n服務員：好的，您稍等。這是我們送的西瓜，幾位可以邊吃邊等。",
+  "pinyin_full": "fú wù yuán： huān yíng guāng lín， qǐng wèn jǐ wèi？\n\nWú Xiǎo mī： sì wèi。\n\nSūn án： zhè jiā diàn kàn qǐ lái bù cuò， huán jìng hěn hǎo。\n\nLíng měi： tīng shuō cài yě hěn hǎo chī。\n\nDà lóng： wǒ men zuò zhè r ba！\n\nfú wù yuán： nín hǎo， zhè shì cài dān。\n\nDà lóng： jīn tiān wǒ qǐng kè， nǐ men xiǎng chī shén me kǒu wèi de cài？\n\nWú Xiǎo mī： wǒ chī shén me dōu kě yǐ。\n\nSūn án： wǒ xǐ huan chī là de。\n\nDà lóng： nà diǎn yī gè shuǐ zhǔ yú ba， yòu má yòu là。\n\nLíng měi： wǒ qián jǐ tiān gǎn mào le， yī shēng shuō bié chī là de， bù rán wǒ de sǎng zi huì téng de。\n\nDà lóng： nà wǒ men lái yī gè qīng dàn de， fān qié chǎo dàn zěn me yàng？\n\nLíng měi： wǒ xǐ huan fān qié chǎo dàn， suān suān tián tián de， lái gè dà fèn de ba。\n\nDà lóng： diǎn gè liáng cài ba， liáng bàn huáng guā zěn me yàng？\n\nSūn án： zài lái gè liáng bàn pí dàn！\n\nDà lóng： Sūn án， nǐ jìng rán gǎn chī pí dàn！ wǒ jué de pí dàn de wèi dào hěn qí guài。\n\nLíng měi： luobó qīng cài gè yǒu suǒ ài。 nǐ kàn， nǐ ài chī liú lián， wǒ men jiù bù ài chī。\n\nDà lóng： hā hā， nǐ shuō de duì， wǒ men lái yī fèn pí dàn ba。 zài diǎn yī gè táng cù pái gǔ zěn me yàng？\n\nWú Xiǎo mī： wǒ jué de bù cuò。 duì le， wǒ men hái méi diǎn tāng。 wǒ xiǎng hē suān là tāng。\n\nLíng měi： diǎn shū cài tāng ba， wǒ men yǒu là de cài， hē diǎn qīng dàn de。\n\nSūn án： nà yě xíng， zhǔ shí ne？ chǎo miàn hái shi mǐ fàn？\n\nWú Xiǎo mī： chǎo miàn hé mǐ fàn dōu diǎn yī xiē， nǐ men hái xiǎng chī shén me？\n\nLíng měi： wǒ jué de chà bu duō le， bù gòu chī zài diǎn ba， bié làng fèi shí wù。\n\nDà lóng： hǎo。 fú wù yuán！ wǒ men yào diǎn cài。\n\nfú wù yuán： nín qǐng shuō。\n\nDà lóng： yī fèn liáng bàn huáng guā、 yī fèn liáng bàn pí dàn， rè cài yào shuǐ zhǔ yú、 fān qié chǎo dàn hé táng cù pái gǔ， tāng jiù yào Xī hú niú ròu gēng， zhǔ shí yào yī dà fèn chǎo miàn hé sì wǎn mǐ fàn。\n\nfú wù yuán： hǎo de。 xū yào yǐn liào ma？\n\nWú Xiǎo mī： jiù hē mò li huā chá ba。\n\nfú wù yuán： hǎo de， nín shāo děng。 zhè shì wǒ men sòng de xī guā， jǐ wèi kě yǐ biān chī biān děng。",
+  "english_full": "Waiter: Welcome, how many are there?\n\nWu Xiaomi: Four.\n\nSu Nan: This store looks good and the environment is very good.\n\nSuzumi: I heard the food is also delicious.\n\nDalong: Let’s sit here!\n\nWaiter: Hello, this is the menu.\n\nDalong: I’m treating you today. What kind of food do you want to eat?\n\nWu Xiaomi: I can eat anything.\n\nSunan: I like spicy food.\n\nDalong: Let’s order some boiled fish. It’s numb and spicy.\n\nSuzumi: I caught a cold a few days ago, and the doctor said not to eat spicy food, otherwise my throat will hurt.\n\nDalong: How about we have something light, tomato scrambled eggs?\n\nSuzumi: I like tomato scrambled eggs, sour and sweet. Let’s have a big one.\n\nDalong: Let’s order a cold dish. How about the cucumber salad?\n\nSu Nan: Another cold preserved egg!\n\nDalong: Sunan, how dare you eat preserved eggs! I think the preserved egg tastes weird.\n\nSuzumi: Everyone has their own preferences for radish and greens. You see, you like to eat durian, but we don’t.\n\nDalong: Haha, you are right, let’s have some preserved eggs. How about ordering another sweet and sour pork ribs?\n\nWu Xiaomi: I think it’s good. By the way, we haven't ordered soup yet. I want to drink hot and sour soup.\n\nSuzumi: Let’s order vegetable soup. We have spicy dishes. Have something light.\n\nSunan: That’s okay. What about the staple food? Fried noodles or rice?\n\nWu Xiaomi: I ordered some fried noodles and rice. What else do you want to eat?\n\nSuzumi: I think it’s almost done. If it’s not enough, just order more. Don’t waste food.\n\nDalong: OK. waiter! We'll order a la carte.\n\nWaiter: Please tell me.\n\nDalong: One portion of cold cucumber, one portion of cold preserved egg, the hot dishes are boiled fish, tomato scrambled eggs and sweet and sour pork ribs, the soup is West Lake beef soup, and the staple food is a large portion of fried noodles and four bowls of rice.\n\nWaiter: OK. Need a drink?\n\nWu Xiaomi: Just drink jasmine tea.\n\nWaiter: OK, please wait a moment. This is the watermelon we sent, you can eat it while you wait.",
+  "vocabulary": [
+    {
+      "word": "服务员",
+      "pinyin": "fú wù yuán",
+      "translation": "waiter / waitress / attendant / customer service personnel",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "欢迎",
+      "pinyin": "huān yíng",
+      "translation": "welcome",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "光临",
+      "pinyin": "guāng lín",
+      "translation": "(formal) to honor with one's presence / to attend",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "请",
+      "pinyin": "qǐng",
+      "translation": "please (do sth)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "问",
+      "pinyin": "wèn",
+      "translation": "to ask; to inquire",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "几",
+      "pinyin": "jǐ",
+      "translation": "how much / how many",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "位",
+      "pinyin": "wèi",
+      "translation": "classifier for people (honorific)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "吴小咪",
+      "pinyin": "Wú Xiǎo mī",
+      "translation": "a name",
+      "hsk": ""
+    },
+    {
+      "word": "四",
+      "pinyin": "sì",
+      "translation": "four / 4",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "苏南",
+      "pinyin": "Sūn án",
+      "translation": "southern Jiangsu; the southern part of Jiangsu Province, China",
+      "hsk": ""
+    },
+    {
+      "word": "这",
+      "pinyin": "zhè",
+      "translation": "this; these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "家",
+      "pinyin": "jiā",
+      "translation": "classifier for families or businesses",
+      "hsk": "HSK 1(3)"
+    },
+    {
+      "word": "店",
+      "pinyin": "diàn",
+      "translation": "(bound form) shop; store",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "translation": "to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "起来",
+      "pinyin": "qǐ lái",
+      "translation": "indicating the beginning and continuation of an action or a state / indicating an upward movement / indicating completion / expressing preliminary judgment",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "不错",
+      "pinyin": "bù cuò",
+      "translation": "not bad / pretty good",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "环境",
+      "pinyin": "huán jìng",
+      "translation": "environment / circumstances / surroundings",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "很",
+      "pinyin": "hěn",
+      "translation": "very; quite",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "好",
+      "pinyin": "hǎo",
+      "translation": "good / appropriate; proper",
+      "hsk": "HSK 1(2)(4)"
+    },
+    {
+      "word": "铃美",
+      "pinyin": "Líng měi",
+      "translation": "Suzumi (a name)",
+      "hsk": ""
+    },
+    {
+      "word": "听说",
+      "pinyin": "tīng shuō",
+      "translation": "to hear (sth said) / one hears (that)",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "菜",
+      "pinyin": "cài",
+      "translation": "dish (of food)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "translation": "also; too; as well; (not ...) either",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "好吃",
+      "pinyin": "hǎo chī",
+      "translation": "tasty; delicious",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "大龙",
+      "pinyin": "Dà lóng",
+      "translation": "a name",
+      "hsk": ""
+    },
+    {
+      "word": "我们",
+      "pinyin": "wǒ men",
+      "translation": "we; us; ourselves; our",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "坐",
+      "pinyin": "zuò",
+      "translation": "to sit / to take a seat / to take (a bus, airplane etc) / to bear fruit",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "这儿",
+      "pinyin": "zhè r",
+      "translation": "here",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "吧",
+      "pinyin": "ba",
+      "translation": "(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "您好",
+      "pinyin": "nín hǎo",
+      "translation": "hello (polite)",
+      "hsk": ""
+    },
+    {
+      "word": "是",
+      "pinyin": "shì",
+      "translation": "to be (followed by substantives only)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "菜单",
+      "pinyin": "cài dān",
+      "translation": "menu",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "今天",
+      "pinyin": "jīn tiān",
+      "translation": "today",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "translation": "I; me; my",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "请客",
+      "pinyin": "qǐng kè",
+      "translation": "to give a dinner party / to entertain guests / to invite to dinner",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "你们",
+      "pinyin": "nǐ men",
+      "translation": "you (plural)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "想",
+      "pinyin": "xiǎng",
+      "translation": "to desire; to want (to)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "吃",
+      "pinyin": "chī",
+      "translation": "to eat; to consume / to eat at",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "什么",
+      "pinyin": "shén me",
+      "translation": "what?",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "口味",
+      "pinyin": "kǒu wèi",
+      "translation": "a person's preferences / tastes (in food) / flavor",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "translation": "possessive particle (of; 's) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "都",
+      "pinyin": "dōu",
+      "translation": "all; both; entirely",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "可以",
+      "pinyin": "kě yǐ",
+      "translation": "can / may / possible / able to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "喜欢",
+      "pinyin": "xǐ huan",
+      "translation": "to like; to be fond of",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "辣",
+      "pinyin": "là",
+      "translation": "hot (spicy) / pungent",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "那",
+      "pinyin": "nà",
+      "translation": "then (in that case)",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "点",
+      "pinyin": "diǎn",
+      "translation": "to touch briefly; to tap / to mark with a dot; to check off (on a list) / to order (food etc); to select / to mention; to bring up (a topic or person) / to hint at; to imply / to administer (eye medicine etc) in drops / to light (a fire, a lamp etc); to ignite / to nod (one's head) in agreement; to beckon by moving (one's hand) up and down",
+      "hsk": "HSK 1(2)(3)(4)"
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "translation": "one / single / a (article)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "个",
+      "pinyin": "gè",
+      "translation": "classifier for people or objects in general",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "水煮",
+      "pinyin": "shuǐ zhǔ",
+      "translation": "cooked by boiling in water",
+      "hsk": ""
+    },
+    {
+      "word": "鱼",
+      "pinyin": "yú",
+      "translation": "fish",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "又",
+      "pinyin": "yòu",
+      "translation": "both... and...",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "麻",
+      "pinyin": "má",
+      "translation": "to have pins and needles or tingling / to feel numb",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "前",
+      "pinyin": "qián",
+      "translation": "ago / before / BC / former / formerly",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "天",
+      "pinyin": "tiān",
+      "translation": "day",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "感冒",
+      "pinyin": "gǎn mào",
+      "translation": "to catch cold",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "translation": "(completed action marker) / (modal particle indicating change of state, situation now)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "医生",
+      "pinyin": "yī shēng",
+      "translation": "doctor",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "说",
+      "pinyin": "shuō",
+      "translation": "to speak; to talk; to say",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "别",
+      "pinyin": "bié",
+      "translation": "don't ...! / (noun suffix) category",
+      "hsk": "HSK 2(5)"
+    },
+    {
+      "word": "不然",
+      "pinyin": "bù rán",
+      "translation": "or else / otherwise / if not / How about ...?",
+      "hsk": "HSK 5(7-9)"
+    },
+    {
+      "word": "嗓子",
+      "pinyin": "sǎng zi",
+      "translation": "throat / voice",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "会",
+      "pinyin": "huì",
+      "translation": "to be likely to; to be sure to",
+      "hsk": "HSK 1(3)"
+    },
+    {
+      "word": "疼",
+      "pinyin": "téng",
+      "translation": "(it) hurts; sore",
+      "hsk": "HSK 2(6)"
+    },
+    {
+      "word": "来",
+      "pinyin": "lái",
+      "translation": "(used as a substitute for a more specific verb)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "清淡",
+      "pinyin": "qīng dàn",
+      "translation": "light (of food, not greasy or strongly flavored) / insipid / slack (sales)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "番茄",
+      "pinyin": "fān qié",
+      "translation": "tomato",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "炒",
+      "pinyin": "chǎo",
+      "translation": "to sauté; to stir-fry / to speculate (in real estate etc); to scalp / to hype up / to sack; to fire (sb)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "蛋",
+      "pinyin": "dàn",
+      "translation": "egg / oval-shaped thing",
+      "hsk": ""
+    },
+    {
+      "word": "怎么样",
+      "pinyin": "zěn me yàng",
+      "translation": "how? / how about? / how was it? / how are things?",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "酸酸",
+      "pinyin": "suān suān",
+      "translation": "sour",
+      "hsk": ""
+    },
+    {
+      "word": "甜甜",
+      "pinyin": "tián tián",
+      "translation": "sweet; sugary; delightful and pleasant-tasting",
+      "hsk": ""
+    },
+    {
+      "word": "大",
+      "pinyin": "dà",
+      "translation": "big; large; great / older (than another person) / eldest",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "份",
+      "pinyin": "fèn",
+      "translation": "classifier for gifts, newspaper, magazine, papers, reports, contracts etc",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "凉",
+      "pinyin": "liáng",
+      "translation": "cool / cold",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "凉拌",
+      "pinyin": "liáng bàn",
+      "translation": "to dress cold food with sauce",
+      "hsk": ""
+    },
+    {
+      "word": "黄瓜",
+      "pinyin": "huáng guā",
+      "translation": "cucumber",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "再",
+      "pinyin": "zài",
+      "translation": "again; once more; re-",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "皮蛋",
+      "pinyin": "pí dàn",
+      "translation": "century egg; preserved egg",
+      "hsk": ""
+    },
+    {
+      "word": "你",
+      "pinyin": "nǐ",
+      "translation": "you",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "竟然",
+      "pinyin": "jìng rán",
+      "translation": "to one's surprise / to go as far as to",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "敢",
+      "pinyin": "gǎn",
+      "translation": "to dare",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "觉得",
+      "pinyin": "jué de",
+      "translation": "to think that ...; to feel that ...",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "味道",
+      "pinyin": "wèi dào",
+      "translation": "flavor; taste",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "奇怪",
+      "pinyin": "qí guài",
+      "translation": "strange / odd",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "萝卜青菜，各有所爱",
+      "pinyin": "luobó qīng cài gè yǒu suǒ ài",
+      "translation": "Different people like different things; to each their own.",
+      "hsk": ""
+    },
+    {
+      "word": "爱",
+      "pinyin": "ài",
+      "translation": "to love; to be fond of; to like",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "榴莲",
+      "pinyin": "liú lián",
+      "translation": "durian fruit / Durio zibethinus",
+      "hsk": ""
+    },
+    {
+      "word": "就",
+      "pinyin": "jiù",
+      "translation": "merely; nothing else but; simply; just; precisely; exactly",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "不",
+      "pinyin": "bù",
+      "translation": "no; not so",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "哈哈",
+      "pinyin": "hā hā",
+      "translation": "(onom.) laughing out loud",
+      "hsk": ""
+    },
+    {
+      "word": "得",
+      "pinyin": "de",
+      "translation": "structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "对",
+      "pinyin": "duì",
+      "translation": "right; correct",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "糖醋",
+      "pinyin": "táng cù",
+      "translation": "sweet and sour",
+      "hsk": ""
+    },
+    {
+      "word": "排骨",
+      "pinyin": "pái gǔ",
+      "translation": "pork chop / pork cutlet / spare ribs / (coll.) skinny person",
+      "hsk": ""
+    },
+    {
+      "word": "对了",
+      "pinyin": "duì le",
+      "translation": "Oh, that's right, ... (when one suddenly remembers sth one wanted to mention) / Oh, by the way, ...",
+      "hsk": ""
+    },
+    {
+      "word": "还",
+      "pinyin": "hái",
+      "translation": "still, still in progress, yet",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "没",
+      "pinyin": "méi",
+      "translation": "(negative prefix for verbs) have not; not",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "汤",
+      "pinyin": "tāng",
+      "translation": "soup / hot or boiling water / decoction of medicinal herbs / water in which sth has been boiled",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "喝",
+      "pinyin": "hē",
+      "translation": "to drink",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "酸",
+      "pinyin": "suān",
+      "translation": "sour / tart / sick at heart / grieved / sore / aching / pedantic / impractical",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "蔬菜",
+      "pinyin": "shū cài",
+      "translation": "vegetables",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "有",
+      "pinyin": "yǒu",
+      "translation": "to have; there is",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "行",
+      "pinyin": "xíng",
+      "translation": "capable; competent / all right; OK!; will do",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "主食",
+      "pinyin": "zhǔ shí",
+      "translation": "staple food",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "呢",
+      "pinyin": "ne",
+      "translation": "(sentence-final particle) used in questions to link back to prior discourse or context (\"what about...?\", \"and...?\")",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "炒面",
+      "pinyin": "chǎo miàn",
+      "translation": "stir-fried noodles / \"chow mein\"",
+      "hsk": ""
+    },
+    {
+      "word": "还是",
+      "pinyin": "hái shi",
+      "translation": "or",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "米饭",
+      "pinyin": "mǐ fàn",
+      "translation": "(cooked) rice",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "translation": "and; together with",
+      "hsk": "HSK 1(7-9)"
+    },
+    {
+      "word": "一些",
+      "pinyin": "yī xiē",
+      "translation": "some; a few; a little; (following an adjective) slightly ...er",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "差不多",
+      "pinyin": "chà bu duō",
+      "translation": "about the same / good enough / not bad",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "够",
+      "pinyin": "gòu",
+      "translation": "enough (sufficient) / enough (too much)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "浪费",
+      "pinyin": "làng fèi",
+      "translation": "to waste / to squander",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "食物",
+      "pinyin": "shí wù",
+      "translation": "food",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "要",
+      "pinyin": "yào",
+      "translation": "to want; to need; to ask for",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "您",
+      "pinyin": "nín",
+      "translation": "you (courteous, as opposed to informal 你[ni3])",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "热菜",
+      "pinyin": "rè cài",
+      "translation": "hot dish; a cooked savory dish served warm",
+      "hsk": ""
+    },
+    {
+      "word": "西湖",
+      "pinyin": "Xī hú",
+      "translation": "Xihu or West lake (place name) / West Lake in Hangzhou, Zhejiang",
+      "hsk": ""
+    },
+    {
+      "word": "牛肉",
+      "pinyin": "niú ròu",
+      "translation": "beef",
+      "hsk": ""
+    },
+    {
+      "word": "羹",
+      "pinyin": "gēng",
+      "translation": "thick soup",
+      "hsk": ""
+    },
+    {
+      "word": "面",
+      "pinyin": "miàn",
+      "translation": "flour / noodles",
+      "hsk": "HSK 2(5)"
+    },
+    {
+      "word": "碗",
+      "pinyin": "wǎn",
+      "translation": "bowl / cup",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "需要",
+      "pinyin": "xū yào",
+      "translation": "to need; to want; to demand; to require",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "饮料",
+      "pinyin": "yǐn liào",
+      "translation": "drink / beverage",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "吗",
+      "pinyin": "ma",
+      "translation": "(question particle for \"yes-no\" questions)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "茉莉花",
+      "pinyin": "mò li huā",
+      "translation": "jasmine",
+      "hsk": ""
+    },
+    {
+      "word": "茶",
+      "pinyin": "chá",
+      "translation": "tea / tea plant",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "稍",
+      "pinyin": "shāo",
+      "translation": "somewhat / a little",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "等",
+      "pinyin": "děng",
+      "translation": "to wait for; to await",
+      "hsk": "HSK 2(4)(5)"
+    },
+    {
+      "word": "送",
+      "pinyin": "sòng",
+      "translation": "to give (as a present)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "西瓜",
+      "pinyin": "xī guā",
+      "translation": "watermelon",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "边",
+      "pinyin": "biān",
+      "translation": "simultaneously",
+      "hsk": "HSK 1"
+    }
+  ]
+}

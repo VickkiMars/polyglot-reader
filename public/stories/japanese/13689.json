@@ -1,0 +1,483 @@
+{
+  "id": 13689,
+  "title": "Where is the egg?",
+  "japanese_title": "卵はどこですか？",
+  "level": "Beginner",
+  "hsk_tags": [
+    "HSK2"
+  ],
+  "slug": "where-is-the-egg",
+  "audio_url": "/audio/japanese/13689_where-is-the-egg.mp3",
+  "english_paragraphs": [
+    "Teacher: Today we learned the word \"egg.\" Can you use \"egg\" in a sentence?",
+    "Student A: No problem. The hen lays an egg every day.",
+    "Teacher: Very good.",
+    "Student B: I ate a piece of cake yesterday.",
+    "Teacher: What? Where is the \"egg\"?",
+    "Student B: The egg is in the cake! Teacher, how could you not know something so simple?"
+  ],
+  "english_full": "Teacher: Today we learned the word \"egg.\" Can you use \"egg\" in a sentence?\n\nStudent A: No problem. The hen lays an egg every day.\n\nTeacher: Very good.\n\nStudent B: I ate a piece of cake yesterday. \n\nTeacher: What? Where is the \"egg\"?\n\nStudent B: The egg is in the cake! Teacher, how could you not know something so simple?",
+  "japanese_paragraphs": [
+    "先生：今日は「卵」という言葉を学びました。「卵」を使って文を作れますか？",
+    "生徒A：問題ありません。鶏は毎日卵を一つ産みます。",
+    "先生：とても良いですね。",
+    "生徒B：私は昨日ケーキを一切れ食べました。",
+    "先生：え？「卵」はどこですか？",
+    "生徒B：卵はケーキの中にありますよ！先生、そんな簡単なことが分からないなんて。"
+  ],
+  "reading_paragraphs": [
+    "せんせい：きょうは「たまご」ということばをまなびました。「たまご」をつかってぶんをつくれますか？",
+    "せいとA：もんだいありません。にわとりはまいにちたまごをひとつうみます。",
+    "せんせい：とてもよいですね。",
+    "せいとB：わたしはきのうけーきをいちきれたべました。",
+    "せんせい：え？「たまご」はどこですか？",
+    "せいとB：たまごはけーきのなかにありますよ！せんせい、そんなかんたんなことがわからないなんて。"
+  ],
+  "vocabulary": [
+    {
+      "word": "先生",
+      "reading": "せんせい",
+      "definition": "teacher",
+      "jlpt": "N5"
+    },
+    {
+      "word": "：",
+      "reading": "：",
+      "definition": "： (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "今日",
+      "reading": "きょう",
+      "definition": "today/this day; these days/recently/nowadays",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "卵",
+      "reading": "たまご",
+      "definition": "egg",
+      "jlpt": "N5"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "という",
+      "reading": "という",
+      "definition": "called/named/that says/that; as many as/as much as",
+      "jlpt": "-"
+    },
+    {
+      "word": "言葉",
+      "reading": "ことば",
+      "definition": "language/dialect; word/words/phrase/term/expression/remark",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "学び",
+      "reading": "まなび",
+      "definition": "to study (in depth)/to learn/to take lessons in (学ぶ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "使っ",
+      "reading": "つかっ",
+      "definition": "to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "文",
+      "reading": "ぶん",
+      "definition": "letter/writings",
+      "jlpt": "-"
+    },
+    {
+      "word": "作れ",
+      "reading": "つくれ",
+      "definition": "つくれ (word)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "生徒",
+      "reading": "せいと",
+      "definition": "student",
+      "jlpt": "N5"
+    },
+    {
+      "word": "A",
+      "reading": "A",
+      "definition": "Excellent (grade)/A; superiority/excellence",
+      "jlpt": "-"
+    },
+    {
+      "word": "問題",
+      "reading": "もんだい",
+      "definition": "problem",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "鶏",
+      "reading": "にわとり",
+      "definition": "chicken (Gallus gallus domesticus)/domestic chicken; chicken meat",
+      "jlpt": "-"
+    },
+    {
+      "word": "毎日",
+      "reading": "まいにち",
+      "definition": "every day",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一つ",
+      "reading": "ひとつ",
+      "definition": "one; for one thing",
+      "jlpt": "-"
+    },
+    {
+      "word": "産み",
+      "reading": "うみ",
+      "definition": "to give birth/to bear (child)/to lay (eggs); to produce/to yield/to give rise to/to d (産む)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "とても",
+      "reading": "とても",
+      "definition": "very/awfully/exceedingly; (not) at all/by no means/simply (cannot)",
+      "jlpt": "-"
+    },
+    {
+      "word": "良い",
+      "reading": "よい",
+      "definition": "good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared",
+      "jlpt": "N5"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ね",
+      "reading": "ね",
+      "definition": "sentence-ending particle (isn't it? / right?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "B",
+      "reading": "B",
+      "definition": "bell; bel/B",
+      "jlpt": "-"
+    },
+    {
+      "word": "私",
+      "reading": "わたし",
+      "definition": "I/me",
+      "jlpt": "N5"
+    },
+    {
+      "word": "昨日",
+      "reading": "きのう",
+      "definition": "yesterday",
+      "jlpt": "-"
+    },
+    {
+      "word": "ケーキ",
+      "reading": "けーき",
+      "definition": "cake",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一",
+      "reading": "いち",
+      "definition": "one; best",
+      "jlpt": "-"
+    },
+    {
+      "word": "切れ",
+      "reading": "きれ",
+      "definition": "piece/slice/strip/scrap; cloth",
+      "jlpt": "-"
+    },
+    {
+      "word": "食べ",
+      "reading": "たべ",
+      "definition": "to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "え",
+      "reading": "え",
+      "definition": "egoma (type of perilla)/Perilla frutescens var. frutescens",
+      "jlpt": "-"
+    },
+    {
+      "word": "どこ",
+      "reading": "どこ",
+      "definition": "where/what place; how much (long, far)/what extent",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "中",
+      "reading": "なか",
+      "definition": "inside",
+      "jlpt": "N5"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "よ",
+      "reading": "よ",
+      "definition": "sentence-ending particle (emphasis / you know)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "そんな",
+      "reading": "そんな",
+      "definition": "such/that sort of/that kind of/like that; no way!/never!",
+      "jlpt": "-"
+    },
+    {
+      "word": "簡単",
+      "reading": "かんたん",
+      "definition": "simple",
+      "jlpt": "N5"
+    },
+    {
+      "word": "な",
+      "reading": "な",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "分から",
+      "reading": "わから",
+      "definition": "to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (分かる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ない",
+      "reading": "ない",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なんて",
+      "reading": "なんて",
+      "definition": "how ...!/what ...!; what?/what's that?",
+      "jlpt": "-"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"せんせい\" data-defn=\"teacher\" data-hsk=\"JLPT N5\"><span class=\"si\">先生</span><rt>せんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たまご\" data-defn=\"egg\" data-hsk=\"JLPT N5\"><span class=\"si\">卵</span><rt>たまご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"という\" data-defn=\"called/named/that says/that; as many as/as much as\" data-hsk=\"\"><span class=\"si\">という</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ことば\" data-defn=\"language/dialect; word/words/phrase/term/expression/remark\" data-hsk=\"\"><span class=\"si\">言葉</span><rt>ことば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まなび\" data-defn=\"to study (in depth)/to learn/to take lessons in (学ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">学び</span><rt>まなび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たまご\" data-defn=\"egg\" data-hsk=\"JLPT N5\"><span class=\"si\">卵</span><rt>たまご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかっ\" data-defn=\"to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)\" data-hsk=\"JLPT N5\"><span class=\"si\">使っ</span><rt>つかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶん\" data-defn=\"letter/writings\" data-hsk=\"\"><span class=\"si\">文</span><rt>ぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つくれ\" data-defn=\"つくれ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">作れ</span><rt>つくれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"せいと\" data-defn=\"student\" data-hsk=\"JLPT N5\"><span class=\"si\">生徒</span><rt>せいと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"problem\" data-hsk=\"JLPT N5\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"にわとり\" data-defn=\"chicken (Gallus gallus domesticus)/domestic chicken; chicken meat\" data-hsk=\"\"><span class=\"si\">鶏</span><rt>にわとり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まいにち\" data-defn=\"every day\" data-hsk=\"JLPT N5\"><span class=\"si\">毎日</span><rt>まいにち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たまご\" data-defn=\"egg\" data-hsk=\"JLPT N5\"><span class=\"si\">卵</span><rt>たまご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとつ\" data-defn=\"one; for one thing\" data-hsk=\"\"><span class=\"si\">一つ</span><rt>ひとつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うみ\" data-defn=\"to give birth/to bear (child)/to lay (eggs); to produce/to yield/to give rise to/to d (産む)\" data-hsk=\"JLPT N5\"><span class=\"si\">産み</span><rt>うみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"せんせい\" data-defn=\"teacher\" data-hsk=\"JLPT N5\"><span class=\"si\">先生</span><rt>せんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"せいと\" data-defn=\"student\" data-hsk=\"JLPT N5\"><span class=\"si\">生徒</span><rt>せいと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きのう\" data-defn=\"yesterday\" data-hsk=\"\"><span class=\"si\">昨日</span><rt>きのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"JLPT N5\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きれ\" data-defn=\"piece/slice/strip/scrap; cloth\" data-hsk=\"\"><span class=\"si\">切れ</span><rt>きれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"せんせい\" data-defn=\"teacher\" data-hsk=\"JLPT N5\"><span class=\"si\">先生</span><rt>せんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"え\" data-defn=\"egoma (type of perilla)/Perilla frutescens var. frutescens\" data-hsk=\"\"><span class=\"si\">え</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たまご\" data-defn=\"egg\" data-hsk=\"JLPT N5\"><span class=\"si\">卵</span><rt>たまご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どこ\" data-defn=\"where/what place; how much (long, far)/what extent\" data-hsk=\"\"><span class=\"si\">どこ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"せいと\" data-defn=\"student\" data-hsk=\"JLPT N5\"><span class=\"si\">生徒</span><rt>せいと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たまご\" data-defn=\"egg\" data-hsk=\"JLPT N5\"><span class=\"si\">卵</span><rt>たまご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"JLPT N5\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside\" data-hsk=\"JLPT N5\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"せんせい\" data-defn=\"teacher\" data-hsk=\"JLPT N5\"><span class=\"si\">先生</span><rt>せんせい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そんな\" data-defn=\"such/that sort of/that kind of/like that; no way!/never!\" data-hsk=\"\"><span class=\"si\">そんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんたん\" data-defn=\"simple\" data-hsk=\"JLPT N5\"><span class=\"si\">簡単</span><rt>かんたん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わから\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (分かる)\" data-hsk=\"JLPT N5\"><span class=\"si\">分から</span><rt>わから</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なんて\" data-defn=\"how ...!/what ...!; what?/what&#x27;s that?\" data-hsk=\"\"><span class=\"si\">なんて</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_13689_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "先生：今日は「卵」という言葉を学びました。",
+      "text_en": "Teacher: Today we learned the word \"egg.\" Can you use \"egg\" in a sentence?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"せんせい\" data-defn=\"teacher/instructor/master; sensei/title or form of address for a teacher, master, doc\" data-hsk=\"JLPT N5\"><span class=\"si\">先生</span><rt>せんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たまご\" data-defn=\"eggs/egg/spawn/roe; (hen&#x27;s) egg\" data-hsk=\"\"><span class=\"si\">卵</span><rt>たまご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"という\" data-defn=\"called/named/that says/that; as many as/as much as\" data-hsk=\"\"><span class=\"si\">という</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ことば\" data-defn=\"language/dialect; word/words/phrase/term/expression/remark\" data-hsk=\"\"><span class=\"si\">言葉</span><rt>ことば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まなび\" data-defn=\"to study (in depth)/to learn/to take lessons in (学ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">学び</span><rt>まなび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 4.803,
+      "duration": 4.703
+    },
+    {
+      "id": "story_13689_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "「卵」を使って文を作れますか？",
+      "text_en": "Teacher: Today we learned the word \"egg.\" Can you use \"egg\" in a sentence?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たまご\" data-defn=\"eggs/egg/spawn/roe; (hen&#x27;s) egg\" data-hsk=\"\"><span class=\"si\">卵</span><rt>たまご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかっ\" data-defn=\"to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)\" data-hsk=\"JLPT N5\"><span class=\"si\">使っ</span><rt>つかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶん\" data-defn=\"letter/writings\" data-hsk=\"\"><span class=\"si\">文</span><rt>ぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つくれ\" data-defn=\"つくれ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">作れ</span><rt>つくれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 4.753,
+      "end": 7.956,
+      "duration": 3.203
+    },
+    {
+      "id": "story_13689_p1_c0",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "生徒A：問題ありません。",
+      "text_en": "Student A: No problem.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"せいと\" data-defn=\"pupil/student/schoolchild\" data-hsk=\"\"><span class=\"si\">生徒</span><rt>せいと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"A\" data-defn=\"Excellent (grade)/A; superiority/excellence\" data-hsk=\"\"><span class=\"si\">A</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"question (e.g. on a test)/problem; problem (e.g. societal, political)/question/issue/\" data-hsk=\"\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 7.956,
+      "end": 10.885,
+      "duration": 2.93
+    },
+    {
+      "id": "story_13689_p1_c1",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "鶏は毎日卵を一つ産みます。",
+      "text_en": "The hen lays an egg every day.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"にわとり\" data-defn=\"chicken (Gallus gallus domesticus)/domestic chicken; chicken meat\" data-hsk=\"\"><span class=\"si\">鶏</span><rt>にわとり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まいにち\" data-defn=\"every day\" data-hsk=\"\"><span class=\"si\">毎日</span><rt>まいにち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たまご\" data-defn=\"eggs/egg/spawn/roe; (hen&#x27;s) egg\" data-hsk=\"\"><span class=\"si\">卵</span><rt>たまご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとつ\" data-defn=\"one; for one thing\" data-hsk=\"\"><span class=\"si\">一つ</span><rt>ひとつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うみ\" data-defn=\"to give birth/to bear (child)/to lay (eggs); to produce/to yield/to give rise to/to d (産む)\" data-hsk=\"JLPT N5\"><span class=\"si\">産み</span><rt>うみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 10.885,
+      "end": 14.805,
+      "duration": 3.919
+    },
+    {
+      "id": "story_13689_p2_c0",
+      "chunk_index": 4,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "先生：とても良いですね。",
+      "text_en": "Teacher: Very good.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"せんせい\" data-defn=\"teacher/instructor/master; sensei/title or form of address for a teacher, master, doc\" data-hsk=\"JLPT N5\"><span class=\"si\">先生</span><rt>せんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ね\" data-defn=\"sentence-ending particle (isn&#x27;t it? / right?)\" data-hsk=\"JLPT N5\"><span class=\"si\">ね</span><rt></rt></ruby>。",
+      "start": 14.805,
+      "end": 17.786,
+      "duration": 2.982
+    },
+    {
+      "id": "story_13689_p3_c0",
+      "chunk_index": 5,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "生徒B：私は昨日ケーキを一切れ食べました。",
+      "text_en": "Student B: I ate a piece of cake yesterday.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"せいと\" data-defn=\"pupil/student/schoolchild\" data-hsk=\"\"><span class=\"si\">生徒</span><rt>せいと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きのう\" data-defn=\"yesterday\" data-hsk=\"\"><span class=\"si\">昨日</span><rt>きのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きれ\" data-defn=\"piece/slice/strip/scrap; cloth\" data-hsk=\"\"><span class=\"si\">切れ</span><rt>きれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべ\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on (食べる)\" data-hsk=\"JLPT N5\"><span class=\"si\">食べ</span><rt>たべ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 17.786,
+      "end": 22.461,
+      "duration": 4.674
+    },
+    {
+      "id": "story_13689_p4_c0",
+      "chunk_index": 6,
+      "paragraph_index": 4,
+      "sentence_index": 0,
+      "text": "先生：え？",
+      "text_en": "Teacher: What?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"せんせい\" data-defn=\"teacher/instructor/master; sensei/title or form of address for a teacher, master, doc\" data-hsk=\"JLPT N5\"><span class=\"si\">先生</span><rt>せんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"え\" data-defn=\"egoma (type of perilla)/Perilla frutescens var. frutescens\" data-hsk=\"\"><span class=\"si\">え</span><rt></rt></ruby>？",
+      "start": 22.461,
+      "end": 24.427,
+      "duration": 1.966
+    },
+    {
+      "id": "story_13689_p4_c1",
+      "chunk_index": 7,
+      "paragraph_index": 4,
+      "sentence_index": 1,
+      "text": "「卵」はどこですか？",
+      "text_en": "Where is the \"egg\"?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たまご\" data-defn=\"eggs/egg/spawn/roe; (hen&#x27;s) egg\" data-hsk=\"\"><span class=\"si\">卵</span><rt>たまご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どこ\" data-defn=\"where/what place; how much (long, far)/what extent\" data-hsk=\"\"><span class=\"si\">どこ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 24.427,
+      "end": 26.654,
+      "duration": 2.227
+    },
+    {
+      "id": "story_13689_p5_c0",
+      "chunk_index": 8,
+      "paragraph_index": 5,
+      "sentence_index": 0,
+      "text": "生徒B：卵はケーキの中にありますよ！",
+      "text_en": "Student B: The egg is in the cake!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"せいと\" data-defn=\"pupil/student/schoolchild\" data-hsk=\"\"><span class=\"si\">生徒</span><rt>せいと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"B\" data-defn=\"bell; bel/B\" data-hsk=\"\"><span class=\"si\">B</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たまご\" data-defn=\"eggs/egg/spawn/roe; (hen&#x27;s) egg\" data-hsk=\"\"><span class=\"si\">卵</span><rt>たまご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けーき\" data-defn=\"cake\" data-hsk=\"\"><span class=\"si\">ケーキ</span><rt>けーき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>！",
+      "start": 26.654,
+      "end": 30.716,
+      "duration": 4.062
+    },
+    {
+      "id": "story_13689_p5_c1",
+      "chunk_index": 9,
+      "paragraph_index": 5,
+      "sentence_index": 1,
+      "text": "先生、そんな簡単なことが分からないなんて。",
+      "text_en": "Teacher, how could you not know something so simple?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"せんせい\" data-defn=\"teacher/instructor/master; sensei/title or form of address for a teacher, master, doc\" data-hsk=\"JLPT N5\"><span class=\"si\">先生</span><rt>せんせい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そんな\" data-defn=\"such/that sort of/that kind of/like that; no way!/never!\" data-hsk=\"\"><span class=\"si\">そんな</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんたん\" data-defn=\"simple/easy/uncomplicated; brief/quick/light\" data-hsk=\"\"><span class=\"si\">簡単</span><rt>かんたん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わから\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (分かる)\" data-hsk=\"JLPT N5\"><span class=\"si\">分から</span><rt>わから</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なんて\" data-defn=\"how ...!/what ...!; what?/what&#x27;s that?\" data-hsk=\"\"><span class=\"si\">なんて</span><rt></rt></ruby>。",
+      "start": 30.716,
+      "end": 35.182,
+      "duration": 4.466
+    }
+  ],
+  "total_chunks": 10,
+  "has_chunk_audio": true,
+  "audio_duration": 35.182
+}

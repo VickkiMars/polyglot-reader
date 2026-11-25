@@ -1,0 +1,791 @@
+{
+  "id": 2368,
+  "title": "Number of Pet Dogs Slides",
+  "japanese_title": "ペットの犬の数が減少",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK4"
+  ],
+  "slug": "number-of-pet-dogs-slides",
+  "audio_url": "/audio/japanese/2368_number-of-pet-dogs-slides.mp3",
+  "english_paragraphs": [
+    "This year, the number of pet cats in Japan has surpassed that of pet dogs for the first time. A survey released by the Japan Pet Food Association estimates that in 2017, there were approximately 9.526 million pet cats, which is almost the same as in previous years. In contrast, the number of pet dogs has been declining for three consecutive years and is now around 8.92 million.",
+    "Experts suggest that the aging population and the higher costs of dog ownership may be contributing factors to the decline in the number of pet dogs in Japan. According to the Japan Pet Food Association, the cost of raising a dog from birth to death is about 1.6 million yen, while raising a cat costs around 1.08 million yen. This difference in expenses may influence people's choices. Additionally, since caring for dogs is perceived to require more effort—such as taking them out for walks daily and being legally responsible for their vaccinations—more elderly individuals are opting to keep cats instead of dogs."
+  ],
+  "english_full": "This year, the number of pet cats in Japan has surpassed that of pet dogs for the first time. A survey released by the Japan Pet Food Association estimates that in 2017, there were approximately 9.526 million pet cats, which is almost the same as in previous years. In contrast, the number of pet dogs has been declining for three consecutive years and is now around 8.92 million.\n\nExperts suggest that the aging population and the higher costs of dog ownership may be contributing factors to the decline in the number of pet dogs in Japan. According to the Japan Pet Food Association, the cost of raising a dog from birth to death is about 1.6 million yen, while raising a cat costs around 1.08 million yen. This difference in expenses may influence people's choices. Additionally, since caring for dogs is perceived to require more effort—such as taking them out for walks daily and being legally responsible for their vaccinations—more elderly individuals are opting to keep cats instead of dogs.",
+  "japanese_paragraphs": [
+    "今年、日本のペット猫の数が初めてペット犬の数を上回りました。日本ペットフード協会が発表した調査によると、2017年には約952.6万匹のペット猫が飼われており、これは前の年とほぼ同じです。一方で、ペット犬の数は3年連続で減少しており、現在は約892万匹となっています。",
+    "専門家は、高齢化社会や犬を飼うコストの増加が、日本におけるペット犬の数の減少の要因である可能性があると指摘しています。日本ペットフード協会によれば、犬を生まれてから死ぬまで育てるのに約160万円かかるのに対し、猫を育てるのには約108万円かかります。この費用の違いが人々の選択に影響を与えているかもしれません。さらに、犬の世話はより多くの手間がかかると考えられており、例えば、毎日散歩に連れて行く必要があり、ワクチン接種について法的責任を負う必要があるため、より多くの高齢者が犬を飼うのをやめて猫を選ぶようになっています。"
+  ],
+  "reading_paragraphs": [
+    "ことし、にほんのぺっとねこのすうがはじめてぺっといぬのすうをうわまわりました。にほんぺっとふーどきょうかいがはっぴょうしたちょうさによると、2017ねんにはやく952.6まんぴきのぺっとねこがかわれており、これはまえのとしとほぼおなじです。いっぽうで、ぺっといぬのすうは3ねんれんぞくでげんしょうしており、げんざいはやく892まんぴきとなっています。",
+    "せんもんかは、こうれいかしゃかいやいぬをかうこすとのぞうかが、にほんにおけるぺっといぬのすうのげんしょうのよういんであるかのうせいがあるとしめしています。にほんぺっとふーどきょうかいによれば、いぬをうまれてからしぬまでそだてるのにやく160まんえんかかるのにたいして、ねこをそだてるのにはやく108まんえんかかります。このひようのちがいがひとびとのせんたくにえいきょうをあたえているかもしれません。さらに、いぬのせわはよりおおくのてまがかかるとかんがえられており、たとえば、まいにちさんぽにれんれていくひつようがあり、わくちんせっしゅについてほうてきせきにんをおうひつようがあるため、よりおおくのこうれいしゃがいぬをかうのをやめてねこをえらぶようになっています。"
+  ],
+  "vocabulary": [
+    {
+      "word": "今年",
+      "reading": "ことし",
+      "definition": "this year",
+      "jlpt": "-"
+    },
+    {
+      "word": "日本",
+      "reading": "にっぽん",
+      "definition": "Japan",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ペット",
+      "reading": "ぺっと",
+      "definition": "pet",
+      "jlpt": "N5"
+    },
+    {
+      "word": "猫",
+      "reading": "ねこ",
+      "definition": "cat",
+      "jlpt": "N5"
+    },
+    {
+      "word": "数",
+      "reading": "すう",
+      "definition": "number",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "初めて",
+      "reading": "はじめて",
+      "definition": "for the first time; only after ... is it .../only when ... do you ...",
+      "jlpt": "-"
+    },
+    {
+      "word": "犬",
+      "reading": "いぬ",
+      "definition": "dog",
+      "jlpt": "N5"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "上回り",
+      "reading": "うわまわり",
+      "definition": "to exceed (esp. figures: profits, unemployment rate, etc.)/to surpass/to be more than (上回る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "フード",
+      "reading": "ふーど",
+      "definition": "hood; food",
+      "jlpt": "-"
+    },
+    {
+      "word": "協会",
+      "reading": "きょうかい",
+      "definition": "association/society/organization/organisation",
+      "jlpt": "-"
+    },
+    {
+      "word": "発表",
+      "reading": "はっぴょう",
+      "definition": "announcement/publication/presenting/statement/communique/making known/breaking (news ",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "調査",
+      "reading": "ちょうさ",
+      "definition": "survey",
+      "jlpt": "N3"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "よる",
+      "reading": "よる",
+      "definition": "to be due to/to be caused by; to depend on/to turn on",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "2017年",
+      "reading": "2017ねん",
+      "definition": "2017年 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "約",
+      "reading": "やく",
+      "definition": "approximately/about; promise/appointment/engagement",
+      "jlpt": "-"
+    },
+    {
+      "word": "952",
+      "reading": "952",
+      "definition": "952 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "6",
+      "reading": "6",
+      "definition": "6 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "万",
+      "reading": "まん",
+      "definition": "completely/absolutely/totally",
+      "jlpt": "-"
+    },
+    {
+      "word": "匹",
+      "reading": "ひき",
+      "definition": "counter for small animals; counter for rolls of cloth (two han in size)",
+      "jlpt": "-"
+    },
+    {
+      "word": "飼わ",
+      "reading": "かわ",
+      "definition": "to keep (a pet or other animal)/to have/to own/to raise/to rear/to feed (飼う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "れ",
+      "reading": "れ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "おり",
+      "reading": "おり",
+      "definition": "to weave (おる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "これ",
+      "reading": "これ",
+      "definition": "this/this one; this person",
+      "jlpt": "-"
+    },
+    {
+      "word": "前",
+      "reading": "まえ",
+      "definition": "point/tip/end/nozzle; head (of a line)/front",
+      "jlpt": "-"
+    },
+    {
+      "word": "年",
+      "reading": "とし",
+      "definition": "year",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ほぼ",
+      "reading": "ほぼ",
+      "definition": "almost/roughly/approximately",
+      "jlpt": "-"
+    },
+    {
+      "word": "同じ",
+      "reading": "おなじ",
+      "definition": "same/identical/equal/uniform/equivalent/similar/common (origin)/changeless/alike; any",
+      "jlpt": "-"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一方",
+      "reading": "いっぽう",
+      "definition": "one (esp. of two)/the other/one way/the other way/one direction/the other direction/o",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "3年",
+      "reading": "3ねん",
+      "definition": "3年 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "連続",
+      "reading": "れんぞく",
+      "definition": "continuation/succession/series",
+      "jlpt": "-"
+    },
+    {
+      "word": "減少",
+      "reading": "げんしょう",
+      "definition": "decrease/reduction/decline",
+      "jlpt": "-"
+    },
+    {
+      "word": "現在",
+      "reading": "げんざい",
+      "definition": "now/current/present/present time/as of",
+      "jlpt": "-"
+    },
+    {
+      "word": "892",
+      "reading": "892",
+      "definition": "892 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "なっ",
+      "reading": "なっ",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "専門",
+      "reading": "せんもん",
+      "definition": "speciality/specialty/subject of study/expert/area of expertise",
+      "jlpt": "-"
+    },
+    {
+      "word": "家",
+      "reading": "か",
+      "definition": "house/residence/dwelling; family/household",
+      "jlpt": "N5"
+    },
+    {
+      "word": "高齢",
+      "reading": "こうれい",
+      "definition": "advanced age/old age",
+      "jlpt": "-"
+    },
+    {
+      "word": "化",
+      "reading": "か",
+      "definition": "action of making something/-ification",
+      "jlpt": "-"
+    },
+    {
+      "word": "社会",
+      "reading": "しゃかい",
+      "definition": "society/public/community/the world; social studies",
+      "jlpt": "-"
+    },
+    {
+      "word": "や",
+      "reading": "や",
+      "definition": "melting",
+      "jlpt": "-"
+    },
+    {
+      "word": "飼う",
+      "reading": "かう",
+      "definition": "to keep (a pet or other animal)/to have/to own/to raise/to rear/to feed",
+      "jlpt": "N5"
+    },
+    {
+      "word": "コスト",
+      "reading": "こすと",
+      "definition": "cost",
+      "jlpt": "N2"
+    },
+    {
+      "word": "増加",
+      "reading": "ぞうか",
+      "definition": "increase/rise/growth/addition/increment",
+      "jlpt": "-"
+    },
+    {
+      "word": "における",
+      "reading": "における",
+      "definition": "in/at/on/as for/regarding/with regards to",
+      "jlpt": "-"
+    },
+    {
+      "word": "要因",
+      "reading": "よういん",
+      "definition": "main cause/primary factor",
+      "jlpt": "-"
+    },
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "可能",
+      "reading": "かのう",
+      "definition": "possible/potential/practicable/feasible",
+      "jlpt": "-"
+    },
+    {
+      "word": "性",
+      "reading": "せい",
+      "definition": "one's nature/one's destiny; custom/tradition/habit/convention",
+      "jlpt": "-"
+    },
+    {
+      "word": "指摘",
+      "reading": "してき",
+      "definition": "pointing out/identification",
+      "jlpt": "-"
+    },
+    {
+      "word": "よれ",
+      "reading": "よれ",
+      "definition": "to be due to/to be caused by; to depend on/to turn on (よる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ば",
+      "reading": "ば",
+      "definition": "if (conditional)",
+      "jlpt": "N4"
+    },
+    {
+      "word": "生まれ",
+      "reading": "うまれ",
+      "definition": "to be born (生まれる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    },
+    {
+      "word": "死ぬ",
+      "reading": "しぬ",
+      "definition": "to die/to pass away; to lose spirit/to lose vigor/to look dead",
+      "jlpt": "N5"
+    },
+    {
+      "word": "まで",
+      "reading": "まで",
+      "definition": "until / as far as",
+      "jlpt": "N5"
+    },
+    {
+      "word": "育てる",
+      "reading": "そだてる",
+      "definition": "to raise/to rear/to bring up; to train/to teach/to educate",
+      "jlpt": "N5"
+    },
+    {
+      "word": "160",
+      "reading": "160",
+      "definition": "160 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "円",
+      "reading": "えん",
+      "definition": "yen (Japanese monetary unit); circle",
+      "jlpt": "-"
+    },
+    {
+      "word": "かかる",
+      "reading": "かかる",
+      "definition": "to span/to bridge/to cross/to straddle",
+      "jlpt": "N5"
+    },
+    {
+      "word": "に対し",
+      "reading": "にたいし",
+      "definition": "towards/against/regarding/in contrast with",
+      "jlpt": "-"
+    },
+    {
+      "word": "108",
+      "reading": "108",
+      "definition": "108/one hundred and eight; the number of kleshas, worldly thoughts and passions",
+      "jlpt": "-"
+    },
+    {
+      "word": "かかり",
+      "reading": "かかり",
+      "definition": "to span/to bridge/to cross/to straddle (かかる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "この",
+      "reading": "この",
+      "definition": "nine",
+      "jlpt": "-"
+    },
+    {
+      "word": "費用",
+      "reading": "ひよう",
+      "definition": "expenses",
+      "jlpt": "N3"
+    },
+    {
+      "word": "違い",
+      "reading": "ちがい",
+      "definition": "difference/distinction/discrepancy; mistake/error",
+      "jlpt": "-"
+    },
+    {
+      "word": "人々",
+      "reading": "ひとびと",
+      "definition": "people/men and women; each person/everybody",
+      "jlpt": "-"
+    },
+    {
+      "word": "選択",
+      "reading": "せんたく",
+      "definition": "choice",
+      "jlpt": "N3"
+    },
+    {
+      "word": "影響",
+      "reading": "えいきょう",
+      "definition": "influence",
+      "jlpt": "N2"
+    },
+    {
+      "word": "与え",
+      "reading": "あたえ",
+      "definition": "to give (esp. to someone of lower status)/to bestow/to grant/to confer/to present/to  (与える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "かも",
+      "reading": "かも",
+      "definition": "duck; easy mark/sucker/sitting duck",
+      "jlpt": "-"
+    },
+    {
+      "word": "しれ",
+      "reading": "しれ",
+      "definition": "to become known/to come to light/to be discovered; to be known/to be understood (しれる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "さらに",
+      "reading": "さらに",
+      "definition": "furthermore/again/after all/more and more/moreover/even more",
+      "jlpt": "-"
+    },
+    {
+      "word": "世話",
+      "reading": "せわ",
+      "definition": "care",
+      "jlpt": "N3"
+    },
+    {
+      "word": "より",
+      "reading": "より",
+      "definition": "more than / comparison",
+      "jlpt": "N4"
+    },
+    {
+      "word": "多く",
+      "reading": "おおく",
+      "definition": "many/much/plenty/a lot; majority (of)/greater part (of)",
+      "jlpt": "-"
+    },
+    {
+      "word": "手間",
+      "reading": "てま",
+      "definition": "time/labour/labor",
+      "jlpt": "-"
+    },
+    {
+      "word": "考え",
+      "reading": "かんがえ",
+      "definition": "to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "られ",
+      "reading": "られ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (られる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "例えば",
+      "reading": "たとえば",
+      "definition": "for example/for instance/e.g.",
+      "jlpt": "-"
+    },
+    {
+      "word": "毎日",
+      "reading": "まいにち",
+      "definition": "every day",
+      "jlpt": "-"
+    },
+    {
+      "word": "散歩",
+      "reading": "さんぽ",
+      "definition": "walk",
+      "jlpt": "N5"
+    },
+    {
+      "word": "連れ",
+      "reading": "つれ",
+      "definition": "to take (someone) with one/to bring along/to go with/to be accompanied by (連れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "行く",
+      "reading": "いく",
+      "definition": "to go/to move (in a direction or towards a specific location)/to head (towards)/to be",
+      "jlpt": "N5"
+    },
+    {
+      "word": "必要",
+      "reading": "ひつよう",
+      "definition": "necessary/needed/essential/indispensable; necessity/need/requirement",
+      "jlpt": "-"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ワクチン",
+      "reading": "わくちん",
+      "definition": "vaccine",
+      "jlpt": "-"
+    },
+    {
+      "word": "接種",
+      "reading": "せっしゅ",
+      "definition": "inoculation/vaccination",
+      "jlpt": "-"
+    },
+    {
+      "word": "について",
+      "reading": "について",
+      "definition": "concerning/regarding; per (e.g. 100 yen per person)/for every",
+      "jlpt": "-"
+    },
+    {
+      "word": "法的",
+      "reading": "ほうてき",
+      "definition": "legal",
+      "jlpt": "-"
+    },
+    {
+      "word": "責任",
+      "reading": "せきにん",
+      "definition": "responsibility",
+      "jlpt": "N3"
+    },
+    {
+      "word": "負う",
+      "reading": "おう",
+      "definition": "to bear/to carry on one's back; to take responsibility for/to accept a duty",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ため",
+      "reading": "ため",
+      "definition": "good/advantage/benefit/welfare; sake/purpose/objective/aim",
+      "jlpt": "-"
+    },
+    {
+      "word": "者",
+      "reading": "しゃ",
+      "definition": "person",
+      "jlpt": "-"
+    },
+    {
+      "word": "やめ",
+      "reading": "やめ",
+      "definition": "to stop (an activity)/to cease/to discontinue/to end/to quit; to cancel/to abandon/to (やめる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "選ぶ",
+      "reading": "えらぶ",
+      "definition": "to choose/to select",
+      "jlpt": "N5"
+    },
+    {
+      "word": "よう",
+      "reading": "よう",
+      "definition": "like / in the manner of",
+      "jlpt": "N4"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"ことし\" data-defn=\"this year\" data-hsk=\"\"><span class=\"si\">今年</span><rt>ことし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"にっぽん\" data-defn=\"Japan\" data-hsk=\"\"><span class=\"si\">日本</span><rt>にっぽん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet\" data-hsk=\"JLPT N5\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねこ\" data-defn=\"cat\" data-hsk=\"JLPT N5\"><span class=\"si\">猫</span><rt>ねこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すう\" data-defn=\"number\" data-hsk=\"JLPT N5\"><span class=\"si\">数</span><rt>すう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじめて\" data-defn=\"for the first time; only after ... is it .../only when ... do you ...\" data-hsk=\"\"><span class=\"si\">初めて</span><rt>はじめて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet\" data-hsk=\"JLPT N5\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すう\" data-defn=\"number\" data-hsk=\"JLPT N5\"><span class=\"si\">数</span><rt>すう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うわまわり\" data-defn=\"to exceed (esp. figures: profits, unemployment rate, etc.)/to surpass/to be more than (上回る)\" data-hsk=\"JLPT N5\"><span class=\"si\">上回り</span><rt>うわまわり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"にっぽん\" data-defn=\"Japan\" data-hsk=\"\"><span class=\"si\">日本</span><rt>にっぽん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet\" data-hsk=\"JLPT N5\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふーど\" data-defn=\"hood; food\" data-hsk=\"\"><span class=\"si\">フード</span><rt>ふーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょうかい\" data-defn=\"association/society/organization/organisation\" data-hsk=\"\"><span class=\"si\">協会</span><rt>きょうかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はっぴょう\" data-defn=\"announcement/publication/presenting/statement/communique/making known/breaking (news \" data-hsk=\"\"><span class=\"si\">発表</span><rt>はっぴょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちょうさ\" data-defn=\"survey\" data-hsk=\"JLPT N3\"><span class=\"si\">調査</span><rt>ちょうさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"to be due to/to be caused by; to depend on/to turn on\" data-hsk=\"JLPT N5\"><span class=\"si\">よる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"2017ねん\" data-defn=\"2017年 (number / counter)\" data-hsk=\"\"><span class=\"si\">2017年</span><rt>2017ねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やく\" data-defn=\"approximately/about; promise/appointment/engagement\" data-hsk=\"\"><span class=\"si\">約</span><rt>やく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"952\" data-defn=\"952 (number / counter)\" data-hsk=\"\"><span class=\"si\">952</span><rt></rt></ruby>.<ruby class=\"mb-tooltip\" data-py=\"6\" data-defn=\"6 (number / counter)\" data-hsk=\"\"><span class=\"si\">6</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まん\" data-defn=\"completely/absolutely/totally\" data-hsk=\"\"><span class=\"si\">万</span><rt>まん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひき\" data-defn=\"counter for small animals; counter for rolls of cloth (two han in size)\" data-hsk=\"\"><span class=\"si\">匹</span><rt>ひき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet\" data-hsk=\"JLPT N5\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねこ\" data-defn=\"cat\" data-hsk=\"JLPT N5\"><span class=\"si\">猫</span><rt>ねこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かわ\" data-defn=\"to keep (a pet or other animal)/to have/to own/to raise/to rear/to feed (飼う)\" data-hsk=\"JLPT N5\"><span class=\"si\">飼わ</span><rt>かわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まえ\" data-defn=\"point/tip/end/nozzle; head (of a line)/front\" data-hsk=\"\"><span class=\"si\">前</span><rt>まえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とし\" data-defn=\"year\" data-hsk=\"JLPT N5\"><span class=\"si\">年</span><rt>とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほぼ\" data-defn=\"almost/roughly/approximately\" data-hsk=\"\"><span class=\"si\">ほぼ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おなじ\" data-defn=\"same/identical/equal/uniform/equivalent/similar/common (origin)/changeless/alike; any\" data-hsk=\"\"><span class=\"si\">同じ</span><rt>おなじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"いっぽう\" data-defn=\"one (esp. of two)/the other/one way/the other way/one direction/the other direction/o\" data-hsk=\"\"><span class=\"si\">一方</span><rt>いっぽう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet\" data-hsk=\"JLPT N5\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すう\" data-defn=\"number\" data-hsk=\"JLPT N5\"><span class=\"si\">数</span><rt>すう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"3ねん\" data-defn=\"3年 (number / counter)\" data-hsk=\"\"><span class=\"si\">3年</span><rt>3ねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんぞく\" data-defn=\"continuation/succession/series\" data-hsk=\"\"><span class=\"si\">連続</span><rt>れんぞく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"decrease/reduction/decline\" data-hsk=\"\"><span class=\"si\">減少</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"げんざい\" data-defn=\"now/current/present/present time/as of\" data-hsk=\"\"><span class=\"si\">現在</span><rt>げんざい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やく\" data-defn=\"approximately/about; promise/appointment/engagement\" data-hsk=\"\"><span class=\"si\">約</span><rt>やく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"892\" data-defn=\"892 (number / counter)\" data-hsk=\"\"><span class=\"si\">892</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まん\" data-defn=\"completely/absolutely/totally\" data-hsk=\"\"><span class=\"si\">万</span><rt>まん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひき\" data-defn=\"counter for small animals; counter for rolls of cloth (two han in size)\" data-hsk=\"\"><span class=\"si\">匹</span><rt>ひき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"せんもん\" data-defn=\"speciality/specialty/subject of study/expert/area of expertise\" data-hsk=\"\"><span class=\"si\">専門</span><rt>せんもん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>か</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こうれい\" data-defn=\"advanced age/old age\" data-hsk=\"\"><span class=\"si\">高齢</span><rt>こうれい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"action of making something/-ification\" data-hsk=\"\"><span class=\"si\">化</span><rt>か</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃかい\" data-defn=\"society/public/community/the world; social studies\" data-hsk=\"\"><span class=\"si\">社会</span><rt>しゃかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かう\" data-defn=\"to keep (a pet or other animal)/to have/to own/to raise/to rear/to feed\" data-hsk=\"JLPT N5\"><span class=\"si\">飼う</span><rt>かう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こすと\" data-defn=\"cost\" data-hsk=\"JLPT N2\"><span class=\"si\">コスト</span><rt>こすと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぞうか\" data-defn=\"increase/rise/growth/addition/increment\" data-hsk=\"\"><span class=\"si\">増加</span><rt>ぞうか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"にっぽん\" data-defn=\"Japan\" data-hsk=\"\"><span class=\"si\">日本</span><rt>にっぽん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"における\" data-defn=\"in/at/on/as for/regarding/with regards to\" data-hsk=\"\"><span class=\"si\">における</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet\" data-hsk=\"JLPT N5\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すう\" data-defn=\"number\" data-hsk=\"JLPT N5\"><span class=\"si\">数</span><rt>すう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"decrease/reduction/decline\" data-hsk=\"\"><span class=\"si\">減少</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よういん\" data-defn=\"main cause/primary factor\" data-hsk=\"\"><span class=\"si\">要因</span><rt>よういん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かのう\" data-defn=\"possible/potential/practicable/feasible\" data-hsk=\"\"><span class=\"si\">可能</span><rt>かのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せい\" data-defn=\"one&#x27;s nature/one&#x27;s destiny; custom/tradition/habit/convention\" data-hsk=\"\"><span class=\"si\">性</span><rt>せい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"してき\" data-defn=\"pointing out/identification\" data-hsk=\"\"><span class=\"si\">指摘</span><rt>してき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"にっぽん\" data-defn=\"Japan\" data-hsk=\"\"><span class=\"si\">日本</span><rt>にっぽん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet\" data-hsk=\"JLPT N5\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふーど\" data-defn=\"hood; food\" data-hsk=\"\"><span class=\"si\">フード</span><rt>ふーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょうかい\" data-defn=\"association/society/organization/organisation\" data-hsk=\"\"><span class=\"si\">協会</span><rt>きょうかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よれ\" data-defn=\"to be due to/to be caused by; to depend on/to turn on (よる)\" data-hsk=\"JLPT N5\"><span class=\"si\">よれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ば\" data-defn=\"if (conditional)\" data-hsk=\"JLPT N4\"><span class=\"si\">ば</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うまれ\" data-defn=\"to be born (生まれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">生まれ</span><rt>うまれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しぬ\" data-defn=\"to die/to pass away; to lose spirit/to lose vigor/to look dead\" data-hsk=\"JLPT N5\"><span class=\"si\">死ぬ</span><rt>しぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まで\" data-defn=\"until / as far as\" data-hsk=\"JLPT N5\"><span class=\"si\">まで</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そだてる\" data-defn=\"to raise/to rear/to bring up; to train/to teach/to educate\" data-hsk=\"JLPT N5\"><span class=\"si\">育てる</span><rt>そだてる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やく\" data-defn=\"approximately/about; promise/appointment/engagement\" data-hsk=\"\"><span class=\"si\">約</span><rt>やく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"160\" data-defn=\"160 (number / counter)\" data-hsk=\"\"><span class=\"si\">160</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まん\" data-defn=\"completely/absolutely/totally\" data-hsk=\"\"><span class=\"si\">万</span><rt>まん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えん\" data-defn=\"yen (Japanese monetary unit); circle\" data-hsk=\"\"><span class=\"si\">円</span><rt>えん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かかる\" data-defn=\"to span/to bridge/to cross/to straddle\" data-hsk=\"JLPT N5\"><span class=\"si\">かかる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にたいし\" data-defn=\"towards/against/regarding/in contrast with\" data-hsk=\"\"><span class=\"si\">に対し</span><rt>にたいし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ねこ\" data-defn=\"cat\" data-hsk=\"JLPT N5\"><span class=\"si\">猫</span><rt>ねこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そだてる\" data-defn=\"to raise/to rear/to bring up; to train/to teach/to educate\" data-hsk=\"JLPT N5\"><span class=\"si\">育てる</span><rt>そだてる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やく\" data-defn=\"approximately/about; promise/appointment/engagement\" data-hsk=\"\"><span class=\"si\">約</span><rt>やく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"108\" data-defn=\"108/one hundred and eight; the number of kleshas, worldly thoughts and passions\" data-hsk=\"\"><span class=\"si\">108</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まん\" data-defn=\"completely/absolutely/totally\" data-hsk=\"\"><span class=\"si\">万</span><rt>まん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えん\" data-defn=\"yen (Japanese monetary unit); circle\" data-hsk=\"\"><span class=\"si\">円</span><rt>えん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かかり\" data-defn=\"to span/to bridge/to cross/to straddle (かかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">かかり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひよう\" data-defn=\"expenses\" data-hsk=\"JLPT N3\"><span class=\"si\">費用</span><rt>ひよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちがい\" data-defn=\"difference/distinction/discrepancy; mistake/error\" data-hsk=\"\"><span class=\"si\">違い</span><rt>ちがい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとびと\" data-defn=\"people/men and women; each person/everybody\" data-hsk=\"\"><span class=\"si\">人々</span><rt>ひとびと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんたく\" data-defn=\"choice\" data-hsk=\"JLPT N3\"><span class=\"si\">選択</span><rt>せんたく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えいきょう\" data-defn=\"influence\" data-hsk=\"JLPT N2\"><span class=\"si\">影響</span><rt>えいきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あたえ\" data-defn=\"to give (esp. to someone of lower status)/to bestow/to grant/to confer/to present/to  (与える)\" data-hsk=\"JLPT N5\"><span class=\"si\">与え</span><rt>あたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かも\" data-defn=\"duck; easy mark/sucker/sitting duck\" data-hsk=\"\"><span class=\"si\">かも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しれ\" data-defn=\"to become known/to come to light/to be discovered; to be known/to be understood (しれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">しれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"さらに\" data-defn=\"furthermore/again/after all/more and more/moreover/even more\" data-hsk=\"\"><span class=\"si\">さらに</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せわ\" data-defn=\"care\" data-hsk=\"JLPT N3\"><span class=\"si\">世話</span><rt>せわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てま\" data-defn=\"time/labour/labor\" data-hsk=\"\"><span class=\"si\">手間</span><rt>てま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かかる\" data-defn=\"to span/to bridge/to cross/to straddle\" data-hsk=\"JLPT N5\"><span class=\"si\">かかる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"られ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (られる)\" data-hsk=\"JLPT N5\"><span class=\"si\">られ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"たとえば\" data-defn=\"for example/for instance/e.g.\" data-hsk=\"\"><span class=\"si\">例えば</span><rt>たとえば</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"まいにち\" data-defn=\"every day\" data-hsk=\"\"><span class=\"si\">毎日</span><rt>まいにち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さんぽ\" data-defn=\"walk\" data-hsk=\"JLPT N5\"><span class=\"si\">散歩</span><rt>さんぽ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つれ\" data-defn=\"to take (someone) with one/to bring along/to go with/to be accompanied by (連れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">連れ</span><rt>つれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひつよう\" data-defn=\"necessary/needed/essential/indispensable; necessity/need/requirement\" data-hsk=\"\"><span class=\"si\">必要</span><rt>ひつよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わくちん\" data-defn=\"vaccine\" data-hsk=\"\"><span class=\"si\">ワクチン</span><rt>わくちん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっしゅ\" data-defn=\"inoculation/vaccination\" data-hsk=\"\"><span class=\"si\">接種</span><rt>せっしゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"について\" data-defn=\"concerning/regarding; per (e.g. 100 yen per person)/for every\" data-hsk=\"\"><span class=\"si\">について</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほうてき\" data-defn=\"legal\" data-hsk=\"\"><span class=\"si\">法的</span><rt>ほうてき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せきにん\" data-defn=\"responsibility\" data-hsk=\"JLPT N3\"><span class=\"si\">責任</span><rt>せきにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おう\" data-defn=\"to bear/to carry on one&#x27;s back; to take responsibility for/to accept a duty\" data-hsk=\"JLPT N5\"><span class=\"si\">負う</span><rt>おう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひつよう\" data-defn=\"necessary/needed/essential/indispensable; necessity/need/requirement\" data-hsk=\"\"><span class=\"si\">必要</span><rt>ひつよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうれい\" data-defn=\"advanced age/old age\" data-hsk=\"\"><span class=\"si\">高齢</span><rt>こうれい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃ\" data-defn=\"person\" data-hsk=\"\"><span class=\"si\">者</span><rt>しゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かう\" data-defn=\"to keep (a pet or other animal)/to have/to own/to raise/to rear/to feed\" data-hsk=\"JLPT N5\"><span class=\"si\">飼う</span><rt>かう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やめ\" data-defn=\"to stop (an activity)/to cease/to discontinue/to end/to quit; to cancel/to abandon/to (やめる)\" data-hsk=\"JLPT N5\"><span class=\"si\">やめ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねこ\" data-defn=\"cat\" data-hsk=\"JLPT N5\"><span class=\"si\">猫</span><rt>ねこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えらぶ\" data-defn=\"to choose/to select\" data-hsk=\"JLPT N5\"><span class=\"si\">選ぶ</span><rt>えらぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_2368_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "今年、日本のペット猫の数が初めてペット犬の数を上回りました。",
+      "text_en": "This year, the number of pet cats in Japan has surpassed that of pet dogs for the first time.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ことし\" data-defn=\"this year\" data-hsk=\"\"><span class=\"si\">今年</span><rt>ことし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"にっぽん\" data-defn=\"Japan\" data-hsk=\"\"><span class=\"si\">日本</span><rt>にっぽん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet; trumpet\" data-hsk=\"\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねこ\" data-defn=\"cat (esp. the domestic cat, Felis catus); shamisen\" data-hsk=\"JLPT N5\"><span class=\"si\">猫</span><rt>ねこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かず\" data-defn=\"often/again and again/frequently/repeatedly\" data-hsk=\"\"><span class=\"si\">数</span><rt>かず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじめて\" data-defn=\"for the first time; only after ... is it .../only when ... do you ...\" data-hsk=\"\"><span class=\"si\">初めて</span><rt>はじめて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet; trumpet\" data-hsk=\"\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けん\" data-defn=\"dog (Canis (lupus) familiaris); squealer/rat/snitch/informer/informant/spy\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>けん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かず\" data-defn=\"often/again and again/frequently/repeatedly\" data-hsk=\"\"><span class=\"si\">数</span><rt>かず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うわまわり\" data-defn=\"to exceed (esp. figures: profits, unemployment rate, etc.)/to surpass/to be more than (上回る)\" data-hsk=\"JLPT N5\"><span class=\"si\">上回り</span><rt>うわまわり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 6.665,
+      "duration": 6.565
+    },
+    {
+      "id": "story_2368_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "日本ペットフード協会が発表した調査によると、2017年には約952.6万匹のペット猫が飼われており、これは前の年とほぼ同じです。",
+      "text_en": "A survey released by the Japan Pet Food Association estimates that in 2017, there were approximately 9.526 million pet cats, which is almost the same as in previous years.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"にっぽん\" data-defn=\"Japan\" data-hsk=\"\"><span class=\"si\">日本</span><rt>にっぽん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet; trumpet\" data-hsk=\"\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふーど\" data-defn=\"hood; food\" data-hsk=\"\"><span class=\"si\">フード</span><rt>ふーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょうかい\" data-defn=\"association/society/organization/organisation\" data-hsk=\"\"><span class=\"si\">協会</span><rt>きょうかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はっぴょう\" data-defn=\"announcement/publication/presenting/statement/communique/making known/breaking (news \" data-hsk=\"\"><span class=\"si\">発表</span><rt>はっぴょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちょうさ\" data-defn=\"investigation/examination/inquiry/enquiry/survey\" data-hsk=\"\"><span class=\"si\">調査</span><rt>ちょうさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"to be due to/to be caused by; to depend on/to turn on\" data-hsk=\"JLPT N5\"><span class=\"si\">よる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"2017ねん\" data-defn=\"2017年 (number / counter)\" data-hsk=\"\"><span class=\"si\">2017年</span><rt>2017ねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やく\" data-defn=\"approximately/about; promise/appointment/engagement\" data-hsk=\"\"><span class=\"si\">約</span><rt>やく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"952\" data-defn=\"952 (number / counter)\" data-hsk=\"\"><span class=\"si\">952</span><rt></rt></ruby>.<ruby class=\"mb-tooltip\" data-py=\"6\" data-defn=\"6 (number / counter)\" data-hsk=\"\"><span class=\"si\">6</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まん\" data-defn=\"completely/absolutely/totally\" data-hsk=\"\"><span class=\"si\">万</span><rt>まん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひき\" data-defn=\"counter for small animals; counter for rolls of cloth (two han in size)\" data-hsk=\"\"><span class=\"si\">匹</span><rt>ひき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet; trumpet\" data-hsk=\"\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねこ\" data-defn=\"cat (esp. the domestic cat, Felis catus); shamisen\" data-hsk=\"JLPT N5\"><span class=\"si\">猫</span><rt>ねこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かわ\" data-defn=\"to keep (a pet or other animal)/to have/to own/to raise/to rear/to feed (飼う)\" data-hsk=\"JLPT N5\"><span class=\"si\">飼わ</span><rt>かわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まえ\" data-defn=\"point/tip/end/nozzle; head (of a line)/front\" data-hsk=\"\"><span class=\"si\">前</span><rt>まえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とし\" data-defn=\"year\" data-hsk=\"JLPT N5\"><span class=\"si\">年</span><rt>とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほぼ\" data-defn=\"almost/roughly/approximately\" data-hsk=\"\"><span class=\"si\">ほぼ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おなじ\" data-defn=\"same/identical/equal/uniform/equivalent/similar/common (origin)/changeless/alike; any\" data-hsk=\"\"><span class=\"si\">同じ</span><rt>おなじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 6.615,
+      "end": 20.065,
+      "duration": 13.451
+    },
+    {
+      "id": "story_2368_p0_c2",
+      "chunk_index": 2,
+      "paragraph_index": 0,
+      "sentence_index": 2,
+      "text": "一方で、ペット犬の数は3年連続で減少しており、現在は約892万匹となっています。",
+      "text_en": "In contrast, the number of pet dogs has been declining for three consecutive years and is now around 8.92 million.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"いっぽう\" data-defn=\"one (esp. of two)/the other/one way/the other way/one direction/the other direction/o\" data-hsk=\"\"><span class=\"si\">一方</span><rt>いっぽう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet; trumpet\" data-hsk=\"\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けん\" data-defn=\"dog (Canis (lupus) familiaris); squealer/rat/snitch/informer/informant/spy\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>けん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かず\" data-defn=\"often/again and again/frequently/repeatedly\" data-hsk=\"\"><span class=\"si\">数</span><rt>かず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"3ねん\" data-defn=\"3年 (number / counter)\" data-hsk=\"\"><span class=\"si\">3年</span><rt>3ねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れんぞく\" data-defn=\"continuation/succession/series\" data-hsk=\"\"><span class=\"si\">連続</span><rt>れんぞく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"decrease/reduction/decline\" data-hsk=\"\"><span class=\"si\">減少</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"げんざい\" data-defn=\"now/current/present/present time/as of\" data-hsk=\"\"><span class=\"si\">現在</span><rt>げんざい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やく\" data-defn=\"approximately/about; promise/appointment/engagement\" data-hsk=\"\"><span class=\"si\">約</span><rt>やく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"892\" data-defn=\"892 (number / counter)\" data-hsk=\"\"><span class=\"si\">892</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まん\" data-defn=\"completely/absolutely/totally\" data-hsk=\"\"><span class=\"si\">万</span><rt>まん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひき\" data-defn=\"counter for small animals; counter for rolls of cloth (two han in size)\" data-hsk=\"\"><span class=\"si\">匹</span><rt>ひき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 20.065,
+      "end": 29.427,
+      "duration": 9.362
+    },
+    {
+      "id": "story_2368_p1_c0",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "専門家は、高齢化社会や犬を飼うコストの増加が、日本におけるペット犬の数の減少の要因である可能性があると指摘しています。",
+      "text_en": "Experts suggest that the aging population and the higher costs of dog ownership may be contributing factors to the decline in the number of pet dogs in Japan.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"せんもん\" data-defn=\"speciality/specialty/subject of study/expert/area of expertise\" data-hsk=\"\"><span class=\"si\">専門</span><rt>せんもん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"house/residence/dwelling; family/household\" data-hsk=\"JLPT N5\"><span class=\"si\">家</span><rt>か</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こうれい\" data-defn=\"advanced age/old age\" data-hsk=\"\"><span class=\"si\">高齢</span><rt>こうれい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"action of making something/-ification\" data-hsk=\"\"><span class=\"si\">化</span><rt>か</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃかい\" data-defn=\"society/public/community/the world; social studies\" data-hsk=\"\"><span class=\"si\">社会</span><rt>しゃかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog (Canis (lupus) familiaris); squealer/rat/snitch/informer/informant/spy\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かう\" data-defn=\"to keep (a pet or other animal)/to have/to own/to raise/to rear/to feed\" data-hsk=\"JLPT N5\"><span class=\"si\">飼う</span><rt>かう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こすと\" data-defn=\"cost\" data-hsk=\"\"><span class=\"si\">コスト</span><rt>こすと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぞうか\" data-defn=\"increase/rise/growth/addition/increment\" data-hsk=\"\"><span class=\"si\">増加</span><rt>ぞうか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"にっぽん\" data-defn=\"Japan\" data-hsk=\"\"><span class=\"si\">日本</span><rt>にっぽん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"における\" data-defn=\"in/at/on/as for/regarding/with regards to\" data-hsk=\"\"><span class=\"si\">における</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet; trumpet\" data-hsk=\"\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けん\" data-defn=\"dog (Canis (lupus) familiaris); squealer/rat/snitch/informer/informant/spy\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>けん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かず\" data-defn=\"often/again and again/frequently/repeatedly\" data-hsk=\"\"><span class=\"si\">数</span><rt>かず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんしょう\" data-defn=\"decrease/reduction/decline\" data-hsk=\"\"><span class=\"si\">減少</span><rt>げんしょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よういん\" data-defn=\"main cause/primary factor\" data-hsk=\"\"><span class=\"si\">要因</span><rt>よういん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かのう\" data-defn=\"possible/potential/practicable/feasible\" data-hsk=\"\"><span class=\"si\">可能</span><rt>かのう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せい\" data-defn=\"one&#x27;s nature/one&#x27;s destiny; custom/tradition/habit/convention\" data-hsk=\"\"><span class=\"si\">性</span><rt>せい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"してき\" data-defn=\"pointing out/identification\" data-hsk=\"\"><span class=\"si\">指摘</span><rt>してき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 29.427,
+      "end": 40.859,
+      "duration": 11.432
+    },
+    {
+      "id": "story_2368_p1_c1",
+      "chunk_index": 4,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "日本ペットフード協会によれば、犬を生まれてから死ぬまで育てるのに約160万円かかるのに対し、猫を育てるのには約108万円かかります。",
+      "text_en": "According to the Japan Pet Food Association, the cost of raising a dog from birth to death is about 1.6 million yen, while raising a cat costs around 1.08 million yen.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"にっぽん\" data-defn=\"Japan\" data-hsk=\"\"><span class=\"si\">日本</span><rt>にっぽん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺっと\" data-defn=\"pet; trumpet\" data-hsk=\"\"><span class=\"si\">ペット</span><rt>ぺっと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふーど\" data-defn=\"hood; food\" data-hsk=\"\"><span class=\"si\">フード</span><rt>ふーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょうかい\" data-defn=\"association/society/organization/organisation\" data-hsk=\"\"><span class=\"si\">協会</span><rt>きょうかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よれ\" data-defn=\"to be due to/to be caused by; to depend on/to turn on (よる)\" data-hsk=\"JLPT N5\"><span class=\"si\">よれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ば\" data-defn=\"if (conditional)\" data-hsk=\"JLPT N4\"><span class=\"si\">ば</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog (Canis (lupus) familiaris); squealer/rat/snitch/informer/informant/spy\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うまれ\" data-defn=\"to be born (生まれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">生まれ</span><rt>うまれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しぬ\" data-defn=\"to die/to pass away; to lose spirit/to lose vigor/to look dead\" data-hsk=\"JLPT N5\"><span class=\"si\">死ぬ</span><rt>しぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まで\" data-defn=\"until / as far as\" data-hsk=\"JLPT N5\"><span class=\"si\">まで</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そだてる\" data-defn=\"to raise/to rear/to bring up; to train/to teach/to educate\" data-hsk=\"JLPT N5\"><span class=\"si\">育てる</span><rt>そだてる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やく\" data-defn=\"approximately/about; promise/appointment/engagement\" data-hsk=\"\"><span class=\"si\">約</span><rt>やく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"160\" data-defn=\"160 (number / counter)\" data-hsk=\"\"><span class=\"si\">160</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まん\" data-defn=\"completely/absolutely/totally\" data-hsk=\"\"><span class=\"si\">万</span><rt>まん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えん\" data-defn=\"yen (Japanese monetary unit); circle\" data-hsk=\"\"><span class=\"si\">円</span><rt>えん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かかる\" data-defn=\"to span/to bridge/to cross/to straddle\" data-hsk=\"JLPT N5\"><span class=\"si\">かかる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にたいし\" data-defn=\"towards/against/regarding/in contrast with\" data-hsk=\"\"><span class=\"si\">に対し</span><rt>にたいし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ねこ\" data-defn=\"cat (esp. the domestic cat, Felis catus); shamisen\" data-hsk=\"JLPT N5\"><span class=\"si\">猫</span><rt>ねこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そだてる\" data-defn=\"to raise/to rear/to bring up; to train/to teach/to educate\" data-hsk=\"JLPT N5\"><span class=\"si\">育てる</span><rt>そだてる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やく\" data-defn=\"approximately/about; promise/appointment/engagement\" data-hsk=\"\"><span class=\"si\">約</span><rt>やく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"108\" data-defn=\"108/one hundred and eight; the number of kleshas, worldly thoughts and passions\" data-hsk=\"\"><span class=\"si\">108</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まん\" data-defn=\"completely/absolutely/totally\" data-hsk=\"\"><span class=\"si\">万</span><rt>まん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えん\" data-defn=\"yen (Japanese monetary unit); circle\" data-hsk=\"\"><span class=\"si\">円</span><rt>えん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かかり\" data-defn=\"to span/to bridge/to cross/to straddle (かかる)\" data-hsk=\"JLPT N5\"><span class=\"si\">かかり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 40.859,
+      "end": 53.542,
+      "duration": 12.682
+    },
+    {
+      "id": "story_2368_p1_c2",
+      "chunk_index": 5,
+      "paragraph_index": 1,
+      "sentence_index": 2,
+      "text": "この費用の違いが人々の選択に影響を与えているかもしれません。",
+      "text_en": "This difference in expenses may influence people's choices.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひよう\" data-defn=\"cost/expense\" data-hsk=\"\"><span class=\"si\">費用</span><rt>ひよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちがい\" data-defn=\"difference/distinction/discrepancy; mistake/error\" data-hsk=\"\"><span class=\"si\">違い</span><rt>ちがい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとびと\" data-defn=\"people/men and women; each person/everybody\" data-hsk=\"\"><span class=\"si\">人々</span><rt>ひとびと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんたく\" data-defn=\"selection/choice/option\" data-hsk=\"\"><span class=\"si\">選択</span><rt>せんたく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えいきょう\" data-defn=\"influence/effect; to influence/to affect/to have an influence on/to impact/to have an\" data-hsk=\"\"><span class=\"si\">影響</span><rt>えいきょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あたえ\" data-defn=\"to give (esp. to someone of lower status)/to bestow/to grant/to confer/to present/to  (与える)\" data-hsk=\"JLPT N5\"><span class=\"si\">与え</span><rt>あたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かも\" data-defn=\"duck; easy mark/sucker/sitting duck\" data-hsk=\"\"><span class=\"si\">かも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しれ\" data-defn=\"to become known/to come to light/to be discovered; to be known/to be understood (しれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">しれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 53.542,
+      "end": 59.557,
+      "duration": 6.016
+    },
+    {
+      "id": "story_2368_p1_c3",
+      "chunk_index": 6,
+      "paragraph_index": 1,
+      "sentence_index": 3,
+      "text": "さらに、犬の世話はより多くの手間がかかると考えられており、例えば、毎日散歩に連れて行く必要があり、ワクチン接種について法的責任を負う必要があるため、より多くの高齢者が犬を飼うのをやめて猫を選ぶようになっています。",
+      "text_en": "Additionally, since caring for dogs is perceived to require more effort—such as taking them out for walks daily and being legally responsible for their vaccinations—more elderly individuals are opting to keep cats instead of dogs.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"さらに\" data-defn=\"furthermore/again/after all/more and more/moreover/even more\" data-hsk=\"\"><span class=\"si\">さらに</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog (Canis (lupus) familiaris); squealer/rat/snitch/informer/informant/spy\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せわ\" data-defn=\"looking after/help/aid/assistance\" data-hsk=\"\"><span class=\"si\">世話</span><rt>せわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てま\" data-defn=\"time/labour/labor\" data-hsk=\"\"><span class=\"si\">手間</span><rt>てま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かかる\" data-defn=\"to span/to bridge/to cross/to straddle\" data-hsk=\"JLPT N5\"><span class=\"si\">かかる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"られ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (られる)\" data-hsk=\"JLPT N5\"><span class=\"si\">られ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"たとえば\" data-defn=\"for example/for instance/e.g.\" data-hsk=\"\"><span class=\"si\">例えば</span><rt>たとえば</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"まいにち\" data-defn=\"every day\" data-hsk=\"\"><span class=\"si\">毎日</span><rt>まいにち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さんぽ\" data-defn=\"walk/stroll\" data-hsk=\"JLPT N5\"><span class=\"si\">散歩</span><rt>さんぽ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つれ\" data-defn=\"to take (someone) with one/to bring along/to go with/to be accompanied by (連れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">連れ</span><rt>つれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いく\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be\" data-hsk=\"JLPT N5\"><span class=\"si\">行く</span><rt>いく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひつよう\" data-defn=\"necessary/needed/essential/indispensable; necessity/need/requirement\" data-hsk=\"\"><span class=\"si\">必要</span><rt>ひつよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わくちん\" data-defn=\"vaccine\" data-hsk=\"\"><span class=\"si\">ワクチン</span><rt>わくちん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっしゅ\" data-defn=\"inoculation/vaccination\" data-hsk=\"\"><span class=\"si\">接種</span><rt>せっしゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"について\" data-defn=\"concerning/regarding; per (e.g. 100 yen per person)/for every\" data-hsk=\"\"><span class=\"si\">について</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほうてき\" data-defn=\"legal\" data-hsk=\"\"><span class=\"si\">法的</span><rt>ほうてき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せきにん\" data-defn=\"duty/responsibility (incl. supervision of staff); liability/onus\" data-hsk=\"\"><span class=\"si\">責任</span><rt>せきにん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おう\" data-defn=\"to bear/to carry on one&#x27;s back; to take responsibility for/to accept a duty\" data-hsk=\"JLPT N5\"><span class=\"si\">負う</span><rt>おう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひつよう\" data-defn=\"necessary/needed/essential/indispensable; necessity/need/requirement\" data-hsk=\"\"><span class=\"si\">必要</span><rt>ひつよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうれい\" data-defn=\"advanced age/old age\" data-hsk=\"\"><span class=\"si\">高齢</span><rt>こうれい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃ\" data-defn=\"person\" data-hsk=\"\"><span class=\"si\">者</span><rt>しゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog (Canis (lupus) familiaris); squealer/rat/snitch/informer/informant/spy\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かう\" data-defn=\"to keep (a pet or other animal)/to have/to own/to raise/to rear/to feed\" data-hsk=\"JLPT N5\"><span class=\"si\">飼う</span><rt>かう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やめ\" data-defn=\"to stop (an activity)/to cease/to discontinue/to end/to quit; to cancel/to abandon/to (やめる)\" data-hsk=\"JLPT N5\"><span class=\"si\">やめ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねこ\" data-defn=\"cat (esp. the domestic cat, Felis catus); shamisen\" data-hsk=\"JLPT N5\"><span class=\"si\">猫</span><rt>ねこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えらぶ\" data-defn=\"to choose/to select\" data-hsk=\"JLPT N5\"><span class=\"si\">選ぶ</span><rt>えらぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 59.557,
+      "end": 79.036,
+      "duration": 19.479
+    }
+  ],
+  "total_chunks": 7,
+  "has_chunk_audio": true,
+  "audio_duration": 79.036
+}

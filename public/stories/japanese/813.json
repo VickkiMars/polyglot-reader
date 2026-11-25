@@ -1,0 +1,525 @@
+{
+  "id": 813,
+  "title": "Taxi Store",
+  "japanese_title": "タクシーの便利店",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK4"
+  ],
+  "slug": "taxi-store",
+  "audio_url": "/audio/japanese/813_taxi-store.mp3",
+  "english_paragraphs": [
+    "In Shanxi Province, China, the taxis here are quite special as they have a convenience store inside.",
+    "Passengers can scan a QR code to purchase snacks and drinks, including cookies, nuts, dried fruits, and water. They can also get items like band-aids, motion sickness medication, and umbrellas.",
+    "The driver mentioned that this taxi convenience store has been in operation for a year, and drivers can earn an additional 1,000 yuan each month from the sales of these products."
+  ],
+  "english_full": "In Shanxi Province, China, the taxis here are quite special as they have a convenience store inside.\n\nPassengers can scan a QR code to purchase snacks and drinks, including cookies, nuts, dried fruits, and water. They can also get items like band-aids, motion sickness medication, and umbrellas.\n\nThe driver mentioned that this taxi convenience store has been in operation for a year, and drivers can earn an additional 1,000 yuan each month from the sales of these products.",
+  "japanese_paragraphs": [
+    "中国の山西省では、ここにあるタクシーがとても特別です。なんと、車内に便利店があるのです。",
+    "乗客はQRコードをスキャンすることで、クッキーやナッツ、ドライフルーツ、水などのスナックや飲み物を購入できます。また、絆創膏や乗り物酔いの薬、傘なども手に入れることができます。",
+    "運転手によると、このタクシーの便利店はすでに一年間運営されていて、運転手はこれらの商品販売から毎月1,000元の追加収入を得ることができるそうです。"
+  ],
+  "reading_paragraphs": [
+    "ちゅうごくのさんせいしょうでは、ここにあるたくしーがとてもとくべつです。なんと、しゃないにべんりてんがあるのです。",
+    "じょうきゃくはQRコードをスキャンすることで、クッキーやナッツ、ドライフルーツ、水などのスナックやのみものをこうにゅうできます。また、ばんそうこうやのりものよいのくすり、かさなどもてにいれることができます。",
+    "うんてんしゅによると、このたくしーのべんりてんはすでにいちねんかんうんえいされていて、うんてんしゅはこれらのしょうひんはんばいからまいげつ1,000げんのついかしゅうにゅうをえることができるそうです。"
+  ],
+  "vocabulary": [
+    {
+      "word": "中国",
+      "reading": "ちゅうごく",
+      "definition": "China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a",
+      "jlpt": "N5"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "山西",
+      "reading": "さんせい",
+      "definition": "さんせい (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "省",
+      "reading": "しょう",
+      "definition": "ministry/department; province (of China)",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ここ",
+      "reading": "ここ",
+      "definition": "here/this place; this point/here/now",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "タクシー",
+      "reading": "たくしー",
+      "definition": "taxi",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "とても",
+      "reading": "とても",
+      "definition": "very/awfully/exceedingly; (not) at all/by no means/simply (cannot)",
+      "jlpt": "-"
+    },
+    {
+      "word": "特別",
+      "reading": "とくべつ",
+      "definition": "special",
+      "jlpt": "N4"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なんと",
+      "reading": "なんと",
+      "definition": "what/how; what (a) ...!/how ...!",
+      "jlpt": "-"
+    },
+    {
+      "word": "車内",
+      "reading": "しゃない",
+      "definition": "inside a car (train, bus, etc.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "便利",
+      "reading": "べんり",
+      "definition": "convenient/handy/useful",
+      "jlpt": "-"
+    },
+    {
+      "word": "店",
+      "reading": "てん",
+      "definition": "store/shop/establishment/restaurant",
+      "jlpt": "N5"
+    },
+    {
+      "word": "乗客",
+      "reading": "じょうきゃく",
+      "definition": "passenger",
+      "jlpt": "N3"
+    },
+    {
+      "word": "QR",
+      "reading": "QR",
+      "definition": "QR (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "コード",
+      "reading": "こーど",
+      "definition": "code; cord",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "スキャン",
+      "reading": "すきゃん",
+      "definition": "scan",
+      "jlpt": "-"
+    },
+    {
+      "word": "する",
+      "reading": "する",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "クッキー",
+      "reading": "くっきー",
+      "definition": "cookie/biscuit; cookie (browser-related file sent from a WWW server)",
+      "jlpt": "-"
+    },
+    {
+      "word": "や",
+      "reading": "や",
+      "definition": "melting",
+      "jlpt": "-"
+    },
+    {
+      "word": "ナッツ",
+      "reading": "なっつ",
+      "definition": "nuts",
+      "jlpt": "-"
+    },
+    {
+      "word": "ドライ",
+      "reading": "どらい",
+      "definition": "dry; dry (tone, humour, etc.)/unemotional/matter-of-fact/businesslike/practical",
+      "jlpt": "-"
+    },
+    {
+      "word": "フルーツ",
+      "reading": "ふるーつ",
+      "definition": "fruit",
+      "jlpt": "-"
+    },
+    {
+      "word": "水",
+      "reading": "みず",
+      "definition": "water (esp. cool, fresh water, e.g. drinking water); fluid (esp. in an animal tissue)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "など",
+      "reading": "など",
+      "definition": "and so on / etc.",
+      "jlpt": "N4"
+    },
+    {
+      "word": "スナック",
+      "reading": "すなっく",
+      "definition": "snack/light meal; snack bar (usu. an establishment that serves alcohol)",
+      "jlpt": "-"
+    },
+    {
+      "word": "飲み物",
+      "reading": "のみもの",
+      "definition": "drink/beverage",
+      "jlpt": "-"
+    },
+    {
+      "word": "購入",
+      "reading": "こうにゅう",
+      "definition": "purchase",
+      "jlpt": "N3"
+    },
+    {
+      "word": "でき",
+      "reading": "でき",
+      "definition": "to be out of/to have no more at hand (できる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "また",
+      "reading": "また",
+      "definition": "crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)",
+      "jlpt": "-"
+    },
+    {
+      "word": "絆創膏",
+      "reading": "ばんそうこう",
+      "definition": "band-aid",
+      "jlpt": "N2"
+    },
+    {
+      "word": "乗り物",
+      "reading": "のりもの",
+      "definition": "vehicle/conveyance/transport; ride (playground, fair, carnival)/playground facility",
+      "jlpt": "-"
+    },
+    {
+      "word": "酔い",
+      "reading": "よい",
+      "definition": "drunkenness/intoxication; motion sickness/travel sickness",
+      "jlpt": "-"
+    },
+    {
+      "word": "薬",
+      "reading": "くすり",
+      "definition": "medicine",
+      "jlpt": "N5"
+    },
+    {
+      "word": "傘",
+      "reading": "かさ",
+      "definition": "umbrella",
+      "jlpt": "N5"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "手",
+      "reading": "て",
+      "definition": "hand/arm; forepaw/foreleg",
+      "jlpt": "N5"
+    },
+    {
+      "word": "入れる",
+      "reading": "いれる",
+      "definition": "to put in/to let in/to take in/to bring in/to insert/to install (e.g. software)/to se",
+      "jlpt": "N5"
+    },
+    {
+      "word": "運転",
+      "reading": "うんてん",
+      "definition": "operation (of a machine, etc.)/operating/running/run; driving",
+      "jlpt": "-"
+    },
+    {
+      "word": "よる",
+      "reading": "よる",
+      "definition": "to be due to/to be caused by; to depend on/to turn on",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "この",
+      "reading": "この",
+      "definition": "nine",
+      "jlpt": "-"
+    },
+    {
+      "word": "すでに",
+      "reading": "すでに",
+      "definition": "already/too late",
+      "jlpt": "-"
+    },
+    {
+      "word": "一",
+      "reading": "いち",
+      "definition": "one; best",
+      "jlpt": "-"
+    },
+    {
+      "word": "年間",
+      "reading": "ねんかん",
+      "definition": "(period of) a year; during an era",
+      "jlpt": "-"
+    },
+    {
+      "word": "運営",
+      "reading": "うんえい",
+      "definition": "operation",
+      "jlpt": "N2"
+    },
+    {
+      "word": "さ",
+      "reading": "さ",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "れ",
+      "reading": "れ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "これら",
+      "reading": "これら",
+      "definition": "these",
+      "jlpt": "-"
+    },
+    {
+      "word": "商品",
+      "reading": "しょうひん",
+      "definition": "product",
+      "jlpt": "N3"
+    },
+    {
+      "word": "販売",
+      "reading": "はんばい",
+      "definition": "sales/selling/marketing",
+      "jlpt": "-"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    },
+    {
+      "word": "毎月",
+      "reading": "まいつき",
+      "definition": "every month",
+      "jlpt": "N4"
+    },
+    {
+      "word": "1",
+      "reading": "1",
+      "definition": "1 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "000",
+      "reading": "000",
+      "definition": "000 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "元",
+      "reading": "げん",
+      "definition": "origin/source; base/basis/foundation/root",
+      "jlpt": "-"
+    },
+    {
+      "word": "追加",
+      "reading": "ついか",
+      "definition": "addition/supplement/appending/appendix",
+      "jlpt": "-"
+    },
+    {
+      "word": "収入",
+      "reading": "しゅうにゅう",
+      "definition": "income",
+      "jlpt": "N3"
+    },
+    {
+      "word": "得る",
+      "reading": "える",
+      "definition": "to be able to .../can ...; to get/to acquire/to obtain/to procure/to earn/to win/to g",
+      "jlpt": "N5"
+    },
+    {
+      "word": "できる",
+      "reading": "できる",
+      "definition": "to be out of/to have no more at hand",
+      "jlpt": "N5"
+    },
+    {
+      "word": "そう",
+      "reading": "そう",
+      "definition": "appearing that/seeming that/looking like/having the appearance of",
+      "jlpt": "-"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さんせい\" data-defn=\"さんせい (word)\" data-hsk=\"\"><span class=\"si\">山西</span><rt>さんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"ministry/department; province (of China)\" data-hsk=\"\"><span class=\"si\">省</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ここ\" data-defn=\"here/this place; this point/here/now\" data-hsk=\"\"><span class=\"si\">ここ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たくしー\" data-defn=\"taxi\" data-hsk=\"JLPT N5\"><span class=\"si\">タクシー</span><rt>たくしー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とくべつ\" data-defn=\"special\" data-hsk=\"JLPT N4\"><span class=\"si\">特別</span><rt>とくべつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"なんと\" data-defn=\"what/how; what (a) ...!/how ...!\" data-hsk=\"\"><span class=\"si\">なんと</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しゃない\" data-defn=\"inside a car (train, bus, etc.)\" data-hsk=\"\"><span class=\"si\">車内</span><rt>しゃない</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"べんり\" data-defn=\"convenient/handy/useful\" data-hsk=\"\"><span class=\"si\">便利</span><rt>べんり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てん\" data-defn=\"store/shop/establishment/restaurant\" data-hsk=\"JLPT N5\"><span class=\"si\">店</span><rt>てん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"じょうきゃく\" data-defn=\"passenger\" data-hsk=\"JLPT N3\"><span class=\"si\">乗客</span><rt>じょうきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"QR\" data-defn=\"QR (word)\" data-hsk=\"\"><span class=\"si\">QR</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こーど\" data-defn=\"code; cord\" data-hsk=\"\"><span class=\"si\">コード</span><rt>こーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すきゃん\" data-defn=\"scan\" data-hsk=\"\"><span class=\"si\">スキャン</span><rt>すきゃん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"くっきー\" data-defn=\"cookie/biscuit; cookie (browser-related file sent from a WWW server)\" data-hsk=\"\"><span class=\"si\">クッキー</span><rt>くっきー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっつ\" data-defn=\"nuts\" data-hsk=\"\"><span class=\"si\">ナッツ</span><rt>なっつ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"どらい\" data-defn=\"dry; dry (tone, humour, etc.)/unemotional/matter-of-fact/businesslike/practical\" data-hsk=\"\"><span class=\"si\">ドライ</span><rt>どらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふるーつ\" data-defn=\"fruit\" data-hsk=\"\"><span class=\"si\">フルーツ</span><rt>ふるーつ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みず\" data-defn=\"water (esp. cool, fresh water, e.g. drinking water); fluid (esp. in an animal tissue)\" data-hsk=\"JLPT N5\"><span class=\"si\">水</span><rt>みず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"など\" data-defn=\"and so on / etc.\" data-hsk=\"JLPT N4\"><span class=\"si\">など</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すなっく\" data-defn=\"snack/light meal; snack bar (usu. an establishment that serves alcohol)\" data-hsk=\"\"><span class=\"si\">スナック</span><rt>すなっく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のみもの\" data-defn=\"drink/beverage\" data-hsk=\"\"><span class=\"si\">飲み物</span><rt>のみもの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうにゅう\" data-defn=\"purchase\" data-hsk=\"JLPT N3\"><span class=\"si\">購入</span><rt>こうにゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"また\" data-defn=\"crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)\" data-hsk=\"\"><span class=\"si\">また</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ばんそうこう\" data-defn=\"band-aid\" data-hsk=\"JLPT N2\"><span class=\"si\">絆創膏</span><rt>ばんそうこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のりもの\" data-defn=\"vehicle/conveyance/transport; ride (playground, fair, carnival)/playground facility\" data-hsk=\"\"><span class=\"si\">乗り物</span><rt>のりもの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"drunkenness/intoxication; motion sickness/travel sickness\" data-hsk=\"\"><span class=\"si\">酔い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くすり\" data-defn=\"medicine\" data-hsk=\"JLPT N5\"><span class=\"si\">薬</span><rt>くすり</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かさ\" data-defn=\"umbrella\" data-hsk=\"JLPT N5\"><span class=\"si\">傘</span><rt>かさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"など\" data-defn=\"and so on / etc.\" data-hsk=\"JLPT N4\"><span class=\"si\">など</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>て</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いれる\" data-defn=\"to put in/to let in/to take in/to bring in/to insert/to install (e.g. software)/to se\" data-hsk=\"JLPT N5\"><span class=\"si\">入れる</span><rt>いれる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"to be due to/to be caused by; to depend on/to turn on\" data-hsk=\"JLPT N5\"><span class=\"si\">よる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たくしー\" data-defn=\"taxi\" data-hsk=\"JLPT N5\"><span class=\"si\">タクシー</span><rt>たくしー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"べんり\" data-defn=\"convenient/handy/useful\" data-hsk=\"\"><span class=\"si\">便利</span><rt>べんり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てん\" data-defn=\"store/shop/establishment/restaurant\" data-hsk=\"JLPT N5\"><span class=\"si\">店</span><rt>てん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すでに\" data-defn=\"already/too late\" data-hsk=\"\"><span class=\"si\">すでに</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねんかん\" data-defn=\"(period of) a year; during an era\" data-hsk=\"\"><span class=\"si\">年間</span><rt>ねんかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うんえい\" data-defn=\"operation\" data-hsk=\"JLPT N2\"><span class=\"si\">運営</span><rt>うんえい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"これら\" data-defn=\"these\" data-hsk=\"\"><span class=\"si\">これら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょうひん\" data-defn=\"product\" data-hsk=\"JLPT N3\"><span class=\"si\">商品</span><rt>しょうひん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんばい\" data-defn=\"sales/selling/marketing\" data-hsk=\"\"><span class=\"si\">販売</span><rt>はんばい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まいつき\" data-defn=\"every month\" data-hsk=\"JLPT N4\"><span class=\"si\">毎月</span><rt>まいつき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"1\" data-defn=\"1 (number / counter)\" data-hsk=\"\"><span class=\"si\">1</span><rt></rt></ruby>,<ruby class=\"mb-tooltip\" data-py=\"000\" data-defn=\"000 (number / counter)\" data-hsk=\"\"><span class=\"si\">000</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げん\" data-defn=\"origin/source; base/basis/foundation/root\" data-hsk=\"\"><span class=\"si\">元</span><rt>げん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ついか\" data-defn=\"addition/supplement/appending/appendix\" data-hsk=\"\"><span class=\"si\">追加</span><rt>ついか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅうにゅう\" data-defn=\"income\" data-hsk=\"JLPT N3\"><span class=\"si\">収入</span><rt>しゅうにゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"える\" data-defn=\"to be able to .../can ...; to get/to acquire/to obtain/to procure/to earn/to win/to g\" data-hsk=\"JLPT N5\"><span class=\"si\">得る</span><rt>える</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"できる\" data-defn=\"to be out of/to have no more at hand\" data-hsk=\"JLPT N5\"><span class=\"si\">できる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_813_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "中国の山西省では、ここにあるタクシーがとても特別です。",
+      "text_en": "In Shanxi Province, China, the taxis here are quite special as they have a convenience store inside.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さんせい\" data-defn=\"さんせい (word)\" data-hsk=\"\"><span class=\"si\">山西</span><rt>さんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょう\" data-defn=\"ministry/department; province (of China)\" data-hsk=\"\"><span class=\"si\">省</span><rt>しょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ここ\" data-defn=\"here/this place; this point/here/now\" data-hsk=\"\"><span class=\"si\">ここ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たくしー\" data-defn=\"taxi\" data-hsk=\"\"><span class=\"si\">タクシー</span><rt>たくしー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とくべつ\" data-defn=\"special/particular/extraordinary/exceptional/especial\" data-hsk=\"\"><span class=\"si\">特別</span><rt>とくべつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 0.0,
+      "end": 5.909,
+      "duration": 5.909
+    },
+    {
+      "id": "story_813_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "なんと、車内に便利店があるのです。",
+      "text_en": "In Shanxi Province, China, the taxis here are quite special as they have a convenience store inside.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"なんと\" data-defn=\"what/how; what (a) ...!/how ...!\" data-hsk=\"\"><span class=\"si\">なんと</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しゃない\" data-defn=\"inside a car (train, bus, etc.)\" data-hsk=\"\"><span class=\"si\">車内</span><rt>しゃない</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"べんり\" data-defn=\"convenient/handy/useful\" data-hsk=\"\"><span class=\"si\">便利</span><rt>べんり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てん\" data-defn=\"store/shop/establishment/restaurant\" data-hsk=\"JLPT N5\"><span class=\"si\">店</span><rt>てん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 5.909,
+      "end": 9.8,
+      "duration": 3.891
+    },
+    {
+      "id": "story_813_p1_c0",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "乗客はQRコードをスキャンすることで、クッキーやナッツ、ドライフルーツ、水などのスナックや飲み物を購入できます。",
+      "text_en": "Passengers can scan a QR code to purchase snacks and drinks, including cookies, nuts, dried fruits, and water.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"じょうきゃく\" data-defn=\"passenger\" data-hsk=\"\"><span class=\"si\">乗客</span><rt>じょうきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"QR\" data-defn=\"QR (word)\" data-hsk=\"\"><span class=\"si\">QR</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こーど\" data-defn=\"code; cord\" data-hsk=\"\"><span class=\"si\">コード</span><rt>こーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すきゃん\" data-defn=\"scan\" data-hsk=\"\"><span class=\"si\">スキャン</span><rt>すきゃん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"くっきー\" data-defn=\"cookie/biscuit; cookie (browser-related file sent from a WWW server)\" data-hsk=\"\"><span class=\"si\">クッキー</span><rt>くっきー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっつ\" data-defn=\"nuts\" data-hsk=\"\"><span class=\"si\">ナッツ</span><rt>なっつ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"どらい\" data-defn=\"dry; dry (tone, humour, etc.)/unemotional/matter-of-fact/businesslike/practical\" data-hsk=\"\"><span class=\"si\">ドライ</span><rt>どらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふるーつ\" data-defn=\"fruit\" data-hsk=\"\"><span class=\"si\">フルーツ</span><rt>ふるーつ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みず\" data-defn=\"water (esp. cool, fresh water, e.g. drinking water); fluid (esp. in an animal tissue)\" data-hsk=\"JLPT N5\"><span class=\"si\">水</span><rt>みず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"など\" data-defn=\"and so on / etc.\" data-hsk=\"JLPT N4\"><span class=\"si\">など</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すなっく\" data-defn=\"snack/light meal; snack bar (usu. an establishment that serves alcohol)\" data-hsk=\"\"><span class=\"si\">スナック</span><rt>すなっく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のみもの\" data-defn=\"drink/beverage\" data-hsk=\"\"><span class=\"si\">飲み物</span><rt>のみもの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうにゅう\" data-defn=\"purchase/buy\" data-hsk=\"\"><span class=\"si\">購入</span><rt>こうにゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 9.8,
+      "end": 19.982,
+      "duration": 10.182
+    },
+    {
+      "id": "story_813_p1_c1",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "また、絆創膏や乗り物酔いの薬、傘なども手に入れることができます。",
+      "text_en": "They can also get items like band-aids, motion sickness medication, and umbrellas.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"また\" data-defn=\"crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)\" data-hsk=\"\"><span class=\"si\">また</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ばんそうこう\" data-defn=\"adhesive plaster/sticking plaster/bandage/band-aid\" data-hsk=\"\"><span class=\"si\">絆創膏</span><rt>ばんそうこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のりもの\" data-defn=\"vehicle/conveyance/transport; ride (playground, fair, carnival)/playground facility\" data-hsk=\"\"><span class=\"si\">乗り物</span><rt>のりもの</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"drunkenness/intoxication; motion sickness/travel sickness\" data-hsk=\"\"><span class=\"si\">酔い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くすり\" data-defn=\"medicine/pharmaceuticals/(legal) drugs/pill/ointment/salve; efficacious chemical (gun\" data-hsk=\"JLPT N5\"><span class=\"si\">薬</span><rt>くすり</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かさ\" data-defn=\"umbrella/parasol; something shaped like an umbrella or a conical hat/shade (of a lamp\" data-hsk=\"\"><span class=\"si\">傘</span><rt>かさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"など\" data-defn=\"and so on / etc.\" data-hsk=\"JLPT N4\"><span class=\"si\">など</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>て</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いれる\" data-defn=\"to put in/to let in/to take in/to bring in/to insert/to install (e.g. software)/to se\" data-hsk=\"JLPT N5\"><span class=\"si\">入れる</span><rt>いれる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 19.982,
+      "end": 26.894,
+      "duration": 6.912
+    },
+    {
+      "id": "story_813_p2_c0",
+      "chunk_index": 4,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "運転手によると、このタクシーの便利店はすでに一年間運営されていて、運転手はこれらの商品販売から毎月1,000元の追加収入を得ることができるそうです。",
+      "text_en": "The driver mentioned that this taxi convenience store has been in operation for a year, and drivers can earn an additional 1,000 yuan each month from the sales of these products.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"to be due to/to be caused by; to depend on/to turn on\" data-hsk=\"JLPT N5\"><span class=\"si\">よる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たくしー\" data-defn=\"taxi\" data-hsk=\"\"><span class=\"si\">タクシー</span><rt>たくしー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"べんり\" data-defn=\"convenient/handy/useful\" data-hsk=\"\"><span class=\"si\">便利</span><rt>べんり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てん\" data-defn=\"store/shop/establishment/restaurant\" data-hsk=\"JLPT N5\"><span class=\"si\">店</span><rt>てん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すでに\" data-defn=\"already/too late\" data-hsk=\"\"><span class=\"si\">すでに</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねんかん\" data-defn=\"(period of) a year; during an era\" data-hsk=\"\"><span class=\"si\">年間</span><rt>ねんかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うんえい\" data-defn=\"management/administration/operation\" data-hsk=\"\"><span class=\"si\">運営</span><rt>うんえい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"これら\" data-defn=\"these\" data-hsk=\"\"><span class=\"si\">これら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょうひん\" data-defn=\"commodity/article of commerce/goods/stock/merchandise\" data-hsk=\"\"><span class=\"si\">商品</span><rt>しょうひん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんばい\" data-defn=\"sales/selling/marketing\" data-hsk=\"\"><span class=\"si\">販売</span><rt>はんばい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まいつき\" data-defn=\"every month/each month/monthly\" data-hsk=\"\"><span class=\"si\">毎月</span><rt>まいつき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"1\" data-defn=\"1 (number / counter)\" data-hsk=\"\"><span class=\"si\">1</span><rt></rt></ruby>,<ruby class=\"mb-tooltip\" data-py=\"000\" data-defn=\"000 (number / counter)\" data-hsk=\"\"><span class=\"si\">000</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げん\" data-defn=\"origin/source; base/basis/foundation/root\" data-hsk=\"\"><span class=\"si\">元</span><rt>げん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ついか\" data-defn=\"addition/supplement/appending/appendix\" data-hsk=\"\"><span class=\"si\">追加</span><rt>ついか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅうにゅう\" data-defn=\"income/receipts/revenue\" data-hsk=\"\"><span class=\"si\">収入</span><rt>しゅうにゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"える\" data-defn=\"to be able to .../can ...; to get/to acquire/to obtain/to procure/to earn/to win/to g\" data-hsk=\"JLPT N5\"><span class=\"si\">得る</span><rt>える</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"できる\" data-defn=\"to be out of/to have no more at hand\" data-hsk=\"JLPT N5\"><span class=\"si\">できる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 26.894,
+      "end": 31.649,
+      "duration": 4.755
+    }
+  ],
+  "total_chunks": 5,
+  "has_chunk_audio": true,
+  "audio_duration": 31.649
+}

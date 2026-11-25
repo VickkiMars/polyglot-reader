@@ -1,0 +1,513 @@
+{
+  "id": 524,
+  "title": "Is beer liquor?",
+  "japanese_title": "ビールはお酒ですか？",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK3"
+  ],
+  "slug": "is-beer-liquor",
+  "audio_url": "/audio/japanese/524_is-beer-liquor.mp3",
+  "english_paragraphs": [
+    "Police: Have you been drinking?",
+    "Driver: No!",
+    "Police: Why do I smell alcohol?",
+    "Driver: I had a beer.",
+    "Police: Beer is still alcohol.",
+    "Driver: Is a snail a cow?",
+    "Police: No.",
+    "Driver: Is soy sauce oil?",
+    "Police: No.",
+    "Driver: Is a girl a woman?",
+    "Police: No.",
+    "Driver: Is beer alcohol?",
+    "Police: Yes.",
+    "Driver: Then what I drank is not alcohol, so I can go now.",
+    "Police: ..."
+  ],
+  "english_full": "Police: Have you been drinking?\n\nDriver: No!\n\nPolice: Why do I smell alcohol?\n\nDriver: I had a beer.\n\nPolice: Beer is still alcohol.\n\nDriver: Is a snail a cow?\n\nPolice: No.\n\nDriver: Is soy sauce oil?\n\nPolice: No.\n\nDriver: Is a girl a woman?\n\nPolice: No.\n\nDriver: Is beer alcohol?\n\nPolice: Yes.\n\nDriver: Then what I drank is not alcohol, so I can go now.\n\nPolice: ...",
+  "japanese_paragraphs": [
+    "警察：お酒を飲みましたか？",
+    "運転手：いいえ！",
+    "警察：どうしてアルコールの匂いがするのですか？",
+    "運転手：ビールを一杯飲みました。",
+    "警察：ビールもお酒です。",
+    "運転手：カタツムリは牛ですか？",
+    "警察：いいえ。",
+    "運転手：醤油は油ですか？",
+    "警察：いいえ。",
+    "運転手：女の子は女性ですか？",
+    "警察：いいえ。",
+    "運転手：ビールはお酒ですか？",
+    "警察：はい。",
+    "運転手：じゃあ、私が飲んだのはお酒じゃないので、もう行っていいですか？",
+    "警察：……"
+  ],
+  "reading_paragraphs": [
+    "けいさつ：おさけをのみましたか？",
+    "うんてんしゅ：いいえ！",
+    "けいさつ：どうしてあるこーるのにおいがするのですか？",
+    "うんてんしゅ：びーるをいっぱいいのみました。",
+    "けいさつ：びーるもおさけです。",
+    "うんてんしゅ：かたつむりはうしですか？",
+    "けいさつ：いいえ。",
+    "うんてんしゅ：しょうゆはあぶらですか？",
+    "けいさつ：いいえ。",
+    "うんてんしゅ：おんなのこはじょせいですか？",
+    "けいさつ：いいえ。",
+    "うんてんしゅ：びーるはおさけですか？",
+    "けいさつ：はい。",
+    "うんてんしゅ：じゃあ、わたしがのんだのはおさけじゃないので、もういっていいですか？",
+    "けいさつ：……"
+  ],
+  "vocabulary": [
+    {
+      "word": "警察",
+      "reading": "けいさつ",
+      "definition": "police",
+      "jlpt": "N5"
+    },
+    {
+      "word": "：",
+      "reading": "：",
+      "definition": "： (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "お",
+      "reading": "お",
+      "definition": "cord/strap/thong; string (of a musical instrument, bow, etc.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "酒",
+      "reading": "さけ",
+      "definition": "alcohol/sake",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "飲み",
+      "reading": "のみ",
+      "definition": "to drink/to gulp/to swallow/to take (medicine); to smoke (tobacco) (飲む)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "運転",
+      "reading": "うんてん",
+      "definition": "operation (of a machine, etc.)/operating/running/run; driving",
+      "jlpt": "-"
+    },
+    {
+      "word": "手",
+      "reading": "しゅ",
+      "definition": "hand/arm; forepaw/foreleg",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いいえ",
+      "reading": "いいえ",
+      "definition": "no",
+      "jlpt": "N5"
+    },
+    {
+      "word": "どうして",
+      "reading": "どうして",
+      "definition": "why",
+      "jlpt": "N5"
+    },
+    {
+      "word": "アルコール",
+      "reading": "あるこーる",
+      "definition": "alcohol; (alcohol-based) hand sanitizer",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "匂い",
+      "reading": "におい",
+      "definition": "smell",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "する",
+      "reading": "する",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ビール",
+      "reading": "びーる",
+      "definition": "beer",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一杯",
+      "reading": "いっぱい",
+      "definition": "amount necessary to fill a container (e.g. cupful, spoonful, etc.)/drink (usu. alcoho",
+      "jlpt": "-"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "カタツムリ",
+      "reading": "かたつむり",
+      "definition": "snail; cochlea",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "牛",
+      "reading": "うし",
+      "definition": "cow",
+      "jlpt": "N5"
+    },
+    {
+      "word": "醤油",
+      "reading": "しょうゆ",
+      "definition": "soy sauce",
+      "jlpt": "N5"
+    },
+    {
+      "word": "油",
+      "reading": "あぶら",
+      "definition": "oil",
+      "jlpt": "N5"
+    },
+    {
+      "word": "女の子",
+      "reading": "おんなのこ",
+      "definition": "girl",
+      "jlpt": "N5"
+    },
+    {
+      "word": "女性",
+      "reading": "じょせい",
+      "definition": "woman",
+      "jlpt": "N4"
+    },
+    {
+      "word": "はい",
+      "reading": "はい",
+      "definition": "yes",
+      "jlpt": "N5"
+    },
+    {
+      "word": "じゃあ",
+      "reading": "じゃあ",
+      "definition": "well then",
+      "jlpt": "N5"
+    },
+    {
+      "word": "私",
+      "reading": "わたし",
+      "definition": "I/me",
+      "jlpt": "N5"
+    },
+    {
+      "word": "飲ん",
+      "reading": "のん",
+      "definition": "to drink/to gulp/to swallow/to take (medicine); to smoke (tobacco) (飲む)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だ",
+      "reading": "だ",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "じゃ",
+      "reading": "じゃ",
+      "definition": "then/well/so/well then; be/is",
+      "jlpt": "-"
+    },
+    {
+      "word": "ない",
+      "reading": "ない",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ので",
+      "reading": "ので",
+      "definition": "that being the case/because of .../the reason is .../given that ...",
+      "jlpt": "-"
+    },
+    {
+      "word": "もう",
+      "reading": "もう",
+      "definition": "now/soon/shortly/before long/presently; already/yet/by now/(not) anymore",
+      "jlpt": "-"
+    },
+    {
+      "word": "行っ",
+      "reading": "いっ",
+      "definition": "to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いい",
+      "reading": "いい",
+      "definition": "good / nice / pleasant",
+      "jlpt": "N5"
+    },
+    {
+      "word": "…",
+      "reading": "…",
+      "definition": "… (word)",
+      "jlpt": "-"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さけ\" data-defn=\"alcohol/sake\" data-hsk=\"\"><span class=\"si\">酒</span><rt>さけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のみ\" data-defn=\"to drink/to gulp/to swallow/to take (medicine); to smoke (tobacco) (飲む)\" data-hsk=\"JLPT N5\"><span class=\"si\">飲み</span><rt>のみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no\" data-hsk=\"JLPT N5\"><span class=\"si\">いいえ</span><rt></rt></ruby>！",
+    "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どうして\" data-defn=\"why\" data-hsk=\"JLPT N5\"><span class=\"si\">どうして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あるこーる\" data-defn=\"alcohol; (alcohol-based) hand sanitizer\" data-hsk=\"\"><span class=\"si\">アルコール</span><rt>あるこーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"におい\" data-defn=\"smell\" data-hsk=\"JLPT N5\"><span class=\"si\">匂い</span><rt>におい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"びーる\" data-defn=\"beer\" data-hsk=\"JLPT N5\"><span class=\"si\">ビール</span><rt>びーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっぱい\" data-defn=\"amount necessary to fill a container (e.g. cupful, spoonful, etc.)/drink (usu. alcoho\" data-hsk=\"\"><span class=\"si\">一杯</span><rt>いっぱい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のみ\" data-defn=\"to drink/to gulp/to swallow/to take (medicine); to smoke (tobacco) (飲む)\" data-hsk=\"JLPT N5\"><span class=\"si\">飲み</span><rt>のみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"びーる\" data-defn=\"beer\" data-hsk=\"JLPT N5\"><span class=\"si\">ビール</span><rt>びーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さけ\" data-defn=\"alcohol/sake\" data-hsk=\"\"><span class=\"si\">酒</span><rt>さけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かたつむり\" data-defn=\"snail; cochlea\" data-hsk=\"\"><span class=\"si\">カタツムリ</span><rt>かたつむり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うし\" data-defn=\"cow\" data-hsk=\"JLPT N5\"><span class=\"si\">牛</span><rt>うし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no\" data-hsk=\"JLPT N5\"><span class=\"si\">いいえ</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょうゆ\" data-defn=\"soy sauce\" data-hsk=\"JLPT N5\"><span class=\"si\">醤油</span><rt>しょうゆ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あぶら\" data-defn=\"oil\" data-hsk=\"JLPT N5\"><span class=\"si\">油</span><rt>あぶら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no\" data-hsk=\"JLPT N5\"><span class=\"si\">いいえ</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おんなのこ\" data-defn=\"girl\" data-hsk=\"JLPT N5\"><span class=\"si\">女の子</span><rt>おんなのこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman\" data-hsk=\"JLPT N4\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no\" data-hsk=\"JLPT N5\"><span class=\"si\">いいえ</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"びーる\" data-defn=\"beer\" data-hsk=\"JLPT N5\"><span class=\"si\">ビール</span><rt>びーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さけ\" data-defn=\"alcohol/sake\" data-hsk=\"\"><span class=\"si\">酒</span><rt>さけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes\" data-hsk=\"JLPT N5\"><span class=\"si\">はい</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゃあ\" data-defn=\"well then\" data-hsk=\"JLPT N5\"><span class=\"si\">じゃあ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のん\" data-defn=\"to drink/to gulp/to swallow/to take (medicine); to smoke (tobacco) (飲む)\" data-hsk=\"JLPT N5\"><span class=\"si\">飲ん</span><rt>のん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さけ\" data-defn=\"alcohol/sake\" data-hsk=\"\"><span class=\"si\">酒</span><rt>さけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゃ\" data-defn=\"then/well/so/well then; be/is\" data-hsk=\"\"><span class=\"si\">じゃ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"もう\" data-defn=\"now/soon/shortly/before long/presently; already/yet/by now/(not) anymore\" data-hsk=\"\"><span class=\"si\">もう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっ\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行っ</span><rt>いっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"good / nice / pleasant\" data-hsk=\"JLPT N5\"><span class=\"si\">いい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police\" data-hsk=\"JLPT N5\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"…\" data-defn=\"… (word)\" data-hsk=\"\"><span class=\"si\">…</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"…\" data-defn=\"… (word)\" data-hsk=\"\"><span class=\"si\">…</span><rt></rt></ruby>"
+  ],
+  "chunks": [
+    {
+      "id": "story_524_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "警察：お酒を飲みましたか？",
+      "text_en": "Police: Have you been drinking?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さけ\" data-defn=\"alcohol/sake\" data-hsk=\"\"><span class=\"si\">酒</span><rt>さけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のみ\" data-defn=\"to drink/to gulp/to swallow/to take (medicine); to smoke (tobacco) (飲む)\" data-hsk=\"JLPT N5\"><span class=\"si\">飲み</span><rt>のみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 0.1,
+      "end": 3.279,
+      "duration": 3.179
+    },
+    {
+      "id": "story_524_p1_c0",
+      "chunk_index": 1,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "運転手：いいえ！",
+      "text_en": "Driver: No!",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no/nay; well/er/why\" data-hsk=\"\"><span class=\"si\">いいえ</span><rt></rt></ruby>！",
+      "start": 3.229,
+      "end": 5.547,
+      "duration": 2.318
+    },
+    {
+      "id": "story_524_p2_c0",
+      "chunk_index": 2,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "警察：どうしてアルコールの匂いがするのですか？",
+      "text_en": "Police: Why do I smell alcohol?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どうして\" data-defn=\"how/in what way/by what means; why/for what reason/for what purpose/what for\" data-hsk=\"\"><span class=\"si\">どうして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あるこーる\" data-defn=\"alcohol; (alcohol-based) hand sanitizer\" data-hsk=\"\"><span class=\"si\">アルコール</span><rt>あるこーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"におい\" data-defn=\"odour/odor/scent/smell/stench; aura/whiff/smacks of .../sense/flavour/flavor\" data-hsk=\"\"><span class=\"si\">匂い</span><rt>におい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 5.547,
+      "end": 9.831,
+      "duration": 4.284
+    },
+    {
+      "id": "story_524_p3_c0",
+      "chunk_index": 3,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "運転手：ビールを一杯飲みました。",
+      "text_en": "Driver: I had a beer.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"びーる\" data-defn=\"beer\" data-hsk=\"\"><span class=\"si\">ビール</span><rt>びーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっぱい\" data-defn=\"amount necessary to fill a container (e.g. cupful, spoonful, etc.)/drink (usu. alcoho\" data-hsk=\"\"><span class=\"si\">一杯</span><rt>いっぱい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のみ\" data-defn=\"to drink/to gulp/to swallow/to take (medicine); to smoke (tobacco) (飲む)\" data-hsk=\"JLPT N5\"><span class=\"si\">飲み</span><rt>のみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 9.831,
+      "end": 13.451,
+      "duration": 3.62
+    },
+    {
+      "id": "story_524_p4_c0",
+      "chunk_index": 4,
+      "paragraph_index": 4,
+      "sentence_index": 0,
+      "text": "警察：ビールもお酒です。",
+      "text_en": "Police: Beer is still alcohol.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"びーる\" data-defn=\"beer\" data-hsk=\"\"><span class=\"si\">ビール</span><rt>びーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さけ\" data-defn=\"alcohol/sake\" data-hsk=\"\"><span class=\"si\">酒</span><rt>さけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 13.451,
+      "end": 16.445,
+      "duration": 2.995
+    },
+    {
+      "id": "story_524_p5_c0",
+      "chunk_index": 5,
+      "paragraph_index": 5,
+      "sentence_index": 0,
+      "text": "運転手：カタツムリは牛ですか？",
+      "text_en": "Driver: Is a snail a cow?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かたつむり\" data-defn=\"snail; cochlea\" data-hsk=\"\"><span class=\"si\">カタツムリ</span><rt>かたつむり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うし\" data-defn=\"cattle (Bos taurus)/cow/bull/ox/calf; beef\" data-hsk=\"\"><span class=\"si\">牛</span><rt>うし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 16.445,
+      "end": 19.961,
+      "duration": 3.516
+    },
+    {
+      "id": "story_524_p6_c0",
+      "chunk_index": 6,
+      "paragraph_index": 6,
+      "sentence_index": 0,
+      "text": "警察：いいえ。",
+      "text_en": "Police: No.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no/nay; well/er/why\" data-hsk=\"\"><span class=\"si\">いいえ</span><rt></rt></ruby>。",
+      "start": 19.961,
+      "end": 22.122,
+      "duration": 2.161
+    },
+    {
+      "id": "story_524_p7_c0",
+      "chunk_index": 7,
+      "paragraph_index": 7,
+      "sentence_index": 0,
+      "text": "運転手：醤油は油ですか？",
+      "text_en": "Driver: Is soy sauce oil?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょうゆ\" data-defn=\"soy sauce/shoyu\" data-hsk=\"\"><span class=\"si\">醤油</span><rt>しょうゆ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あぶら\" data-defn=\"oil\" data-hsk=\"\"><span class=\"si\">油</span><rt>あぶら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 22.122,
+      "end": 25.404,
+      "duration": 3.281
+    },
+    {
+      "id": "story_524_p8_c0",
+      "chunk_index": 8,
+      "paragraph_index": 8,
+      "sentence_index": 0,
+      "text": "警察：いいえ。",
+      "text_en": "Police: No.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no/nay; well/er/why\" data-hsk=\"\"><span class=\"si\">いいえ</span><rt></rt></ruby>。",
+      "start": 25.404,
+      "end": 27.565,
+      "duration": 2.161
+    },
+    {
+      "id": "story_524_p9_c0",
+      "chunk_index": 9,
+      "paragraph_index": 9,
+      "sentence_index": 0,
+      "text": "運転手：女の子は女性ですか？",
+      "text_en": "Driver: Is a girl a woman?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おんなのこ\" data-defn=\"girl/daughter/baby girl; young woman\" data-hsk=\"\"><span class=\"si\">女の子</span><rt>おんなのこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 27.565,
+      "end": 31.237,
+      "duration": 3.672
+    },
+    {
+      "id": "story_524_p10_c0",
+      "chunk_index": 10,
+      "paragraph_index": 10,
+      "sentence_index": 0,
+      "text": "警察：いいえ。",
+      "text_en": "Police: No.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いいえ\" data-defn=\"no/nay; well/er/why\" data-hsk=\"\"><span class=\"si\">いいえ</span><rt></rt></ruby>。",
+      "start": 31.237,
+      "end": 33.398,
+      "duration": 2.161
+    },
+    {
+      "id": "story_524_p11_c0",
+      "chunk_index": 11,
+      "paragraph_index": 11,
+      "sentence_index": 0,
+      "text": "運転手：ビールはお酒ですか？",
+      "text_en": "Driver: Is beer alcohol?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"びーる\" data-defn=\"beer\" data-hsk=\"\"><span class=\"si\">ビール</span><rt>びーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さけ\" data-defn=\"alcohol/sake\" data-hsk=\"\"><span class=\"si\">酒</span><rt>さけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 33.398,
+      "end": 36.693,
+      "duration": 3.294
+    },
+    {
+      "id": "story_524_p12_c0",
+      "chunk_index": 12,
+      "paragraph_index": 12,
+      "sentence_index": 0,
+      "text": "警察：はい。",
+      "text_en": "Police: Yes.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>。",
+      "start": 36.693,
+      "end": 38.737,
+      "duration": 2.044
+    },
+    {
+      "id": "story_524_p13_c0",
+      "chunk_index": 13,
+      "paragraph_index": 13,
+      "sentence_index": 0,
+      "text": "運転手：じゃあ、私が飲んだのはお酒じゃないので、もう行っていいですか？",
+      "text_en": "Driver: Then what I drank is not alcohol, so I can go now.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うんてん\" data-defn=\"operation (of a machine, etc.)/operating/running/run; driving\" data-hsk=\"\"><span class=\"si\">運転</span><rt>うんてん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅ\" data-defn=\"hand/arm; forepaw/foreleg\" data-hsk=\"JLPT N5\"><span class=\"si\">手</span><rt>しゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゃあ\" data-defn=\"then/well/so/well then; be/is\" data-hsk=\"\"><span class=\"si\">じゃあ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のん\" data-defn=\"to drink/to gulp/to swallow/to take (medicine); to smoke (tobacco) (飲む)\" data-hsk=\"JLPT N5\"><span class=\"si\">飲ん</span><rt>のん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さけ\" data-defn=\"alcohol/sake\" data-hsk=\"\"><span class=\"si\">酒</span><rt>さけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゃ\" data-defn=\"then/well/so/well then; be/is\" data-hsk=\"\"><span class=\"si\">じゃ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"もう\" data-defn=\"now/soon/shortly/before long/presently; already/yet/by now/(not) anymore\" data-hsk=\"\"><span class=\"si\">もう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっ\" data-defn=\"to go/to move (in a direction or towards a specific location)/to head (towards)/to be (行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">行っ</span><rt>いっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"good / nice / pleasant\" data-hsk=\"JLPT N5\"><span class=\"si\">いい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 38.737,
+      "end": 45.286,
+      "duration": 6.549
+    },
+    {
+      "id": "story_524_p14_c0",
+      "chunk_index": 14,
+      "paragraph_index": 14,
+      "sentence_index": 0,
+      "text": "警察：……",
+      "text_en": "Police: ...",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"けいさつ\" data-defn=\"police; police officer\" data-hsk=\"\"><span class=\"si\">警察</span><rt>けいさつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"…\" data-defn=\"… (word)\" data-hsk=\"\"><span class=\"si\">…</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"…\" data-defn=\"… (word)\" data-hsk=\"\"><span class=\"si\">…</span><rt></rt></ruby>",
+      "start": 45.286,
+      "end": 46.953,
+      "duration": 1.667
+    }
+  ],
+  "total_chunks": 15,
+  "has_chunk_audio": true,
+  "audio_duration": 46.953
+}

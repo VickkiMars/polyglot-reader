@@ -1,0 +1,597 @@
+{
+  "id": 2491,
+  "title": "Two Letters",
+  "japanese_title": "二通の手紙",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK3"
+  ],
+  "slug": "two-letters",
+  "audio_url": "/audio/japanese/2491_two-letters.mp3",
+  "english_paragraphs": [
+    "One day, Xiao Ming's dad gave him two letters and some money, asking him to buy two stamps to send them out. Ten minutes later, Xiao Ming came back. He happily told his dad, \"Dad, I sent out the two letters you gave me, and I only spent half of the money!\"",
+    "His dad was surprised and asked, \"How did you send out two letters with only half the money?\"",
+    "Xiao Ming proudly replied, \"I put one letter inside the other, so I only needed one stamp to send both letters. Dad, I not only completed the task you gave me, but I also saved you half the money. Isn't that clever?\""
+  ],
+  "english_full": "One day, Xiao Ming's dad gave him two letters and some money, asking him to buy two stamps to send them out. Ten minutes later, Xiao Ming came back. He happily told his dad, \"Dad, I sent out the two letters you gave me, and I only spent half of the money!\"\n\nHis dad was surprised and asked, \"How did you send out two letters with only half the money?\"\n\nXiao Ming proudly replied, \"I put one letter inside the other, so I only needed one stamp to send both letters. Dad, I not only completed the task you gave me, but I also saved you half the money. Isn't that clever?\"",
+  "japanese_paragraphs": [
+    "ある日、小明のお父さんは彼に二通の手紙と少しのお金を渡し、二枚の切手を買って手紙を送るように頼みました。10分後、小明は戻ってきました。彼は嬉しそうにお父さんに言いました。「お父さん、あなたがくれた二通の手紙を送ってきたよ。そして、お金は半分しか使わなかったんだ！」",
+    "お父さんは驚いて尋ねました。「どうやって半分のお金で二通の手紙を送ったの？」",
+    "小明は誇らしげに答えました。「一通の手紙をもう一通の中に入れたから、切手は一枚だけで二通の手紙を送れたんだ。お父さん、私はあなたの頼んだ仕事を終わらせただけでなく、お金も半分節約したんだ。賢いでしょ？」"
+  ],
+  "reading_paragraphs": [
+    "あるひ、しょうめいのおとうさんはかれににつうのてがみとすこしのおかねをわたし、にまいのきってをかっててがみをおくるようにたのみました。じゅっぷんご、しょうめいはもどってきました。かれはうれしそうにおとうさんにいいました。「おとうさん、あなたがくれたにつうのてがみをおくってきたよ。そして、おかねははんぶんしかつかわなかったんだ！」",
+    "おとうさんはおどろいてたずねました。「どうやってはんぶんのおかねでにつうのてがみをおくったの？」",
+    "しょうめいはほこらしげにこたえました。「いっつうのてがみをもういっつうのなかにいれたから、きってはいちまいだけでにつうのてがみをおくれたんだ。おとうさん、わたしはあなたのたのんだしごとをおわらせただけでなく、おかねもはんぶんせつやくしたんだ。かしこいでしょ？」"
+  ],
+  "vocabulary": [
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "日",
+      "reading": "ひ",
+      "definition": "day / date",
+      "jlpt": "N5"
+    },
+    {
+      "word": "小明",
+      "reading": "こうみょう",
+      "definition": "Xiao Ming (name)",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "お父さん",
+      "reading": "おとうさん",
+      "definition": "father/dad/papa/pa/pop/daddy/dada; husband",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "彼",
+      "reading": "かれ",
+      "definition": "that/that thing; that person",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "二",
+      "reading": "に",
+      "definition": "two",
+      "jlpt": "-"
+    },
+    {
+      "word": "通",
+      "reading": "つう",
+      "definition": "authority/expert/connoisseur/well-informed person; counter for messages, letters, not",
+      "jlpt": "-"
+    },
+    {
+      "word": "手紙",
+      "reading": "てがみ",
+      "definition": "letter",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "少し",
+      "reading": "すこし",
+      "definition": "small quantity/little/few/something; little while",
+      "jlpt": "-"
+    },
+    {
+      "word": "お金",
+      "reading": "おかね",
+      "definition": "money",
+      "jlpt": "N5"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "渡し",
+      "reading": "わたし",
+      "definition": "to ferry across (e.g. a river)/to carry across/to traverse; to lay across/to build ac (渡す)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "枚",
+      "reading": "まい",
+      "definition": "counter for flat objects (e.g. sheets of paper); counter for positions or roles",
+      "jlpt": "-"
+    },
+    {
+      "word": "切手",
+      "reading": "きって",
+      "definition": "stamp",
+      "jlpt": "N5"
+    },
+    {
+      "word": "買っ",
+      "reading": "かっ",
+      "definition": "to buy/to purchase; to value/to have a high opinion (買う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "送る",
+      "reading": "おくる",
+      "definition": "to send (a thing)/to dispatch/to despatch/to transmit; to take or escort (a person so",
+      "jlpt": "N5"
+    },
+    {
+      "word": "よう",
+      "reading": "よう",
+      "definition": "like / in the manner of",
+      "jlpt": "N4"
+    },
+    {
+      "word": "頼み",
+      "reading": "たのみ",
+      "definition": "to request/to beg/to ask; to call/to order/to reserve (頼む)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "10分",
+      "reading": "10ふん",
+      "definition": "10分 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "後",
+      "reading": "ご",
+      "definition": "behind/rear; after/later",
+      "jlpt": "-"
+    },
+    {
+      "word": "戻っ",
+      "reading": "もどっ",
+      "definition": "to turn back (e.g. half-way); to return/to go back (戻る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "き",
+      "reading": "き",
+      "definition": "to come (stem of くる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "嬉し",
+      "reading": "うれし",
+      "definition": "happy/glad/pleased/delighted/overjoyed; joyful/delightful/gratifying/pleasant (嬉しい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "そう",
+      "reading": "そう",
+      "definition": "appearing that/seeming that/looking like/having the appearance of",
+      "jlpt": "-"
+    },
+    {
+      "word": "言い",
+      "reading": "いい",
+      "definition": "to say/to utter/to declare; to name/to call (言う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "あなた",
+      "reading": "あなた",
+      "definition": "you; dear/honey",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "くれ",
+      "reading": "くれ",
+      "definition": "to give/to let (one) have; to give (くれる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "送っ",
+      "reading": "おくっ",
+      "definition": "to send (a thing)/to dispatch/to despatch/to transmit; to take or escort (a person so (送る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "よ",
+      "reading": "よ",
+      "definition": "sentence-ending particle (emphasis / you know)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "そして",
+      "reading": "そして",
+      "definition": "and/and then/thus/and now/and finally",
+      "jlpt": "-"
+    },
+    {
+      "word": "半分",
+      "reading": "はんぶん",
+      "definition": "half",
+      "jlpt": "N5"
+    },
+    {
+      "word": "しか",
+      "reading": "しか",
+      "definition": "only/nothing but",
+      "jlpt": "-"
+    },
+    {
+      "word": "使わ",
+      "reading": "つかわ",
+      "definition": "to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なかっ",
+      "reading": "なかっ",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ん",
+      "reading": "ん",
+      "definition": "negative suffix (not) / explanatory",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だ",
+      "reading": "だ",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "驚い",
+      "reading": "おどろい",
+      "definition": "to be surprised/to be astonished (驚く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "尋ね",
+      "reading": "たずね",
+      "definition": "to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "どう",
+      "reading": "どう",
+      "definition": "how/in what way/how about",
+      "jlpt": "-"
+    },
+    {
+      "word": "やっ",
+      "reading": "やっ",
+      "definition": "to do/to undertake/to perform/to play (a game)/to study; to send/to dispatch/to despa (やる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "誇らしげ",
+      "reading": "ほこらしげ",
+      "definition": "proud/triumphant/boastful",
+      "jlpt": "-"
+    },
+    {
+      "word": "答え",
+      "reading": "こたえ",
+      "definition": "to answer/to reply (答える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一",
+      "reading": "いち",
+      "definition": "one; best",
+      "jlpt": "-"
+    },
+    {
+      "word": "もう",
+      "reading": "もう",
+      "definition": "now/soon/shortly/before long/presently; already/yet/by now/(not) anymore",
+      "jlpt": "-"
+    },
+    {
+      "word": "中",
+      "reading": "なか",
+      "definition": "inside",
+      "jlpt": "N5"
+    },
+    {
+      "word": "入れ",
+      "reading": "いれ",
+      "definition": "to put in/to let in/to take in/to bring in/to insert/to install (e.g. software)/to se (入れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だけ",
+      "reading": "だけ",
+      "definition": "only/just/merely/simply/no more than/nothing but/alone; as much as/to the extent of/e",
+      "jlpt": "-"
+    },
+    {
+      "word": "送れ",
+      "reading": "おくれ",
+      "definition": "おくれ (word)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "私",
+      "reading": "わたし",
+      "definition": "I/me",
+      "jlpt": "N5"
+    },
+    {
+      "word": "頼ん",
+      "reading": "たのん",
+      "definition": "to request/to beg/to ask; to call/to order/to reserve (頼む)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "仕事",
+      "reading": "しごと",
+      "definition": "task, work",
+      "jlpt": "N5"
+    },
+    {
+      "word": "終わら",
+      "reading": "おわら",
+      "definition": "to end/to come to an end/to close/to finish (終わる)",
+      "jlpt": "N4"
+    },
+    {
+      "word": "せ",
+      "reading": "せ",
+      "definition": "to compete; to bid (せる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なく",
+      "reading": "なく",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "節約",
+      "reading": "せつやく",
+      "definition": "economising/saving",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "賢い",
+      "reading": "かしこい",
+      "definition": "wise/clever/smart",
+      "jlpt": "N5"
+    },
+    {
+      "word": "でしょ",
+      "reading": "でしょ",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こうみょう\" data-defn=\"Xiao Ming (name)\" data-hsk=\"\"><span class=\"si\">小明</span><rt>こうみょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すこし\" data-defn=\"small quantity/little/few/something; little while\" data-hsk=\"\"><span class=\"si\">少し</span><rt>すこし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"to ferry across (e.g. a river)/to carry across/to traverse; to lay across/to build ac (渡す)\" data-hsk=\"JLPT N5\"><span class=\"si\">渡し</span><rt>わたし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まい\" data-defn=\"counter for flat objects (e.g. sheets of paper); counter for positions or roles\" data-hsk=\"\"><span class=\"si\">枚</span><rt>まい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きって\" data-defn=\"stamp\" data-hsk=\"JLPT N5\"><span class=\"si\">切手</span><rt>きって</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かっ\" data-defn=\"to buy/to purchase; to value/to have a high opinion (買う)\" data-hsk=\"JLPT N5\"><span class=\"si\">買っ</span><rt>かっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくる\" data-defn=\"to send (a thing)/to dispatch/to despatch/to transmit; to take or escort (a person so\" data-hsk=\"JLPT N5\"><span class=\"si\">送る</span><rt>おくる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たのみ\" data-defn=\"to request/to beg/to ask; to call/to order/to reserve (頼む)\" data-hsk=\"JLPT N5\"><span class=\"si\">頼み</span><rt>たのみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"10ふん\" data-defn=\"10分 (number / counter)\" data-hsk=\"\"><span class=\"si\">10分</span><rt>10ふん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"behind/rear; after/later\" data-hsk=\"\"><span class=\"si\">後</span><rt>ご</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こうみょう\" data-defn=\"Xiao Ming (name)\" data-hsk=\"\"><span class=\"si\">小明</span><rt>こうみょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もどっ\" data-defn=\"to turn back (e.g. half-way); to return/to go back (戻る)\" data-hsk=\"JLPT N5\"><span class=\"si\">戻っ</span><rt>もどっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (stem of くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">き</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うれし\" data-defn=\"happy/glad/pleased/delighted/overjoyed; joyful/delightful/gratifying/pleasant (嬉しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">嬉し</span><rt>うれし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くれ\" data-defn=\"to give/to let (one) have; to give (くれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">くれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくっ\" data-defn=\"to send (a thing)/to dispatch/to despatch/to transmit; to take or escort (a person so (送る)\" data-hsk=\"JLPT N5\"><span class=\"si\">送っ</span><rt>おくっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (stem of くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">き</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"そして\" data-defn=\"and/and then/thus/and now/and finally\" data-hsk=\"\"><span class=\"si\">そして</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんぶん\" data-defn=\"half\" data-hsk=\"JLPT N5\"><span class=\"si\">半分</span><rt>はんぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しか\" data-defn=\"only/nothing but\" data-hsk=\"\"><span class=\"si\">しか</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかわ\" data-defn=\"to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)\" data-hsk=\"JLPT N5\"><span class=\"si\">使わ</span><rt>つかわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なかっ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+    "<ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おどろい\" data-defn=\"to be surprised/to be astonished (驚く)\" data-hsk=\"JLPT N5\"><span class=\"si\">驚い</span><rt>おどろい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やっ\" data-defn=\"to do/to undertake/to perform/to play (a game)/to study; to send/to dispatch/to despa (やる)\" data-hsk=\"JLPT N5\"><span class=\"si\">やっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんぶん\" data-defn=\"half\" data-hsk=\"JLPT N5\"><span class=\"si\">半分</span><rt>はんぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくっ\" data-defn=\"to send (a thing)/to dispatch/to despatch/to transmit; to take or escort (a person so (送る)\" data-hsk=\"JLPT N5\"><span class=\"si\">送っ</span><rt>おくっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+    "<ruby class=\"mb-tooltip\" data-py=\"こうみょう\" data-defn=\"Xiao Ming (name)\" data-hsk=\"\"><span class=\"si\">小明</span><rt>こうみょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほこらしげ\" data-defn=\"proud/triumphant/boastful\" data-hsk=\"\"><span class=\"si\">誇らしげ</span><rt>ほこらしげ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もう\" data-defn=\"now/soon/shortly/before long/presently; already/yet/by now/(not) anymore\" data-hsk=\"\"><span class=\"si\">もう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside\" data-hsk=\"JLPT N5\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いれ\" data-defn=\"to put in/to let in/to take in/to bring in/to insert/to install (e.g. software)/to se (入れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">入れ</span><rt>いれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きって\" data-defn=\"stamp\" data-hsk=\"JLPT N5\"><span class=\"si\">切手</span><rt>きって</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まい\" data-defn=\"counter for flat objects (e.g. sheets of paper); counter for positions or roles\" data-hsk=\"\"><span class=\"si\">枚</span><rt>まい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だけ\" data-defn=\"only/just/merely/simply/no more than/nothing but/alone; as much as/to the extent of/e\" data-hsk=\"\"><span class=\"si\">だけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくれ\" data-defn=\"おくれ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">送れ</span><rt>おくれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たのん\" data-defn=\"to request/to beg/to ask; to call/to order/to reserve (頼む)\" data-hsk=\"JLPT N5\"><span class=\"si\">頼ん</span><rt>たのん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"task, work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわら\" data-defn=\"to end/to come to an end/to close/to finish (終わる)\" data-hsk=\"JLPT N4\"><span class=\"si\">終わら</span><rt>おわら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せ\" data-defn=\"to compete; to bid (せる)\" data-hsk=\"JLPT N5\"><span class=\"si\">せ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だけ\" data-defn=\"only/just/merely/simply/no more than/nothing but/alone; as much as/to the extent of/e\" data-hsk=\"\"><span class=\"si\">だけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なく\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なく</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんぶん\" data-defn=\"half\" data-hsk=\"JLPT N5\"><span class=\"si\">半分</span><rt>はんぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せつやく\" data-defn=\"economising/saving\" data-hsk=\"\"><span class=\"si\">節約</span><rt>せつやく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"かしこい\" data-defn=\"wise/clever/smart\" data-hsk=\"JLPT N5\"><span class=\"si\">賢い</span><rt>かしこい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でしょ\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でしょ</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>"
+  ],
+  "chunks": [
+    {
+      "id": "story_2491_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "ある日、小明のお父さんは彼に二通の手紙と少しのお金を渡し、二枚の切手を買って手紙を送るように頼みました。",
+      "text_en": "One day, Xiao Ming's dad gave him two letters and some money, asking him to buy two stamps to send them out.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こうみょう\" data-defn=\"Xiao Ming (name)\" data-hsk=\"\"><span class=\"si\">小明</span><rt>こうみょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter/missive/note/mail\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すこし\" data-defn=\"small quantity/little/few/something; little while\" data-hsk=\"\"><span class=\"si\">少し</span><rt>すこし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"to ferry across (e.g. a river)/to carry across/to traverse; to lay across/to build ac (渡す)\" data-hsk=\"JLPT N5\"><span class=\"si\">渡し</span><rt>わたし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まい\" data-defn=\"counter for flat objects (e.g. sheets of paper); counter for positions or roles\" data-hsk=\"\"><span class=\"si\">枚</span><rt>まい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きって\" data-defn=\"stamp (postage)/merchandise certificate\" data-hsk=\"\"><span class=\"si\">切手</span><rt>きって</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かっ\" data-defn=\"to buy/to purchase; to value/to have a high opinion (買う)\" data-hsk=\"JLPT N5\"><span class=\"si\">買っ</span><rt>かっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter/missive/note/mail\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくる\" data-defn=\"to send (a thing)/to dispatch/to despatch/to transmit; to take or escort (a person so\" data-hsk=\"JLPT N5\"><span class=\"si\">送る</span><rt>おくる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たのみ\" data-defn=\"to request/to beg/to ask; to call/to order/to reserve (頼む)\" data-hsk=\"JLPT N5\"><span class=\"si\">頼み</span><rt>たのみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 10.599,
+      "duration": 10.499
+    },
+    {
+      "id": "story_2491_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "10分後、小明は戻ってきました。",
+      "text_en": "One day, Xiao Ming's dad gave him two letters and some money, asking him to buy two stamps to send them out.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"10ふん\" data-defn=\"10分 (number / counter)\" data-hsk=\"\"><span class=\"si\">10分</span><rt>10ふん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ご\" data-defn=\"behind/rear; after/later\" data-hsk=\"\"><span class=\"si\">後</span><rt>ご</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こうみょう\" data-defn=\"Xiao Ming (name)\" data-hsk=\"\"><span class=\"si\">小明</span><rt>こうみょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もどっ\" data-defn=\"to turn back (e.g. half-way); to return/to go back (戻る)\" data-hsk=\"JLPT N5\"><span class=\"si\">戻っ</span><rt>もどっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (stem of くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">き</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 10.599,
+      "end": 14.349,
+      "duration": 3.75
+    },
+    {
+      "id": "story_2491_p0_c2",
+      "chunk_index": 2,
+      "paragraph_index": 0,
+      "sentence_index": 2,
+      "text": "彼は嬉しそうにお父さんに言いました。",
+      "text_en": "Ten minutes later, Xiao Ming came back.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うれし\" data-defn=\"happy/glad/pleased/delighted/overjoyed; joyful/delightful/gratifying/pleasant (嬉しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">嬉し</span><rt>うれし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そう\" data-defn=\"appearing that/seeming that/looking like/having the appearance of\" data-hsk=\"\"><span class=\"si\">そう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 14.349,
+      "end": 17.878,
+      "duration": 3.529
+    },
+    {
+      "id": "story_2491_p0_c3",
+      "chunk_index": 3,
+      "paragraph_index": 0,
+      "sentence_index": 3,
+      "text": "「お父さん、あなたがくれた二通の手紙を送ってきたよ。",
+      "text_en": "Ten minutes later, Xiao Ming came back.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くれ\" data-defn=\"to give/to let (one) have; to give (くれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">くれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter/missive/note/mail\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくっ\" data-defn=\"to send (a thing)/to dispatch/to despatch/to transmit; to take or escort (a person so (送る)\" data-hsk=\"JLPT N5\"><span class=\"si\">送っ</span><rt>おくっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (stem of くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">き</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。",
+      "start": 17.878,
+      "end": 22.604,
+      "duration": 4.727
+    },
+    {
+      "id": "story_2491_p0_c4",
+      "chunk_index": 4,
+      "paragraph_index": 0,
+      "sentence_index": 4,
+      "text": "そして、お金は半分しか使わなかったんだ！」",
+      "text_en": "He happily told his dad, \"Dad, I sent out the two letters you gave me, and I only spent half of the money!\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"そして\" data-defn=\"and/and then/thus/and now/and finally\" data-hsk=\"\"><span class=\"si\">そして</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんぶん\" data-defn=\"half\" data-hsk=\"\"><span class=\"si\">半分</span><rt>はんぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しか\" data-defn=\"only/nothing but\" data-hsk=\"\"><span class=\"si\">しか</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかわ\" data-defn=\"to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)\" data-hsk=\"JLPT N5\"><span class=\"si\">使わ</span><rt>つかわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なかっ\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なかっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 22.604,
+      "end": 26.901,
+      "duration": 4.297
+    },
+    {
+      "id": "story_2491_p1_c0",
+      "chunk_index": 5,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "お父さんは驚いて尋ねました。",
+      "text_en": "His dad was surprised and asked, \"How did you send out two letters with only half the money?\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おどろい\" data-defn=\"to be surprised/to be astonished (驚く)\" data-hsk=\"JLPT N5\"><span class=\"si\">驚い</span><rt>おどろい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 26.901,
+      "end": 30.221,
+      "duration": 3.32
+    },
+    {
+      "id": "story_2491_p1_c1",
+      "chunk_index": 6,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "「どうやって半分のお金で二通の手紙を送ったの？」",
+      "text_en": "His dad was surprised and asked, \"How did you send out two letters with only half the money?\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やっ\" data-defn=\"to do/to undertake/to perform/to play (a game)/to study; to send/to dispatch/to despa (やる)\" data-hsk=\"JLPT N5\"><span class=\"si\">やっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんぶん\" data-defn=\"half\" data-hsk=\"\"><span class=\"si\">半分</span><rt>はんぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter/missive/note/mail\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくっ\" data-defn=\"to send (a thing)/to dispatch/to despatch/to transmit; to take or escort (a person so (送る)\" data-hsk=\"JLPT N5\"><span class=\"si\">送っ</span><rt>おくっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 30.221,
+      "end": 34.714,
+      "duration": 4.492
+    },
+    {
+      "id": "story_2491_p2_c0",
+      "chunk_index": 7,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "小明は誇らしげに答えました。",
+      "text_en": "Xiao Ming proudly replied, \"I put one letter inside the other, so I only needed one stamp to send both letters.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"こうみょう\" data-defn=\"Xiao Ming (name)\" data-hsk=\"\"><span class=\"si\">小明</span><rt>こうみょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほこらしげ\" data-defn=\"proud/triumphant/boastful\" data-hsk=\"\"><span class=\"si\">誇らしげ</span><rt>ほこらしげ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 34.714,
+      "end": 37.93,
+      "duration": 3.216
+    },
+    {
+      "id": "story_2491_p2_c1",
+      "chunk_index": 8,
+      "paragraph_index": 2,
+      "sentence_index": 1,
+      "text": "「一通の手紙をもう一通の中に入れたから、切手は一枚だけで二通の手紙を送れたんだ。",
+      "text_en": "Xiao Ming proudly replied, \"I put one letter inside the other, so I only needed one stamp to send both letters.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter/missive/note/mail\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もう\" data-defn=\"now/soon/shortly/before long/presently; already/yet/by now/(not) anymore\" data-hsk=\"\"><span class=\"si\">もう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いれ\" data-defn=\"to put in/to let in/to take in/to bring in/to insert/to install (e.g. software)/to se (入れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">入れ</span><rt>いれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きって\" data-defn=\"stamp (postage)/merchandise certificate\" data-hsk=\"\"><span class=\"si\">切手</span><rt>きって</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まい\" data-defn=\"counter for flat objects (e.g. sheets of paper); counter for positions or roles\" data-hsk=\"\"><span class=\"si\">枚</span><rt>まい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だけ\" data-defn=\"only/just/merely/simply/no more than/nothing but/alone; as much as/to the extent of/e\" data-hsk=\"\"><span class=\"si\">だけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つう\" data-defn=\"authority/expert/connoisseur/well-informed person; counter for messages, letters, not\" data-hsk=\"\"><span class=\"si\">通</span><rt>つう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てがみ\" data-defn=\"letter/missive/note/mail\" data-hsk=\"JLPT N5\"><span class=\"si\">手紙</span><rt>てがみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくれ\" data-defn=\"おくれ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">送れ</span><rt>おくれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby>。",
+      "start": 37.93,
+      "end": 45.638,
+      "duration": 7.708
+    },
+    {
+      "id": "story_2491_p2_c2",
+      "chunk_index": 9,
+      "paragraph_index": 2,
+      "sentence_index": 2,
+      "text": "お父さん、私はあなたの頼んだ仕事を終わらせただけでなく、お金も半分節約したんだ。",
+      "text_en": "Dad, I not only completed the task you gave me, but I also saved you half the money.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おとうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada; husband\" data-hsk=\"\"><span class=\"si\">お父さん</span><rt>おとうさん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たのん\" data-defn=\"to request/to beg/to ask; to call/to order/to reserve (頼む)\" data-hsk=\"JLPT N5\"><span class=\"si\">頼ん</span><rt>たのん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しごと\" data-defn=\"work/job/labor/labour/business/task/assignment/occupation/employment; work\" data-hsk=\"JLPT N5\"><span class=\"si\">仕事</span><rt>しごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おわら\" data-defn=\"to end/to come to an end/to close/to finish (終わる)\" data-hsk=\"JLPT N4\"><span class=\"si\">終わら</span><rt>おわら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せ\" data-defn=\"to compete; to bid (せる)\" data-hsk=\"JLPT N5\"><span class=\"si\">せ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だけ\" data-defn=\"only/just/merely/simply/no more than/nothing but/alone; as much as/to the extent of/e\" data-hsk=\"\"><span class=\"si\">だけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なく\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なく</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はんぶん\" data-defn=\"half\" data-hsk=\"\"><span class=\"si\">半分</span><rt>はんぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せつやく\" data-defn=\"economising/saving\" data-hsk=\"\"><span class=\"si\">節約</span><rt>せつやく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby>。",
+      "start": 45.638,
+      "end": 53.737,
+      "duration": 8.099
+    },
+    {
+      "id": "story_2491_p2_c3",
+      "chunk_index": 10,
+      "paragraph_index": 2,
+      "sentence_index": 3,
+      "text": "賢いでしょ？」",
+      "text_en": "Isn't that clever?\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かしこい\" data-defn=\"wise/clever/smart\" data-hsk=\"JLPT N5\"><span class=\"si\">賢い</span><rt>かしこい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でしょ\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でしょ</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 53.737,
+      "end": 55.703,
+      "duration": 1.966
+    }
+  ],
+  "total_chunks": 11,
+  "has_chunk_audio": true,
+  "audio_duration": 55.703
+}

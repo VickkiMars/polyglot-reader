@@ -1,0 +1,313 @@
+{
+  "id": 1209,
+  "title": "Leap Year",
+  "japanese_title": "うるう年",
+  "level": "Beginner",
+  "hsk_tags": [
+    "HSK1"
+  ],
+  "slug": "leap-year",
+  "audio_url": "/audio/japanese/1209_leap-year.mp3",
+  "english_paragraphs": [
+    "We all know that a year has 12 months and 365 days. A year with 365 days is called a \"common year.\" Sometimes, a year has 366 days, and that year is called a \"leap year.\" There is one leap year every four years. February in a leap year has 29 days, while February in a common year has 28 days."
+  ],
+  "english_full": "We all know that a year has 12 months and 365 days. A year with 365 days is called a \"common year.\" Sometimes, a year has 366 days, and that year is called a \"leap year.\" There is one leap year every four years. February in a leap year has 29 days, while February in a common year has 28 days.",
+  "japanese_paragraphs": [
+    "私たちは皆、一年が12ヶ月で365日あることを知っています。365日ある年は「平年」と呼ばれます。時々、一年には366日があり、その年は「うるう年」と呼ばれます。うるう年は4年に1回あります。うるう年の2月は29日ありますが、平年の2月は28日です。"
+  ],
+  "reading_paragraphs": [
+    "わたしたちはみんな、いちねんが12かげつで365にちあることをしっています。365にちあるねんは「へいねん」とよばれます。ときどき、いちねんには366にちがあり、そのねんは「うるうねん」とよばれます。うるうねんは4ねんに1かいあります。うるうねんの2がつは29にちありますが、へいねんの2がつは28にちです。"
+  ],
+  "vocabulary": [
+    {
+      "word": "私",
+      "reading": "わたし",
+      "definition": "I/me",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たち",
+      "reading": "たち",
+      "definition": "plural suffix (group, e.g. 私たち: we)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "皆",
+      "reading": "みな",
+      "definition": "everyone/everybody/all; everything/all",
+      "jlpt": "-"
+    },
+    {
+      "word": "一年",
+      "reading": "いちねん",
+      "definition": "one year/some time ago",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "12",
+      "reading": "12",
+      "definition": "twelve/12; queen (playing card)",
+      "jlpt": "-"
+    },
+    {
+      "word": "ヶ月",
+      "reading": "かげつ",
+      "definition": "months (period of)",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "365日",
+      "reading": "365にち",
+      "definition": "365日 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "知っ",
+      "reading": "しっ",
+      "definition": "to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "年",
+      "reading": "とし",
+      "definition": "year",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "平年",
+      "reading": "へいねん",
+      "definition": "common year",
+      "jlpt": "N5"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "呼ば",
+      "reading": "よば",
+      "definition": "to call out (to)/to call/to invoke; to summon (a doctor, etc.) (呼ぶ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "れ",
+      "reading": "れ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "時々",
+      "reading": "ときどき",
+      "definition": "sometimes",
+      "jlpt": "N5"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "366日",
+      "reading": "366にち",
+      "definition": "366日 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "その",
+      "reading": "その",
+      "definition": "that/the; part (as in \"part two\")",
+      "jlpt": "-"
+    },
+    {
+      "word": "うるう年",
+      "reading": "うるうねん",
+      "definition": "leap year",
+      "jlpt": "N5"
+    },
+    {
+      "word": "4年",
+      "reading": "よねん",
+      "definition": "four years",
+      "jlpt": "N5"
+    },
+    {
+      "word": "1回",
+      "reading": "1かい",
+      "definition": "1回 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "2月",
+      "reading": "にがつ",
+      "definition": "February",
+      "jlpt": "N5"
+    },
+    {
+      "word": "29日",
+      "reading": "にじゅうくにち",
+      "definition": "29 days",
+      "jlpt": "N5"
+    },
+    {
+      "word": "28日",
+      "reading": "にじゅうはちにち",
+      "definition": "28 days",
+      "jlpt": "N5"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">皆</span><rt>みな</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いちねん\" data-defn=\"one year/some time ago\" data-hsk=\"\"><span class=\"si\">一年</span><rt>いちねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"12\" data-defn=\"twelve/12; queen (playing card)\" data-hsk=\"\"><span class=\"si\">12</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かげつ\" data-defn=\"months (period of)\" data-hsk=\"\"><span class=\"si\">ヶ月</span><rt>かげつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"365にち\" data-defn=\"365日 (number / counter)\" data-hsk=\"\"><span class=\"si\">365日</span><rt>365にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しっ\" data-defn=\"to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)\" data-hsk=\"JLPT N5\"><span class=\"si\">知っ</span><rt>しっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"365にち\" data-defn=\"365日 (number / counter)\" data-hsk=\"\"><span class=\"si\">365日</span><rt>365にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とし\" data-defn=\"year\" data-hsk=\"JLPT N5\"><span class=\"si\">年</span><rt>とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"へいねん\" data-defn=\"common year\" data-hsk=\"JLPT N5\"><span class=\"si\">平年</span><rt>へいねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よば\" data-defn=\"to call out (to)/to call/to invoke; to summon (a doctor, etc.) (呼ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">呼ば</span><rt>よば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"ときどき\" data-defn=\"sometimes\" data-hsk=\"JLPT N5\"><span class=\"si\">時々</span><rt>ときどき</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いちねん\" data-defn=\"one year/some time ago\" data-hsk=\"\"><span class=\"si\">一年</span><rt>いちねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"366にち\" data-defn=\"366日 (number / counter)\" data-hsk=\"\"><span class=\"si\">366日</span><rt>366にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とし\" data-defn=\"year\" data-hsk=\"JLPT N5\"><span class=\"si\">年</span><rt>とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うるうねん\" data-defn=\"leap year\" data-hsk=\"JLPT N5\"><span class=\"si\">うるう年</span><rt>うるうねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よば\" data-defn=\"to call out (to)/to call/to invoke; to summon (a doctor, etc.) (呼ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">呼ば</span><rt>よば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"うるうねん\" data-defn=\"leap year\" data-hsk=\"JLPT N5\"><span class=\"si\">うるう年</span><rt>うるうねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よねん\" data-defn=\"four years\" data-hsk=\"JLPT N5\"><span class=\"si\">4年</span><rt>よねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"1かい\" data-defn=\"1回 (number / counter)\" data-hsk=\"\"><span class=\"si\">1回</span><rt>1かい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"うるうねん\" data-defn=\"leap year\" data-hsk=\"JLPT N5\"><span class=\"si\">うるう年</span><rt>うるうねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にがつ\" data-defn=\"February\" data-hsk=\"JLPT N5\"><span class=\"si\">2月</span><rt>にがつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にじゅうくにち\" data-defn=\"29 days\" data-hsk=\"JLPT N5\"><span class=\"si\">29日</span><rt>にじゅうくにち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"へいねん\" data-defn=\"common year\" data-hsk=\"JLPT N5\"><span class=\"si\">平年</span><rt>へいねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にがつ\" data-defn=\"February\" data-hsk=\"JLPT N5\"><span class=\"si\">2月</span><rt>にがつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にじゅうはちにち\" data-defn=\"28 days\" data-hsk=\"JLPT N5\"><span class=\"si\">28日</span><rt>にじゅうはちにち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_1209_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "私たちは皆、一年が12ヶ月で365日あることを知っています。",
+      "text_en": "We all know that a year has 12 months and 365 days.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みな\" data-defn=\"everyone/everybody/all; everything/all\" data-hsk=\"\"><span class=\"si\">皆</span><rt>みな</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いちねん\" data-defn=\"one year/some time ago\" data-hsk=\"\"><span class=\"si\">一年</span><rt>いちねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"12\" data-defn=\"twelve/12; queen (playing card)\" data-hsk=\"\"><span class=\"si\">12</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かげつ\" data-defn=\"months (period of)\" data-hsk=\"\"><span class=\"si\">ヶ月</span><rt>かげつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"365にち\" data-defn=\"365日 (number / counter)\" data-hsk=\"\"><span class=\"si\">365日</span><rt>365にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しっ\" data-defn=\"to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)\" data-hsk=\"JLPT N5\"><span class=\"si\">知っ</span><rt>しっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 6.977,
+      "duration": 6.877
+    },
+    {
+      "id": "story_1209_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "365日ある年は「平年」と呼ばれます。",
+      "text_en": "We all know that a year has 12 months and 365 days.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"365にち\" data-defn=\"365日 (number / counter)\" data-hsk=\"\"><span class=\"si\">365日</span><rt>365にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とし\" data-defn=\"year\" data-hsk=\"JLPT N5\"><span class=\"si\">年</span><rt>とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"へいねん\" data-defn=\"non-leap year; normal year (esp. as pertains to weather patterns, vegetative growth, \" data-hsk=\"\"><span class=\"si\">平年</span><rt>へいねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よば\" data-defn=\"to call out (to)/to call/to invoke; to summon (a doctor, etc.) (呼ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">呼ば</span><rt>よば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 6.927,
+      "end": 11.784,
+      "duration": 4.857
+    },
+    {
+      "id": "story_1209_p0_c2",
+      "chunk_index": 2,
+      "paragraph_index": 0,
+      "sentence_index": 2,
+      "text": "時々、一年には366日があり、その年は「うるう年」と呼ばれます。",
+      "text_en": "A year with 365 days is called a \"common year.\" Sometimes, a year has 366 days, and that year is called a \"leap year.\" There is one leap year every four years.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ときどき\" data-defn=\"sometimes/occasionally/at times/from time to time/now and then/once in a while/at int\" data-hsk=\"\"><span class=\"si\">時々</span><rt>ときどき</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いちねん\" data-defn=\"one year/some time ago\" data-hsk=\"\"><span class=\"si\">一年</span><rt>いちねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"366にち\" data-defn=\"366日 (number / counter)\" data-hsk=\"\"><span class=\"si\">366日</span><rt>366にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とし\" data-defn=\"year\" data-hsk=\"JLPT N5\"><span class=\"si\">年</span><rt>とし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うるうどし\" data-defn=\"leap year\" data-hsk=\"\"><span class=\"si\">うるう年</span><rt>うるうどし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よば\" data-defn=\"to call out (to)/to call/to invoke; to summon (a doctor, etc.) (呼ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">呼ば</span><rt>よば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 11.784,
+      "end": 19.505,
+      "duration": 7.721
+    },
+    {
+      "id": "story_1209_p0_c3",
+      "chunk_index": 3,
+      "paragraph_index": 0,
+      "sentence_index": 3,
+      "text": "うるう年は4年に1回あります。",
+      "text_en": "A year with 365 days is called a \"common year.\" Sometimes, a year has 366 days, and that year is called a \"leap year.\" There is one leap year every four years.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うるうどし\" data-defn=\"leap year\" data-hsk=\"\"><span class=\"si\">うるう年</span><rt>うるうどし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"4ねん\" data-defn=\"4年 (number / counter)\" data-hsk=\"\"><span class=\"si\">4年</span><rt>4ねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"1かい\" data-defn=\"1回 (number / counter)\" data-hsk=\"\"><span class=\"si\">1回</span><rt>1かい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 19.505,
+      "end": 22.878,
+      "duration": 3.372
+    },
+    {
+      "id": "story_1209_p0_c4",
+      "chunk_index": 4,
+      "paragraph_index": 0,
+      "sentence_index": 4,
+      "text": "うるう年の2月は29日ありますが、平年の2月は28日です。",
+      "text_en": "February in a leap year has 29 days, while February in a common year has 28 days.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うるうどし\" data-defn=\"leap year\" data-hsk=\"\"><span class=\"si\">うるう年</span><rt>うるうどし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"2がつ\" data-defn=\"2月 (number / counter)\" data-hsk=\"\"><span class=\"si\">2月</span><rt>2がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"29にち\" data-defn=\"29日 (number / counter)\" data-hsk=\"\"><span class=\"si\">29日</span><rt>29にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"へいねん\" data-defn=\"non-leap year; normal year (esp. as pertains to weather patterns, vegetative growth, \" data-hsk=\"\"><span class=\"si\">平年</span><rt>へいねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"2がつ\" data-defn=\"2月 (number / counter)\" data-hsk=\"\"><span class=\"si\">2月</span><rt>2がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"28にち\" data-defn=\"28日 (number / counter)\" data-hsk=\"\"><span class=\"si\">28日</span><rt>28にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 22.878,
+      "end": 29.661,
+      "duration": 6.784
+    }
+  ],
+  "total_chunks": 5,
+  "has_chunk_audio": true,
+  "audio_duration": 29.661
+}

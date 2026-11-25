@@ -1,0 +1,937 @@
+{
+  "id": 6063,
+  "title": "Yu Gong moves the mountains",
+  "slug": "yu-gong-moves-the-mountains",
+  "url": "/story/yu-gong-moves-the-mountains",
+  "date": "2020-06-20T06:25:51",
+  "level": "Intermediate",
+  "categories": [
+    "Intermediate"
+  ],
+  "tags": [
+    "HSK4",
+    "Culture"
+  ],
+  "hsk_tags": [
+    "HSK4"
+  ],
+  "audio_url": "/audio/mandarin/6063_yu-gong-moves-the-mountains.mp3",
+  "original_audio_url": "https://traffic.libsyn.com/secure/learnchinese/4113.mp3",
+  "simplified_paragraphs": [
+    "很久以前，有一个叫愚公的老人，他家门口有两座大山，挡住了他们一家的路，不管去哪儿，都得翻过这两座山，很不方便。",
+    "于是，愚公决定带领全家一起把这两座大山搬走，而这个时候，愚公已经90多岁了。家人都同意他的决定，但是他的妻子问他：你年纪那么大了，怎么可能搬走大山呢？再说，那么多土和石头也没地方放啊！这真是个好问题。大家商量后决定把这些土和石头运到东边的大海里去。第二天，愚公就带着全家人开始挖大山了，即使很小的孩子也去帮忙。他们把土和石头从家里运到海里，一次就需要一年的时间。他们不停地工作着，一天也没休息过。",
+    "有一个聪明的老人觉得愚公的行为太可笑了，就嘲笑愚公说他不可能搬走大山。愚公说即使自己死了，还有儿子，儿子死了，还有孙子，可以永远挖下去，当然可以成功。",
+    "后来，天上的玉帝被愚公家不怕困难的精神感动了，就派两个神仙把两座大山移动到别的地方了。",
+    "现在我们用“愚公移山”这个成语来形容不管多么困难，只要有毅力，坚持下去，最后就一定能成功。"
+  ],
+  "traditional_paragraphs": [
+    "很久以前，有一個叫愚公的老人，他家門口有兩座大山，擋住了他們一家的路，不管去哪兒，都得翻過這兩座山，很不方便。",
+    "於是，愚公決定帶領全家一起把這兩座大山搬走，而這個時候，愚公已經90多歲了。家人都同意他的決定，但是他的妻子問他：你年紀那麼大了，怎麼可能搬走大山呢？再說，那麼多土和石頭也沒地方放啊！這真是個好問題。大家商量後決定把這些土和石頭運到東邊的大海裡去。第二天，愚公就帶著全家人開始挖大山了，即使很小的孩子也去幫忙。他們把土和石頭從家裡運到海裡，一次就需要一年的時間。他們不停地工作著，一天也沒休息過。",
+    "有一個聰明的老人覺得愚公的行為太可笑了，就嘲笑愚公說他不可能搬走大山。愚公說即使自己死了，還有兒子，兒子死了，還有孫子，可以永遠挖下去，當然可以成功。",
+    "後來，天上的玉帝被愚公家不怕困難的精神感動了，就派兩個神仙把兩座大山移動到別的地方了。",
+    "現在我們用“愚公移山”這個成語來形容不管多麼困難，只要有毅力，堅持下去，最後就一定能成功。"
+  ],
+  "pinyin_paragraphs": [
+    "hěn jiǔ yǐ qián， yǒu yī gè jiào yú gōng de lǎo rén， tā jiā mén kǒu yǒu liǎng zuò dà shān， dǎng zhù le tā men yī jiā de lù， bù guǎn qù nǎ r， dōu děi fān guò zhè liǎng zuò shān， hěn bù fāng biàn。",
+    "yú shì， yú gōng jué dìng dài lǐng quán jiā yī qǐ bǎ zhè liǎng zuò dà shān bān zǒu， ér zhè gè shí hou， yú gōng yǐ jīng 90 duō suì le。 jiā rén dōu tóng yì tā de jué dìng， dàn shì tā de qī zi wèn tā： nǐ nián jì nà me dà le， zěn me kě néng bān zǒu dà shān ne？ zài shuō， nà me duō tǔ hé shí tou yě méi dì fang fàng a！ zhè zhēn shì gè hǎo wèn tí。 dà jiā shāng liang hòu jué dìng bǎ zhè xiē tǔ hé shí tou yùn dào dōng bian de dà hǎi lǐ qù。 dì èr tiān， yú gōng jiù dài zhe quán jiā rén kāi shǐ wā dà shān le， jí shǐ hěn xiǎo de hái zi yě qù bāng máng。 tā men bǎ tǔ hé shí tou cóng jiā lǐ yùn dào hǎi lǐ， yī cì jiù xū yào yī nián de shí jiān。 tā men bù tíng de gōng zuò zhe， yī tiān yě méi xiū xi guo。",
+    "yǒu yī gè cōng míng de lǎo rén jué de yú gōng de xíng wéi tài kě xiào le， jiù cháo xiào yú gōng shuō tā bù kě néng bān zǒu Dà shān。 yú gōng shuō jí shǐ zì jǐ sǐ le， hái yǒu ér zi， ér zi sǐ le， hái yǒu sūn zi， kě yǐ yǒng yuǎn wā xià qù， dāng rán kě yǐ chéng gōng。",
+    "hòu lái， tiān shàng de yù dì bèi yú gōng jiā bù pà kùn nan de jīng shén gǎn dòng le， jiù pài liǎng gè shén xiān bǎ liǎng zuò dà shān yí dòng dào bié de dì fang le。",
+    "xiàn zài wǒ men yòng“ yú gōng yí shān” zhè gè chéng yǔ lái xíng róng bù guǎn duō me kùn nan， zhǐ yào yǒu yì lì， jiān chí xià qù， zuì hòu jiù yī dìng néng chéng gōng。"
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiǔ\" data-defn=\"(of a period of time) long\" data-hsk=\"HSK 3\"><span class=\"si\">久</span><span class=\"tr\">久</span><rt>jiǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐ qián\" data-defn=\"before / formerly / previous / ago\" data-hsk=\"HSK 3\"><span class=\"si\">以前</span><span class=\"tr\">以前</span><rt>yǐ qián</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiào\" data-defn=\"to be called\" data-hsk=\"HSK 1(4)\"><span class=\"si\">叫</span><span class=\"tr\">叫</span><rt>jiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yú gōng\" data-defn=\"the Foolish Old Man; a legendary figure from the Chinese fable who tries to move mountains\" data-hsk=\"\"><span class=\"si\">愚公</span><span class=\"tr\">愚公</span><rt>yú gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǎo\" data-defn=\"old (of people) / venerable (person) / experienced / of long standing / of the past / outdated\" data-hsk=\"HSK 3(4)\"><span class=\"si\">老</span><span class=\"tr\">老</span><rt>lǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"tā\" data-defn=\"he; him; his\" data-hsk=\"HSK 1\"><span class=\"si\">他</span><span class=\"tr\">他</span><rt>tā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā\" data-defn=\"home / family / (polite) my (sister, uncle etc)\" data-hsk=\"HSK 1(3)\"><span class=\"si\">家</span><span class=\"tr\">家</span><rt>jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mén kǒu\" data-defn=\"doorway / gate\" data-hsk=\"HSK 2\"><span class=\"si\">门口</span><span class=\"tr\">門口</span><rt>mén kǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"classifier for large immovable objects\" data-hsk=\"HSK 4\"><span class=\"si\">座</span><span class=\"tr\">座</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shān\" data-defn=\"mountain; hill / (coll.) small bundle of straw for silkworms to spin cocoons on\" data-hsk=\"HSK 3\"><span class=\"si\">山</span><span class=\"tr\">山</span><rt>shān</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dǎng zhù\" data-defn=\"to obstruct; to block\" data-hsk=\"\"><span class=\"si\">挡住</span><span class=\"tr\">擋住</span><rt>dǎng zhù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tā men\" data-defn=\"they; them\" data-hsk=\"HSK 1\"><span class=\"si\">他们</span><span class=\"tr\">他們</span><rt>tā men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"entire; whole; all; throughout\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā\" data-defn=\"classifier for families or businesses\" data-hsk=\"HSK 1(3)\"><span class=\"si\">家</span><span class=\"tr\">家</span><rt>jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lù\" data-defn=\"road / journey / route / line (bus etc) / sort; kind\" data-hsk=\"HSK 2\"><span class=\"si\">路</span><span class=\"tr\">路</span><rt>lù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bù guǎn\" data-defn=\"regardless of / no matter\" data-hsk=\"HSK 4\"><span class=\"si\">不管</span><span class=\"tr\">不管</span><rt>bù guǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qù\" data-defn=\"to go, to go to\" data-hsk=\"HSK 1\"><span class=\"si\">去</span><span class=\"tr\">去</span><rt>qù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǎ r\" data-defn=\"wherever; anywhere; somewhere\" data-hsk=\"HSK 1\"><span class=\"si\">哪儿</span><span class=\"tr\">哪兒</span><rt>nǎ r</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děi\" data-defn=\"to have to / to need to\" data-hsk=\"HSK 3\"><span class=\"si\">得</span><span class=\"tr\">得</span><rt>děi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fān\" data-defn=\"to turn over / to flip over / to overturn / to rummage through / to translate / to decode / to double / to climb over or into / to cross\" data-hsk=\"HSK 5\"><span class=\"si\">翻</span><span class=\"tr\">翻</span><rt>fān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guò\" data-defn=\"to cross / to go over / to pass (time) / to celebrate (a holiday) / to live / to get along\" data-hsk=\"HSK 2\"><span class=\"si\">过</span><span class=\"tr\">過</span><rt>guò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"classifier for large immovable objects\" data-hsk=\"HSK 4\"><span class=\"si\">座</span><span class=\"tr\">座</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shān\" data-defn=\"mountain; hill / (coll.) small bundle of straw for silkworms to spin cocoons on\" data-hsk=\"HSK 3\"><span class=\"si\">山</span><span class=\"tr\">山</span><rt>shān</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fāng biàn\" data-defn=\"convenient; suitable\" data-hsk=\"HSK 3\"><span class=\"si\">方便</span><span class=\"tr\">方便</span><rt>fāng biàn</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"yú shì\" data-defn=\"thereupon; as a result; consequently; thus; hence\" data-hsk=\"HSK 4\"><span class=\"si\">于是</span><span class=\"tr\">於是</span><rt>yú shì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yú gōng\" data-defn=\"the Foolish Old Man; a legendary figure from the Chinese fable who tries to move mountains\" data-hsk=\"\"><span class=\"si\">愚公</span><span class=\"tr\">愚公</span><rt>yú gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jué dìng\" data-defn=\"to decide; to determine; to make up one&#x27;s mind\" data-hsk=\"HSK 3\"><span class=\"si\">决定</span><span class=\"tr\">決定</span><rt>jué dìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dài lǐng\" data-defn=\"to guide / to lead\" data-hsk=\"HSK 6\"><span class=\"si\">带领</span><span class=\"tr\">帶領</span><rt>dài lǐng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"quán\" data-defn=\"all / whole / entire / every / complete\" data-hsk=\"HSK 4\"><span class=\"si\">全</span><span class=\"tr\">全</span><rt>quán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā\" data-defn=\"home / family / (polite) my (sister, uncle etc)\" data-hsk=\"HSK 1(3)\"><span class=\"si\">家</span><span class=\"tr\">家</span><rt>jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī qǐ\" data-defn=\"together; in company (with)\" data-hsk=\"HSK 2\"><span class=\"si\">一起</span><span class=\"tr\">一起</span><rt>yī qǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎ\" data-defn=\"(used to put the object before the verb: 把[ba3] + {noun} + {verb})\" data-hsk=\"HSK 3\"><span class=\"si\">把</span><span class=\"tr\">把</span><rt>bǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"classifier for large immovable objects\" data-hsk=\"HSK 4\"><span class=\"si\">座</span><span class=\"tr\">座</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shān\" data-defn=\"mountain; hill / (coll.) small bundle of straw for silkworms to spin cocoons on\" data-hsk=\"HSK 3\"><span class=\"si\">山</span><span class=\"tr\">山</span><rt>shān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bān\" data-defn=\"to move / to move (sth relatively heavy or bulky) / to shift / to copy indiscriminately\" data-hsk=\"HSK 3\"><span class=\"si\">搬</span><span class=\"tr\">搬</span><rt>bān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zǒu\" data-defn=\"from / through / away\" data-hsk=\"HSK 2\"><span class=\"si\">走</span><span class=\"tr\">走</span><rt>zǒu</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"ér\" data-defn=\"but (not) / yet (not) / (indicates contrast)\" data-hsk=\"HSK 4\"><span class=\"si\">而</span><span class=\"tr\">而</span><rt>ér</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí hou\" data-defn=\"time / length of time / moment / period\" data-hsk=\"HSK 1\"><span class=\"si\">时候</span><span class=\"tr\">時候</span><rt>shí hou</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yú gōng\" data-defn=\"the Foolish Old Man; a legendary figure from the Chinese fable who tries to move mountains\" data-hsk=\"\"><span class=\"si\">愚公</span><span class=\"tr\">愚公</span><rt>yú gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐ jīng\" data-defn=\"already\" data-hsk=\"HSK 2\"><span class=\"si\">已经</span><span class=\"tr\">已經</span><rt>yǐ jīng</rt></ruby>90<ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"(after a numeral) ... odd\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"suì\" data-defn=\"classifier for years (of age)\" data-hsk=\"HSK 1\"><span class=\"si\">岁</span><span class=\"tr\">歲</span><rt>suì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"jiā rén\" data-defn=\"family member\" data-hsk=\"HSK 1\"><span class=\"si\">家人</span><span class=\"tr\">家人</span><rt>jiā rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tóng yì\" data-defn=\"to agree / to consent / to approve\" data-hsk=\"HSK 3\"><span class=\"si\">同意</span><span class=\"tr\">同意</span><rt>tóng yì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tā de\" data-defn=\"his; belonging to him\" data-hsk=\"\"><span class=\"si\">他的</span><span class=\"tr\">他的</span><rt>tā de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jué dìng\" data-defn=\"decision\" data-hsk=\"HSK 3\"><span class=\"si\">决定</span><span class=\"tr\">決定</span><rt>jué dìng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dàn shì\" data-defn=\"but; however\" data-hsk=\"HSK 2\"><span class=\"si\">但是</span><span class=\"tr\">但是</span><rt>dàn shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tā de\" data-defn=\"his; belonging to him\" data-hsk=\"\"><span class=\"si\">他的</span><span class=\"tr\">他的</span><rt>tā de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qī zi\" data-defn=\"wife\" data-hsk=\"HSK 2\"><span class=\"si\">妻子</span><span class=\"tr\">妻子</span><rt>qī zi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèn\" data-defn=\"to ask; to inquire\" data-hsk=\"HSK 1\"><span class=\"si\">问</span><span class=\"tr\">問</span><rt>wèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tā\" data-defn=\"he; him; his\" data-hsk=\"HSK 1\"><span class=\"si\">他</span><span class=\"tr\">他</span><rt>tā</rt></ruby>：<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nián jì\" data-defn=\"age\" data-hsk=\"HSK 5\"><span class=\"si\">年纪</span><span class=\"tr\">年紀</span><rt>nián jì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nà me\" data-defn=\"like that; in that way; to that extent\" data-hsk=\"HSK 2\"><span class=\"si\">那么</span><span class=\"tr\">那麼</span><rt>nà me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zěn me\" data-defn=\"how? / what? / why?\" data-hsk=\"HSK 1\"><span class=\"si\">怎么</span><span class=\"tr\">怎麼</span><rt>zěn me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě néng\" data-defn=\"possible / probable\" data-hsk=\"HSK 2\"><span class=\"si\">可能</span><span class=\"tr\">可能</span><rt>kě néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bān\" data-defn=\"to move / to move (sth relatively heavy or bulky) / to shift / to copy indiscriminately\" data-hsk=\"HSK 3\"><span class=\"si\">搬</span><span class=\"tr\">搬</span><rt>bān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zǒu\" data-defn=\"from / through / away\" data-hsk=\"HSK 2\"><span class=\"si\">走</span><span class=\"tr\">走</span><rt>zǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shān\" data-defn=\"mountain; hill / (coll.) small bundle of straw for silkworms to spin cocoons on\" data-hsk=\"HSK 3\"><span class=\"si\">山</span><span class=\"tr\">山</span><rt>shān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ne\" data-defn=\"(sentence-final particle) used in questions to link back to prior discourse or context (&quot;what about...?&quot;, &quot;and...?&quot;)\" data-hsk=\"HSK 1\"><span class=\"si\">呢</span><span class=\"tr\">呢</span><rt>ne</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"zài shuō\" data-defn=\"moreover / what&#x27;s more / besides\" data-hsk=\"HSK 4\"><span class=\"si\">再说</span><span class=\"tr\">再說</span><rt>zài shuō</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nà me\" data-defn=\"like that; in that way; to that extent\" data-hsk=\"HSK 2\"><span class=\"si\">那么</span><span class=\"tr\">那麼</span><rt>nà me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"many; much; more; a lot of\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tǔ\" data-defn=\"earth / dust / clay / crude opium\" data-hsk=\"HSK 4(6)\"><span class=\"si\">土</span><span class=\"tr\">土</span><rt>tǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí tou\" data-defn=\"stone\" data-hsk=\"HSK 5\"><span class=\"si\">石头</span><span class=\"tr\">石頭</span><rt>shí tou</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"even (extreme or unexpected case)\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi\" data-defn=\"(negative prefix for verbs) have not; not\" data-hsk=\"HSK 1\"><span class=\"si\">没</span><span class=\"tr\">沒</span><rt>méi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì fang\" data-defn=\"place; location; area; space; territory / aspect; part\" data-hsk=\"HSK 3\"><span class=\"si\">地方</span><span class=\"tr\">地方</span><rt>dì fang</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fàng\" data-defn=\"to put / to place\" data-hsk=\"HSK 3\"><span class=\"si\">放</span><span class=\"tr\">放</span><rt>fàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"a\" data-defn=\"modal particle ending sentence, showing affirmation, approval, or consent\" data-hsk=\"HSK 2\"><span class=\"si\">啊</span><span class=\"tr\">啊</span><rt>a</rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhēn\" data-defn=\"really / truly / indeed\" data-hsk=\"HSK 1(4)\"><span class=\"si\">真</span><span class=\"tr\">真</span><rt>zhēn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"good / appropriate; proper\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèn tí\" data-defn=\"question / problem / issue / topic\" data-hsk=\"HSK 1\"><span class=\"si\">问题</span><span class=\"tr\">問題</span><rt>wèn tí</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"dà jiā\" data-defn=\"everyone\" data-hsk=\"HSK 1\"><span class=\"si\">大家</span><span class=\"tr\">大家</span><rt>dà jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shāng liang\" data-defn=\"to consult / to talk over / to discuss\" data-hsk=\"HSK 4\"><span class=\"si\">商量</span><span class=\"tr\">商量</span><rt>shāng liang</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hòu\" data-defn=\"afterwards / after\" data-hsk=\"HSK 1\"><span class=\"si\">后</span><span class=\"tr\">後</span><rt>hòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jué dìng\" data-defn=\"to decide; to determine; to make up one&#x27;s mind\" data-hsk=\"HSK 3\"><span class=\"si\">决定</span><span class=\"tr\">決定</span><rt>jué dìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎ\" data-defn=\"(used to put the object before the verb: 把[ba3] + {noun} + {verb})\" data-hsk=\"HSK 3\"><span class=\"si\">把</span><span class=\"tr\">把</span><rt>bǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè xiē\" data-defn=\"these\" data-hsk=\"HSK 1\"><span class=\"si\">这些</span><span class=\"tr\">這些</span><rt>zhè xiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tǔ\" data-defn=\"earth / dust / clay / crude opium\" data-hsk=\"HSK 4(6)\"><span class=\"si\">土</span><span class=\"tr\">土</span><rt>tǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí tou\" data-defn=\"stone\" data-hsk=\"HSK 5\"><span class=\"si\">石头</span><span class=\"tr\">石頭</span><rt>shí tou</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yùn\" data-defn=\"to move / to transport / to use / to apply\" data-hsk=\"HSK 5\"><span class=\"si\">运</span><span class=\"tr\">運</span><rt>yùn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōng bian\" data-defn=\"east / east side / eastern part\" data-hsk=\"\"><span class=\"si\">东边</span><span class=\"tr\">東邊</span><rt>dōng bian</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà hǎi\" data-defn=\"sea / ocean\" data-hsk=\"\"><span class=\"si\">大海</span><span class=\"tr\">大海</span><rt>dà hǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǐ\" data-defn=\"lining / interior / inside\" data-hsk=\"HSK 1\"><span class=\"si\">里</span><span class=\"tr\">裡</span><rt>lǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qù\" data-defn=\"(after a verb of motion) movement away from the speaker; (after certain verbs) detachment or separation\" data-hsk=\"HSK 1\"><span class=\"si\">去</span><span class=\"tr\">去</span><rt>qù</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"dì\" data-defn=\"(prefix indicating ordinal number)\" data-hsk=\"HSK 1\"><span class=\"si\">第</span><span class=\"tr\">第</span><rt>dì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"èr\" data-defn=\"two / 2\" data-hsk=\"HSK 1\"><span class=\"si\">二</span><span class=\"tr\">二</span><rt>èr</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiān\" data-defn=\"day\" data-hsk=\"HSK 1\"><span class=\"si\">天</span><span class=\"tr\">天</span><rt>tiān</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yú gōng\" data-defn=\"the Foolish Old Man; a legendary figure from the Chinese fable who tries to move mountains\" data-hsk=\"\"><span class=\"si\">愚公</span><span class=\"tr\">愚公</span><rt>yú gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"in that case; then\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dài\" data-defn=\"to wear / to carry / to take along / to bear / to bring\" data-hsk=\"HSK 3(5)\"><span class=\"si\">带</span><span class=\"tr\">帶</span><rt>dài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhe\" data-defn=\"aspect particle indicating action in progress or ongoing state\" data-hsk=\"HSK 2\"><span class=\"si\">着</span><span class=\"tr\">著</span><rt>zhe</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"quán\" data-defn=\"all / whole / entire / every / complete\" data-hsk=\"HSK 4\"><span class=\"si\">全</span><span class=\"tr\">全</span><rt>quán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā\" data-defn=\"home / family / (polite) my (sister, uncle etc)\" data-hsk=\"HSK 1(3)\"><span class=\"si\">家</span><span class=\"tr\">家</span><rt>jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kāi shǐ\" data-defn=\"to begin / to start\" data-hsk=\"HSK 2\"><span class=\"si\">开始</span><span class=\"tr\">開始</span><rt>kāi shǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wā\" data-defn=\"to dig / to excavate / to scoop out\" data-hsk=\"HSK 6\"><span class=\"si\">挖</span><span class=\"tr\">挖</span><rt>wā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shān\" data-defn=\"mountain; hill / (coll.) small bundle of straw for silkworms to spin cocoons on\" data-hsk=\"HSK 3\"><span class=\"si\">山</span><span class=\"tr\">山</span><rt>shān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jí shǐ\" data-defn=\"even if; even though\" data-hsk=\"HSK 4\"><span class=\"si\">即使</span><span class=\"tr\">即使</span><rt>jí shǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎo\" data-defn=\"young\" data-hsk=\"HSK 1\"><span class=\"si\">小</span><span class=\"tr\">小</span><rt>xiǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái zi\" data-defn=\"child\" data-hsk=\"HSK 1\"><span class=\"si\">孩子</span><span class=\"tr\">孩子</span><rt>hái zi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"even (extreme or unexpected case)\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qù\" data-defn=\"to go, to go to\" data-hsk=\"HSK 1\"><span class=\"si\">去</span><span class=\"tr\">去</span><rt>qù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bāng máng\" data-defn=\"to help / to lend a hand / to do a favor / to do a good turn\" data-hsk=\"HSK 2\"><span class=\"si\">帮忙</span><span class=\"tr\">幫忙</span><rt>bāng máng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"tā men\" data-defn=\"they; them\" data-hsk=\"HSK 1\"><span class=\"si\">他们</span><span class=\"tr\">他們</span><rt>tā men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎ\" data-defn=\"(used to put the object before the verb: 把[ba3] + {noun} + {verb})\" data-hsk=\"HSK 3\"><span class=\"si\">把</span><span class=\"tr\">把</span><rt>bǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tǔ\" data-defn=\"earth / dust / clay / crude opium\" data-hsk=\"HSK 4(6)\"><span class=\"si\">土</span><span class=\"tr\">土</span><rt>tǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí tou\" data-defn=\"stone\" data-hsk=\"HSK 5\"><span class=\"si\">石头</span><span class=\"tr\">石頭</span><rt>shí tou</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cóng\" data-defn=\"from; through; via / (bound form) retainer; attendant / (bound form) assistant; auxiliary; subordinate / (bound form) related by common paternal grandfather or earlier ancestor\" data-hsk=\"HSK 2(4)\"><span class=\"si\">从</span><span class=\"tr\">從</span><rt>cóng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā\" data-defn=\"home / family / (polite) my (sister, uncle etc)\" data-hsk=\"HSK 1(3)\"><span class=\"si\">家</span><span class=\"tr\">家</span><rt>jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǐ\" data-defn=\"lining / interior / inside\" data-hsk=\"HSK 1\"><span class=\"si\">里</span><span class=\"tr\">裡</span><rt>lǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yùn\" data-defn=\"to move / to transport / to use / to apply\" data-hsk=\"HSK 5\"><span class=\"si\">运</span><span class=\"tr\">運</span><rt>yùn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hǎi\" data-defn=\"ocean / sea / great number of people or things\" data-hsk=\"HSK 3\"><span class=\"si\">海</span><span class=\"tr\">海</span><rt>hǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǐ\" data-defn=\"lining / interior / inside\" data-hsk=\"HSK 1\"><span class=\"si\">里</span><span class=\"tr\">裡</span><rt>lǐ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cì\" data-defn=\"classifier for enumerated events: time\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">次</span><span class=\"tr\">次</span><rt>cì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"as much as; as many as\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xū yào\" data-defn=\"to need; to want; to demand; to require\" data-hsk=\"HSK 3\"><span class=\"si\">需要</span><span class=\"tr\">需要</span><rt>xū yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nián\" data-defn=\"year\" data-hsk=\"HSK 1\"><span class=\"si\">年</span><span class=\"tr\">年</span><rt>nián</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí jiān\" data-defn=\"time\" data-hsk=\"HSK 1\"><span class=\"si\">时间</span><span class=\"tr\">時間</span><rt>shí jiān</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"tā men\" data-defn=\"they; them\" data-hsk=\"HSK 1\"><span class=\"si\">他们</span><span class=\"tr\">他們</span><rt>tā men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù tíng\" data-defn=\"incessant\" data-hsk=\"\"><span class=\"si\">不停</span><span class=\"tr\">不停</span><rt>bù tíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"-ly / structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct\" data-hsk=\"HSK 2\"><span class=\"si\">地</span><span class=\"tr\">地</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng zuò\" data-defn=\"to work / (of a machine) to operate\" data-hsk=\"HSK 1\"><span class=\"si\">工作</span><span class=\"tr\">工作</span><rt>gōng zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhe\" data-defn=\"aspect particle indicating action in progress or ongoing state\" data-hsk=\"HSK 2\"><span class=\"si\">着</span><span class=\"tr\">著</span><rt>zhe</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiān\" data-defn=\"day\" data-hsk=\"HSK 1\"><span class=\"si\">天</span><span class=\"tr\">天</span><rt>tiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"even (extreme or unexpected case)\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi\" data-defn=\"(negative prefix for verbs) have not; not\" data-hsk=\"HSK 1\"><span class=\"si\">没</span><span class=\"tr\">沒</span><rt>méi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiū xi\" data-defn=\"to rest\" data-hsk=\"HSK 1\"><span class=\"si\">休息</span><span class=\"tr\">休息</span><rt>xiū xi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guo\" data-defn=\"(experienced action marker)\" data-hsk=\"HSK 2\"><span class=\"si\">过</span><span class=\"tr\">過</span><rt>guo</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cōng míng\" data-defn=\"intelligent; clever; bright / acute (of sight and hearing)\" data-hsk=\"HSK 3\"><span class=\"si\">聪明</span><span class=\"tr\">聰明</span><rt>cōng míng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lǎo rén\" data-defn=\"old man or woman / the elderly\" data-hsk=\"HSK 3\"><span class=\"si\">老人</span><span class=\"tr\">老人</span><rt>lǎo rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jué de\" data-defn=\"to think that ...; to feel that ...\" data-hsk=\"HSK 1\"><span class=\"si\">觉得</span><span class=\"tr\">覺得</span><rt>jué de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yú gōng\" data-defn=\"the Foolish Old Man; a legendary figure from the Chinese fable who tries to move mountains\" data-hsk=\"\"><span class=\"si\">愚公</span><span class=\"tr\">愚公</span><rt>yú gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xíng wéi\" data-defn=\"action; conduct; behavior; activity\" data-hsk=\"HSK 5\"><span class=\"si\">行为</span><span class=\"tr\">行為</span><rt>xíng wéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tài\" data-defn=\"too (much) / very / extremely\" data-hsk=\"HSK 1\"><span class=\"si\">太</span><span class=\"tr\">太</span><rt>tài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě xiào\" data-defn=\"funny / ridiculous\" data-hsk=\"HSK 7-9\"><span class=\"si\">可笑</span><span class=\"tr\">可笑</span><rt>kě xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"merely; nothing else but; simply; just; precisely; exactly\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cháo xiào\" data-defn=\"to jeer at / to deride / to ridicule\" data-hsk=\"HSK 6\"><span class=\"si\">嘲笑</span><span class=\"tr\">嘲笑</span><rt>cháo xiào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yú gōng\" data-defn=\"the Foolish Old Man; a legendary figure from the Chinese fable who tries to move mountains\" data-hsk=\"\"><span class=\"si\">愚公</span><span class=\"tr\">愚公</span><rt>yú gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō\" data-defn=\"to speak; to talk; to say\" data-hsk=\"HSK 1\"><span class=\"si\">说</span><span class=\"tr\">說</span><rt>shuō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tā\" data-defn=\"he; him; his\" data-hsk=\"HSK 1\"><span class=\"si\">他</span><span class=\"tr\">他</span><rt>tā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě néng\" data-defn=\"possible / probable\" data-hsk=\"HSK 2\"><span class=\"si\">可能</span><span class=\"tr\">可能</span><rt>kě néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bān\" data-defn=\"to move / to move (sth relatively heavy or bulky) / to shift / to copy indiscriminately\" data-hsk=\"HSK 3\"><span class=\"si\">搬</span><span class=\"tr\">搬</span><rt>bān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zǒu\" data-defn=\"from / through / away\" data-hsk=\"HSK 2\"><span class=\"si\">走</span><span class=\"tr\">走</span><rt>zǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Dà shān\" data-defn=\"Dashan, stage name of Canadian Mark Henry Rowswell (1965-), actor and well-known TV personality in PRC\" data-hsk=\"\"><span class=\"si\">大山</span><span class=\"tr\">大山</span><rt>Dà shān</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"yú gōng\" data-defn=\"the Foolish Old Man; a legendary figure from the Chinese fable who tries to move mountains\" data-hsk=\"\"><span class=\"si\">愚公</span><span class=\"tr\">愚公</span><rt>yú gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō\" data-defn=\"to speak; to talk; to say\" data-hsk=\"HSK 1\"><span class=\"si\">说</span><span class=\"tr\">說</span><rt>shuō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jí shǐ\" data-defn=\"even if; even though\" data-hsk=\"HSK 4\"><span class=\"si\">即使</span><span class=\"tr\">即使</span><rt>jí shǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì jǐ\" data-defn=\"oneself; (attributive) one&#x27;s own\" data-hsk=\"HSK 2\"><span class=\"si\">自己</span><span class=\"tr\">自己</span><rt>zì jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sǐ\" data-defn=\"to die\" data-hsk=\"HSK 4(5)\"><span class=\"si\">死</span><span class=\"tr\">死</span><rt>sǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"in addition, also, else, even\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ér zi\" data-defn=\"son\" data-hsk=\"HSK 1\"><span class=\"si\">儿子</span><span class=\"tr\">兒子</span><rt>ér zi</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"ér zi\" data-defn=\"son\" data-hsk=\"HSK 1\"><span class=\"si\">儿子</span><span class=\"tr\">兒子</span><rt>ér zi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sǐ\" data-defn=\"to die\" data-hsk=\"HSK 4(5)\"><span class=\"si\">死</span><span class=\"tr\">死</span><rt>sǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"in addition, also, else, even\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sūn zi\" data-defn=\"grandson / son&#x27;s son\" data-hsk=\"HSK 4\"><span class=\"si\">孙子</span><span class=\"tr\">孫子</span><rt>sūn zi</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒng yuǎn\" data-defn=\"forever\" data-hsk=\"HSK 4\"><span class=\"si\">永远</span><span class=\"tr\">永遠</span><rt>yǒng yuǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wā\" data-defn=\"to dig / to excavate / to scoop out\" data-hsk=\"HSK 6\"><span class=\"si\">挖</span><span class=\"tr\">挖</span><rt>wā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xià qù\" data-defn=\"to go on / to continue\" data-hsk=\"HSK 2\"><span class=\"si\">下去</span><span class=\"tr\">下去</span><rt>xià qù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dāng rán\" data-defn=\"certainly / of course / without doubt\" data-hsk=\"HSK 3\"><span class=\"si\">当然</span><span class=\"tr\">當然</span><rt>dāng rán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng gōng\" data-defn=\"to succeed\" data-hsk=\"HSK 4\"><span class=\"si\">成功</span><span class=\"tr\">成功</span><rt>chéng gōng</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"hòu lái\" data-defn=\"afterwards; later\" data-hsk=\"HSK 3\"><span class=\"si\">后来</span><span class=\"tr\">後來</span><rt>hòu lái</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"tiān shàng\" data-defn=\"the sky; the heavens\" data-hsk=\"HSK 5\"><span class=\"si\">天上</span><span class=\"tr\">天上</span><rt>tiān shàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yù dì\" data-defn=\"the Jade Emperor\" data-hsk=\"\"><span class=\"si\">玉帝</span><span class=\"tr\">玉帝</span><rt>yù dì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bèi\" data-defn=\"used to indicate passive voice (placed before the doer of the action like &quot;by&quot; in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes\" data-hsk=\"HSK 3\"><span class=\"si\">被</span><span class=\"tr\">被</span><rt>bèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yú gōng\" data-defn=\"the Foolish Old Man; a legendary figure from the Chinese fable who tries to move mountains\" data-hsk=\"\"><span class=\"si\">愚公</span><span class=\"tr\">愚公</span><rt>yú gōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā\" data-defn=\"home / family / (polite) my (sister, uncle etc)\" data-hsk=\"HSK 1(3)\"><span class=\"si\">家</span><span class=\"tr\">家</span><rt>jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pà\" data-defn=\"to be afraid / to fear / to dread / to be unable to endure\" data-hsk=\"HSK 3(4)\"><span class=\"si\">怕</span><span class=\"tr\">怕</span><rt>pà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kùn nan\" data-defn=\"straitened circumstances / difficult situation\" data-hsk=\"HSK 4\"><span class=\"si\">困难</span><span class=\"tr\">困難</span><rt>kùn nan</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jīng shén\" data-defn=\"spirit / mind / consciousness / thought / mental / psychological\" data-hsk=\"HSK 7-9\"><span class=\"si\">精神</span><span class=\"tr\">精神</span><rt>jīng shén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn dòng\" data-defn=\"to move (sb) / to touch (sb emotionally)\" data-hsk=\"HSK 4\"><span class=\"si\">感动</span><span class=\"tr\">感動</span><rt>gǎn dòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"in that case; then\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"pài\" data-defn=\"to send (a person or resource); to dispatch; to allocate (a resource or task); to appoint (sb)\" data-hsk=\"HSK 5(7-9)\"><span class=\"si\">派</span><span class=\"tr\">派</span><rt>pài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén xiān\" data-defn=\"Daoist immortal / supernatural entity / (in modern fiction) fairy, elf, leprechaun etc / fig. lighthearted person\" data-hsk=\"HSK 7-9\"><span class=\"si\">神仙</span><span class=\"tr\">神仙</span><rt>shén xiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎ\" data-defn=\"(used to put the object before the verb: 把[ba3] + {noun} + {verb})\" data-hsk=\"HSK 3\"><span class=\"si\">把</span><span class=\"tr\">把</span><rt>bǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"classifier for large immovable objects\" data-hsk=\"HSK 4\"><span class=\"si\">座</span><span class=\"tr\">座</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shān\" data-defn=\"mountain; hill / (coll.) small bundle of straw for silkworms to spin cocoons on\" data-hsk=\"HSK 3\"><span class=\"si\">山</span><span class=\"tr\">山</span><rt>shān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yí dòng\" data-defn=\"to move\" data-hsk=\"HSK 5\"><span class=\"si\">移动</span><span class=\"tr\">移動</span><rt>yí dòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bié de\" data-defn=\"else / other\" data-hsk=\"HSK 3\"><span class=\"si\">别的</span><span class=\"tr\">別的</span><rt>bié de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì fang\" data-defn=\"place; location; area; space; territory / aspect; part\" data-hsk=\"HSK 3\"><span class=\"si\">地方</span><span class=\"tr\">地方</span><rt>dì fang</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"xiàn zài\" data-defn=\"now; at present; currently\" data-hsk=\"HSK 1\"><span class=\"si\">现在</span><span class=\"tr\">現在</span><rt>xiàn zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yòng\" data-defn=\"to use; to make use of; to employ / (coverb) with; using\" data-hsk=\"HSK 3\"><span class=\"si\">用</span><span class=\"tr\">用</span><rt>yòng</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"yú gōng yí shān\" data-defn=\"the old man moves mountains (idiom); fig. where there&#x27;s a will, there&#x27;s a way\" data-hsk=\"HSK 7-9\"><span class=\"si\">愚公移山</span><span class=\"tr\">愚公移山</span><rt>yú gōng yí shān</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng yǔ\" data-defn=\"Chinese set expression, typically of 4 characters, often alluding to a story or historical quotation; idiom; proverb; saying; adage\" data-hsk=\"HSK 6\"><span class=\"si\">成语</span><span class=\"tr\">成語</span><rt>chéng yǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lái\" data-defn=\"(between two verbs) in order to\" data-hsk=\"HSK 1\"><span class=\"si\">来</span><span class=\"tr\">來</span><rt>lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xíng róng\" data-defn=\"to describe\" data-hsk=\"HSK 5\"><span class=\"si\">形容</span><span class=\"tr\">形容</span><rt>xíng róng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù guǎn\" data-defn=\"regardless of / no matter\" data-hsk=\"HSK 4\"><span class=\"si\">不管</span><span class=\"tr\">不管</span><rt>bù guǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duō me\" data-defn=\"how (wonderful etc) / what (a great idea etc) / however (difficult it may be etc) / (in interrogative sentences) how (much etc)\" data-hsk=\"HSK 4\"><span class=\"si\">多么</span><span class=\"tr\">多麼</span><rt>duō me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kùn nan\" data-defn=\"difficult / challenging\" data-hsk=\"HSK 4\"><span class=\"si\">困难</span><span class=\"tr\">困難</span><rt>kùn nan</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhǐ yào\" data-defn=\"so long as; provided; if\" data-hsk=\"HSK 3\"><span class=\"si\">只要</span><span class=\"tr\">只要</span><rt>zhǐ yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yì lì\" data-defn=\"perseverance / willpower\" data-hsk=\"HSK 7-9\"><span class=\"si\">毅力</span><span class=\"tr\">毅力</span><rt>yì lì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jiān chí\" data-defn=\"to persevere with / to persist in / to insist on\" data-hsk=\"HSK 3\"><span class=\"si\">坚持</span><span class=\"tr\">堅持</span><rt>jiān chí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xià qù\" data-defn=\"to go on / to continue\" data-hsk=\"HSK 2\"><span class=\"si\">下去</span><span class=\"tr\">下去</span><rt>xià qù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zuì hòu\" data-defn=\"finally; in the end\" data-hsk=\"HSK 3\"><span class=\"si\">最后</span><span class=\"tr\">最後</span><rt>zuì hòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"in that case; then\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī dìng\" data-defn=\"surely; certainly; definitely\" data-hsk=\"HSK 3\"><span class=\"si\">一定</span><span class=\"tr\">一定</span><rt>yī dìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"néng\" data-defn=\"can / to be able to / might possibly\" data-hsk=\"HSK 1\"><span class=\"si\">能</span><span class=\"tr\">能</span><rt>néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng gōng\" data-defn=\"to succeed\" data-hsk=\"HSK 4\"><span class=\"si\">成功</span><span class=\"tr\">成功</span><rt>chéng gōng</rt></ruby>。"
+  ],
+  "english_paragraphs": [
+    "A long time ago, there was an old man named Yu Gong. In front of his house stood two large mountains that blocked the way for his family. No matter where they wanted to go, they had to climb over these two mountains, which was very inconvenient.",
+    "So, Yu Gong decided to lead his family to move the two mountains. At that time, he was already over 90 years old. His family agreed with his decision, but his wife asked him, \"You are so old; how can you possibly move the mountains? Besides, where will we put all that soil and stone?\" This was indeed a good question. After discussing it, they decided to transport the soil and stones to the sea in the east. The next day, Yu Gong and his family began digging the mountains, and even the youngest children helped out. They transported the soil and stones from their home to the sea, which took a whole year for each trip. They worked tirelessly without taking a single day off.",
+    "An old man who was clever thought Yu Gong's actions were ridiculous and mocked him, saying he could never move the mountains. Yu Gong replied that even if he died, he had a son, and if his son died, there would be a grandson, and they could keep digging forever. Of course, they would succeed.",
+    "Later, the Jade Emperor in heaven was moved by Yu Gong's indomitable spirit and sent two immortals to move the two mountains to another place.",
+    "Now, we use the idiom \"Yu Gong moves the mountains\" to describe the idea that no matter how difficult a task may be, as long as one has perseverance and keeps going, success is sure to follow."
+  ],
+  "simplified_full": "很久以前，有一个叫愚公的老人，他家门口有两座大山，挡住了他们一家的路，不管去哪儿，都得翻过这两座山，很不方便。\n\n于是，愚公决定带领全家一起把这两座大山搬走，而这个时候，愚公已经90多岁了。家人都同意他的决定，但是他的妻子问他：你年纪那么大了，怎么可能搬走大山呢？再说，那么多土和石头也没地方放啊！这真是个好问题。大家商量后决定把这些土和石头运到东边的大海里去。第二天，愚公就带着全家人开始挖大山了，即使很小的孩子也去帮忙。他们把土和石头从家里运到海里，一次就需要一年的时间。他们不停地工作着，一天也没休息过。\n\n有一个聪明的老人觉得愚公的行为太可笑了，就嘲笑愚公说他不可能搬走大山。愚公说即使自己死了，还有儿子，儿子死了，还有孙子，可以永远挖下去，当然可以成功。\n\n后来，天上的玉帝被愚公家不怕困难的精神感动了，就派两个神仙把两座大山移动到别的地方了。\n\n现在我们用“愚公移山”这个成语来形容不管多么困难，只要有毅力，坚持下去，最后就一定能成功。",
+  "traditional_full": "很久以前，有一個叫愚公的老人，他家門口有兩座大山，擋住了他們一家的路，不管去哪兒，都得翻過這兩座山，很不方便。\n\n於是，愚公決定帶領全家一起把這兩座大山搬走，而這個時候，愚公已經90多歲了。家人都同意他的決定，但是他的妻子問他：你年紀那麼大了，怎麼可能搬走大山呢？再說，那麼多土和石頭也沒地方放啊！這真是個好問題。大家商量後決定把這些土和石頭運到東邊的大海裡去。第二天，愚公就帶著全家人開始挖大山了，即使很小的孩子也去幫忙。他們把土和石頭從家裡運到海裡，一次就需要一年的時間。他們不停地工作著，一天也沒休息過。\n\n有一個聰明的老人覺得愚公的行為太可笑了，就嘲笑愚公說他不可能搬走大山。愚公說即使自己死了，還有兒子，兒子死了，還有孫子，可以永遠挖下去，當然可以成功。\n\n後來，天上的玉帝被愚公家不怕困難的精神感動了，就派兩個神仙把兩座大山移動到別的地方了。\n\n現在我們用“愚公移山”這個成語來形容不管多麼困難，只要有毅力，堅持下去，最後就一定能成功。",
+  "pinyin_full": "hěn jiǔ yǐ qián， yǒu yī gè jiào yú gōng de lǎo rén， tā jiā mén kǒu yǒu liǎng zuò dà shān， dǎng zhù le tā men yī jiā de lù， bù guǎn qù nǎ r， dōu děi fān guò zhè liǎng zuò shān， hěn bù fāng biàn。\n\nyú shì， yú gōng jué dìng dài lǐng quán jiā yī qǐ bǎ zhè liǎng zuò dà shān bān zǒu， ér zhè gè shí hou， yú gōng yǐ jīng 90 duō suì le。 jiā rén dōu tóng yì tā de jué dìng， dàn shì tā de qī zi wèn tā： nǐ nián jì nà me dà le， zěn me kě néng bān zǒu dà shān ne？ zài shuō， nà me duō tǔ hé shí tou yě méi dì fang fàng a！ zhè zhēn shì gè hǎo wèn tí。 dà jiā shāng liang hòu jué dìng bǎ zhè xiē tǔ hé shí tou yùn dào dōng bian de dà hǎi lǐ qù。 dì èr tiān， yú gōng jiù dài zhe quán jiā rén kāi shǐ wā dà shān le， jí shǐ hěn xiǎo de hái zi yě qù bāng máng。 tā men bǎ tǔ hé shí tou cóng jiā lǐ yùn dào hǎi lǐ， yī cì jiù xū yào yī nián de shí jiān。 tā men bù tíng de gōng zuò zhe， yī tiān yě méi xiū xi guo。\n\nyǒu yī gè cōng míng de lǎo rén jué de yú gōng de xíng wéi tài kě xiào le， jiù cháo xiào yú gōng shuō tā bù kě néng bān zǒu Dà shān。 yú gōng shuō jí shǐ zì jǐ sǐ le， hái yǒu ér zi， ér zi sǐ le， hái yǒu sūn zi， kě yǐ yǒng yuǎn wā xià qù， dāng rán kě yǐ chéng gōng。\n\nhòu lái， tiān shàng de yù dì bèi yú gōng jiā bù pà kùn nan de jīng shén gǎn dòng le， jiù pài liǎng gè shén xiān bǎ liǎng zuò dà shān yí dòng dào bié de dì fang le。\n\nxiàn zài wǒ men yòng“ yú gōng yí shān” zhè gè chéng yǔ lái xíng róng bù guǎn duō me kùn nan， zhǐ yào yǒu yì lì， jiān chí xià qù， zuì hòu jiù yī dìng néng chéng gōng。",
+  "english_full": "A long time ago, there was an old man named Yu Gong. In front of his house stood two large mountains that blocked the way for his family. No matter where they wanted to go, they had to climb over these two mountains, which was very inconvenient.\n\nSo, Yu Gong decided to lead his family to move the two mountains. At that time, he was already over 90 years old. His family agreed with his decision, but his wife asked him, \"You are so old; how can you possibly move the mountains? Besides, where will we put all that soil and stone?\" This was indeed a good question. After discussing it, they decided to transport the soil and stones to the sea in the east. The next day, Yu Gong and his family began digging the mountains, and even the youngest children helped out. They transported the soil and stones from their home to the sea, which took a whole year for each trip. They worked tirelessly without taking a single day off.\n\nAn old man who was clever thought Yu Gong's actions were ridiculous and mocked him, saying he could never move the mountains. Yu Gong replied that even if he died, he had a son, and if his son died, there would be a grandson, and they could keep digging forever. Of course, they would succeed.\n\nLater, the Jade Emperor in heaven was moved by Yu Gong's indomitable spirit and sent two immortals to move the two mountains to another place.\n\nNow, we use the idiom \"Yu Gong moves the mountains\" to describe the idea that no matter how difficult a task may be, as long as one has perseverance and keeps going, success is sure to follow.",
+  "vocabulary": [
+    {
+      "word": "很",
+      "pinyin": "hěn",
+      "translation": "very; quite",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "久",
+      "pinyin": "jiǔ",
+      "translation": "(of a period of time) long",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "以前",
+      "pinyin": "yǐ qián",
+      "translation": "before / formerly / previous / ago",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "有",
+      "pinyin": "yǒu",
+      "translation": "to have; there is",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "translation": "one / single / a (article)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "个",
+      "pinyin": "gè",
+      "translation": "classifier for people or objects in general",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "叫",
+      "pinyin": "jiào",
+      "translation": "to be called",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "愚公",
+      "pinyin": "yú gōng",
+      "translation": "the Foolish Old Man; a legendary figure from the Chinese fable who tries to move mountains",
+      "hsk": ""
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "translation": "possessive particle (of; 's) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "老",
+      "pinyin": "lǎo",
+      "translation": "old (of people) / venerable (person) / experienced / of long standing / of the past / outdated",
+      "hsk": "HSK 3(4)"
+    },
+    {
+      "word": "人",
+      "pinyin": "rén",
+      "translation": "person; people",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "他",
+      "pinyin": "tā",
+      "translation": "he; him; his",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "家",
+      "pinyin": "jiā",
+      "translation": "home / family / (polite) my (sister, uncle etc)",
+      "hsk": "HSK 1(3)"
+    },
+    {
+      "word": "门口",
+      "pinyin": "mén kǒu",
+      "translation": "doorway / gate",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "两",
+      "pinyin": "liǎng",
+      "translation": "two / both / some / a few",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "座",
+      "pinyin": "zuò",
+      "translation": "classifier for large immovable objects",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "大",
+      "pinyin": "dà",
+      "translation": "big; large; great / older (than another person) / eldest",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "山",
+      "pinyin": "shān",
+      "translation": "mountain; hill / (coll.) small bundle of straw for silkworms to spin cocoons on",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "挡住",
+      "pinyin": "dǎng zhù",
+      "translation": "to obstruct; to block",
+      "hsk": ""
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "translation": "(completed action marker) / (modal particle indicating change of state, situation now)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "他们",
+      "pinyin": "tā men",
+      "translation": "they; them",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "路",
+      "pinyin": "lù",
+      "translation": "road / journey / route / line (bus etc) / sort; kind",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "不管",
+      "pinyin": "bù guǎn",
+      "translation": "regardless of / no matter",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "去",
+      "pinyin": "qù",
+      "translation": "to go, to go to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "哪儿",
+      "pinyin": "nǎ r",
+      "translation": "wherever; anywhere; somewhere",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "都",
+      "pinyin": "dōu",
+      "translation": "all; both; entirely",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "得",
+      "pinyin": "děi",
+      "translation": "to have to / to need to",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "翻",
+      "pinyin": "fān",
+      "translation": "to turn over / to flip over / to overturn / to rummage through / to translate / to decode / to double / to climb over or into / to cross",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "过",
+      "pinyin": "guò",
+      "translation": "to cross / to go over / to pass (time) / to celebrate (a holiday) / to live / to get along",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "这",
+      "pinyin": "zhè",
+      "translation": "this; these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "不",
+      "pinyin": "bù",
+      "translation": "no; not so",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "方便",
+      "pinyin": "fāng biàn",
+      "translation": "convenient; suitable",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "于是",
+      "pinyin": "yú shì",
+      "translation": "thereupon; as a result; consequently; thus; hence",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "决定",
+      "pinyin": "jué dìng",
+      "translation": "to decide; to determine; to make up one's mind",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "带领",
+      "pinyin": "dài lǐng",
+      "translation": "to guide / to lead",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "全",
+      "pinyin": "quán",
+      "translation": "all / whole / entire / every / complete",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "一起",
+      "pinyin": "yī qǐ",
+      "translation": "together; in company (with)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "把",
+      "pinyin": "bǎ",
+      "translation": "(used to put the object before the verb: 把[ba3] + {noun} + {verb})",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "搬",
+      "pinyin": "bān",
+      "translation": "to move / to move (sth relatively heavy or bulky) / to shift / to copy indiscriminately",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "走",
+      "pinyin": "zǒu",
+      "translation": "from / through / away",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "而",
+      "pinyin": "ér",
+      "translation": "but (not) / yet (not) / (indicates contrast)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "时候",
+      "pinyin": "shí hou",
+      "translation": "time / length of time / moment / period",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "已经",
+      "pinyin": "yǐ jīng",
+      "translation": "already",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "多",
+      "pinyin": "duō",
+      "translation": "(after a numeral) ... odd",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "岁",
+      "pinyin": "suì",
+      "translation": "classifier for years (of age)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "家人",
+      "pinyin": "jiā rén",
+      "translation": "family member",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "同意",
+      "pinyin": "tóng yì",
+      "translation": "to agree / to consent / to approve",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "他的",
+      "pinyin": "tā de",
+      "translation": "his; belonging to him",
+      "hsk": ""
+    },
+    {
+      "word": "但是",
+      "pinyin": "dàn shì",
+      "translation": "but; however",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "妻子",
+      "pinyin": "qī zi",
+      "translation": "wife",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "问",
+      "pinyin": "wèn",
+      "translation": "to ask; to inquire",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "你",
+      "pinyin": "nǐ",
+      "translation": "you",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "年纪",
+      "pinyin": "nián jì",
+      "translation": "age",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "那么",
+      "pinyin": "nà me",
+      "translation": "like that; in that way; to that extent",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "怎么",
+      "pinyin": "zěn me",
+      "translation": "how? / what? / why?",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "可能",
+      "pinyin": "kě néng",
+      "translation": "possible / probable",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "呢",
+      "pinyin": "ne",
+      "translation": "(sentence-final particle) used in questions to link back to prior discourse or context (\"what about...?\", \"and...?\")",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "再说",
+      "pinyin": "zài shuō",
+      "translation": "moreover / what's more / besides",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "土",
+      "pinyin": "tǔ",
+      "translation": "earth / dust / clay / crude opium",
+      "hsk": "HSK 4(6)"
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "translation": "and; together with",
+      "hsk": "HSK 1(7-9)"
+    },
+    {
+      "word": "石头",
+      "pinyin": "shí tou",
+      "translation": "stone",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "translation": "even (extreme or unexpected case)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "没",
+      "pinyin": "méi",
+      "translation": "(negative prefix for verbs) have not; not",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "地方",
+      "pinyin": "dì fang",
+      "translation": "place; location; area; space; territory / aspect; part",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "放",
+      "pinyin": "fàng",
+      "translation": "to put / to place",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "啊",
+      "pinyin": "a",
+      "translation": "modal particle ending sentence, showing affirmation, approval, or consent",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "真",
+      "pinyin": "zhēn",
+      "translation": "really / truly / indeed",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "是",
+      "pinyin": "shì",
+      "translation": "to be (followed by substantives only)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "好",
+      "pinyin": "hǎo",
+      "translation": "good / appropriate; proper",
+      "hsk": "HSK 1(2)(4)"
+    },
+    {
+      "word": "问题",
+      "pinyin": "wèn tí",
+      "translation": "question / problem / issue / topic",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "大家",
+      "pinyin": "dà jiā",
+      "translation": "everyone",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "商量",
+      "pinyin": "shāng liang",
+      "translation": "to consult / to talk over / to discuss",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "后",
+      "pinyin": "hòu",
+      "translation": "afterwards / after",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "这些",
+      "pinyin": "zhè xiē",
+      "translation": "these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "运",
+      "pinyin": "yùn",
+      "translation": "to move / to transport / to use / to apply",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "到",
+      "pinyin": "dào",
+      "translation": "to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "东边",
+      "pinyin": "dōng bian",
+      "translation": "east / east side / eastern part",
+      "hsk": ""
+    },
+    {
+      "word": "大海",
+      "pinyin": "dà hǎi",
+      "translation": "sea / ocean",
+      "hsk": ""
+    },
+    {
+      "word": "里",
+      "pinyin": "lǐ",
+      "translation": "lining / interior / inside",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "第",
+      "pinyin": "dì",
+      "translation": "(prefix indicating ordinal number)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "二",
+      "pinyin": "èr",
+      "translation": "two / 2",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "天",
+      "pinyin": "tiān",
+      "translation": "day",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "就",
+      "pinyin": "jiù",
+      "translation": "in that case; then",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "带",
+      "pinyin": "dài",
+      "translation": "to wear / to carry / to take along / to bear / to bring",
+      "hsk": "HSK 3(5)"
+    },
+    {
+      "word": "着",
+      "pinyin": "zhe",
+      "translation": "aspect particle indicating action in progress or ongoing state",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "开始",
+      "pinyin": "kāi shǐ",
+      "translation": "to begin / to start",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "挖",
+      "pinyin": "wā",
+      "translation": "to dig / to excavate / to scoop out",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "即使",
+      "pinyin": "jí shǐ",
+      "translation": "even if; even though",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "小",
+      "pinyin": "xiǎo",
+      "translation": "young",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "孩子",
+      "pinyin": "hái zi",
+      "translation": "child",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "帮忙",
+      "pinyin": "bāng máng",
+      "translation": "to help / to lend a hand / to do a favor / to do a good turn",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "从",
+      "pinyin": "cóng",
+      "translation": "from; through; via / (bound form) retainer; attendant / (bound form) assistant; auxiliary; subordinate / (bound form) related by common paternal grandfather or earlier ancestor",
+      "hsk": "HSK 2(4)"
+    },
+    {
+      "word": "海",
+      "pinyin": "hǎi",
+      "translation": "ocean / sea / great number of people or things",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "次",
+      "pinyin": "cì",
+      "translation": "classifier for enumerated events: time",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "需要",
+      "pinyin": "xū yào",
+      "translation": "to need; to want; to demand; to require",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "年",
+      "pinyin": "nián",
+      "translation": "year",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "时间",
+      "pinyin": "shí jiān",
+      "translation": "time",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "不停",
+      "pinyin": "bù tíng",
+      "translation": "incessant",
+      "hsk": ""
+    },
+    {
+      "word": "地",
+      "pinyin": "de",
+      "translation": "-ly / structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "工作",
+      "pinyin": "gōng zuò",
+      "translation": "to work / (of a machine) to operate",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "休息",
+      "pinyin": "xiū xi",
+      "translation": "to rest",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "聪明",
+      "pinyin": "cōng míng",
+      "translation": "intelligent; clever; bright / acute (of sight and hearing)",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "老人",
+      "pinyin": "lǎo rén",
+      "translation": "old man or woman / the elderly",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "觉得",
+      "pinyin": "jué de",
+      "translation": "to think that ...; to feel that ...",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "行为",
+      "pinyin": "xíng wéi",
+      "translation": "action; conduct; behavior; activity",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "太",
+      "pinyin": "tài",
+      "translation": "too (much) / very / extremely",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "可笑",
+      "pinyin": "kě xiào",
+      "translation": "funny / ridiculous",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "嘲笑",
+      "pinyin": "cháo xiào",
+      "translation": "to jeer at / to deride / to ridicule",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "说",
+      "pinyin": "shuō",
+      "translation": "to speak; to talk; to say",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "大山",
+      "pinyin": "Dà shān",
+      "translation": "Dashan, stage name of Canadian Mark Henry Rowswell (1965-), actor and well-known TV personality in PRC",
+      "hsk": ""
+    },
+    {
+      "word": "自己",
+      "pinyin": "zì jǐ",
+      "translation": "oneself; (attributive) one's own",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "死",
+      "pinyin": "sǐ",
+      "translation": "to die",
+      "hsk": "HSK 4(5)"
+    },
+    {
+      "word": "还",
+      "pinyin": "hái",
+      "translation": "in addition, also, else, even",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "儿子",
+      "pinyin": "ér zi",
+      "translation": "son",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "孙子",
+      "pinyin": "sūn zi",
+      "translation": "grandson / son's son",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "可以",
+      "pinyin": "kě yǐ",
+      "translation": "can / may / possible / able to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "永远",
+      "pinyin": "yǒng yuǎn",
+      "translation": "forever",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "下去",
+      "pinyin": "xià qù",
+      "translation": "to go on / to continue",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "当然",
+      "pinyin": "dāng rán",
+      "translation": "certainly / of course / without doubt",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "成功",
+      "pinyin": "chéng gōng",
+      "translation": "to succeed",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "后来",
+      "pinyin": "hòu lái",
+      "translation": "afterwards; later",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "天上",
+      "pinyin": "tiān shàng",
+      "translation": "the sky; the heavens",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "玉帝",
+      "pinyin": "yù dì",
+      "translation": "the Jade Emperor",
+      "hsk": ""
+    },
+    {
+      "word": "被",
+      "pinyin": "bèi",
+      "translation": "used to indicate passive voice (placed before the doer of the action like \"by\" in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "怕",
+      "pinyin": "pà",
+      "translation": "to be afraid / to fear / to dread / to be unable to endure",
+      "hsk": "HSK 3(4)"
+    },
+    {
+      "word": "困难",
+      "pinyin": "kùn nan",
+      "translation": "straitened circumstances / difficult situation",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "精神",
+      "pinyin": "jīng shén",
+      "translation": "spirit / mind / consciousness / thought / mental / psychological",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "感动",
+      "pinyin": "gǎn dòng",
+      "translation": "to move (sb) / to touch (sb emotionally)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "派",
+      "pinyin": "pài",
+      "translation": "to send (a person or resource); to dispatch; to allocate (a resource or task); to appoint (sb)",
+      "hsk": "HSK 5(7-9)"
+    },
+    {
+      "word": "神仙",
+      "pinyin": "shén xiān",
+      "translation": "Daoist immortal / supernatural entity / (in modern fiction) fairy, elf, leprechaun etc / fig. lighthearted person",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "移动",
+      "pinyin": "yí dòng",
+      "translation": "to move",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "别的",
+      "pinyin": "bié de",
+      "translation": "else / other",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "现在",
+      "pinyin": "xiàn zài",
+      "translation": "now; at present; currently",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "我们",
+      "pinyin": "wǒ men",
+      "translation": "we; us; ourselves; our",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "用",
+      "pinyin": "yòng",
+      "translation": "to use; to make use of; to employ / (coverb) with; using",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "愚公移山",
+      "pinyin": "yú gōng yí shān",
+      "translation": "the old man moves mountains (idiom); fig. where there's a will, there's a way",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "成语",
+      "pinyin": "chéng yǔ",
+      "translation": "Chinese set expression, typically of 4 characters, often alluding to a story or historical quotation; idiom; proverb; saying; adage",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "来",
+      "pinyin": "lái",
+      "translation": "(between two verbs) in order to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "形容",
+      "pinyin": "xíng róng",
+      "translation": "to describe",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "多么",
+      "pinyin": "duō me",
+      "translation": "how (wonderful etc) / what (a great idea etc) / however (difficult it may be etc) / (in interrogative sentences) how (much etc)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "只要",
+      "pinyin": "zhǐ yào",
+      "translation": "so long as; provided; if",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "毅力",
+      "pinyin": "yì lì",
+      "translation": "perseverance / willpower",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "坚持",
+      "pinyin": "jiān chí",
+      "translation": "to persevere with / to persist in / to insist on",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "最后",
+      "pinyin": "zuì hòu",
+      "translation": "finally; in the end",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "一定",
+      "pinyin": "yī dìng",
+      "translation": "surely; certainly; definitely",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "能",
+      "pinyin": "néng",
+      "translation": "can / to be able to / might possibly",
+      "hsk": "HSK 1"
+    }
+  ]
+}

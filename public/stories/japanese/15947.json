@@ -1,0 +1,421 @@
+{
+  "id": 15947,
+  "title": "Counting stars",
+  "japanese_title": "星を数える",
+  "level": "Beginner",
+  "hsk_tags": [
+    "HSK2"
+  ],
+  "slug": "counting-stars",
+  "audio_url": "/audio/japanese/15947_counting-stars.mp3",
+  "english_paragraphs": [
+    "That night, my sister kept looking at the sky.",
+    "My sister felt strange and asked, \"Sister, what are you doing?\"",
+    "My sister replied: \"There are many stars tonight. I am counting them.\"",
+    "My sister said, \"It's too dark at night. Why don't you count again tomorrow morning? Counting will be much easier during the day.\""
+  ],
+  "english_full": "That night, my sister kept looking at the sky.\n\nMy sister felt strange and asked, \"Sister, what are you doing?\"\n\nMy sister replied: \"There are many stars tonight. I am counting them.\"\n\nMy sister said, \"It's too dark at night. Why don't you count again tomorrow morning? Counting will be much easier during the day.\"",
+  "japanese_paragraphs": [
+    "その夜、姉はずっと空を見上げていました。",
+    "妹は不思議に思い、こう尋ねました。「お姉ちゃん、何をしているの？」",
+    "姉は答えました。「今夜は星がたくさんあるから、数えているの。」",
+    "妹は言いました。「夜は暗すぎるよ。明日の朝にまた数えたらどう？昼間の方が数えやすいよ。」"
+  ],
+  "reading_paragraphs": [
+    "そのよる、あねはずっとそらをみあげていました。",
+    "いもうとはふしぎにおもい、こうたずねました。「おねえちゃん、なにをしているの？」",
+    "あねはこたえました。「こんやはほしがたくさんあるから、かぞえているの。」",
+    "いもうとはいいました。「よるはくらすぎるよ。あしたのあさにまたかぞえたらどう？ひるまのほうがかぞえやすいよ。」"
+  ],
+  "vocabulary": [
+    {
+      "word": "その",
+      "reading": "その",
+      "definition": "that/the; part (as in \"part two\")",
+      "jlpt": "-"
+    },
+    {
+      "word": "夜",
+      "reading": "よる",
+      "definition": "night",
+      "jlpt": "N5"
+    },
+    {
+      "word": "姉",
+      "reading": "あね",
+      "definition": "older sister",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ずっと",
+      "reading": "ずっと",
+      "definition": "continuously in some state (for a long time, distance)/throughout/all along/the whole",
+      "jlpt": "-"
+    },
+    {
+      "word": "空",
+      "reading": "そら",
+      "definition": "sky",
+      "jlpt": "N5"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "見上げ",
+      "reading": "みあげ",
+      "definition": "to look up at/to raise one's eyes; to look up to/to admire/to respect (見上げる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "妹",
+      "reading": "いもうと",
+      "definition": "younger sister",
+      "jlpt": "N5"
+    },
+    {
+      "word": "不思議",
+      "reading": "ふしぎ",
+      "definition": "strange",
+      "jlpt": "N4"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "思い",
+      "reading": "おもい",
+      "definition": "to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do) (思う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こう",
+      "reading": "こう",
+      "definition": "in this way/thus/such; uh...",
+      "jlpt": "-"
+    },
+    {
+      "word": "尋ね",
+      "reading": "たずね",
+      "definition": "to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "お",
+      "reading": "お",
+      "definition": "cord/strap/thong; string (of a musical instrument, bow, etc.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "姉ちゃん",
+      "reading": "ねえちゃん",
+      "definition": "(one's) older sister/(one's) elder sister; girl",
+      "jlpt": "-"
+    },
+    {
+      "word": "何",
+      "reading": "なに",
+      "definition": "what; you-know-what/that thing",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "答え",
+      "reading": "こたえ",
+      "definition": "to answer/to reply (答える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "今夜",
+      "reading": "こんや",
+      "definition": "this evening/tonight",
+      "jlpt": "-"
+    },
+    {
+      "word": "星",
+      "reading": "ほし",
+      "definition": "star",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たくさん",
+      "reading": "たくさん",
+      "definition": "many",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    },
+    {
+      "word": "数え",
+      "reading": "かぞえ",
+      "definition": "to count/to enumerate (数える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "言い",
+      "reading": "いい",
+      "definition": "to say/to utter/to declare; to name/to call (言う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "暗",
+      "reading": "くら",
+      "definition": "dark/gloomy/murky; depressed/dispirited/down in the dumps/dark (mood) (暗い)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "すぎる",
+      "reading": "すぎる",
+      "definition": "to pass through/to pass by/to go beyond; to pass (of time)/to elapse",
+      "jlpt": "N5"
+    },
+    {
+      "word": "よ",
+      "reading": "よ",
+      "definition": "sentence-ending particle (emphasis / you know)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "明日",
+      "reading": "あした",
+      "definition": "tomorrow",
+      "jlpt": "N5"
+    },
+    {
+      "word": "朝",
+      "reading": "あさ",
+      "definition": "morning",
+      "jlpt": "N5"
+    },
+    {
+      "word": "また",
+      "reading": "また",
+      "definition": "crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)",
+      "jlpt": "-"
+    },
+    {
+      "word": "たら",
+      "reading": "たら",
+      "definition": "if / when (conditional)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "どう",
+      "reading": "どう",
+      "definition": "how/in what way/how about",
+      "jlpt": "-"
+    },
+    {
+      "word": "昼間",
+      "reading": "ひるま",
+      "definition": "daytime/during the day/time from sunrise until sunset/diurnal period",
+      "jlpt": "-"
+    },
+    {
+      "word": "方",
+      "reading": "ほう",
+      "definition": "direction/way; person/lady/gentleman",
+      "jlpt": "-"
+    },
+    {
+      "word": "やすい",
+      "reading": "やすい",
+      "definition": "cheap/inexpensive; calm/peaceful/quiet",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"night\" data-hsk=\"JLPT N5\"><span class=\"si\">夜</span><rt>よる</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あね\" data-defn=\"older sister\" data-hsk=\"JLPT N5\"><span class=\"si\">姉</span><rt>あね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ずっと\" data-defn=\"continuously in some state (for a long time, distance)/throughout/all along/the whole\" data-hsk=\"\"><span class=\"si\">ずっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そら\" data-defn=\"sky\" data-hsk=\"JLPT N5\"><span class=\"si\">空</span><rt>そら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みあげ\" data-defn=\"to look up at/to raise one&#x27;s eyes; to look up to/to admire/to respect (見上げる)\" data-hsk=\"JLPT N5\"><span class=\"si\">見上げ</span><rt>みあげ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふしぎ\" data-defn=\"strange\" data-hsk=\"JLPT N4\"><span class=\"si\">不思議</span><rt>ふしぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもい\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do) (思う)\" data-hsk=\"JLPT N5\"><span class=\"si\">思い</span><rt>おもい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こう\" data-defn=\"in this way/thus/such; uh...\" data-hsk=\"\"><span class=\"si\">こう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねえちゃん\" data-defn=\"(one&#x27;s) older sister/(one&#x27;s) elder sister; girl\" data-hsk=\"\"><span class=\"si\">姉ちゃん</span><rt>ねえちゃん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+    "<ruby class=\"mb-tooltip\" data-py=\"あね\" data-defn=\"older sister\" data-hsk=\"JLPT N5\"><span class=\"si\">姉</span><rt>あね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こんや\" data-defn=\"this evening/tonight\" data-hsk=\"\"><span class=\"si\">今夜</span><rt>こんや</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほし\" data-defn=\"star\" data-hsk=\"JLPT N5\"><span class=\"si\">星</span><rt>ほし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たくさん\" data-defn=\"many\" data-hsk=\"JLPT N5\"><span class=\"si\">たくさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かぞえ\" data-defn=\"to count/to enumerate (数える)\" data-hsk=\"JLPT N5\"><span class=\"si\">数え</span><rt>かぞえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+    "<ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"night\" data-hsk=\"JLPT N5\"><span class=\"si\">夜</span><rt>よる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くら\" data-defn=\"dark/gloomy/murky; depressed/dispirited/down in the dumps/dark (mood) (暗い)\" data-hsk=\"JLPT N5\"><span class=\"si\">暗</span><rt>くら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すぎる\" data-defn=\"to pass through/to pass by/to go beyond; to pass (of time)/to elapse\" data-hsk=\"JLPT N5\"><span class=\"si\">すぎる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"あした\" data-defn=\"tomorrow\" data-hsk=\"JLPT N5\"><span class=\"si\">明日</span><rt>あした</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あさ\" data-defn=\"morning\" data-hsk=\"JLPT N5\"><span class=\"si\">朝</span><rt>あさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"また\" data-defn=\"crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)\" data-hsk=\"\"><span class=\"si\">また</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かぞえ\" data-defn=\"to count/to enumerate (数える)\" data-hsk=\"JLPT N5\"><span class=\"si\">数え</span><rt>かぞえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たら\" data-defn=\"if / when (conditional)\" data-hsk=\"JLPT N5\"><span class=\"si\">たら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"ひるま\" data-defn=\"daytime/during the day/time from sunrise until sunset/diurnal period\" data-hsk=\"\"><span class=\"si\">昼間</span><rt>ひるま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かぞえ\" data-defn=\"to count/to enumerate (数える)\" data-hsk=\"JLPT N5\"><span class=\"si\">数え</span><rt>かぞえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やすい\" data-defn=\"cheap/inexpensive; calm/peaceful/quiet\" data-hsk=\"JLPT N5\"><span class=\"si\">やすい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>"
+  ],
+  "chunks": [
+    {
+      "id": "story_15947_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "その夜、姉はずっと空を見上げていました。",
+      "text_en": "That night, my sister kept looking at the sky.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"evening/night; dinner\" data-hsk=\"JLPT N5\"><span class=\"si\">夜</span><rt>よる</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あね\" data-defn=\"older sister/elder sister\" data-hsk=\"JLPT N5\"><span class=\"si\">姉</span><rt>あね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ずっと\" data-defn=\"continuously in some state (for a long time, distance)/throughout/all along/the whole\" data-hsk=\"\"><span class=\"si\">ずっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"そら\" data-defn=\"emptiness/vacuum/blank\" data-hsk=\"JLPT N5\"><span class=\"si\">空</span><rt>そら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みあげ\" data-defn=\"to look up at/to raise one&#x27;s eyes; to look up to/to admire/to respect (見上げる)\" data-hsk=\"JLPT N5\"><span class=\"si\">見上げ</span><rt>みあげ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 4.425,
+      "duration": 4.325
+    },
+    {
+      "id": "story_15947_p1_c0",
+      "chunk_index": 1,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "妹は不思議に思い、こう尋ねました。",
+      "text_en": "My sister felt strange and asked, \"Sister, what are you doing?\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふしぎ\" data-defn=\"wonderful/marvelous/strange/incredible/amazing/curious/miraculous/mysterious; strange\" data-hsk=\"\"><span class=\"si\">不思議</span><rt>ふしぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもい\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do) (思う)\" data-hsk=\"JLPT N5\"><span class=\"si\">思い</span><rt>おもい</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こう\" data-defn=\"in this way/thus/such; uh...\" data-hsk=\"\"><span class=\"si\">こう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たずね\" data-defn=\"to ask/to enquire/to inquire; to search/to look for/to look into/to investigate (尋ねる)\" data-hsk=\"JLPT N5\"><span class=\"si\">尋ね</span><rt>たずね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 4.375,
+      "end": 8.359,
+      "duration": 3.984
+    },
+    {
+      "id": "story_15947_p1_c1",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "「お姉ちゃん、何をしているの？」",
+      "text_en": "My sister felt strange and asked, \"Sister, what are you doing?\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"お\" data-defn=\"cord/strap/thong; string (of a musical instrument, bow, etc.)\" data-hsk=\"\"><span class=\"si\">お</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねえちゃん\" data-defn=\"(one&#x27;s) older sister/(one&#x27;s) elder sister; girl\" data-hsk=\"\"><span class=\"si\">姉ちゃん</span><rt>ねえちゃん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なに\" data-defn=\"what; you-know-what/that thing\" data-hsk=\"\"><span class=\"si\">何</span><rt>なに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 8.359,
+      "end": 11.419,
+      "duration": 3.06
+    },
+    {
+      "id": "story_15947_p2_c0",
+      "chunk_index": 3,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "姉は答えました。",
+      "text_en": "My sister replied: \"There are many stars tonight.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あね\" data-defn=\"older sister/elder sister\" data-hsk=\"JLPT N5\"><span class=\"si\">姉</span><rt>あね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 11.419,
+      "end": 13.659,
+      "duration": 2.24
+    },
+    {
+      "id": "story_15947_p2_c1",
+      "chunk_index": 4,
+      "paragraph_index": 2,
+      "sentence_index": 1,
+      "text": "「今夜は星がたくさんあるから、数えているの。」",
+      "text_en": "I am counting them.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こんや\" data-defn=\"this evening/tonight\" data-hsk=\"\"><span class=\"si\">今夜</span><rt>こんや</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほし\" data-defn=\"star (usu. not including the Sun)/planet (usu. not including Earth)/heavenly body; st\" data-hsk=\"\"><span class=\"si\">星</span><rt>ほし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たくさん\" data-defn=\"a lot/lots/plenty/many/a large number/much/a great deal/a good deal; enough/sufficien\" data-hsk=\"\"><span class=\"si\">たくさん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かぞえ\" data-defn=\"to count/to enumerate (数える)\" data-hsk=\"JLPT N5\"><span class=\"si\">数え</span><rt>かぞえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 13.659,
+      "end": 17.799,
+      "duration": 4.141
+    },
+    {
+      "id": "story_15947_p3_c0",
+      "chunk_index": 5,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "妹は言いました。",
+      "text_en": "My sister said, \"It's too dark at night.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"いもうと\" data-defn=\"younger sister\" data-hsk=\"JLPT N5\"><span class=\"si\">妹</span><rt>いもうと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 17.799,
+      "end": 20.143,
+      "duration": 2.344
+    },
+    {
+      "id": "story_15947_p3_c1",
+      "chunk_index": 6,
+      "paragraph_index": 3,
+      "sentence_index": 1,
+      "text": "「夜は暗すぎるよ。",
+      "text_en": "My sister said, \"It's too dark at night.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"evening/night; dinner\" data-hsk=\"JLPT N5\"><span class=\"si\">夜</span><rt>よる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くら\" data-defn=\"dark/gloomy/murky; depressed/dispirited/down in the dumps/dark (mood) (暗い)\" data-hsk=\"JLPT N5\"><span class=\"si\">暗</span><rt>くら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すぎる\" data-defn=\"to pass through/to pass by/to go beyond; to pass (of time)/to elapse\" data-hsk=\"JLPT N5\"><span class=\"si\">すぎる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。",
+      "start": 20.143,
+      "end": 22.5,
+      "duration": 2.357
+    },
+    {
+      "id": "story_15947_p3_c2",
+      "chunk_index": 7,
+      "paragraph_index": 3,
+      "sentence_index": 2,
+      "text": "明日の朝にまた数えたらどう？",
+      "text_en": "Why don't you count again tomorrow morning?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あした\" data-defn=\"tomorrow; near future\" data-hsk=\"\"><span class=\"si\">明日</span><rt>あした</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あさ\" data-defn=\"morning; breakfast\" data-hsk=\"JLPT N5\"><span class=\"si\">朝</span><rt>あさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"また\" data-defn=\"crotch/crutch/groin/thigh; fork (in a tree, road, river, etc.)/tines (of a fork)\" data-hsk=\"\"><span class=\"si\">また</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かぞえ\" data-defn=\"to count/to enumerate (数える)\" data-hsk=\"JLPT N5\"><span class=\"si\">数え</span><rt>かぞえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たら\" data-defn=\"if / when (conditional)\" data-hsk=\"JLPT N5\"><span class=\"si\">たら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby>？",
+      "start": 22.5,
+      "end": 25.716,
+      "duration": 3.216
+    },
+    {
+      "id": "story_15947_p3_c3",
+      "chunk_index": 8,
+      "paragraph_index": 3,
+      "sentence_index": 3,
+      "text": "昼間の方が数えやすいよ。」",
+      "text_en": "Counting will be much easier during the day.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ひるま\" data-defn=\"daytime/during the day/time from sunrise until sunset/diurnal period\" data-hsk=\"\"><span class=\"si\">昼間</span><rt>ひるま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かぞえ\" data-defn=\"to count/to enumerate (数える)\" data-hsk=\"JLPT N5\"><span class=\"si\">数え</span><rt>かぞえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"やすい\" data-defn=\"cheap/inexpensive; calm/peaceful/quiet\" data-hsk=\"JLPT N5\"><span class=\"si\">やすい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 25.716,
+      "end": 28.672,
+      "duration": 2.956
+    }
+  ],
+  "total_chunks": 9,
+  "has_chunk_audio": true,
+  "audio_duration": 28.672
+}

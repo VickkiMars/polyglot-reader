@@ -1,0 +1,487 @@
+{
+  "id": 4173,
+  "title": "Lend Money",
+  "japanese_title": "お金を貸さない",
+  "level": "Beginner",
+  "hsk_tags": [
+    "HSK2"
+  ],
+  "slug": "lend-money",
+  "audio_url": "/audio/japanese/4173_lend-money.mp3",
+  "english_paragraphs": [
+    "I won't lend a large sum of money to a friend. It's not because I don't want to help them, but because I believe our friendship is more valuable; friendship is priceless. I don't want my friend to avoid me because they can't repay the money. If they distance themselves from me because I won't lend them money, it might mean they value our friendship less than that money. So, I won't lend money to friends, but I would be willing to give them money as a gift, and it's okay if I can't get it back."
+  ],
+  "english_full": "I won't lend a large sum of money to a friend. It's not because I don't want to help them, but because I believe our friendship is more valuable; friendship is priceless. I don't want my friend to avoid me because they can't repay the money. If they distance themselves from me because I won't lend them money, it might mean they value our friendship less than that money. So, I won't lend money to friends, but I would be willing to give them money as a gift, and it's okay if I can't get it back.",
+  "japanese_paragraphs": [
+    "友達に大金を貸すことはありません。それは助けたくないからではなく、私たちの友情の方がもっと大切だと思うからです。友情はお金では買えないものです。友達が返せないお金のせいで私を避けるようになってほしくありません。もしお金を貸さないことで友達が距離を置くなら、それは彼が私たちの友情をお金よりも軽く見ているということかもしれません。だから、友達にはお金を貸さないけれど、プレゼントとしてお金をあげることはできます。返ってこなくても大丈夫です。"
+  ],
+  "reading_paragraphs": [
+    "ともだちにおおがねをかすことはありません。それはたすけたくないからではなく、わたしたちのゆうじょうのほうがもっとたいせつだとおもうからです。ゆうじょうはおかねではかえないものです。ともだちがかえせないおかねのせいでわたしをさけるようになってほしくありません。もしおかねをかさないことでともだちがきょりをおくなら、それはかれがわたしたちのゆうじょうをおかねよりもかるくみているということかもしれません。だから、ともだちにはおかねをかさないけれど、ぷれぜんととしておかねをあげることはできます。かえってこなくてもだいじょうぶです。"
+  ],
+  "vocabulary": [
+    {
+      "word": "友達",
+      "reading": "ともだち",
+      "definition": "friend",
+      "jlpt": "N5"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "大金",
+      "reading": "おおがね",
+      "definition": "large sum of money",
+      "jlpt": "N2"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "貸す",
+      "reading": "かす",
+      "definition": "to lend/to loan; to rent out/to hire out",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "それ",
+      "reading": "それ",
+      "definition": "that/it; then/that point (in time)/that time",
+      "jlpt": "-"
+    },
+    {
+      "word": "助け",
+      "reading": "たすけ",
+      "definition": "to save/to rescue; to help/to assist (助ける)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たく",
+      "reading": "たく",
+      "definition": "want to (verbal suffix of desire)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ない",
+      "reading": "ない",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なく",
+      "reading": "なく",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "私",
+      "reading": "わたし",
+      "definition": "I/me",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たち",
+      "reading": "たち",
+      "definition": "plural suffix (group, e.g. 私たち: we)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "友情",
+      "reading": "ゆうじょう",
+      "definition": "friendship",
+      "jlpt": "N3"
+    },
+    {
+      "word": "方",
+      "reading": "ほう",
+      "definition": "direction/way; person/lady/gentleman",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "もっと",
+      "reading": "もっと",
+      "definition": "(some) more/even more/longer/further",
+      "jlpt": "-"
+    },
+    {
+      "word": "大切",
+      "reading": "たいせつ",
+      "definition": "important",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だ",
+      "reading": "だ",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "思う",
+      "reading": "おもう",
+      "definition": "to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "お金",
+      "reading": "おかね",
+      "definition": "money",
+      "jlpt": "N5"
+    },
+    {
+      "word": "買え",
+      "reading": "かえ",
+      "definition": "かえ (word)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "もの",
+      "reading": "もの",
+      "definition": "thing / object / item",
+      "jlpt": "N5"
+    },
+    {
+      "word": "返せ",
+      "reading": "かえせ",
+      "definition": "かえせ (word)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "せい",
+      "reading": "せい",
+      "definition": "system/organization/organisation/imperial command/laws/regulation/control/government/",
+      "jlpt": "-"
+    },
+    {
+      "word": "避ける",
+      "reading": "さける",
+      "definition": "to avoid (physical contact with); to avoid (situation)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "よう",
+      "reading": "よう",
+      "definition": "like / in the manner of",
+      "jlpt": "N4"
+    },
+    {
+      "word": "なっ",
+      "reading": "なっ",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ほしく",
+      "reading": "ほしく",
+      "definition": "wanted/wished for/in need of/desired; I want (you) to (ほしい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "もし",
+      "reading": "もし",
+      "definition": "if/in case/supposing",
+      "jlpt": "-"
+    },
+    {
+      "word": "貸さ",
+      "reading": "かさ",
+      "definition": "to lend/to loan; to rent out/to hire out (貸す)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "距離",
+      "reading": "きょり",
+      "definition": "distance/range",
+      "jlpt": "-"
+    },
+    {
+      "word": "置く",
+      "reading": "おく",
+      "definition": "to put/to place; to leave (behind)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なら",
+      "reading": "なら",
+      "definition": "if / in case",
+      "jlpt": "N4"
+    },
+    {
+      "word": "彼",
+      "reading": "かれ",
+      "definition": "that/that thing; that person",
+      "jlpt": "-"
+    },
+    {
+      "word": "より",
+      "reading": "より",
+      "definition": "more than / comparison",
+      "jlpt": "N4"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "軽く",
+      "reading": "かるく",
+      "definition": "light (i.e. not heavy)/feeling light (i.e. offering little resistance, moving easily) (軽い)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "見",
+      "reading": "み",
+      "definition": "to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec (見る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "という",
+      "reading": "という",
+      "definition": "called/named/that says/that; as many as/as much as",
+      "jlpt": "-"
+    },
+    {
+      "word": "かも",
+      "reading": "かも",
+      "definition": "duck; easy mark/sucker/sitting duck",
+      "jlpt": "-"
+    },
+    {
+      "word": "しれ",
+      "reading": "しれ",
+      "definition": "to become known/to come to light/to be discovered; to be known/to be understood (しれる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だから",
+      "reading": "だから",
+      "definition": "so/therefore/accordingly/consequently/on those grounds/that is why/for that reason; l",
+      "jlpt": "-"
+    },
+    {
+      "word": "けれど",
+      "reading": "けれど",
+      "definition": "but/however/although",
+      "jlpt": "-"
+    },
+    {
+      "word": "プレゼント",
+      "reading": "ぷれぜんと",
+      "definition": "gift",
+      "jlpt": "N5"
+    },
+    {
+      "word": "として",
+      "reading": "として",
+      "definition": "as (i.e. in the role of)/for (i.e. from the viewpoint of); apart from... (used to cha",
+      "jlpt": "-"
+    },
+    {
+      "word": "あげる",
+      "reading": "あげる",
+      "definition": "to raise/to elevate; to do up (one's hair)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "でき",
+      "reading": "でき",
+      "definition": "to be out of/to have no more at hand (できる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "返っ",
+      "reading": "かえっ",
+      "definition": "to return/to come back/to go back; to turn over (返る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こ",
+      "reading": "こ",
+      "definition": "to reel/to wind/to spin (thread); to turn (pages)/to flip through (a book)/to leaf th (くる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "大丈夫",
+      "reading": "だいじょうぶ",
+      "definition": "it's okay",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおがね\" data-defn=\"large sum of money\" data-hsk=\"JLPT N2\"><span class=\"si\">大金</span><rt>おおがね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かす\" data-defn=\"to lend/to loan; to rent out/to hire out\" data-hsk=\"JLPT N5\"><span class=\"si\">貸す</span><rt>かす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たすけ\" data-defn=\"to save/to rescue; to help/to assist (助ける)\" data-hsk=\"JLPT N5\"><span class=\"si\">助け</span><rt>たすけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たく\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なく\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なく</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゆうじょう\" data-defn=\"friendship\" data-hsk=\"JLPT N3\"><span class=\"si\">友情</span><rt>ゆうじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっと\" data-defn=\"(some) more/even more/longer/further\" data-hsk=\"\"><span class=\"si\">もっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいせつ\" data-defn=\"important\" data-hsk=\"JLPT N5\"><span class=\"si\">大切</span><rt>たいせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもう\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do)\" data-hsk=\"JLPT N5\"><span class=\"si\">思う</span><rt>おもう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"ゆうじょう\" data-defn=\"friendship\" data-hsk=\"JLPT N3\"><span class=\"si\">友情</span><rt>ゆうじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえ\" data-defn=\"かえ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">買え</span><rt>かえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえせ\" data-defn=\"かえせ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">返せ</span><rt>かえせ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せい\" data-defn=\"system/organization/organisation/imperial command/laws/regulation/control/government/\" data-hsk=\"\"><span class=\"si\">せい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さける\" data-defn=\"to avoid (physical contact with); to avoid (situation)\" data-hsk=\"JLPT N5\"><span class=\"si\">避ける</span><rt>さける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほしく\" data-defn=\"wanted/wished for/in need of/desired; I want (you) to (ほしい)\" data-hsk=\"JLPT N5\"><span class=\"si\">ほしく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"もし\" data-defn=\"if/in case/supposing\" data-hsk=\"\"><span class=\"si\">もし</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かさ\" data-defn=\"to lend/to loan; to rent out/to hire out (貸す)\" data-hsk=\"JLPT N5\"><span class=\"si\">貸さ</span><rt>かさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょり\" data-defn=\"distance/range\" data-hsk=\"\"><span class=\"si\">距離</span><rt>きょり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おく\" data-defn=\"to put/to place; to leave (behind)\" data-hsk=\"JLPT N5\"><span class=\"si\">置く</span><rt>おく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なら\" data-defn=\"if / in case\" data-hsk=\"JLPT N4\"><span class=\"si\">なら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゆうじょう\" data-defn=\"friendship\" data-hsk=\"JLPT N3\"><span class=\"si\">友情</span><rt>ゆうじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かるく\" data-defn=\"light (i.e. not heavy)/feeling light (i.e. offering little resistance, moving easily) (軽い)\" data-hsk=\"JLPT N5\"><span class=\"si\">軽く</span><rt>かるく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"み\" data-defn=\"to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec (見る)\" data-hsk=\"JLPT N5\"><span class=\"si\">見</span><rt>み</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"という\" data-defn=\"called/named/that says/that; as many as/as much as\" data-hsk=\"\"><span class=\"si\">という</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かも\" data-defn=\"duck; easy mark/sucker/sitting duck\" data-hsk=\"\"><span class=\"si\">かも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しれ\" data-defn=\"to become known/to come to light/to be discovered; to be known/to be understood (しれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">しれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"だから\" data-defn=\"so/therefore/accordingly/consequently/on those grounds/that is why/for that reason; l\" data-hsk=\"\"><span class=\"si\">だから</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かさ\" data-defn=\"to lend/to loan; to rent out/to hire out (貸す)\" data-hsk=\"JLPT N5\"><span class=\"si\">貸さ</span><rt>かさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けれど\" data-defn=\"but/however/although\" data-hsk=\"\"><span class=\"si\">けれど</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ぷれぜんと\" data-defn=\"gift\" data-hsk=\"JLPT N5\"><span class=\"si\">プレゼント</span><rt>ぷれぜんと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"として\" data-defn=\"as (i.e. in the role of)/for (i.e. from the viewpoint of); apart from... (used to cha\" data-hsk=\"\"><span class=\"si\">として</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あげる\" data-defn=\"to raise/to elevate; to do up (one&#x27;s hair)\" data-hsk=\"JLPT N5\"><span class=\"si\">あげる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"かえっ\" data-defn=\"to return/to come back/to go back; to turn over (返る)\" data-hsk=\"JLPT N5\"><span class=\"si\">返っ</span><rt>かえっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こ\" data-defn=\"to reel/to wind/to spin (thread); to turn (pages)/to flip through (a book)/to leaf th (くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">こ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なく\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だいじょうぶ\" data-defn=\"it&#x27;s okay\" data-hsk=\"JLPT N5\"><span class=\"si\">大丈夫</span><rt>だいじょうぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_4173_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "友達に大金を貸すことはありません。",
+      "text_en": "I won't lend a large sum of money to a friend.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend/companion\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいきん\" data-defn=\"large amount of money/great cost\" data-hsk=\"\"><span class=\"si\">大金</span><rt>たいきん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かす\" data-defn=\"to lend/to loan; to rent out/to hire out\" data-hsk=\"JLPT N5\"><span class=\"si\">貸す</span><rt>かす</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 3.722,
+      "duration": 3.622
+    },
+    {
+      "id": "story_4173_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "それは助けたくないからではなく、私たちの友情の方がもっと大切だと思うからです。",
+      "text_en": "I won't lend a large sum of money to a friend.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たすけ\" data-defn=\"to save/to rescue; to help/to assist (助ける)\" data-hsk=\"JLPT N5\"><span class=\"si\">助け</span><rt>たすけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たく\" data-defn=\"want to (verbal suffix of desire)\" data-hsk=\"JLPT N5\"><span class=\"si\">たく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なく\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なく</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゆうじょう\" data-defn=\"friendship/fellowship/camaraderie\" data-hsk=\"\"><span class=\"si\">友情</span><rt>ゆうじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっと\" data-defn=\"(some) more/even more/longer/further\" data-hsk=\"\"><span class=\"si\">もっと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいせつ\" data-defn=\"important/necessary/indispensable; beloved/precious/dear/cherished/valuable\" data-hsk=\"\"><span class=\"si\">大切</span><rt>たいせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもう\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do)\" data-hsk=\"JLPT N5\"><span class=\"si\">思う</span><rt>おもう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 3.672,
+      "end": 11.172,
+      "duration": 7.5
+    },
+    {
+      "id": "story_4173_p0_c2",
+      "chunk_index": 2,
+      "paragraph_index": 0,
+      "sentence_index": 2,
+      "text": "友情はお金では買えないものです。",
+      "text_en": "It's not because I don't want to help them, but because I believe our friendship is more valuable; friendship is priceless.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ゆうじょう\" data-defn=\"friendship/fellowship/camaraderie\" data-hsk=\"\"><span class=\"si\">友情</span><rt>ゆうじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえ\" data-defn=\"かえ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">買え</span><rt>かえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 11.172,
+      "end": 14.727,
+      "duration": 3.555
+    },
+    {
+      "id": "story_4173_p0_c3",
+      "chunk_index": 3,
+      "paragraph_index": 0,
+      "sentence_index": 3,
+      "text": "友達が返せないお金のせいで私を避けるようになってほしくありません。",
+      "text_en": "I don't want my friend to avoid me because they can't repay the money.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend/companion\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえせ\" data-defn=\"かえせ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">返せ</span><rt>かえせ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せい\" data-defn=\"system/organization/organisation/imperial command/laws/regulation/control/government/\" data-hsk=\"\"><span class=\"si\">せい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さける\" data-defn=\"to avoid (physical contact with); to avoid (situation)\" data-hsk=\"JLPT N5\"><span class=\"si\">避ける</span><rt>さける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほしく\" data-defn=\"wanted/wished for/in need of/desired; I want (you) to (ほしい)\" data-hsk=\"JLPT N5\"><span class=\"si\">ほしく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 14.727,
+      "end": 20.599,
+      "duration": 5.872
+    },
+    {
+      "id": "story_4173_p0_c4",
+      "chunk_index": 4,
+      "paragraph_index": 0,
+      "sentence_index": 4,
+      "text": "もしお金を貸さないことで友達が距離を置くなら、それは彼が私たちの友情をお金よりも軽く見ているということかもしれません。",
+      "text_en": "I don't want my friend to avoid me because they can't repay the money.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"もし\" data-defn=\"if/in case/supposing\" data-hsk=\"\"><span class=\"si\">もし</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かさ\" data-defn=\"to lend/to loan; to rent out/to hire out (貸す)\" data-hsk=\"JLPT N5\"><span class=\"si\">貸さ</span><rt>かさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend/companion\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょり\" data-defn=\"distance/range\" data-hsk=\"\"><span class=\"si\">距離</span><rt>きょり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おく\" data-defn=\"to put/to place; to leave (behind)\" data-hsk=\"JLPT N5\"><span class=\"si\">置く</span><rt>おく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なら\" data-defn=\"if / in case\" data-hsk=\"JLPT N4\"><span class=\"si\">なら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それ\" data-defn=\"that/it; then/that point (in time)/that time\" data-hsk=\"\"><span class=\"si\">それ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かれ\" data-defn=\"that/that thing; that person\" data-hsk=\"\"><span class=\"si\">彼</span><rt>かれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わたし\" data-defn=\"I/me\" data-hsk=\"JLPT N5\"><span class=\"si\">私</span><rt>わたし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゆうじょう\" data-defn=\"friendship/fellowship/camaraderie\" data-hsk=\"\"><span class=\"si\">友情</span><rt>ゆうじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かるく\" data-defn=\"light (i.e. not heavy)/feeling light (i.e. offering little resistance, moving easily) (軽い)\" data-hsk=\"JLPT N5\"><span class=\"si\">軽く</span><rt>かるく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"み\" data-defn=\"to see/to look/to watch/to view/to observe; to examine/to look over/to assess/to chec (見る)\" data-hsk=\"JLPT N5\"><span class=\"si\">見</span><rt>み</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"という\" data-defn=\"called/named/that says/that; as many as/as much as\" data-hsk=\"\"><span class=\"si\">という</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かも\" data-defn=\"duck; easy mark/sucker/sitting duck\" data-hsk=\"\"><span class=\"si\">かも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しれ\" data-defn=\"to become known/to come to light/to be discovered; to be known/to be understood (しれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">しれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 20.599,
+      "end": 31.12,
+      "duration": 10.521
+    },
+    {
+      "id": "story_4173_p0_c5",
+      "chunk_index": 5,
+      "paragraph_index": 0,
+      "sentence_index": 5,
+      "text": "だから、友達にはお金を貸さないけれど、プレゼントとしてお金をあげることはできます。",
+      "text_en": "If they distance themselves from me because I won't lend them money, it might mean they value our friendship less than that money.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"だから\" data-defn=\"so/therefore/accordingly/consequently/on those grounds/that is why/for that reason; l\" data-hsk=\"\"><span class=\"si\">だから</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ともだち\" data-defn=\"friend/companion\" data-hsk=\"JLPT N5\"><span class=\"si\">友達</span><rt>ともだち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かさ\" data-defn=\"to lend/to loan; to rent out/to hire out (貸す)\" data-hsk=\"JLPT N5\"><span class=\"si\">貸さ</span><rt>かさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けれど\" data-defn=\"but/however/although\" data-hsk=\"\"><span class=\"si\">けれど</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ぷれぜんと\" data-defn=\"present/gift; to give a present or gift\" data-hsk=\"\"><span class=\"si\">プレゼント</span><rt>ぷれぜんと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"として\" data-defn=\"as (i.e. in the role of)/for (i.e. from the viewpoint of); apart from... (used to cha\" data-hsk=\"\"><span class=\"si\">として</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おかね\" data-defn=\"money\" data-hsk=\"JLPT N5\"><span class=\"si\">お金</span><rt>おかね</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あげる\" data-defn=\"to raise/to elevate; to do up (one&#x27;s hair)\" data-hsk=\"JLPT N5\"><span class=\"si\">あげる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でき\" data-defn=\"to be out of/to have no more at hand (できる)\" data-hsk=\"JLPT N5\"><span class=\"si\">でき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 31.12,
+      "end": 38.685,
+      "duration": 7.565
+    },
+    {
+      "id": "story_4173_p0_c6",
+      "chunk_index": 6,
+      "paragraph_index": 0,
+      "sentence_index": 6,
+      "text": "返ってこなくても大丈夫です。",
+      "text_en": "So, I won't lend money to friends, but I would be willing to give them money as a gift, and it's okay if I can't get it back.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かえっ\" data-defn=\"to return/to come back/to go back; to turn over (返る)\" data-hsk=\"JLPT N5\"><span class=\"si\">返っ</span><rt>かえっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こ\" data-defn=\"to reel/to wind/to spin (thread); to turn (pages)/to flip through (a book)/to leaf th (くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">こ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なく\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なく</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だいじょうぶ\" data-defn=\"safe/secure/sound/problem-free/without fear/all right/alright/OK/okay; certainly/sure\" data-hsk=\"\"><span class=\"si\">大丈夫</span><rt>だいじょうぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 38.685,
+      "end": 41.719,
+      "duration": 3.034
+    }
+  ],
+  "total_chunks": 7,
+  "has_chunk_audio": true,
+  "audio_duration": 41.719
+}

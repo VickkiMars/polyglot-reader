@@ -1,0 +1,923 @@
+{
+  "id": 15011,
+  "title": "Say goodbye to shyness",
+  "slug": "say-goodbye-to-shyness-2",
+  "url": "/story/say-goodbye-to-shyness-2",
+  "date": "2023-02-18T15:53:00",
+  "level": "Intermediate",
+  "categories": [
+    "Intermediate"
+  ],
+  "tags": [
+    "Lifestyle",
+    "HSK4"
+  ],
+  "hsk_tags": [
+    "HSK4"
+  ],
+  "audio_url": "/audio/mandarin/15011_say-goodbye-to-shyness-2.mp3",
+  "original_audio_url": "https://traffic.libsyn.com/secure/learnchinese/4140.mp3",
+  "simplified_paragraphs": [
+    "你是一个害羞的人吗？什么情况下你会害羞呢？",
+    "害羞的人肯定不会在任何时候都害羞。比如，和亲密的家人、朋友在一起时，你肯定会感觉很放松。害羞是因为有不安全感，只有你知道了让自己感到不安全的原因，才能采取行动，改变自己。",
+    "比如，你在演讲时、做工作报告时会紧张，会感到害羞。那你就需要花更多的时间去做准备，提升自己的信心，提高自己的报告技能。据说那些优秀的专家们都会花一万个小时去训练他们的技能。",
+    "还有一些人太关注自己的短处，而忽略了自己的长处。你擅长做什么？有过什么成就？什么事情让你感到骄傲？想想这些，不要只看到自己做得不好的地方。",
+    "容易感到害羞，还有一个原因，那就是你太在乎别人的看法了。但有意思的是，大部分人根本没有时间注意你做了什么，或者没有做什么。别人的看法并不那么重要。",
+    "你认识谁外向、自信吗？不管是名人还是朋友，如果你知道这样的人，那就把他们当做你的榜样吧！一旦你害羞了，就问问自己，如果这个人在这种情况下会怎么做？然后向这个人学习。很快，你也会变得越来越外向和自信。多观察别人怎么做，对你也有很多好处。",
+    "现在你知道该怎么告别害羞了吗？"
+  ],
+  "traditional_paragraphs": [
+    "你是一個害羞的人嗎？什麼情況下你會害羞呢？",
+    "害羞的人肯定不會在任何時候都害羞。比如，和親密的家人、朋友在一起時，你肯定會感覺很放鬆。害羞是因為有不安全感，只有你知道了讓自己感到不安全的原因，才能採取行動，改變自己。",
+    "比如，你在演講時、做工作報告時會緊張，會感到害羞。那你就需要花更多的時間去做準備，提升自己的信心，提高自己的報告技能。據說那些優秀的專家們都會花一萬個小時去訓練他們的技能。",
+    "還有一些人太關注自己的短處，而忽略了自己的長處。你擅長做什麼？有過什麼成就？什麼事情讓你感到驕傲？想想這些，不要只看到自己做得不好的地方。",
+    "容易感到害羞，還有一個原因，那就是你太在乎別人的看法了。但有意思的是，大部分人根本沒有時間注意你做了什麼，或者沒有做什麼。別人的看法並不那麼重要。",
+    "你認識誰外向、自信嗎？不管是名人還是朋友，如果你知道這樣的人，那就把他們當做你的榜樣吧！一旦你害羞了，就問問自己，如果這個人在這種情況下會怎麼做？然後向這個人學習。很快，你也會變得越來越外向和自信。多觀察別人怎麼做，對你也有很多好處。",
+    "現在你知道該怎麼告別害羞了嗎？"
+  ],
+  "pinyin_paragraphs": [
+    "nǐ shì yī gè hài xiū de rén ma？ shén me qíng kuàng xià nǐ huì hài xiū ne？",
+    "hài xiū de rén kěn dìng bù huì zài rèn hé shí hou dōu hài xiū。 bǐ rú， hé qīn mì de jiā rén、 péng you zài yī qǐ shí， nǐ kěn dìng huì gǎn jué hěn fàng sōng。 hài xiū shì yīn wèi yǒu bù ān quán gǎn， zhǐ yǒu nǐ zhī dào le ràng zì jǐ gǎn dào bù ān quán de yuán yīn， cái néng cǎi qǔ xíng dòng， gǎi biàn zì jǐ。",
+    "bǐ rú， nǐ zài yǎn jiǎng shí、 zuò gōng zuò bào gào shí huì jǐn zhāng， huì gǎn dào hài xiū。 nà nǐ jiù xū yào huā gèng duō de shí jiān qù zuò zhǔn bèi， tí shēng zì jǐ de xìn xīn， tí gāo zì jǐ de bào gào jì néng。 jù shuō nà xiē yōu xiù de zhuān jiā men dōu huì huā yī wàn gè xiǎo shí qù xùn liàn tā men de jì néng。",
+    "hái yǒu yī xiē rén tài guān zhù zì jǐ de duǎn chù， ér hū lüè le zì jǐ de cháng chù。 nǐ shàn cháng zuò shén me？ yǒu guo shén me chéng jiù？ shén me shì qing ràng nǐ gǎn dào jiāo ào？ xiǎng xiǎng zhè xiē， bù yào zhǐ kàn dào zì jǐ zuò de bù hǎo de dì fang。",
+    "róng yì gǎn dào hài xiū， hái yǒu yī gè yuán yīn， nà jiù shì nǐ tài zài hu bié rén de kàn fǎ le。 dàn yǒu yì si de shì， dà bù fen rén gēn běn méi yǒu shí jiān zhù yì nǐ zuò le shén me， huò zhě méi yǒu zuò shén me。 bié rén de kàn fǎ bìng bù nà me zhòng yào。",
+    "nǐ rèn shi shéi wài xiàng、 zì xìn ma？ bù guǎn shì míng rén hái shi péng you， rú guǒ nǐ zhī dào zhè yàng de rén， nà jiù bǎ tā men dàng zuò nǐ de bǎng yàng ba！ yī dàn nǐ hài xiū le， jiù wèn wèn zì jǐ， rú guǒ zhè gè rén zài zhè zhǒng qíng kuàng xià huì zěn me zuò？ rán hòu xiàng zhè gè rén xué xí。 hěn kuài， nǐ yě huì biàn de yuè lái yuè wài xiàng hé zì xìn。 duō guān chá bié rén zěn me zuò， duì nǐ yě yǒu hěn duō hǎo chù。",
+    "xiàn zài nǐ zhī dào gāi zěn me gào bié hài xiū le ma？"
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hài xiū\" data-defn=\"shy / embarrassed / bashful\" data-hsk=\"HSK 4\"><span class=\"si\">害羞</span><span class=\"tr\">害羞</span><rt>hài xiū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"what?\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qíng kuàng\" data-defn=\"circumstances; state of affairs; situation\" data-hsk=\"HSK 4\"><span class=\"si\">情况</span><span class=\"tr\">情況</span><rt>qíng kuàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xià\" data-defn=\"down / downwards / below\" data-hsk=\"HSK 1\"><span class=\"si\">下</span><span class=\"tr\">下</span><rt>xià</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hài xiū\" data-defn=\"shy / embarrassed / bashful\" data-hsk=\"HSK 4\"><span class=\"si\">害羞</span><span class=\"tr\">害羞</span><rt>hài xiū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ne\" data-defn=\"(sentence-final particle) used in questions to link back to prior discourse or context (&quot;what about...?&quot;, &quot;and...?&quot;)\" data-hsk=\"HSK 1\"><span class=\"si\">呢</span><span class=\"tr\">呢</span><rt>ne</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"hài xiū\" data-defn=\"shy / embarrassed / bashful\" data-hsk=\"HSK 4\"><span class=\"si\">害羞</span><span class=\"tr\">害羞</span><rt>hài xiū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kěn dìng\" data-defn=\"assuredly; definitely\" data-hsk=\"HSK 4\"><span class=\"si\">肯定</span><span class=\"tr\">肯定</span><rt>kěn dìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù huì\" data-defn=\"will not\" data-hsk=\"\"><span class=\"si\">不会</span><span class=\"tr\">不會</span><rt>bù huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rèn hé\" data-defn=\"any; whatever; whichever\" data-hsk=\"HSK 4\"><span class=\"si\">任何</span><span class=\"tr\">任何</span><rt>rèn hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí hou\" data-defn=\"time / length of time / moment / period\" data-hsk=\"HSK 1\"><span class=\"si\">时候</span><span class=\"tr\">時候</span><rt>shí hou</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hài xiū\" data-defn=\"shy / embarrassed / bashful\" data-hsk=\"HSK 4\"><span class=\"si\">害羞</span><span class=\"tr\">害羞</span><rt>hài xiū</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"bǐ rú\" data-defn=\"for example; for instance; such as\" data-hsk=\"HSK 3\"><span class=\"si\">比如</span><span class=\"tr\">比如</span><rt>bǐ rú</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qīn mì\" data-defn=\"intimate / close\" data-hsk=\"HSK 6\"><span class=\"si\">亲密</span><span class=\"tr\">親密</span><rt>qīn mì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiā rén\" data-defn=\"family member\" data-hsk=\"HSK 1\"><span class=\"si\">家人</span><span class=\"tr\">家人</span><rt>jiā rén</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"péng you\" data-defn=\"friend\" data-hsk=\"HSK 1\"><span class=\"si\">朋友</span><span class=\"tr\">朋友</span><rt>péng you</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī qǐ\" data-defn=\"together; in company (with)\" data-hsk=\"HSK 2\"><span class=\"si\">一起</span><span class=\"tr\">一起</span><rt>yī qǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí\" data-defn=\"when\" data-hsk=\"HSK 2(6)\"><span class=\"si\">时</span><span class=\"tr\">時</span><rt>shí</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kěn dìng\" data-defn=\"assuredly; definitely\" data-hsk=\"HSK 4\"><span class=\"si\">肯定</span><span class=\"tr\">肯定</span><rt>kěn dìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn jué\" data-defn=\"to feel; to perceive\" data-hsk=\"HSK 4\"><span class=\"si\">感觉</span><span class=\"tr\">感覺</span><rt>gǎn jué</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fàng sōng\" data-defn=\"to relax; to slacken; to loosen\" data-hsk=\"HSK 4\"><span class=\"si\">放松</span><span class=\"tr\">放鬆</span><rt>fàng sōng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"hài xiū\" data-defn=\"shy / embarrassed / bashful\" data-hsk=\"HSK 4\"><span class=\"si\">害羞</span><span class=\"tr\">害羞</span><rt>hài xiū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yīn wèi\" data-defn=\"because; owing to; on account of\" data-hsk=\"HSK 2\"><span class=\"si\">因为</span><span class=\"tr\">因為</span><rt>yīn wèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ān quán\" data-defn=\"safety; security\" data-hsk=\"HSK 3\"><span class=\"si\">安全</span><span class=\"tr\">安全</span><rt>ān quán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn\" data-defn=\"(suffix) sense of ~\" data-hsk=\"HSK 4\"><span class=\"si\">感</span><span class=\"tr\">感</span><rt>gǎn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhǐ yǒu\" data-defn=\"(只有……才……) it is only if ... (that one can ...) / it is only (someone) who ...\" data-hsk=\"HSK 3\"><span class=\"si\">只有</span><span class=\"tr\">只有</span><rt>zhǐ yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhī dào\" data-defn=\"to know; to become aware of\" data-hsk=\"HSK 1\"><span class=\"si\">知道</span><span class=\"tr\">知道</span><rt>zhī dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ràng\" data-defn=\"to permit / to let sb do sth / to have sb do sth / to make sb (feel sad etc)\" data-hsk=\"HSK 2(4)\"><span class=\"si\">让</span><span class=\"tr\">讓</span><rt>ràng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì jǐ\" data-defn=\"oneself; (attributive) one&#x27;s own\" data-hsk=\"HSK 2\"><span class=\"si\">自己</span><span class=\"tr\">自己</span><rt>zì jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn dào\" data-defn=\"to feel; to sense; to perceive\" data-hsk=\"HSK 3\"><span class=\"si\">感到</span><span class=\"tr\">感到</span><rt>gǎn dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ān quán\" data-defn=\"safe; secure\" data-hsk=\"HSK 3\"><span class=\"si\">安全</span><span class=\"tr\">安全</span><rt>ān quán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yuán yīn\" data-defn=\"cause / origin / root cause / reason\" data-hsk=\"HSK 4\"><span class=\"si\">原因</span><span class=\"tr\">原因</span><rt>yuán yīn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"cái\" data-defn=\"then and only then\" data-hsk=\"HSK 3(5)\"><span class=\"si\">才</span><span class=\"tr\">才</span><rt>cái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"néng\" data-defn=\"can / to be able to / might possibly\" data-hsk=\"HSK 1\"><span class=\"si\">能</span><span class=\"tr\">能</span><rt>néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cǎi qǔ\" data-defn=\"to adopt or carry out / to take\" data-hsk=\"HSK 5\"><span class=\"si\">采取</span><span class=\"tr\">採取</span><rt>cǎi qǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xíng dòng\" data-defn=\"operation / action\" data-hsk=\"HSK 5\"><span class=\"si\">行动</span><span class=\"tr\">行動</span><rt>xíng dòng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"gǎi biàn\" data-defn=\"to change / to alter / to transform\" data-hsk=\"HSK 4\"><span class=\"si\">改变</span><span class=\"tr\">改變</span><rt>gǎi biàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì jǐ\" data-defn=\"oneself; (attributive) one&#x27;s own\" data-hsk=\"HSK 2\"><span class=\"si\">自己</span><span class=\"tr\">自己</span><rt>zì jǐ</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"bǐ rú\" data-defn=\"for example; for instance; such as\" data-hsk=\"HSK 3\"><span class=\"si\">比如</span><span class=\"tr\">比如</span><rt>bǐ rú</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(used before a verb to indicate an action in progress)\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǎn jiǎng\" data-defn=\"to give a lecture; to make a speech\" data-hsk=\"HSK 5\"><span class=\"si\">演讲</span><span class=\"tr\">演講</span><rt>yǎn jiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí\" data-defn=\"when\" data-hsk=\"HSK 2(6)\"><span class=\"si\">时</span><span class=\"tr\">時</span><rt>shí</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to do; to engage in; to hold (a party etc)\" data-hsk=\"HSK 1\"><span class=\"si\">做</span><span class=\"tr\">做</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gōng zuò\" data-defn=\"job / work / task\" data-hsk=\"HSK 1\"><span class=\"si\">工作</span><span class=\"tr\">工作</span><rt>gōng zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bào gào\" data-defn=\"report / speech / talk / lecture\" data-hsk=\"HSK 5\"><span class=\"si\">报告</span><span class=\"tr\">報告</span><rt>bào gào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí\" data-defn=\"when\" data-hsk=\"HSK 2(6)\"><span class=\"si\">时</span><span class=\"tr\">時</span><rt>shí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jǐn zhāng\" data-defn=\"nervous / keyed up / intense / tense / strained\" data-hsk=\"HSK 4\"><span class=\"si\">紧张</span><span class=\"tr\">緊張</span><rt>jǐn zhāng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn dào\" data-defn=\"to feel; to sense; to perceive\" data-hsk=\"HSK 3\"><span class=\"si\">感到</span><span class=\"tr\">感到</span><rt>gǎn dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hài xiū\" data-defn=\"shy / embarrassed / bashful\" data-hsk=\"HSK 4\"><span class=\"si\">害羞</span><span class=\"tr\">害羞</span><rt>hài xiū</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"then (in that case)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"in that case; then\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xū yào\" data-defn=\"to need; to want; to demand; to require\" data-hsk=\"HSK 3\"><span class=\"si\">需要</span><span class=\"tr\">需要</span><rt>xū yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huā\" data-defn=\"to spend (money, time)\" data-hsk=\"HSK 2(6)\"><span class=\"si\">花</span><span class=\"tr\">花</span><rt>huā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gèng duō\" data-defn=\"more; greater in amount, degree, or number\" data-hsk=\"\"><span class=\"si\">更多</span><span class=\"tr\">更多</span><rt>gèng duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí jiān\" data-defn=\"time\" data-hsk=\"HSK 1\"><span class=\"si\">时间</span><span class=\"tr\">時間</span><rt>shí jiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qù\" data-defn=\"(after a verb of motion) movement away from the speaker; (after certain verbs) detachment or separation\" data-hsk=\"HSK 1\"><span class=\"si\">去</span><span class=\"tr\">去</span><rt>qù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to do; to engage in; to hold (a party etc)\" data-hsk=\"HSK 1\"><span class=\"si\">做</span><span class=\"tr\">做</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǔn bèi\" data-defn=\"preparation\" data-hsk=\"HSK 2\"><span class=\"si\">准备</span><span class=\"tr\">準備</span><rt>zhǔn bèi</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"tí shēng\" data-defn=\"(fig.) to elevate; to raise; to improve\" data-hsk=\"HSK 5\"><span class=\"si\">提升</span><span class=\"tr\">提升</span><rt>tí shēng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì jǐ\" data-defn=\"oneself; (attributive) one&#x27;s own\" data-hsk=\"HSK 2\"><span class=\"si\">自己</span><span class=\"tr\">自己</span><rt>zì jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xìn xīn\" data-defn=\"confidence / faith (in sb or sth)\" data-hsk=\"HSK 4\"><span class=\"si\">信心</span><span class=\"tr\">信心</span><rt>xìn xīn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"tí gāo\" data-defn=\"to raise / to increase / to improve\" data-hsk=\"HSK 3\"><span class=\"si\">提高</span><span class=\"tr\">提高</span><rt>tí gāo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì jǐ\" data-defn=\"oneself; (attributive) one&#x27;s own\" data-hsk=\"HSK 2\"><span class=\"si\">自己</span><span class=\"tr\">自己</span><rt>zì jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bào gào\" data-defn=\"report / speech / talk / lecture\" data-hsk=\"HSK 5\"><span class=\"si\">报告</span><span class=\"tr\">報告</span><rt>bào gào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jì néng\" data-defn=\"technical ability / skill\" data-hsk=\"HSK 5\"><span class=\"si\">技能</span><span class=\"tr\">技能</span><rt>jì néng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"jù shuō\" data-defn=\"it is said that; reportedly\" data-hsk=\"HSK 5\"><span class=\"si\">据说</span><span class=\"tr\">據說</span><rt>jù shuō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nà xiē\" data-defn=\"those\" data-hsk=\"HSK 1\"><span class=\"si\">那些</span><span class=\"tr\">那些</span><rt>nà xiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yōu xiù\" data-defn=\"outstanding; excellent\" data-hsk=\"HSK 4\"><span class=\"si\">优秀</span><span class=\"tr\">優秀</span><rt>yōu xiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhuān jiā\" data-defn=\"expert; specialist\" data-hsk=\"HSK 5\"><span class=\"si\">专家</span><span class=\"tr\">專家</span><rt>zhuān jiā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"men\" data-defn=\"plural marker for pronouns, and nouns referring to individuals\" data-hsk=\"HSK 1\"><span class=\"si\">们</span><span class=\"tr\">們</span><rt>men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huā\" data-defn=\"to spend (money, time)\" data-hsk=\"HSK 2(6)\"><span class=\"si\">花</span><span class=\"tr\">花</span><rt>huā</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī wàn\" data-defn=\"ten thousand; 10,000\" data-hsk=\"\"><span class=\"si\">一万</span><span class=\"tr\">一萬</span><rt>yī wàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎo shí\" data-defn=\"hour\" data-hsk=\"HSK 1\"><span class=\"si\">小时</span><span class=\"tr\">小時</span><rt>xiǎo shí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qù\" data-defn=\"to go, to go to\" data-hsk=\"HSK 1\"><span class=\"si\">去</span><span class=\"tr\">去</span><rt>qù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xùn liàn\" data-defn=\"to train / to drill\" data-hsk=\"HSK 5\"><span class=\"si\">训练</span><span class=\"tr\">訓練</span><rt>xùn liàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tā men\" data-defn=\"they; them\" data-hsk=\"HSK 1\"><span class=\"si\">他们</span><span class=\"tr\">他們</span><rt>tā men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jì néng\" data-defn=\"technical ability / skill\" data-hsk=\"HSK 5\"><span class=\"si\">技能</span><span class=\"tr\">技能</span><rt>jì néng</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"hái yǒu\" data-defn=\"in addition\" data-hsk=\"\"><span class=\"si\">还有</span><span class=\"tr\">還有</span><rt>hái yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī xiē\" data-defn=\"some; a few; a little; (following an adjective) slightly ...er\" data-hsk=\"HSK 1\"><span class=\"si\">一些</span><span class=\"tr\">一些</span><rt>yī xiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tài\" data-defn=\"too (much) / very / extremely\" data-hsk=\"HSK 1\"><span class=\"si\">太</span><span class=\"tr\">太</span><rt>tài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guān zhù\" data-defn=\"to pay attention to; to follow sth closely; to follow (on social media)\" data-hsk=\"HSK 3\"><span class=\"si\">关注</span><span class=\"tr\">關注</span><rt>guān zhù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì jǐ\" data-defn=\"oneself; (attributive) one&#x27;s own\" data-hsk=\"HSK 2\"><span class=\"si\">自己</span><span class=\"tr\">自己</span><rt>zì jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duǎn chù\" data-defn=\"shortcoming / defect / fault / one&#x27;s weak points\" data-hsk=\"HSK 5\"><span class=\"si\">短处</span><span class=\"tr\">短處</span><rt>duǎn chù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"ér\" data-defn=\"but (not) / yet (not) / (indicates contrast)\" data-hsk=\"HSK 4\"><span class=\"si\">而</span><span class=\"tr\">而</span><rt>ér</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hū lüè\" data-defn=\"to neglect; to overlook; to ignore\" data-hsk=\"HSK 6\"><span class=\"si\">忽略</span><span class=\"tr\">忽略</span><rt>hū lüè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì jǐ\" data-defn=\"oneself; (attributive) one&#x27;s own\" data-hsk=\"HSK 2\"><span class=\"si\">自己</span><span class=\"tr\">自己</span><rt>zì jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cháng chù\" data-defn=\"good aspects / strong points\" data-hsk=\"HSK 5\"><span class=\"si\">长处</span><span class=\"tr\">長處</span><rt>cháng chù</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shàn cháng\" data-defn=\"to be good at; to be expert in\" data-hsk=\"HSK 5\"><span class=\"si\">擅长</span><span class=\"tr\">擅長</span><rt>shàn cháng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to do; to engage in; to hold (a party etc)\" data-hsk=\"HSK 1\"><span class=\"si\">做</span><span class=\"tr\">做</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"what?\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guo\" data-defn=\"(experienced action marker)\" data-hsk=\"HSK 2\"><span class=\"si\">过</span><span class=\"tr\">過</span><rt>guo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"what?\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng jiù\" data-defn=\"accomplishment / success / achievement\" data-hsk=\"HSK 5\"><span class=\"si\">成就</span><span class=\"tr\">成就</span><rt>chéng jiù</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"what?\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì qing\" data-defn=\"affair; matter; thing; business\" data-hsk=\"HSK 2\"><span class=\"si\">事情</span><span class=\"tr\">事情</span><rt>shì qing</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ràng\" data-defn=\"to permit / to let sb do sth / to have sb do sth / to make sb (feel sad etc)\" data-hsk=\"HSK 2(4)\"><span class=\"si\">让</span><span class=\"tr\">讓</span><rt>ràng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn dào\" data-defn=\"to feel; to sense; to perceive\" data-hsk=\"HSK 3\"><span class=\"si\">感到</span><span class=\"tr\">感到</span><rt>gǎn dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiāo ào\" data-defn=\"conceited / proud of sth\" data-hsk=\"HSK 4\"><span class=\"si\">骄傲</span><span class=\"tr\">驕傲</span><rt>jiāo ào</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"xiǎng\" data-defn=\"to think (about) / to think of; to devise / to think (that); to believe (that)\" data-hsk=\"HSK 1\"><span class=\"si\">想</span><span class=\"tr\">想</span><rt>xiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎng\" data-defn=\"to think (about) / to think of; to devise / to think (that); to believe (that)\" data-hsk=\"HSK 1\"><span class=\"si\">想</span><span class=\"tr\">想</span><rt>xiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè xiē\" data-defn=\"these\" data-hsk=\"HSK 1\"><span class=\"si\">这些</span><span class=\"tr\">這些</span><rt>zhè xiē</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bù yào\" data-defn=\"don&#x27;t!; must not\" data-hsk=\"HSK 1\"><span class=\"si\">不要</span><span class=\"tr\">不要</span><rt>bù yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǐ\" data-defn=\"only; merely; just\" data-hsk=\"HSK 3\"><span class=\"si\">只</span><span class=\"tr\">只</span><rt>zhǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn\" data-defn=\"to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for\" data-hsk=\"HSK 1\"><span class=\"si\">看</span><span class=\"tr\">看</span><rt>kàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì jǐ\" data-defn=\"oneself; (attributive) one&#x27;s own\" data-hsk=\"HSK 2\"><span class=\"si\">自己</span><span class=\"tr\">自己</span><rt>zì jǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to do; to engage in; to hold (a party etc)\" data-hsk=\"HSK 1\"><span class=\"si\">做</span><span class=\"tr\">做</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc\" data-hsk=\"HSK 2\"><span class=\"si\">得</span><span class=\"tr\">得</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hǎo\" data-defn=\"good / appropriate; proper\" data-hsk=\"HSK 1(2)(4)\"><span class=\"si\">好</span><span class=\"tr\">好</span><rt>hǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì fang\" data-defn=\"place; location; area; space; territory / aspect; part\" data-hsk=\"HSK 3\"><span class=\"si\">地方</span><span class=\"tr\">地方</span><rt>dì fang</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"róng yì\" data-defn=\"likely; liable to; apt to\" data-hsk=\"HSK 3\"><span class=\"si\">容易</span><span class=\"tr\">容易</span><rt>róng yì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǎn dào\" data-defn=\"to feel; to sense; to perceive\" data-hsk=\"HSK 3\"><span class=\"si\">感到</span><span class=\"tr\">感到</span><rt>gǎn dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hài xiū\" data-defn=\"shy / embarrassed / bashful\" data-hsk=\"HSK 4\"><span class=\"si\">害羞</span><span class=\"tr\">害羞</span><rt>hài xiū</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"hái yǒu\" data-defn=\"in addition\" data-hsk=\"\"><span class=\"si\">还有</span><span class=\"tr\">還有</span><rt>hái yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yuán yīn\" data-defn=\"cause / origin / root cause / reason\" data-hsk=\"HSK 4\"><span class=\"si\">原因</span><span class=\"tr\">原因</span><rt>yuán yīn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"(specifier) that; the; those / (pronoun) that (referring to persons, things or situations)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"merely; nothing else but; simply; just; precisely; exactly\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tài\" data-defn=\"too (much) / very / extremely\" data-hsk=\"HSK 1\"><span class=\"si\">太</span><span class=\"tr\">太</span><rt>tài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài hu\" data-defn=\"to rest with; to lie in; to be due to (a certain attribute) / (often used in the negative) to care about\" data-hsk=\"HSK 5\"><span class=\"si\">在乎</span><span class=\"tr\">在乎</span><rt>zài hu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bié rén\" data-defn=\"other people; others; other person\" data-hsk=\"HSK 3\"><span class=\"si\">别人</span><span class=\"tr\">別人</span><rt>bié rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn fǎ\" data-defn=\"way of looking at a thing / view / opinion\" data-hsk=\"HSK 4\"><span class=\"si\">看法</span><span class=\"tr\">看法</span><rt>kàn fǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"dàn\" data-defn=\"but; yet; however; still\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">但</span><span class=\"tr\">但</span><rt>dàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu yì si\" data-defn=\"interesting / meaningful / enjoyable / fun\" data-hsk=\"HSK 2\"><span class=\"si\">有意思</span><span class=\"tr\">有意思</span><rt>yǒu yì si</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù fen\" data-defn=\"part; portion; piece\" data-hsk=\"HSK 4\"><span class=\"si\">部分</span><span class=\"tr\">部分</span><rt>bù fen</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gēn běn\" data-defn=\"simply / absolutely (not) / (not) at all\" data-hsk=\"HSK 5\"><span class=\"si\">根本</span><span class=\"tr\">根本</span><rt>gēn běn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi yǒu\" data-defn=\"to not have\" data-hsk=\"HSK 1\"><span class=\"si\">没有</span><span class=\"tr\">沒有</span><rt>méi yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí jiān\" data-defn=\"time\" data-hsk=\"HSK 1\"><span class=\"si\">时间</span><span class=\"tr\">時間</span><rt>shí jiān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhù yì\" data-defn=\"to take note of; to pay attention to\" data-hsk=\"HSK 3\"><span class=\"si\">注意</span><span class=\"tr\">注意</span><rt>zhù yì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to do; to engage in; to hold (a party etc)\" data-hsk=\"HSK 1\"><span class=\"si\">做</span><span class=\"tr\">做</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"what?\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"huò zhě\" data-defn=\"possibly; maybe; perhaps\" data-hsk=\"HSK 3\"><span class=\"si\">或者</span><span class=\"tr\">或者</span><rt>huò zhě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"méi yǒu\" data-defn=\"haven&#x27;t / hasn&#x27;t\" data-hsk=\"HSK 1\"><span class=\"si\">没有</span><span class=\"tr\">沒有</span><rt>méi yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to do; to engage in; to hold (a party etc)\" data-hsk=\"HSK 1\"><span class=\"si\">做</span><span class=\"tr\">做</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shén me\" data-defn=\"something; anything\" data-hsk=\"HSK 1\"><span class=\"si\">什么</span><span class=\"tr\">什麼</span><rt>shén me</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"bié rén\" data-defn=\"other people; others; other person\" data-hsk=\"HSK 3\"><span class=\"si\">别人</span><span class=\"tr\">別人</span><rt>bié rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kàn fǎ\" data-defn=\"way of looking at a thing / view / opinion\" data-hsk=\"HSK 4\"><span class=\"si\">看法</span><span class=\"tr\">看法</span><rt>kàn fǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bìng\" data-defn=\"(not) at all\" data-hsk=\"HSK 4\"><span class=\"si\">并</span><span class=\"tr\">並</span><rt>bìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nà me\" data-defn=\"like that; in that way; to that extent\" data-hsk=\"HSK 2\"><span class=\"si\">那么</span><span class=\"tr\">那麼</span><rt>nà me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhòng yào\" data-defn=\"important; significant; major\" data-hsk=\"HSK 3\"><span class=\"si\">重要</span><span class=\"tr\">重要</span><rt>zhòng yào</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rèn shi\" data-defn=\"to know / to recognize / to be familiar with / to get acquainted with sb\" data-hsk=\"HSK 1\"><span class=\"si\">认识</span><span class=\"tr\">認識</span><rt>rèn shi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shéi\" data-defn=\"who\" data-hsk=\"HSK 1\"><span class=\"si\">谁</span><span class=\"tr\">誰</span><rt>shéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wài xiàng\" data-defn=\"extroverted (personality) / (economics etc) export-oriented\" data-hsk=\"HSK 7-9\"><span class=\"si\">外向</span><span class=\"tr\">外向</span><rt>wài xiàng</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"zì xìn\" data-defn=\"to have confidence in oneself\" data-hsk=\"HSK 4\"><span class=\"si\">自信</span><span class=\"tr\">自信</span><rt>zì xìn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"bù guǎn\" data-defn=\"regardless of / no matter\" data-hsk=\"HSK 4\"><span class=\"si\">不管</span><span class=\"tr\">不管</span><rt>bù guǎn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"míng rén\" data-defn=\"personage / celebrity\" data-hsk=\"HSK 3\"><span class=\"si\">名人</span><span class=\"tr\">名人</span><rt>míng rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái shi\" data-defn=\"or\" data-hsk=\"HSK 2\"><span class=\"si\">还是</span><span class=\"tr\">還是</span><rt>hái shi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"péng you\" data-defn=\"friend\" data-hsk=\"HSK 1\"><span class=\"si\">朋友</span><span class=\"tr\">朋友</span><rt>péng you</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"rú guǒ\" data-defn=\"if; in case; in the event that\" data-hsk=\"HSK 3\"><span class=\"si\">如果</span><span class=\"tr\">如果</span><rt>rú guǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhī dào\" data-defn=\"to know; to become aware of\" data-hsk=\"HSK 1\"><span class=\"si\">知道</span><span class=\"tr\">知道</span><rt>zhī dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè yàng\" data-defn=\"(before a noun) this kind of; such\" data-hsk=\"HSK 2\"><span class=\"si\">这样</span><span class=\"tr\">這樣</span><rt>zhè yàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nà\" data-defn=\"then (in that case)\" data-hsk=\"HSK 1(2)\"><span class=\"si\">那</span><span class=\"tr\">那</span><rt>nà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"in that case; then\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎ\" data-defn=\"(used to put the object before the verb: 把[ba3] + {noun} + {verb})\" data-hsk=\"HSK 3\"><span class=\"si\">把</span><span class=\"tr\">把</span><rt>bǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tā men\" data-defn=\"they; them\" data-hsk=\"HSK 1\"><span class=\"si\">他们</span><span class=\"tr\">他們</span><rt>tā men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dàng\" data-defn=\"to replace / to regard as / to think / to pawn / (coll.) to fail (a student)\" data-hsk=\"HSK 5\"><span class=\"si\">当</span><span class=\"tr\">當</span><rt>dàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"(of a person) to be (an intermediary, a good student etc); to become (husband and wife, friends etc)\" data-hsk=\"HSK 1\"><span class=\"si\">做</span><span class=\"tr\">做</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎng yàng\" data-defn=\"model; example (for people to follow); (in reference to a person) role model\" data-hsk=\"HSK 6\"><span class=\"si\">榜样</span><span class=\"tr\">榜樣</span><rt>bǎng yàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ba\" data-defn=\"(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.\" data-hsk=\"HSK 1\"><span class=\"si\">吧</span><span class=\"tr\">吧</span><rt>ba</rt></ruby>！<ruby class=\"mb-tooltip\" data-py=\"yī dàn\" data-defn=\"in case (sth happens) / if / once (sth happens, then...) / when / in a short time\" data-hsk=\"HSK 5\"><span class=\"si\">一旦</span><span class=\"tr\">一旦</span><rt>yī dàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hài xiū\" data-defn=\"shy / embarrassed / bashful\" data-hsk=\"HSK 4\"><span class=\"si\">害羞</span><span class=\"tr\">害羞</span><rt>hài xiū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"merely; nothing else but; simply; just; precisely; exactly\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèn\" data-defn=\"to ask; to inquire\" data-hsk=\"HSK 1\"><span class=\"si\">问</span><span class=\"tr\">問</span><rt>wèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèn\" data-defn=\"to ask; to inquire\" data-hsk=\"HSK 1\"><span class=\"si\">问</span><span class=\"tr\">問</span><rt>wèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì jǐ\" data-defn=\"oneself; (attributive) one&#x27;s own\" data-hsk=\"HSK 2\"><span class=\"si\">自己</span><span class=\"tr\">自己</span><rt>zì jǐ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"rú guǒ\" data-defn=\"if; in case; in the event that\" data-hsk=\"HSK 3\"><span class=\"si\">如果</span><span class=\"tr\">如果</span><rt>rú guǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǒng\" data-defn=\"classifier for types, kinds, sorts\" data-hsk=\"HSK 3\"><span class=\"si\">种</span><span class=\"tr\">種</span><rt>zhǒng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qíng kuàng\" data-defn=\"circumstances; state of affairs; situation\" data-hsk=\"HSK 4\"><span class=\"si\">情况</span><span class=\"tr\">情況</span><rt>qíng kuàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xià\" data-defn=\"down / downwards / below\" data-hsk=\"HSK 1\"><span class=\"si\">下</span><span class=\"tr\">下</span><rt>xià</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zěn me\" data-defn=\"how? / what? / why?\" data-hsk=\"HSK 1\"><span class=\"si\">怎么</span><span class=\"tr\">怎麼</span><rt>zěn me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to do; to engage in; to hold (a party etc)\" data-hsk=\"HSK 1\"><span class=\"si\">做</span><span class=\"tr\">做</span><rt>zuò</rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"rán hòu\" data-defn=\"then; after that; afterwards\" data-hsk=\"HSK 3\"><span class=\"si\">然后</span><span class=\"tr\">然後</span><rt>rán hòu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiàng\" data-defn=\"towards / shortly before / formerly / always / all along\" data-hsk=\"HSK 3\"><span class=\"si\">向</span><span class=\"tr\">向</span><rt>xiàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rén\" data-defn=\"person; people\" data-hsk=\"HSK 1\"><span class=\"si\">人</span><span class=\"tr\">人</span><rt>rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xué xí\" data-defn=\"to learn / to study\" data-hsk=\"HSK 1\"><span class=\"si\">学习</span><span class=\"tr\">學習</span><rt>xué xí</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kuài\" data-defn=\"rapid / quick\" data-hsk=\"HSK 2\"><span class=\"si\">快</span><span class=\"tr\">快</span><rt>kuài</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"also; too; as well; (not ...) either\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"biàn de\" data-defn=\"to become\" data-hsk=\"\"><span class=\"si\">变得</span><span class=\"tr\">變得</span><rt>biàn de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yuè lái yuè\" data-defn=\"more and more\" data-hsk=\"\"><span class=\"si\">越来越</span><span class=\"tr\">越來越</span><rt>yuè lái yuè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wài xiàng\" data-defn=\"extroverted (personality) / (economics etc) export-oriented\" data-hsk=\"HSK 7-9\"><span class=\"si\">外向</span><span class=\"tr\">外向</span><rt>wài xiàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zì xìn\" data-defn=\"to have confidence in oneself\" data-hsk=\"HSK 4\"><span class=\"si\">自信</span><span class=\"tr\">自信</span><rt>zì xìn</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"duō\" data-defn=\"many; much; more; a lot of\" data-hsk=\"HSK 1(2)\"><span class=\"si\">多</span><span class=\"tr\">多</span><rt>duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guān chá\" data-defn=\"to observe; to watch; to survey\" data-hsk=\"HSK 5\"><span class=\"si\">观察</span><span class=\"tr\">觀察</span><rt>guān chá</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bié rén\" data-defn=\"other people; others; other person\" data-hsk=\"HSK 3\"><span class=\"si\">别人</span><span class=\"tr\">別人</span><rt>bié rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zěn me\" data-defn=\"how? / what? / why?\" data-hsk=\"HSK 1\"><span class=\"si\">怎么</span><span class=\"tr\">怎麼</span><rt>zěn me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to do; to engage in; to hold (a party etc)\" data-hsk=\"HSK 1\"><span class=\"si\">做</span><span class=\"tr\">做</span><rt>zuò</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"duì\" data-defn=\"towards; at; for / concerning; regarding\" data-hsk=\"HSK 1(4)\"><span class=\"si\">对</span><span class=\"tr\">對</span><rt>duì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yě\" data-defn=\"also; too; as well; (not ...) either\" data-hsk=\"HSK 1\"><span class=\"si\">也</span><span class=\"tr\">也</span><rt>yě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hěn duō\" data-defn=\"many; a lot of\" data-hsk=\"\"><span class=\"si\">很多</span><span class=\"tr\">很多</span><rt>hěn duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hǎo chù\" data-defn=\"benefit; advantage; merit / gain; profit\" data-hsk=\"HSK 4\"><span class=\"si\">好处</span><span class=\"tr\">好處</span><rt>hǎo chù</rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"xiàn zài\" data-defn=\"now; at present; currently\" data-hsk=\"HSK 1\"><span class=\"si\">现在</span><span class=\"tr\">現在</span><rt>xiàn zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhī dào\" data-defn=\"to know; to become aware of\" data-hsk=\"HSK 1\"><span class=\"si\">知道</span><span class=\"tr\">知道</span><rt>zhī dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gāi\" data-defn=\"should / ought to / probably / must be\" data-hsk=\"HSK 3(6)\"><span class=\"si\">该</span><span class=\"tr\">該</span><rt>gāi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zěn me\" data-defn=\"how? / what? / why?\" data-hsk=\"HSK 1\"><span class=\"si\">怎么</span><span class=\"tr\">怎麼</span><rt>zěn me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gào bié\" data-defn=\"to leave; to part from / to bid farewell to; to say goodbye to\" data-hsk=\"HSK 5\"><span class=\"si\">告别</span><span class=\"tr\">告別</span><rt>gào bié</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hài xiū\" data-defn=\"shy / embarrassed / bashful\" data-hsk=\"HSK 4\"><span class=\"si\">害羞</span><span class=\"tr\">害羞</span><rt>hài xiū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ma\" data-defn=\"(question particle for &quot;yes-no&quot; questions)\" data-hsk=\"HSK 1\"><span class=\"si\">吗</span><span class=\"tr\">嗎</span><rt>ma</rt></ruby>？"
+  ],
+  "english_paragraphs": [
+    "Are you a shy person? In what situations do you feel shy?",
+    "Shy people certainly don't feel shy all the time. For example, when you're with close family or friends, you likely feel relaxed. Shyness often stems from insecurity, and only by understanding what makes you feel insecure can you take action to change yourself.",
+    "For instance, you might feel nervous and shy when giving a speech or making a work presentation. In that case, you need to spend more time preparing, building your confidence, and improving your presentation skills. It’s said that top experts spend ten thousand hours honing their skills.",
+    "Some people focus too much on their shortcomings and overlook their strengths. What are you good at? What achievements have you made? What makes you feel proud? Think about these things and don’t just focus on what you think you’re not doing well.",
+    "Another reason for feeling shy is that you care too much about what others think. Interestingly, most people are too busy to notice what you do or don’t do. Others' opinions aren't that important.",
+    "Do you know anyone who is outgoing and confident? Whether they are a celebrity or a friend, if you know such a person, consider them as your role model! When you feel shy, ask yourself how that person would handle the situation. Then, learn from them. Soon, you’ll find yourself becoming more outgoing and confident. Observing how others behave can be very beneficial for you.",
+    "Now, do you know how to say goodbye to shyness?"
+  ],
+  "simplified_full": "你是一个害羞的人吗？什么情况下你会害羞呢？\n\n害羞的人肯定不会在任何时候都害羞。比如，和亲密的家人、朋友在一起时，你肯定会感觉很放松。害羞是因为有不安全感，只有你知道了让自己感到不安全的原因，才能采取行动，改变自己。\n\n比如，你在演讲时、做工作报告时会紧张，会感到害羞。那你就需要花更多的时间去做准备，提升自己的信心，提高自己的报告技能。据说那些优秀的专家们都会花一万个小时去训练他们的技能。\n\n还有一些人太关注自己的短处，而忽略了自己的长处。你擅长做什么？有过什么成就？什么事情让你感到骄傲？想想这些，不要只看到自己做得不好的地方。\n\n容易感到害羞，还有一个原因，那就是你太在乎别人的看法了。但有意思的是，大部分人根本没有时间注意你做了什么，或者没有做什么。别人的看法并不那么重要。\n\n你认识谁外向、自信吗？不管是名人还是朋友，如果你知道这样的人，那就把他们当做你的榜样吧！一旦你害羞了，就问问自己，如果这个人在这种情况下会怎么做？然后向这个人学习。很快，你也会变得越来越外向和自信。多观察别人怎么做，对你也有很多好处。\n\n现在你知道该怎么告别害羞了吗？",
+  "traditional_full": "你是一個害羞的人嗎？什麼情況下你會害羞呢？\n\n害羞的人肯定不會在任何時候都害羞。比如，和親密的家人、朋友在一起時，你肯定會感覺很放鬆。害羞是因為有不安全感，只有你知道了讓自己感到不安全的原因，才能採取行動，改變自己。\n\n比如，你在演講時、做工作報告時會緊張，會感到害羞。那你就需要花更多的時間去做準備，提升自己的信心，提高自己的報告技能。據說那些優秀的專家們都會花一萬個小時去訓練他們的技能。\n\n還有一些人太關注自己的短處，而忽略了自己的長處。你擅長做什麼？有過什麼成就？什麼事情讓你感到驕傲？想想這些，不要只看到自己做得不好的地方。\n\n容易感到害羞，還有一個原因，那就是你太在乎別人的看法了。但有意思的是，大部分人根本沒有時間注意你做了什麼，或者沒有做什麼。別人的看法並不那麼重要。\n\n你認識誰外向、自信嗎？不管是名人還是朋友，如果你知道這樣的人，那就把他們當做你的榜樣吧！一旦你害羞了，就問問自己，如果這個人在這種情況下會怎麼做？然後向這個人學習。很快，你也會變得越來越外向和自信。多觀察別人怎麼做，對你也有很多好處。\n\n現在你知道該怎麼告別害羞了嗎？",
+  "pinyin_full": "nǐ shì yī gè hài xiū de rén ma？ shén me qíng kuàng xià nǐ huì hài xiū ne？\n\nhài xiū de rén kěn dìng bù huì zài rèn hé shí hou dōu hài xiū。 bǐ rú， hé qīn mì de jiā rén、 péng you zài yī qǐ shí， nǐ kěn dìng huì gǎn jué hěn fàng sōng。 hài xiū shì yīn wèi yǒu bù ān quán gǎn， zhǐ yǒu nǐ zhī dào le ràng zì jǐ gǎn dào bù ān quán de yuán yīn， cái néng cǎi qǔ xíng dòng， gǎi biàn zì jǐ。\n\nbǐ rú， nǐ zài yǎn jiǎng shí、 zuò gōng zuò bào gào shí huì jǐn zhāng， huì gǎn dào hài xiū。 nà nǐ jiù xū yào huā gèng duō de shí jiān qù zuò zhǔn bèi， tí shēng zì jǐ de xìn xīn， tí gāo zì jǐ de bào gào jì néng。 jù shuō nà xiē yōu xiù de zhuān jiā men dōu huì huā yī wàn gè xiǎo shí qù xùn liàn tā men de jì néng。\n\nhái yǒu yī xiē rén tài guān zhù zì jǐ de duǎn chù， ér hū lüè le zì jǐ de cháng chù。 nǐ shàn cháng zuò shén me？ yǒu guo shén me chéng jiù？ shén me shì qing ràng nǐ gǎn dào jiāo ào？ xiǎng xiǎng zhè xiē， bù yào zhǐ kàn dào zì jǐ zuò de bù hǎo de dì fang。\n\nróng yì gǎn dào hài xiū， hái yǒu yī gè yuán yīn， nà jiù shì nǐ tài zài hu bié rén de kàn fǎ le。 dàn yǒu yì si de shì， dà bù fen rén gēn běn méi yǒu shí jiān zhù yì nǐ zuò le shén me， huò zhě méi yǒu zuò shén me。 bié rén de kàn fǎ bìng bù nà me zhòng yào。\n\nnǐ rèn shi shéi wài xiàng、 zì xìn ma？ bù guǎn shì míng rén hái shi péng you， rú guǒ nǐ zhī dào zhè yàng de rén， nà jiù bǎ tā men dàng zuò nǐ de bǎng yàng ba！ yī dàn nǐ hài xiū le， jiù wèn wèn zì jǐ， rú guǒ zhè gè rén zài zhè zhǒng qíng kuàng xià huì zěn me zuò？ rán hòu xiàng zhè gè rén xué xí。 hěn kuài， nǐ yě huì biàn de yuè lái yuè wài xiàng hé zì xìn。 duō guān chá bié rén zěn me zuò， duì nǐ yě yǒu hěn duō hǎo chù。\n\nxiàn zài nǐ zhī dào gāi zěn me gào bié hài xiū le ma？",
+  "english_full": "Are you a shy person? In what situations do you feel shy?\n\nShy people certainly don't feel shy all the time. For example, when you're with close family or friends, you likely feel relaxed. Shyness often stems from insecurity, and only by understanding what makes you feel insecure can you take action to change yourself.\n\nFor instance, you might feel nervous and shy when giving a speech or making a work presentation. In that case, you need to spend more time preparing, building your confidence, and improving your presentation skills. It’s said that top experts spend ten thousand hours honing their skills.\n\nSome people focus too much on their shortcomings and overlook their strengths. What are you good at? What achievements have you made? What makes you feel proud? Think about these things and don’t just focus on what you think you’re not doing well.\n\nAnother reason for feeling shy is that you care too much about what others think. Interestingly, most people are too busy to notice what you do or don’t do. Others' opinions aren't that important.\n\nDo you know anyone who is outgoing and confident? Whether they are a celebrity or a friend, if you know such a person, consider them as your role model! When you feel shy, ask yourself how that person would handle the situation. Then, learn from them. Soon, you’ll find yourself becoming more outgoing and confident. Observing how others behave can be very beneficial for you.\n\nNow, do you know how to say goodbye to shyness?",
+  "vocabulary": [
+    {
+      "word": "你",
+      "pinyin": "nǐ",
+      "translation": "you",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "是",
+      "pinyin": "shì",
+      "translation": "to be (followed by substantives only)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "translation": "one / single / a (article)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "个",
+      "pinyin": "gè",
+      "translation": "classifier for people or objects in general",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "害羞",
+      "pinyin": "hài xiū",
+      "translation": "shy / embarrassed / bashful",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "translation": "possessive particle (of; 's) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "人",
+      "pinyin": "rén",
+      "translation": "person; people",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "吗",
+      "pinyin": "ma",
+      "translation": "(question particle for \"yes-no\" questions)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "什么",
+      "pinyin": "shén me",
+      "translation": "what?",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "情况",
+      "pinyin": "qíng kuàng",
+      "translation": "circumstances; state of affairs; situation",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "下",
+      "pinyin": "xià",
+      "translation": "down / downwards / below",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "会",
+      "pinyin": "huì",
+      "translation": "to be likely to; to be sure to",
+      "hsk": "HSK 1(3)"
+    },
+    {
+      "word": "呢",
+      "pinyin": "ne",
+      "translation": "(sentence-final particle) used in questions to link back to prior discourse or context (\"what about...?\", \"and...?\")",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "肯定",
+      "pinyin": "kěn dìng",
+      "translation": "assuredly; definitely",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "不会",
+      "pinyin": "bù huì",
+      "translation": "will not",
+      "hsk": ""
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "translation": "(of sb or sth) to be (located) at",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "任何",
+      "pinyin": "rèn hé",
+      "translation": "any; whatever; whichever",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "时候",
+      "pinyin": "shí hou",
+      "translation": "time / length of time / moment / period",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "都",
+      "pinyin": "dōu",
+      "translation": "all; both; entirely",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "比如",
+      "pinyin": "bǐ rú",
+      "translation": "for example; for instance; such as",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "translation": "and; together with",
+      "hsk": "HSK 1(7-9)"
+    },
+    {
+      "word": "亲密",
+      "pinyin": "qīn mì",
+      "translation": "intimate / close",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "家人",
+      "pinyin": "jiā rén",
+      "translation": "family member",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "朋友",
+      "pinyin": "péng you",
+      "translation": "friend",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一起",
+      "pinyin": "yī qǐ",
+      "translation": "together; in company (with)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "时",
+      "pinyin": "shí",
+      "translation": "when",
+      "hsk": "HSK 2(6)"
+    },
+    {
+      "word": "感觉",
+      "pinyin": "gǎn jué",
+      "translation": "to feel; to perceive",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "很",
+      "pinyin": "hěn",
+      "translation": "very; quite",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "放松",
+      "pinyin": "fàng sōng",
+      "translation": "to relax; to slacken; to loosen",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "因为",
+      "pinyin": "yīn wèi",
+      "translation": "because; owing to; on account of",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "有",
+      "pinyin": "yǒu",
+      "translation": "to have; there is",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "不",
+      "pinyin": "bù",
+      "translation": "no; not so",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "安全",
+      "pinyin": "ān quán",
+      "translation": "safety; security",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "感",
+      "pinyin": "gǎn",
+      "translation": "(suffix) sense of ~",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "只有",
+      "pinyin": "zhǐ yǒu",
+      "translation": "(只有……才……) it is only if ... (that one can ...) / it is only (someone) who ...",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "知道",
+      "pinyin": "zhī dào",
+      "translation": "to know; to become aware of",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "translation": "(completed action marker) / (modal particle indicating change of state, situation now)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "让",
+      "pinyin": "ràng",
+      "translation": "to permit / to let sb do sth / to have sb do sth / to make sb (feel sad etc)",
+      "hsk": "HSK 2(4)"
+    },
+    {
+      "word": "自己",
+      "pinyin": "zì jǐ",
+      "translation": "oneself; (attributive) one's own",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "感到",
+      "pinyin": "gǎn dào",
+      "translation": "to feel; to sense; to perceive",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "原因",
+      "pinyin": "yuán yīn",
+      "translation": "cause / origin / root cause / reason",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "才",
+      "pinyin": "cái",
+      "translation": "then and only then",
+      "hsk": "HSK 3(5)"
+    },
+    {
+      "word": "能",
+      "pinyin": "néng",
+      "translation": "can / to be able to / might possibly",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "采取",
+      "pinyin": "cǎi qǔ",
+      "translation": "to adopt or carry out / to take",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "行动",
+      "pinyin": "xíng dòng",
+      "translation": "operation / action",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "改变",
+      "pinyin": "gǎi biàn",
+      "translation": "to change / to alter / to transform",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "演讲",
+      "pinyin": "yǎn jiǎng",
+      "translation": "to give a lecture; to make a speech",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "做",
+      "pinyin": "zuò",
+      "translation": "to do; to engage in; to hold (a party etc)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "工作",
+      "pinyin": "gōng zuò",
+      "translation": "job / work / task",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "报告",
+      "pinyin": "bào gào",
+      "translation": "report / speech / talk / lecture",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "紧张",
+      "pinyin": "jǐn zhāng",
+      "translation": "nervous / keyed up / intense / tense / strained",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "那",
+      "pinyin": "nà",
+      "translation": "then (in that case)",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "就",
+      "pinyin": "jiù",
+      "translation": "in that case; then",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "需要",
+      "pinyin": "xū yào",
+      "translation": "to need; to want; to demand; to require",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "花",
+      "pinyin": "huā",
+      "translation": "to spend (money, time)",
+      "hsk": "HSK 2(6)"
+    },
+    {
+      "word": "更多",
+      "pinyin": "gèng duō",
+      "translation": "more; greater in amount, degree, or number",
+      "hsk": ""
+    },
+    {
+      "word": "时间",
+      "pinyin": "shí jiān",
+      "translation": "time",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "去",
+      "pinyin": "qù",
+      "translation": "(after a verb of motion) movement away from the speaker; (after certain verbs) detachment or separation",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "准备",
+      "pinyin": "zhǔn bèi",
+      "translation": "preparation",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "提升",
+      "pinyin": "tí shēng",
+      "translation": "(fig.) to elevate; to raise; to improve",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "信心",
+      "pinyin": "xìn xīn",
+      "translation": "confidence / faith (in sb or sth)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "提高",
+      "pinyin": "tí gāo",
+      "translation": "to raise / to increase / to improve",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "技能",
+      "pinyin": "jì néng",
+      "translation": "technical ability / skill",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "据说",
+      "pinyin": "jù shuō",
+      "translation": "it is said that; reportedly",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "那些",
+      "pinyin": "nà xiē",
+      "translation": "those",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "优秀",
+      "pinyin": "yōu xiù",
+      "translation": "outstanding; excellent",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "专家",
+      "pinyin": "zhuān jiā",
+      "translation": "expert; specialist",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "们",
+      "pinyin": "men",
+      "translation": "plural marker for pronouns, and nouns referring to individuals",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一万",
+      "pinyin": "yī wàn",
+      "translation": "ten thousand; 10,000",
+      "hsk": ""
+    },
+    {
+      "word": "小时",
+      "pinyin": "xiǎo shí",
+      "translation": "hour",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "训练",
+      "pinyin": "xùn liàn",
+      "translation": "to train / to drill",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "他们",
+      "pinyin": "tā men",
+      "translation": "they; them",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "还有",
+      "pinyin": "hái yǒu",
+      "translation": "in addition",
+      "hsk": ""
+    },
+    {
+      "word": "一些",
+      "pinyin": "yī xiē",
+      "translation": "some; a few; a little; (following an adjective) slightly ...er",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "太",
+      "pinyin": "tài",
+      "translation": "too (much) / very / extremely",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "关注",
+      "pinyin": "guān zhù",
+      "translation": "to pay attention to; to follow sth closely; to follow (on social media)",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "短处",
+      "pinyin": "duǎn chù",
+      "translation": "shortcoming / defect / fault / one's weak points",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "而",
+      "pinyin": "ér",
+      "translation": "but (not) / yet (not) / (indicates contrast)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "忽略",
+      "pinyin": "hū lüè",
+      "translation": "to neglect; to overlook; to ignore",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "长处",
+      "pinyin": "cháng chù",
+      "translation": "good aspects / strong points",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "擅长",
+      "pinyin": "shàn cháng",
+      "translation": "to be good at; to be expert in",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "过",
+      "pinyin": "guo",
+      "translation": "(experienced action marker)",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "成就",
+      "pinyin": "chéng jiù",
+      "translation": "accomplishment / success / achievement",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "事情",
+      "pinyin": "shì qing",
+      "translation": "affair; matter; thing; business",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "骄傲",
+      "pinyin": "jiāo ào",
+      "translation": "conceited / proud of sth",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "想",
+      "pinyin": "xiǎng",
+      "translation": "to think (about) / to think of; to devise / to think (that); to believe (that)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "这些",
+      "pinyin": "zhè xiē",
+      "translation": "these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "不要",
+      "pinyin": "bù yào",
+      "translation": "don't!; must not",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "只",
+      "pinyin": "zhǐ",
+      "translation": "only; merely; just",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "translation": "to see; to look at / to read / to watch / to visit; to call on / to consider; to regard as / to look after / to treat (a patient or illness) / to depend on / to feel (that) / (after a verb) to give it a try / to watch out for",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "到",
+      "pinyin": "dào",
+      "translation": "to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "得",
+      "pinyin": "de",
+      "translation": "structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "好",
+      "pinyin": "hǎo",
+      "translation": "good / appropriate; proper",
+      "hsk": "HSK 1(2)(4)"
+    },
+    {
+      "word": "地方",
+      "pinyin": "dì fang",
+      "translation": "place; location; area; space; territory / aspect; part",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "容易",
+      "pinyin": "róng yì",
+      "translation": "likely; liable to; apt to",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "在乎",
+      "pinyin": "zài hu",
+      "translation": "to rest with; to lie in; to be due to (a certain attribute) / (often used in the negative) to care about",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "别人",
+      "pinyin": "bié rén",
+      "translation": "other people; others; other person",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "看法",
+      "pinyin": "kàn fǎ",
+      "translation": "way of looking at a thing / view / opinion",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "但",
+      "pinyin": "dàn",
+      "translation": "but; yet; however; still",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "有意思",
+      "pinyin": "yǒu yì si",
+      "translation": "interesting / meaningful / enjoyable / fun",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "大",
+      "pinyin": "dà",
+      "translation": "big; large; great / older (than another person) / eldest",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "部分",
+      "pinyin": "bù fen",
+      "translation": "part; portion; piece",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "根本",
+      "pinyin": "gēn běn",
+      "translation": "simply / absolutely (not) / (not) at all",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "没有",
+      "pinyin": "méi yǒu",
+      "translation": "to not have",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "注意",
+      "pinyin": "zhù yì",
+      "translation": "to take note of; to pay attention to",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "或者",
+      "pinyin": "huò zhě",
+      "translation": "possibly; maybe; perhaps",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "并",
+      "pinyin": "bìng",
+      "translation": "(not) at all",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "那么",
+      "pinyin": "nà me",
+      "translation": "like that; in that way; to that extent",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "重要",
+      "pinyin": "zhòng yào",
+      "translation": "important; significant; major",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "认识",
+      "pinyin": "rèn shi",
+      "translation": "to know / to recognize / to be familiar with / to get acquainted with sb",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "谁",
+      "pinyin": "shéi",
+      "translation": "who",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "外向",
+      "pinyin": "wài xiàng",
+      "translation": "extroverted (personality) / (economics etc) export-oriented",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "自信",
+      "pinyin": "zì xìn",
+      "translation": "to have confidence in oneself",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "不管",
+      "pinyin": "bù guǎn",
+      "translation": "regardless of / no matter",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "名人",
+      "pinyin": "míng rén",
+      "translation": "personage / celebrity",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "还是",
+      "pinyin": "hái shi",
+      "translation": "or",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "如果",
+      "pinyin": "rú guǒ",
+      "translation": "if; in case; in the event that",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "这样",
+      "pinyin": "zhè yàng",
+      "translation": "(before a noun) this kind of; such",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "把",
+      "pinyin": "bǎ",
+      "translation": "(used to put the object before the verb: 把[ba3] + {noun} + {verb})",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "当",
+      "pinyin": "dàng",
+      "translation": "to replace / to regard as / to think / to pawn / (coll.) to fail (a student)",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "榜样",
+      "pinyin": "bǎng yàng",
+      "translation": "model; example (for people to follow); (in reference to a person) role model",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "吧",
+      "pinyin": "ba",
+      "translation": "(modal particle indicating suggestion or surmise) / ...right? / ...OK? / ...I presume.",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一旦",
+      "pinyin": "yī dàn",
+      "translation": "in case (sth happens) / if / once (sth happens, then...) / when / in a short time",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "问",
+      "pinyin": "wèn",
+      "translation": "to ask; to inquire",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "这",
+      "pinyin": "zhè",
+      "translation": "this; these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "种",
+      "pinyin": "zhǒng",
+      "translation": "classifier for types, kinds, sorts",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "怎么",
+      "pinyin": "zěn me",
+      "translation": "how? / what? / why?",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "然后",
+      "pinyin": "rán hòu",
+      "translation": "then; after that; afterwards",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "向",
+      "pinyin": "xiàng",
+      "translation": "towards / shortly before / formerly / always / all along",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "学习",
+      "pinyin": "xué xí",
+      "translation": "to learn / to study",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "快",
+      "pinyin": "kuài",
+      "translation": "rapid / quick",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "translation": "also; too; as well; (not ...) either",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "变得",
+      "pinyin": "biàn de",
+      "translation": "to become",
+      "hsk": ""
+    },
+    {
+      "word": "越来越",
+      "pinyin": "yuè lái yuè",
+      "translation": "more and more",
+      "hsk": ""
+    },
+    {
+      "word": "多",
+      "pinyin": "duō",
+      "translation": "many; much; more; a lot of",
+      "hsk": "HSK 1(2)"
+    },
+    {
+      "word": "观察",
+      "pinyin": "guān chá",
+      "translation": "to observe; to watch; to survey",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "对",
+      "pinyin": "duì",
+      "translation": "towards; at; for / concerning; regarding",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "很多",
+      "pinyin": "hěn duō",
+      "translation": "many; a lot of",
+      "hsk": ""
+    },
+    {
+      "word": "好处",
+      "pinyin": "hǎo chù",
+      "translation": "benefit; advantage; merit / gain; profit",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "现在",
+      "pinyin": "xiàn zài",
+      "translation": "now; at present; currently",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "该",
+      "pinyin": "gāi",
+      "translation": "should / ought to / probably / must be",
+      "hsk": "HSK 3(6)"
+    },
+    {
+      "word": "告别",
+      "pinyin": "gào bié",
+      "translation": "to leave; to part from / to bid farewell to; to say goodbye to",
+      "hsk": "HSK 5"
+    }
+  ]
+}

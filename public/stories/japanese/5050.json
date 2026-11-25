@@ -1,0 +1,601 @@
+{
+  "id": 5050,
+  "title": "Female compartment",
+  "japanese_title": "女性専用車両",
+  "level": "Advanced",
+  "hsk_tags": [
+    "HSK6"
+  ],
+  "slug": "female-compartment",
+  "audio_url": "/audio/japanese/5050_female-compartment.mp3",
+  "english_paragraphs": [
+    "To accommodate female passengers, the Shenzhen Metro has recently introduced women-only carriages. However, after a reporter's experience, it was found that there was no actual priority for women, as many men were also queuing to board. In response to this issue, Shenzhen Metro suggested that during peak hours, staff could advise other passengers to leave the women-only carriages. Some people believe this approach is problematic, as a good initiative has turned into a mandatory rule, which they argue is unfair to men and constitutes a form of indirect discrimination against women. What do you think? Should women-only carriages be implemented?"
+  ],
+  "english_full": "To accommodate female passengers, the Shenzhen Metro has recently introduced women-only carriages. However, after a reporter's experience, it was found that there was no actual priority for women, as many men were also queuing to board. In response to this issue, Shenzhen Metro suggested that during peak hours, staff could advise other passengers to leave the women-only carriages. Some people believe this approach is problematic, as a good initiative has turned into a mandatory rule, which they argue is unfair to men and constitutes a form of indirect discrimination against women. What do you think? Should women-only carriages be implemented?",
+  "japanese_paragraphs": [
+    "女性乗客のために、深圳メトロは最近女性専用車両を導入しました。しかし、記者の体験によると、実際には女性が優先されているわけではなく、多くの男性も並んで乗車していることが分かりました。この問題に対して、深圳メトロはピーク時にスタッフが他の乗客に女性専用車両から離れるように勧めることができると提案しました。これに対して、一部の人々はこのアプローチに問題があると考えています。良い取り組みが強制的なルールに変わってしまい、男性にとって不公平であり、女性に対する間接的な差別であると主張しています。あなたはどう思いますか？女性専用車両は必要でしょうか？"
+  ],
+  "reading_paragraphs": [
+    "じょせいじょうきゃくのために、しんせんメトロはさいきんじょせいせんようしゃりょうをどうにゅうしました。しかし、きしゃのたいけんによると、じっさいにはじょせいがゆうせんされているわけではなく、おおくのだんせいもならんでじょうしゃしていることがわかりました。このもんだいにたいして、しんせんメトロはピークじにスタッフがほかのじょうきゃくにじょせいせんようしゃりょうからはなれるようにすすめることができるとていあんしました。これにたいして、いちぶのひとびとはこのアプローチにもんだいがあるとかんがえています。よいとりくみがきょうせいてきなルールにかわってしまい、だんせいにとってふこうへいであり、じょせいにたいするかんせつてきなしべつであるとしゅちょうしています。あなたはどうおもいますか？じょせいせんようしゃりょうはひつようでしょうか？"
+  ],
+  "vocabulary": [
+    {
+      "word": "女性",
+      "reading": "じょせい",
+      "definition": "woman; female (N5)",
+      "jlpt": "-"
+    },
+    {
+      "word": "乗客",
+      "reading": "じょうきゃく",
+      "definition": "passenger (N3)",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ため",
+      "reading": "ため",
+      "definition": "good/advantage/benefit/welfare; sake/purpose/objective/aim",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "深",
+      "reading": "ふか",
+      "definition": "deep; profound (深い)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "圳",
+      "reading": "",
+      "definition": " (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "メトロ",
+      "reading": "めとろ",
+      "definition": "metro/subway/underground railway",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "最近",
+      "reading": "さいきん",
+      "definition": "recently/lately/these days/nowadays/right now; nearest/closest",
+      "jlpt": "-"
+    },
+    {
+      "word": "専用",
+      "reading": "せんよう",
+      "definition": "exclusive use; dedicated (N3)",
+      "jlpt": "-"
+    },
+    {
+      "word": "車両",
+      "reading": "しゃりょう",
+      "definition": "railway car; vehicle (N3)",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "導入",
+      "reading": "どうにゅう",
+      "definition": "introduction; implementation (N2)",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "しかし",
+      "reading": "しかし",
+      "definition": "however/but",
+      "jlpt": "-"
+    },
+    {
+      "word": "記者",
+      "reading": "きしゃ",
+      "definition": "reporter/journalist",
+      "jlpt": "-"
+    },
+    {
+      "word": "体験",
+      "reading": "たいけん",
+      "definition": "experience (N3)",
+      "jlpt": "-"
+    },
+    {
+      "word": "よる",
+      "reading": "よる",
+      "definition": "to be due to/to be caused by; to depend on/to turn on",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "実際",
+      "reading": "じっさい",
+      "definition": "reality/actuality/truth/fact/actual conditions; practice (as opposed to theory)",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "優先",
+      "reading": "ゆうせん",
+      "definition": "priority (N2)",
+      "jlpt": "-"
+    },
+    {
+      "word": "さ",
+      "reading": "さ",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "れ",
+      "reading": "れ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "わけ",
+      "reading": "わけ",
+      "definition": "sharing/division; draw/tie",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なく",
+      "reading": "なく",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "多く",
+      "reading": "おおく",
+      "definition": "many/much/plenty/a lot; majority (of)/greater part (of)",
+      "jlpt": "-"
+    },
+    {
+      "word": "男性",
+      "reading": "だんせい",
+      "definition": "man; male (N5)",
+      "jlpt": "-"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "並ん",
+      "reading": "ならん",
+      "definition": "to line up/to stand in a line; to rival/to match/to equal (並ぶ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "乗車",
+      "reading": "じょうしゃ",
+      "definition": "boarding (a train, bus, etc.)/getting into (e.g. a taxi)",
+      "jlpt": "-"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "分かり",
+      "reading": "わかり",
+      "definition": "to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (分かる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "この",
+      "reading": "この",
+      "definition": "nine",
+      "jlpt": "-"
+    },
+    {
+      "word": "問題",
+      "reading": "もんだい",
+      "definition": "problem; issue (N5)",
+      "jlpt": "-"
+    },
+    {
+      "word": "に対して",
+      "reading": "にたいして",
+      "definition": "towards/against/regarding/in contrast with",
+      "jlpt": "-"
+    },
+    {
+      "word": "ピーク",
+      "reading": "ぴーく",
+      "definition": "peak; peek",
+      "jlpt": "-"
+    },
+    {
+      "word": "時",
+      "reading": "じ",
+      "definition": "time / hour / o'clock",
+      "jlpt": "N5"
+    },
+    {
+      "word": "スタッフ",
+      "reading": "すたっふ",
+      "definition": "staff; stuff/stuffing/filling",
+      "jlpt": "-"
+    },
+    {
+      "word": "他",
+      "reading": "た",
+      "definition": "other (place, thing, person)/the rest; outside/beyond",
+      "jlpt": "-"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    },
+    {
+      "word": "離れる",
+      "reading": "はなれる",
+      "definition": "to be separated/to be apart/to be distant; to leave/to go away",
+      "jlpt": "N5"
+    },
+    {
+      "word": "よう",
+      "reading": "よう",
+      "definition": "like / in the manner of",
+      "jlpt": "N4"
+    },
+    {
+      "word": "勧める",
+      "reading": "すすめる",
+      "definition": "to recommend (someone to do)/to advise/to encourage/to urge; to recommend (a book, so",
+      "jlpt": "N5"
+    },
+    {
+      "word": "できる",
+      "reading": "できる",
+      "definition": "to be out of/to have no more at hand",
+      "jlpt": "N5"
+    },
+    {
+      "word": "提案",
+      "reading": "ていあん",
+      "definition": "proposal; suggestion (N2)",
+      "jlpt": "-"
+    },
+    {
+      "word": "これ",
+      "reading": "これ",
+      "definition": "this/this one; this person",
+      "jlpt": "-"
+    },
+    {
+      "word": "一部",
+      "reading": "いちぶ",
+      "definition": "one part/one portion/one section/some; one copy (e.g. of a document)",
+      "jlpt": "-"
+    },
+    {
+      "word": "人々",
+      "reading": "ひとびと",
+      "definition": "people/men and women; each person/everybody",
+      "jlpt": "-"
+    },
+    {
+      "word": "アプローチ",
+      "reading": "あぷろーち",
+      "definition": "approach; approach shot",
+      "jlpt": "-"
+    },
+    {
+      "word": "ある",
+      "reading": "ある",
+      "definition": "there is / to exist (inanimate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "考え",
+      "reading": "かんがえ",
+      "definition": "to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "良い",
+      "reading": "よい",
+      "definition": "good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared",
+      "jlpt": "N5"
+    },
+    {
+      "word": "取り組み",
+      "reading": "とりくみ",
+      "definition": "bout (in sports, etc.)/match; effort/initiative/dealing with/grappling with/wrestling",
+      "jlpt": "-"
+    },
+    {
+      "word": "強制",
+      "reading": "きょうせい",
+      "definition": "coercion; enforcement (N2)",
+      "jlpt": "-"
+    },
+    {
+      "word": "的",
+      "reading": "てき",
+      "definition": "-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of",
+      "jlpt": "-"
+    },
+    {
+      "word": "な",
+      "reading": "な",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ルール",
+      "reading": "るーる",
+      "definition": "rule",
+      "jlpt": "-"
+    },
+    {
+      "word": "変わっ",
+      "reading": "かわっ",
+      "definition": "to change/to be transformed/to be altered/to vary; to move to (変わる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "しまい",
+      "reading": "しまい",
+      "definition": "to finish/to stop/to end/to put an end to/to bring to a close; to close (a business,  (しまう)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "にとって",
+      "reading": "にとって",
+      "definition": "to/for/from the standpoint of/as far as ... is concerned",
+      "jlpt": "-"
+    },
+    {
+      "word": "不公平",
+      "reading": "ふこうへい",
+      "definition": "unfairness; inequity (N2)",
+      "jlpt": "-"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "に対する",
+      "reading": "にたいする",
+      "definition": "regarding/in/to/towards/with regards to",
+      "jlpt": "-"
+    },
+    {
+      "word": "間接",
+      "reading": "かんせつ",
+      "definition": "indirection/indirectness",
+      "jlpt": "-"
+    },
+    {
+      "word": "差別",
+      "reading": "さべつ",
+      "definition": "discrimination (N2)",
+      "jlpt": "-"
+    },
+    {
+      "word": "主張",
+      "reading": "しゅちょう",
+      "definition": "claim/insistence/assertion/advocacy/emphasis/contention/opinion/tenet",
+      "jlpt": "-"
+    },
+    {
+      "word": "あなた",
+      "reading": "あなた",
+      "definition": "you; dear/honey",
+      "jlpt": "-"
+    },
+    {
+      "word": "どう",
+      "reading": "どう",
+      "definition": "how/in what way/how about",
+      "jlpt": "-"
+    },
+    {
+      "word": "思い",
+      "reading": "おもい",
+      "definition": "to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do) (思う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "必要",
+      "reading": "ひつよう",
+      "definition": "necessary (N5)",
+      "jlpt": "-"
+    },
+    {
+      "word": "でしょ",
+      "reading": "でしょ",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "う",
+      "reading": "う",
+      "definition": "cormorant (Phalacrocoracidae spp.)",
+      "jlpt": "-"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman; female (N5)\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょうきゃく\" data-defn=\"passenger (N3)\" data-hsk=\"\"><span class=\"si\">乗客</span><rt>じょうきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ふか\" data-defn=\"deep; profound (深い)\" data-hsk=\"JLPT N5\"><span class=\"si\">深</span><rt>ふか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">圳</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"めとろ\" data-defn=\"metro/subway/underground railway\" data-hsk=\"\"><span class=\"si\">メトロ</span><rt>めとろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さいきん\" data-defn=\"recently/lately/these days/nowadays/right now; nearest/closest\" data-hsk=\"\"><span class=\"si\">最近</span><rt>さいきん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman; female (N5)\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんよう\" data-defn=\"exclusive use; dedicated (N3)\" data-hsk=\"\"><span class=\"si\">専用</span><rt>せんよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃりょう\" data-defn=\"railway car; vehicle (N3)\" data-hsk=\"\"><span class=\"si\">車両</span><rt>しゃりょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どうにゅう\" data-defn=\"introduction; implementation (N2)\" data-hsk=\"\"><span class=\"si\">導入</span><rt>どうにゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"しかし\" data-defn=\"however/but\" data-hsk=\"\"><span class=\"si\">しかし</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きしゃ\" data-defn=\"reporter/journalist\" data-hsk=\"\"><span class=\"si\">記者</span><rt>きしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいけん\" data-defn=\"experience (N3)\" data-hsk=\"\"><span class=\"si\">体験</span><rt>たいけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"to be due to/to be caused by; to depend on/to turn on\" data-hsk=\"JLPT N5\"><span class=\"si\">よる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じっさい\" data-defn=\"reality/actuality/truth/fact/actual conditions; practice (as opposed to theory)\" data-hsk=\"\"><span class=\"si\">実際</span><rt>じっさい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman; female (N5)\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゆうせん\" data-defn=\"priority (N2)\" data-hsk=\"\"><span class=\"si\">優先</span><rt>ゆうせん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わけ\" data-defn=\"sharing/division; draw/tie\" data-hsk=\"\"><span class=\"si\">わけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なく\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なく</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だんせい\" data-defn=\"man; male (N5)\" data-hsk=\"\"><span class=\"si\">男性</span><rt>だんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ならん\" data-defn=\"to line up/to stand in a line; to rival/to match/to equal (並ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">並ん</span><rt>ならん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょうしゃ\" data-defn=\"boarding (a train, bus, etc.)/getting into (e.g. a taxi)\" data-hsk=\"\"><span class=\"si\">乗車</span><rt>じょうしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかり\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (分かる)\" data-hsk=\"JLPT N5\"><span class=\"si\">分かり</span><rt>わかり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"problem; issue (N5)\" data-hsk=\"\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にたいして\" data-defn=\"towards/against/regarding/in contrast with\" data-hsk=\"\"><span class=\"si\">に対して</span><rt>にたいして</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ふか\" data-defn=\"deep; profound (深い)\" data-hsk=\"JLPT N5\"><span class=\"si\">深</span><rt>ふか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">圳</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"めとろ\" data-defn=\"metro/subway/underground railway\" data-hsk=\"\"><span class=\"si\">メトロ</span><rt>めとろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぴーく\" data-defn=\"peak; peek\" data-hsk=\"\"><span class=\"si\">ピーク</span><rt>ぴーく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じ\" data-defn=\"time / hour / o&#x27;clock\" data-hsk=\"JLPT N5\"><span class=\"si\">時</span><rt>じ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すたっふ\" data-defn=\"staff; stuff/stuffing/filling\" data-hsk=\"\"><span class=\"si\">スタッフ</span><rt>すたっふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>た</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょうきゃく\" data-defn=\"passenger (N3)\" data-hsk=\"\"><span class=\"si\">乗客</span><rt>じょうきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman; female (N5)\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんよう\" data-defn=\"exclusive use; dedicated (N3)\" data-hsk=\"\"><span class=\"si\">専用</span><rt>せんよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃりょう\" data-defn=\"railway car; vehicle (N3)\" data-hsk=\"\"><span class=\"si\">車両</span><rt>しゃりょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はなれる\" data-defn=\"to be separated/to be apart/to be distant; to leave/to go away\" data-hsk=\"JLPT N5\"><span class=\"si\">離れる</span><rt>はなれる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すすめる\" data-defn=\"to recommend (someone to do)/to advise/to encourage/to urge; to recommend (a book, so\" data-hsk=\"JLPT N5\"><span class=\"si\">勧める</span><rt>すすめる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"できる\" data-defn=\"to be out of/to have no more at hand\" data-hsk=\"JLPT N5\"><span class=\"si\">できる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ていあん\" data-defn=\"proposal; suggestion (N2)\" data-hsk=\"\"><span class=\"si\">提案</span><rt>ていあん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にたいして\" data-defn=\"towards/against/regarding/in contrast with\" data-hsk=\"\"><span class=\"si\">に対して</span><rt>にたいして</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いちぶ\" data-defn=\"one part/one portion/one section/some; one copy (e.g. of a document)\" data-hsk=\"\"><span class=\"si\">一部</span><rt>いちぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとびと\" data-defn=\"people/men and women; each person/everybody\" data-hsk=\"\"><span class=\"si\">人々</span><rt>ひとびと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あぷろーち\" data-defn=\"approach; approach shot\" data-hsk=\"\"><span class=\"si\">アプローチ</span><rt>あぷろーち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"problem; issue (N5)\" data-hsk=\"\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とりくみ\" data-defn=\"bout (in sports, etc.)/match; effort/initiative/dealing with/grappling with/wrestling\" data-hsk=\"\"><span class=\"si\">取り組み</span><rt>とりくみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょうせい\" data-defn=\"coercion; enforcement (N2)\" data-hsk=\"\"><span class=\"si\">強制</span><rt>きょうせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"るーる\" data-defn=\"rule\" data-hsk=\"\"><span class=\"si\">ルール</span><rt>るーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かわっ\" data-defn=\"to change/to be transformed/to be altered/to vary; to move to (変わる)\" data-hsk=\"JLPT N5\"><span class=\"si\">変わっ</span><rt>かわっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しまい\" data-defn=\"to finish/to stop/to end/to put an end to/to bring to a close; to close (a business,  (しまう)\" data-hsk=\"JLPT N5\"><span class=\"si\">しまい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"だんせい\" data-defn=\"man; male (N5)\" data-hsk=\"\"><span class=\"si\">男性</span><rt>だんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にとって\" data-defn=\"to/for/from the standpoint of/as far as ... is concerned\" data-hsk=\"\"><span class=\"si\">にとって</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふこうへい\" data-defn=\"unfairness; inequity (N2)\" data-hsk=\"\"><span class=\"si\">不公平</span><rt>ふこうへい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman; female (N5)\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にたいする\" data-defn=\"regarding/in/to/towards/with regards to\" data-hsk=\"\"><span class=\"si\">に対する</span><rt>にたいする</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんせつ\" data-defn=\"indirection/indirectness\" data-hsk=\"\"><span class=\"si\">間接</span><rt>かんせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さべつ\" data-defn=\"discrimination (N2)\" data-hsk=\"\"><span class=\"si\">差別</span><rt>さべつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅちょう\" data-defn=\"claim/insistence/assertion/advocacy/emphasis/contention/opinion/tenet\" data-hsk=\"\"><span class=\"si\">主張</span><rt>しゅちょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもい\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do) (思う)\" data-hsk=\"JLPT N5\"><span class=\"si\">思い</span><rt>おもい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman; female (N5)\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんよう\" data-defn=\"exclusive use; dedicated (N3)\" data-hsk=\"\"><span class=\"si\">専用</span><rt>せんよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃりょう\" data-defn=\"railway car; vehicle (N3)\" data-hsk=\"\"><span class=\"si\">車両</span><rt>しゃりょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひつよう\" data-defn=\"necessary (N5)\" data-hsk=\"\"><span class=\"si\">必要</span><rt>ひつよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でしょ\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でしょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？"
+  ],
+  "chunks": [
+    {
+      "id": "story_5050_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "女性乗客のために、深圳メトロは最近女性専用車両を導入しました。",
+      "text_en": "To accommodate female passengers, the Shenzhen Metro has recently introduced women-only carriages.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょうきゃく\" data-defn=\"passenger\" data-hsk=\"\"><span class=\"si\">乗客</span><rt>じょうきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ふか\" data-defn=\"deep; profound (深い)\" data-hsk=\"JLPT N5\"><span class=\"si\">深</span><rt>ふか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">圳</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"めとろ\" data-defn=\"metro/subway/underground railway\" data-hsk=\"\"><span class=\"si\">メトロ</span><rt>めとろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さいきん\" data-defn=\"recently/lately/these days/nowadays/right now; nearest/closest\" data-hsk=\"\"><span class=\"si\">最近</span><rt>さいきん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんよう\" data-defn=\"(one&#x27;s) exclusive use/private use/personal use; dedicated use/use for a particular pu\" data-hsk=\"\"><span class=\"si\">専用</span><rt>せんよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃりょう\" data-defn=\"rolling stock/railroad cars/wheeled vehicles\" data-hsk=\"\"><span class=\"si\">車両</span><rt>しゃりょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どうにゅう\" data-defn=\"introduction/bringing in/leading in/installation\" data-hsk=\"\"><span class=\"si\">導入</span><rt>どうにゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 6.925,
+      "duration": 6.825
+    },
+    {
+      "id": "story_5050_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "しかし、記者の体験によると、実際には女性が優先されているわけではなく、多くの男性も並んで乗車していることが分かりました。",
+      "text_en": "To accommodate female passengers, the Shenzhen Metro has recently introduced women-only carriages.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"しかし\" data-defn=\"however/but\" data-hsk=\"\"><span class=\"si\">しかし</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きしゃ\" data-defn=\"reporter/journalist\" data-hsk=\"\"><span class=\"si\">記者</span><rt>きしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たいけん\" data-defn=\"(practical) experience/personal experience/hands-on experience/first-hand experience\" data-hsk=\"\"><span class=\"si\">体験</span><rt>たいけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よる\" data-defn=\"to be due to/to be caused by; to depend on/to turn on\" data-hsk=\"JLPT N5\"><span class=\"si\">よる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じっさい\" data-defn=\"reality/actuality/truth/fact/actual conditions; practice (as opposed to theory)\" data-hsk=\"\"><span class=\"si\">実際</span><rt>じっさい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゆうせん\" data-defn=\"preference/priority/precedence\" data-hsk=\"\"><span class=\"si\">優先</span><rt>ゆうせん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わけ\" data-defn=\"sharing/division; draw/tie\" data-hsk=\"\"><span class=\"si\">わけ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なく\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">なく</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だんせい\" data-defn=\"man/male; masculine gender\" data-hsk=\"\"><span class=\"si\">男性</span><rt>だんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ならん\" data-defn=\"to line up/to stand in a line; to rival/to match/to equal (並ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">並ん</span><rt>ならん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょうしゃ\" data-defn=\"boarding (a train, bus, etc.)/getting into (e.g. a taxi)\" data-hsk=\"\"><span class=\"si\">乗車</span><rt>じょうしゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかり\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (分かる)\" data-hsk=\"JLPT N5\"><span class=\"si\">分かり</span><rt>わかり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 6.875,
+      "end": 17.891,
+      "duration": 11.016
+    },
+    {
+      "id": "story_5050_p0_c2",
+      "chunk_index": 2,
+      "paragraph_index": 0,
+      "sentence_index": 2,
+      "text": "この問題に対して、深圳メトロはピーク時にスタッフが他の乗客に女性専用車両から離れるように勧めることができると提案しました。",
+      "text_en": "However, after a reporter's experience, it was found that there was no actual priority for women, as many men were also queuing to board.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"question (e.g. on a test)/problem; problem (e.g. societal, political)/question/issue/\" data-hsk=\"\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にたいして\" data-defn=\"towards/against/regarding/in contrast with\" data-hsk=\"\"><span class=\"si\">に対して</span><rt>にたいして</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ふか\" data-defn=\"deep; profound (深い)\" data-hsk=\"JLPT N5\"><span class=\"si\">深</span><rt>ふか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">圳</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"めとろ\" data-defn=\"metro/subway/underground railway\" data-hsk=\"\"><span class=\"si\">メトロ</span><rt>めとろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぴーく\" data-defn=\"peak; peek\" data-hsk=\"\"><span class=\"si\">ピーク</span><rt>ぴーく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じ\" data-defn=\"time / hour / o&#x27;clock\" data-hsk=\"JLPT N5\"><span class=\"si\">時</span><rt>じ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すたっふ\" data-defn=\"staff; stuff/stuffing/filling\" data-hsk=\"\"><span class=\"si\">スタッフ</span><rt>すたっふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>た</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょうきゃく\" data-defn=\"passenger\" data-hsk=\"\"><span class=\"si\">乗客</span><rt>じょうきゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんよう\" data-defn=\"(one&#x27;s) exclusive use/private use/personal use; dedicated use/use for a particular pu\" data-hsk=\"\"><span class=\"si\">専用</span><rt>せんよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃりょう\" data-defn=\"rolling stock/railroad cars/wheeled vehicles\" data-hsk=\"\"><span class=\"si\">車両</span><rt>しゃりょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はなれる\" data-defn=\"to be separated/to be apart/to be distant; to leave/to go away\" data-hsk=\"JLPT N5\"><span class=\"si\">離れる</span><rt>はなれる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"like / in the manner of\" data-hsk=\"JLPT N4\"><span class=\"si\">よう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すすめる\" data-defn=\"to recommend (someone to do)/to advise/to encourage/to urge; to recommend (a book, so\" data-hsk=\"JLPT N5\"><span class=\"si\">勧める</span><rt>すすめる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"できる\" data-defn=\"to be out of/to have no more at hand\" data-hsk=\"JLPT N5\"><span class=\"si\">できる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ていあん\" data-defn=\"proposal/proposition/suggestion\" data-hsk=\"\"><span class=\"si\">提案</span><rt>ていあん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 17.891,
+      "end": 29.388,
+      "duration": 11.497
+    },
+    {
+      "id": "story_5050_p0_c3",
+      "chunk_index": 3,
+      "paragraph_index": 0,
+      "sentence_index": 3,
+      "text": "これに対して、一部の人々はこのアプローチに問題があると考えています。",
+      "text_en": "In response to this issue, Shenzhen Metro suggested that during peak hours, staff could advise other passengers to leave the women-only carriages.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にたいして\" data-defn=\"towards/against/regarding/in contrast with\" data-hsk=\"\"><span class=\"si\">に対して</span><rt>にたいして</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いちぶ\" data-defn=\"one part/one portion/one section/some; one copy (e.g. of a document)\" data-hsk=\"\"><span class=\"si\">一部</span><rt>いちぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとびと\" data-defn=\"people/men and women; each person/everybody\" data-hsk=\"\"><span class=\"si\">人々</span><rt>ひとびと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あぷろーち\" data-defn=\"approach; approach shot\" data-hsk=\"\"><span class=\"si\">アプローチ</span><rt>あぷろーち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"question (e.g. on a test)/problem; problem (e.g. societal, political)/question/issue/\" data-hsk=\"\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 29.388,
+      "end": 35.911,
+      "duration": 6.523
+    },
+    {
+      "id": "story_5050_p0_c4",
+      "chunk_index": 4,
+      "paragraph_index": 0,
+      "sentence_index": 4,
+      "text": "良い取り組みが強制的なルールに変わってしまい、男性にとって不公平であり、女性に対する間接的な差別であると主張しています。",
+      "text_en": "Some people believe this approach is problematic, as a good initiative has turned into a mandatory rule, which they argue is unfair to men and constitutes a form of indirect discrimination against women.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とりくみ\" data-defn=\"bout (in sports, etc.)/match; effort/initiative/dealing with/grappling with/wrestling\" data-hsk=\"\"><span class=\"si\">取り組み</span><rt>とりくみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きょうせい\" data-defn=\"compulsion/coercion/forcing (to do)/enforcement\" data-hsk=\"\"><span class=\"si\">強制</span><rt>きょうせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"るーる\" data-defn=\"rule\" data-hsk=\"\"><span class=\"si\">ルール</span><rt>るーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かわっ\" data-defn=\"to change/to be transformed/to be altered/to vary; to move to (変わる)\" data-hsk=\"JLPT N5\"><span class=\"si\">変わっ</span><rt>かわっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しまい\" data-defn=\"to finish/to stop/to end/to put an end to/to bring to a close; to close (a business,  (しまう)\" data-hsk=\"JLPT N5\"><span class=\"si\">しまい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"だんせい\" data-defn=\"man/male; masculine gender\" data-hsk=\"\"><span class=\"si\">男性</span><rt>だんせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にとって\" data-defn=\"to/for/from the standpoint of/as far as ... is concerned\" data-hsk=\"\"><span class=\"si\">にとって</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふこうへい\" data-defn=\"unfairness/injustice/partiality\" data-hsk=\"\"><span class=\"si\">不公平</span><rt>ふこうへい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にたいする\" data-defn=\"regarding/in/to/towards/with regards to\" data-hsk=\"\"><span class=\"si\">に対する</span><rt>にたいする</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんせつ\" data-defn=\"indirection/indirectness\" data-hsk=\"\"><span class=\"si\">間接</span><rt>かんせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さべつ\" data-defn=\"distinction/differentiation/discrimination; discrimination (against people)\" data-hsk=\"\"><span class=\"si\">差別</span><rt>さべつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ある\" data-defn=\"there is / to exist (inanimate)\" data-hsk=\"JLPT N5\"><span class=\"si\">ある</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅちょう\" data-defn=\"claim/insistence/assertion/advocacy/emphasis/contention/opinion/tenet\" data-hsk=\"\"><span class=\"si\">主張</span><rt>しゅちょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 35.911,
+      "end": 46.953,
+      "duration": 11.042
+    },
+    {
+      "id": "story_5050_p0_c5",
+      "chunk_index": 5,
+      "paragraph_index": 0,
+      "sentence_index": 5,
+      "text": "あなたはどう思いますか？",
+      "text_en": "What do you think?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あなた\" data-defn=\"you; dear/honey\" data-hsk=\"\"><span class=\"si\">あなた</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どう\" data-defn=\"how/in what way/how about\" data-hsk=\"\"><span class=\"si\">どう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おもい\" data-defn=\"to think/to consider/to believe/to reckon; to think (of doing)/to plan (to do) (思う)\" data-hsk=\"JLPT N5\"><span class=\"si\">思い</span><rt>おもい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 46.953,
+      "end": 49.583,
+      "duration": 2.63
+    },
+    {
+      "id": "story_5050_p0_c6",
+      "chunk_index": 6,
+      "paragraph_index": 0,
+      "sentence_index": 6,
+      "text": "女性専用車両は必要でしょうか？",
+      "text_en": "Should women-only carriages be implemented?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せんよう\" data-defn=\"(one&#x27;s) exclusive use/private use/personal use; dedicated use/use for a particular pu\" data-hsk=\"\"><span class=\"si\">専用</span><rt>せんよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃりょう\" data-defn=\"rolling stock/railroad cars/wheeled vehicles\" data-hsk=\"\"><span class=\"si\">車両</span><rt>しゃりょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひつよう\" data-defn=\"necessary/needed/essential/indispensable; necessity/need/requirement\" data-hsk=\"\"><span class=\"si\">必要</span><rt>ひつよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でしょ\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でしょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 49.583,
+      "end": 53.151,
+      "duration": 3.568
+    }
+  ],
+  "total_chunks": 7,
+  "has_chunk_audio": true,
+  "audio_duration": 53.151
+}

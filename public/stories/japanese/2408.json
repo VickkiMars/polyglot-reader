@@ -1,0 +1,507 @@
+{
+  "id": 2408,
+  "title": "Barking Dogs Don’t Bite",
+  "japanese_title": "吠える犬は噛まない",
+  "level": "Beginner",
+  "hsk_tags": [
+    "HSK2"
+  ],
+  "slug": "barking-dogs-dont-bite",
+  "audio_url": "/audio/japanese/2408_barking-dogs-dont-bite.mp3",
+  "english_paragraphs": [
+    "After dinner, Dad and his son took a walk in the park. Suddenly, a big black dog ran over and barked at them. The son was very scared and hid behind his dad.",
+    "Dad said, \"Don't be afraid, kid. You know what? A barking dog won't bite; it's the quiet ones that are dangerous.\"",
+    "The son replied, \"I know, Dad. But that dog might not understand that.\""
+  ],
+  "english_full": "After dinner, Dad and his son took a walk in the park. Suddenly, a big black dog ran over and barked at them. The son was very scared and hid behind his dad.\n\nDad said, \"Don't be afraid, kid. You know what? A barking dog won't bite; it's the quiet ones that are dangerous.\"\n\nThe son replied, \"I know, Dad. But that dog might not understand that.\"",
+  "japanese_paragraphs": [
+    "夕食の後、父さんと息子は公園を散歩しました。突然、大きな黒い犬が走ってきて、彼らに向かって吠えました。息子はとても怖がって、父さんの後ろに隠れました。",
+    "父さんは言いました。「怖がらないで、子供よ。知ってるかい？吠える犬は噛まないんだ。静かな犬の方が危険なんだよ。」",
+    "息子は答えました。「分かってるよ、父さん。でも、その犬はそのことを理解していないかもしれないよ。」"
+  ],
+  "reading_paragraphs": [
+    "ゆうしょくの あと、とうさんと むすこは こうえんを さんぽしました。とつぜん、おおきな くろい いぬが はしってきて、かれらに むかって ほえました。むすこは とても こわがって、とうさんの うしろに かくれました。",
+    "とうさんは いいました。「こわがらないで、こどもよ。しってるかい？ほえる いぬは かまないんだ。しずかな いぬの ほうが きけんなんだよ。」",
+    "むすこは こたえました。「わかってるよ、とうさん。でも、その いぬは そのことを りかいしていないかもしれないよ。」"
+  ],
+  "vocabulary": [
+    {
+      "word": "夕食",
+      "reading": "ゆうしょく",
+      "definition": "dinner",
+      "jlpt": "N5"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "後",
+      "reading": "のち",
+      "definition": "behind/rear; after/later",
+      "jlpt": "-"
+    },
+    {
+      "word": "父さん",
+      "reading": "とうさん",
+      "definition": "dad",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "息子",
+      "reading": "むすこ",
+      "definition": "son",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "公園",
+      "reading": "こうえん",
+      "definition": "park",
+      "jlpt": "N5"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "散歩",
+      "reading": "さんぽ",
+      "definition": "walk/stroll",
+      "jlpt": "N5"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "突然",
+      "reading": "とつぜん",
+      "definition": "abrupt/sudden/unexpected",
+      "jlpt": "-"
+    },
+    {
+      "word": "大きな",
+      "reading": "おおきな",
+      "definition": "big/large/great",
+      "jlpt": "-"
+    },
+    {
+      "word": "黒い",
+      "reading": "くろい",
+      "definition": "black; dark/blackish/sun-tanned (skin)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "犬",
+      "reading": "いぬ",
+      "definition": "dog",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "走っ",
+      "reading": "はしっ",
+      "definition": "to run; to run (of a vehicle)/to drive/to travel/to move/to sail (走る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "き",
+      "reading": "き",
+      "definition": "to come (stem of くる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "彼ら",
+      "reading": "かれら",
+      "definition": "they/them",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "向かっ",
+      "reading": "むかっ",
+      "definition": "to face; to go towards/to head towards (向かう)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "吠え",
+      "reading": "ほえ",
+      "definition": "to bark/to howl/to bay/to bellow; to howl (e.g. of the wind)/to roar (吠える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "とても",
+      "reading": "とても",
+      "definition": "very/awfully/exceedingly; (not) at all/by no means/simply (cannot)",
+      "jlpt": "-"
+    },
+    {
+      "word": "怖がっ",
+      "reading": "こわがっ",
+      "definition": "to be afraid of/to fear/to dread/to be nervous (about)/to be shy (of) (怖がる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "後ろ",
+      "reading": "うしろ",
+      "definition": "back/behind/rear",
+      "jlpt": "-"
+    },
+    {
+      "word": "隠れ",
+      "reading": "かくれ",
+      "definition": "to hide/to be hidden/to conceal oneself/to disappear (隠れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "言い",
+      "reading": "いい",
+      "definition": "to say/to utter/to declare; to name/to call (言う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "怖がら",
+      "reading": "こわがら",
+      "definition": "to be afraid of/to fear/to dread/to be nervous (about)/to be shy (of) (怖がる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ない",
+      "reading": "ない",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "子供",
+      "reading": "こども",
+      "definition": "child",
+      "jlpt": "N5"
+    },
+    {
+      "word": "よ",
+      "reading": "よ",
+      "definition": "sentence-ending particle (emphasis / you know)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "知っ",
+      "reading": "しっ",
+      "definition": "to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "てる",
+      "reading": "てる",
+      "definition": "to shine; to look slightly upward (of a noh mask",
+      "jlpt": "N5"
+    },
+    {
+      "word": "かい",
+      "reading": "かい",
+      "definition": "low rank/lower position/subordinate position/lower order (e.g. byte)",
+      "jlpt": "-"
+    },
+    {
+      "word": "吠える",
+      "reading": "ほえる",
+      "definition": "to bark/to howl/to bay/to bellow; to howl (e.g. of the wind)/to roar",
+      "jlpt": "N5"
+    },
+    {
+      "word": "噛ま",
+      "reading": "かま",
+      "definition": "to bite; to chew/to gnaw/to masticate (噛む)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ん",
+      "reading": "ん",
+      "definition": "negative suffix (not) / explanatory",
+      "jlpt": "N5"
+    },
+    {
+      "word": "だ",
+      "reading": "だ",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "静か",
+      "reading": "しずか",
+      "definition": "quiet",
+      "jlpt": "N5"
+    },
+    {
+      "word": "な",
+      "reading": "な",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "方",
+      "reading": "ほう",
+      "definition": "direction/way; person/lady/gentleman",
+      "jlpt": "-"
+    },
+    {
+      "word": "危険",
+      "reading": "きけん",
+      "definition": "danger",
+      "jlpt": "N4"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "答え",
+      "reading": "こたえ",
+      "definition": "to answer/to reply (答える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "分かっ",
+      "reading": "わかっ",
+      "definition": "to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (分かる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "でも",
+      "reading": "でも",
+      "definition": "even / or something / but",
+      "jlpt": "N5"
+    },
+    {
+      "word": "その",
+      "reading": "その",
+      "definition": "that/the; part (as in \"part two\")",
+      "jlpt": "-"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "理解",
+      "reading": "りかい",
+      "definition": "understanding",
+      "jlpt": "N4"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "かも",
+      "reading": "かも",
+      "definition": "duck; easy mark/sucker/sitting duck",
+      "jlpt": "-"
+    },
+    {
+      "word": "しれ",
+      "reading": "しれ",
+      "definition": "to become known/to come to light/to be discovered; to be known/to be understood (しれる)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"ゆうしょく\" data-defn=\"dinner\" data-hsk=\"JLPT N5\"><span class=\"si\">夕食</span><rt>ゆうしょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のち\" data-defn=\"behind/rear; after/later\" data-hsk=\"\"><span class=\"si\">後</span><rt>のち</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうさん\" data-defn=\"dad\" data-hsk=\"JLPT N5\"><span class=\"si\">父さん</span><rt>とうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son\" data-hsk=\"JLPT N5\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうえん\" data-defn=\"park\" data-hsk=\"JLPT N5\"><span class=\"si\">公園</span><rt>こうえん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さんぽ\" data-defn=\"walk/stroll\" data-hsk=\"JLPT N5\"><span class=\"si\">散歩</span><rt>さんぽ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"とつぜん\" data-defn=\"abrupt/sudden/unexpected\" data-hsk=\"\"><span class=\"si\">突然</span><rt>とつぜん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おおきな\" data-defn=\"big/large/great\" data-hsk=\"\"><span class=\"si\">大きな</span><rt>おおきな</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くろい\" data-defn=\"black; dark/blackish/sun-tanned (skin)\" data-hsk=\"JLPT N5\"><span class=\"si\">黒い</span><rt>くろい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はしっ\" data-defn=\"to run; to run (of a vehicle)/to drive/to travel/to move/to sail (走る)\" data-hsk=\"JLPT N5\"><span class=\"si\">走っ</span><rt>はしっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (stem of くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">き</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれら\" data-defn=\"they/them\" data-hsk=\"\"><span class=\"si\">彼ら</span><rt>かれら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むかっ\" data-defn=\"to face; to go towards/to head towards (向かう)\" data-hsk=\"JLPT N5\"><span class=\"si\">向かっ</span><rt>むかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほえ\" data-defn=\"to bark/to howl/to bay/to bellow; to howl (e.g. of the wind)/to roar (吠える)\" data-hsk=\"JLPT N5\"><span class=\"si\">吠え</span><rt>ほえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son\" data-hsk=\"JLPT N5\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こわがっ\" data-defn=\"to be afraid of/to fear/to dread/to be nervous (about)/to be shy (of) (怖がる)\" data-hsk=\"JLPT N5\"><span class=\"si\">怖がっ</span><rt>こわがっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうさん\" data-defn=\"dad\" data-hsk=\"JLPT N5\"><span class=\"si\">父さん</span><rt>とうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うしろ\" data-defn=\"back/behind/rear\" data-hsk=\"\"><span class=\"si\">後ろ</span><rt>うしろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくれ\" data-defn=\"to hide/to be hidden/to conceal oneself/to disappear (隠れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">隠れ</span><rt>かくれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"とうさん\" data-defn=\"dad\" data-hsk=\"JLPT N5\"><span class=\"si\">父さん</span><rt>とうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こわがら\" data-defn=\"to be afraid of/to fear/to dread/to be nervous (about)/to be shy (of) (怖がる)\" data-hsk=\"JLPT N5\"><span class=\"si\">怖がら</span><rt>こわがら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こども\" data-defn=\"child\" data-hsk=\"JLPT N5\"><span class=\"si\">子供</span><rt>こども</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"しっ\" data-defn=\"to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)\" data-hsk=\"JLPT N5\"><span class=\"si\">知っ</span><rt>しっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てる\" data-defn=\"to shine; to look slightly upward (of a noh mask\" data-hsk=\"JLPT N5\"><span class=\"si\">てる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かい\" data-defn=\"low rank/lower position/subordinate position/lower order (e.g. byte)\" data-hsk=\"\"><span class=\"si\">かい</span><rt></rt></ruby>？<ruby class=\"mb-tooltip\" data-py=\"ほえる\" data-defn=\"to bark/to howl/to bay/to bellow; to howl (e.g. of the wind)/to roar\" data-hsk=\"JLPT N5\"><span class=\"si\">吠える</span><rt>ほえる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かま\" data-defn=\"to bite; to chew/to gnaw/to masticate (噛む)\" data-hsk=\"JLPT N5\"><span class=\"si\">噛ま</span><rt>かま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"しずか\" data-defn=\"quiet\" data-hsk=\"JLPT N5\"><span class=\"si\">静か</span><rt>しずか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きけん\" data-defn=\"danger\" data-hsk=\"JLPT N4\"><span class=\"si\">危険</span><rt>きけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+    "<ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son\" data-hsk=\"JLPT N5\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかっ\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (分かる)\" data-hsk=\"JLPT N5\"><span class=\"si\">分かっ</span><rt>わかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てる\" data-defn=\"to shine; to look slightly upward (of a noh mask\" data-hsk=\"JLPT N5\"><span class=\"si\">てる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうさん\" data-defn=\"dad\" data-hsk=\"JLPT N5\"><span class=\"si\">父さん</span><rt>とうさん</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"でも\" data-defn=\"even / or something / but\" data-hsk=\"JLPT N5\"><span class=\"si\">でも</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りかい\" data-defn=\"understanding\" data-hsk=\"JLPT N4\"><span class=\"si\">理解</span><rt>りかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かも\" data-defn=\"duck; easy mark/sucker/sitting duck\" data-hsk=\"\"><span class=\"si\">かも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しれ\" data-defn=\"to become known/to come to light/to be discovered; to be known/to be understood (しれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">しれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>"
+  ],
+  "chunks": [
+    {
+      "id": "story_2408_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "夕食の後、父さんと息子は公園を散歩しました。",
+      "text_en": "After dinner, Dad and his son took a walk in the park.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ゆうしょく\" data-defn=\"evening meal/dinner\" data-hsk=\"JLPT N4\"><span class=\"si\">夕食</span><rt>ゆうしょく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のち\" data-defn=\"behind/rear; after/later\" data-hsk=\"\"><span class=\"si\">後</span><rt>のち</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada\" data-hsk=\"\"><span class=\"si\">父さん</span><rt>とうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうえん\" data-defn=\"(public) park\" data-hsk=\"JLPT N5\"><span class=\"si\">公園</span><rt>こうえん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さんぽ\" data-defn=\"walk/stroll\" data-hsk=\"JLPT N5\"><span class=\"si\">散歩</span><rt>さんぽ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 5.258,
+      "duration": 5.158
+    },
+    {
+      "id": "story_2408_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "突然、大きな黒い犬が走ってきて、彼らに向かって吠えました。",
+      "text_en": "Suddenly, a big black dog ran over and barked at them.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"とつぜん\" data-defn=\"abrupt/sudden/unexpected\" data-hsk=\"\"><span class=\"si\">突然</span><rt>とつぜん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おおきな\" data-defn=\"big/large/great\" data-hsk=\"\"><span class=\"si\">大きな</span><rt>おおきな</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くろい\" data-defn=\"black; dark/blackish/sun-tanned (skin)\" data-hsk=\"JLPT N5\"><span class=\"si\">黒い</span><rt>くろい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog (Canis (lupus) familiaris); squealer/rat/snitch/informer/informant/spy\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はしっ\" data-defn=\"to run; to run (of a vehicle)/to drive/to travel/to move/to sail (走る)\" data-hsk=\"JLPT N5\"><span class=\"si\">走っ</span><rt>はしっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"き\" data-defn=\"to come (stem of くる)\" data-hsk=\"JLPT N5\"><span class=\"si\">き</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かれら\" data-defn=\"they/them\" data-hsk=\"\"><span class=\"si\">彼ら</span><rt>かれら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むかっ\" data-defn=\"to face; to go towards/to head towards (向かう)\" data-hsk=\"JLPT N5\"><span class=\"si\">向かっ</span><rt>むかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほえ\" data-defn=\"to bark/to howl/to bay/to bellow; to howl (e.g. of the wind)/to roar (吠える)\" data-hsk=\"JLPT N5\"><span class=\"si\">吠え</span><rt>ほえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 5.208,
+      "end": 11.094,
+      "duration": 5.885
+    },
+    {
+      "id": "story_2408_p0_c2",
+      "chunk_index": 2,
+      "paragraph_index": 0,
+      "sentence_index": 2,
+      "text": "息子はとても怖がって、父さんの後ろに隠れました。",
+      "text_en": "The son was very scared and hid behind his dad.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とても\" data-defn=\"very/awfully/exceedingly; (not) at all/by no means/simply (cannot)\" data-hsk=\"\"><span class=\"si\">とても</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こわがっ\" data-defn=\"to be afraid of/to fear/to dread/to be nervous (about)/to be shy (of) (怖がる)\" data-hsk=\"JLPT N5\"><span class=\"si\">怖がっ</span><rt>こわがっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada\" data-hsk=\"\"><span class=\"si\">父さん</span><rt>とうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うしろ\" data-defn=\"back/behind/rear\" data-hsk=\"\"><span class=\"si\">後ろ</span><rt>うしろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かくれ\" data-defn=\"to hide/to be hidden/to conceal oneself/to disappear (隠れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">隠れ</span><rt>かくれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 11.094,
+      "end": 16.146,
+      "duration": 5.052
+    },
+    {
+      "id": "story_2408_p1_c0",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "父さんは言いました。",
+      "text_en": "Dad said, \"Don't be afraid, kid.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"とうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada\" data-hsk=\"\"><span class=\"si\">父さん</span><rt>とうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 16.146,
+      "end": 18.477,
+      "duration": 2.331
+    },
+    {
+      "id": "story_2408_p1_c1",
+      "chunk_index": 4,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "「怖がらないで、子供よ。",
+      "text_en": "Dad said, \"Don't be afraid, kid.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こわがら\" data-defn=\"to be afraid of/to fear/to dread/to be nervous (about)/to be shy (of) (怖がる)\" data-hsk=\"JLPT N5\"><span class=\"si\">怖がら</span><rt>こわがら</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こども\" data-defn=\"child\" data-hsk=\"JLPT N5\"><span class=\"si\">子供</span><rt>こども</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。",
+      "start": 18.477,
+      "end": 21.198,
+      "duration": 2.721
+    },
+    {
+      "id": "story_2408_p1_c2",
+      "chunk_index": 5,
+      "paragraph_index": 1,
+      "sentence_index": 2,
+      "text": "知ってるかい？",
+      "text_en": "You know what?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"しっ\" data-defn=\"to be aware of/to know/to be conscious of/to cognize/to cognise; to notice/to feel (知る)\" data-hsk=\"JLPT N5\"><span class=\"si\">知っ</span><rt>しっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てる\" data-defn=\"to shine; to look slightly upward (of a noh mask\" data-hsk=\"JLPT N5\"><span class=\"si\">てる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かい\" data-defn=\"low rank/lower position/subordinate position/lower order (e.g. byte)\" data-hsk=\"\"><span class=\"si\">かい</span><rt></rt></ruby>？",
+      "start": 21.198,
+      "end": 23.008,
+      "duration": 1.81
+    },
+    {
+      "id": "story_2408_p1_c3",
+      "chunk_index": 6,
+      "paragraph_index": 1,
+      "sentence_index": 3,
+      "text": "吠える犬は噛まないんだ。",
+      "text_en": "You know what?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ほえる\" data-defn=\"to bark/to howl/to bay/to bellow; to howl (e.g. of the wind)/to roar\" data-hsk=\"JLPT N5\"><span class=\"si\">吠える</span><rt>ほえる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog (Canis (lupus) familiaris); squealer/rat/snitch/informer/informant/spy\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かま\" data-defn=\"to bite; to chew/to gnaw/to masticate (噛む)\" data-hsk=\"JLPT N5\"><span class=\"si\">噛ま</span><rt>かま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby>。",
+      "start": 23.008,
+      "end": 25.69,
+      "duration": 2.682
+    },
+    {
+      "id": "story_2408_p1_c4",
+      "chunk_index": 7,
+      "paragraph_index": 1,
+      "sentence_index": 4,
+      "text": "静かな犬の方が危険なんだよ。」",
+      "text_en": "A barking dog won't bite; it's the quiet ones that are dangerous.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"しずか\" data-defn=\"quiet/silent; slow/unhurried\" data-hsk=\"\"><span class=\"si\">静か</span><rt>しずか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog (Canis (lupus) familiaris); squealer/rat/snitch/informer/informant/spy\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きけん\" data-defn=\"danger/peril/hazard; risk\" data-hsk=\"\"><span class=\"si\">危険</span><rt>きけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ん\" data-defn=\"negative suffix (not) / explanatory\" data-hsk=\"JLPT N5\"><span class=\"si\">ん</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 25.69,
+      "end": 28.932,
+      "duration": 3.242
+    },
+    {
+      "id": "story_2408_p2_c0",
+      "chunk_index": 8,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "息子は答えました。",
+      "text_en": "The son replied, \"I know, Dad.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"むすこ\" data-defn=\"son; penis\" data-hsk=\"\"><span class=\"si\">息子</span><rt>むすこ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こたえ\" data-defn=\"to answer/to reply (答える)\" data-hsk=\"JLPT N5\"><span class=\"si\">答え</span><rt>こたえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 28.932,
+      "end": 31.302,
+      "duration": 2.37
+    },
+    {
+      "id": "story_2408_p2_c1",
+      "chunk_index": 9,
+      "paragraph_index": 2,
+      "sentence_index": 1,
+      "text": "「分かってるよ、父さん。",
+      "text_en": "The son replied, \"I know, Dad.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"わかっ\" data-defn=\"to understand/to comprehend/to grasp/to see/to get/to follow; to become clear/to be k (分かる)\" data-hsk=\"JLPT N5\"><span class=\"si\">分かっ</span><rt>わかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てる\" data-defn=\"to shine; to look slightly upward (of a noh mask\" data-hsk=\"JLPT N5\"><span class=\"si\">てる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうさん\" data-defn=\"father/dad/papa/pa/pop/daddy/dada\" data-hsk=\"\"><span class=\"si\">父さん</span><rt>とうさん</rt></ruby>。",
+      "start": 31.302,
+      "end": 34.036,
+      "duration": 2.734
+    },
+    {
+      "id": "story_2408_p2_c2",
+      "chunk_index": 10,
+      "paragraph_index": 2,
+      "sentence_index": 2,
+      "text": "でも、その犬はそのことを理解していないかもしれないよ。」",
+      "text_en": "But that dog might not understand that.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"でも\" data-defn=\"even / or something / but\" data-hsk=\"JLPT N5\"><span class=\"si\">でも</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いぬ\" data-defn=\"dog (Canis (lupus) familiaris); squealer/rat/snitch/informer/informant/spy\" data-hsk=\"JLPT N5\"><span class=\"si\">犬</span><rt>いぬ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"その\" data-defn=\"that/the; part (as in &quot;part two&quot;)\" data-hsk=\"\"><span class=\"si\">その</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りかい\" data-defn=\"understanding/comprehension/appreciation/sympathy\" data-hsk=\"\"><span class=\"si\">理解</span><rt>りかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かも\" data-defn=\"duck; easy mark/sucker/sitting duck\" data-hsk=\"\"><span class=\"si\">かも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しれ\" data-defn=\"to become known/to come to light/to be discovered; to be known/to be understood (しれる)\" data-hsk=\"JLPT N5\"><span class=\"si\">しれ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よ\" data-defn=\"sentence-ending particle (emphasis / you know)\" data-hsk=\"JLPT N5\"><span class=\"si\">よ</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 34.036,
+      "end": 39.206,
+      "duration": 5.169
+    }
+  ],
+  "total_chunks": 11,
+  "has_chunk_audio": true,
+  "audio_duration": 39.206
+}

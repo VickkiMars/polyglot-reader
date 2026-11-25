@@ -1,0 +1,521 @@
+{
+  "id": 5590,
+  "title": "Know the ropes",
+  "japanese_title": "老馬の知恵",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK3"
+  ],
+  "slug": "know-the-ropes",
+  "audio_url": "/audio/japanese/5590_know-the-ropes.mp3",
+  "english_paragraphs": [
+    "During the Warring States period in ancient China, the State of Qi attacked another country. When the Qi army returned victorious, they got lost in a dangerous valley because they were unfamiliar with the route. The clever strategist of Qi said, \"An old horse, no matter how far it has traveled, can always find its way back.\" Indeed, the soldiers followed the old horse and managed to find their way out of the valley.",
+    "The idiom \"an old horse knows the way\" means that experienced people are more familiar with matters, and it is a form of praise."
+  ],
+  "english_full": "During the Warring States period in ancient China, the State of Qi attacked another country. When the Qi army returned victorious, they got lost in a dangerous valley because they were unfamiliar with the route. The clever strategist of Qi said, \"An old horse, no matter how far it has traveled, can always find its way back.\" Indeed, the soldiers followed the old horse and managed to find their way out of the valley.\n\nThe idiom \"an old horse knows the way\" means that experienced people are more familiar with matters, and it is a form of praise.",
+  "japanese_paragraphs": [
+    "戦国時代の中国、斉国が別の国を攻撃しました。斉国の軍隊が勝利を収めて帰る途中、道に不慣れだったため、危険な谷に迷い込んでしまいました。そこで、賢い軍師が言いました。「老馬はどんなに遠くを旅しても、必ず帰り道を見つけられる。」実際に、兵士たちは老馬の後について行き、無事に谷を抜け出し、道を見つけました。",
+    "「老馬識途」という成語は、経験豊富な人が物事に精通していることを意味し、これは一種の称賛です。"
+  ],
+  "reading_paragraphs": [
+    "せんこくじだいのちゅうごく、せいこくがべつのくにをこうげきしました。せいこくのぐんたいがしょうりをおさめてかえるとちゅう、みちにふなれだったため、きけんなたににまよいこんでしまいました。そこで、かしこいぐんしがいいました。「ろうばはどんなにとおくをたびしても、かならずかえりみちをみつけられる。」じっさいに、へいしたちはろうばのあとについていき、ぶじにたにをぬけだし、みちをみつけました。",
+    "「ろうばしきどう」というせいじょうは、けいけんほうふなひとがものごとにせいつうしていることをいみし、これはいっしゅのしょうさんです。"
+  ],
+  "vocabulary": [
+    {
+      "word": "戦国",
+      "reading": "せんこく",
+      "definition": "Warring States period",
+      "jlpt": "N2"
+    },
+    {
+      "word": "時代",
+      "reading": "じだい",
+      "definition": "period/epoch/era/age; the times/those days",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "中国",
+      "reading": "ちゅうごく",
+      "definition": "China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a",
+      "jlpt": "N5"
+    },
+    {
+      "word": "斉",
+      "reading": "ひとし",
+      "definition": "Qi (kingdom in China during the Spring and Autumn Period and the Period of the Warrin",
+      "jlpt": "-"
+    },
+    {
+      "word": "国",
+      "reading": "こく",
+      "definition": "country/state; region",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "別",
+      "reading": "べつ",
+      "definition": "distinction/difference/discrimination; separate/different/another/extra",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "攻撃",
+      "reading": "こうげき",
+      "definition": "attack",
+      "jlpt": "N3"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ました",
+      "reading": "ました",
+      "definition": "verb polite suffix (past: did / -ed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "軍隊",
+      "reading": "ぐんたい",
+      "definition": "armed forces/military/troops",
+      "jlpt": "-"
+    },
+    {
+      "word": "勝利",
+      "reading": "しょうり",
+      "definition": "victory",
+      "jlpt": "N3"
+    },
+    {
+      "word": "収め",
+      "reading": "おさめ",
+      "definition": "to dedicate/to make an offering/to pay (fees); to supply (収める)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "帰る",
+      "reading": "かえる",
+      "definition": "to return/to come home/to go home/to go back; to leave",
+      "jlpt": "N5"
+    },
+    {
+      "word": "途中",
+      "reading": "とちゅう",
+      "definition": "on the way/en route/halfway; in the middle of/midway",
+      "jlpt": "-"
+    },
+    {
+      "word": "道",
+      "reading": "みち",
+      "definition": "way, path",
+      "jlpt": "N5"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "不慣れ",
+      "reading": "ふなれ",
+      "definition": "unfamiliar",
+      "jlpt": "N3"
+    },
+    {
+      "word": "だっ",
+      "reading": "だっ",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ため",
+      "reading": "ため",
+      "definition": "good/advantage/benefit/welfare; sake/purpose/objective/aim",
+      "jlpt": "-"
+    },
+    {
+      "word": "危険",
+      "reading": "きけん",
+      "definition": "danger",
+      "jlpt": "N4"
+    },
+    {
+      "word": "な",
+      "reading": "な",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "谷",
+      "reading": "たに",
+      "definition": "valley",
+      "jlpt": "N4"
+    },
+    {
+      "word": "迷い込ん",
+      "reading": "まよいこん",
+      "definition": "to stray into/to lose one's way (and enter)/to wander into (迷い込む)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "しまい",
+      "reading": "しまい",
+      "definition": "to finish/to stop/to end/to put an end to/to bring to a close; to close (a business,  (しまう)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "そこで",
+      "reading": "そこで",
+      "definition": "so/accordingly/now/then/thereupon/therefore",
+      "jlpt": "-"
+    },
+    {
+      "word": "賢い",
+      "reading": "かしこい",
+      "definition": "wise/clever/smart",
+      "jlpt": "N5"
+    },
+    {
+      "word": "軍師",
+      "reading": "ぐんし",
+      "definition": "military strategist",
+      "jlpt": "N2"
+    },
+    {
+      "word": "言い",
+      "reading": "いい",
+      "definition": "to say/to utter/to declare; to name/to call (言う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "老",
+      "reading": "ろう",
+      "definition": "old age/age/old people/the old/the aged/senior/elder; I/me/my humble self",
+      "jlpt": "-"
+    },
+    {
+      "word": "馬",
+      "reading": "うま",
+      "definition": "horse; horse racing",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "どんなに",
+      "reading": "どんなに",
+      "definition": "how/how much/to what extent; no matter how (much)/however",
+      "jlpt": "-"
+    },
+    {
+      "word": "遠く",
+      "reading": "とおく",
+      "definition": "far away/distant/at a distance/distant place/by far",
+      "jlpt": "-"
+    },
+    {
+      "word": "旅",
+      "reading": "たび",
+      "definition": "travel/trip/journey",
+      "jlpt": "-"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "必ず",
+      "reading": "かならず",
+      "definition": "always/without exception/necessarily/certainly/without fail/positively/invariably",
+      "jlpt": "-"
+    },
+    {
+      "word": "帰り道",
+      "reading": "かえりみち",
+      "definition": "the way back/the way home/return trip",
+      "jlpt": "-"
+    },
+    {
+      "word": "見つけ",
+      "reading": "みつけ",
+      "definition": "to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo (見つける)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "られる",
+      "reading": "られる",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form",
+      "jlpt": "N5"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "実際",
+      "reading": "じっさい",
+      "definition": "reality/actuality/truth/fact/actual conditions; practice (as opposed to theory)",
+      "jlpt": "-"
+    },
+    {
+      "word": "兵士",
+      "reading": "へいし",
+      "definition": "soldier",
+      "jlpt": "N4"
+    },
+    {
+      "word": "たち",
+      "reading": "たち",
+      "definition": "plural suffix (group, e.g. 私たち: we)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "後",
+      "reading": "のち",
+      "definition": "behind/rear; after/later",
+      "jlpt": "-"
+    },
+    {
+      "word": "ついて行き",
+      "reading": "ついていき",
+      "definition": "to accompany/to follow/to keep up with (ついて行く)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "無事",
+      "reading": "ぶじ",
+      "definition": "safety/security/peace/quiet; safely/without incident/successfully",
+      "jlpt": "-"
+    },
+    {
+      "word": "抜け出し",
+      "reading": "ぬけだし",
+      "definition": "to slip out/to sneak away/to break free/to get through (a difficult situation); to br (抜け出す)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "識途",
+      "reading": "しきどう",
+      "definition": "know the way",
+      "jlpt": "N1"
+    },
+    {
+      "word": "という",
+      "reading": "という",
+      "definition": "called/named/that says/that; as many as/as much as",
+      "jlpt": "-"
+    },
+    {
+      "word": "成語",
+      "reading": "せいご",
+      "definition": "set phrase/idiomatic expression",
+      "jlpt": "-"
+    },
+    {
+      "word": "経験",
+      "reading": "けいけん",
+      "definition": "experience",
+      "jlpt": "N4"
+    },
+    {
+      "word": "豊富",
+      "reading": "ほうふ",
+      "definition": "abundant/plentiful/rich/ample",
+      "jlpt": "-"
+    },
+    {
+      "word": "人",
+      "reading": "ひと",
+      "definition": "person / people (counter)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "物事",
+      "reading": "ものごと",
+      "definition": "things/everything",
+      "jlpt": "-"
+    },
+    {
+      "word": "精通",
+      "reading": "せいつう",
+      "definition": "having deep knowledge of/being expert in/being well versed in/being conversant with; ",
+      "jlpt": "-"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "意味",
+      "reading": "いみ",
+      "definition": "meaning/significance/sense",
+      "jlpt": "-"
+    },
+    {
+      "word": "これ",
+      "reading": "これ",
+      "definition": "this/this one; this person",
+      "jlpt": "-"
+    },
+    {
+      "word": "一種",
+      "reading": "いっしゅ",
+      "definition": "species/kind/variety",
+      "jlpt": "-"
+    },
+    {
+      "word": "称賛",
+      "reading": "しょうさん",
+      "definition": "praise",
+      "jlpt": "N2"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"せんこく\" data-defn=\"Warring States period\" data-hsk=\"JLPT N2\"><span class=\"si\">戦国</span><rt>せんこく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じだい\" data-defn=\"period/epoch/era/age; the times/those days\" data-hsk=\"\"><span class=\"si\">時代</span><rt>じだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ひとし\" data-defn=\"Qi (kingdom in China during the Spring and Autumn Period and the Period of the Warrin\" data-hsk=\"\"><span class=\"si\">斉</span><rt>ひとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こく\" data-defn=\"country/state; region\" data-hsk=\"\"><span class=\"si\">国</span><rt>こく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"べつ\" data-defn=\"distinction/difference/discrimination; separate/different/another/extra\" data-hsk=\"\"><span class=\"si\">別</span><rt>べつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くに\" data-defn=\"country/state; region\" data-hsk=\"\"><span class=\"si\">国</span><rt>くに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうげき\" data-defn=\"attack\" data-hsk=\"JLPT N3\"><span class=\"si\">攻撃</span><rt>こうげき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"ひとし\" data-defn=\"Qi (kingdom in China during the Spring and Autumn Period and the Period of the Warrin\" data-hsk=\"\"><span class=\"si\">斉</span><rt>ひとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こく\" data-defn=\"country/state; region\" data-hsk=\"\"><span class=\"si\">国</span><rt>こく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぐんたい\" data-defn=\"armed forces/military/troops\" data-hsk=\"\"><span class=\"si\">軍隊</span><rt>ぐんたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょうり\" data-defn=\"victory\" data-hsk=\"JLPT N3\"><span class=\"si\">勝利</span><rt>しょうり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おさめ\" data-defn=\"to dedicate/to make an offering/to pay (fees); to supply (収める)\" data-hsk=\"JLPT N5\"><span class=\"si\">収め</span><rt>おさめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえる\" data-defn=\"to return/to come home/to go home/to go back; to leave\" data-hsk=\"JLPT N5\"><span class=\"si\">帰る</span><rt>かえる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とちゅう\" data-defn=\"on the way/en route/halfway; in the middle of/midway\" data-hsk=\"\"><span class=\"si\">途中</span><rt>とちゅう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みち\" data-defn=\"way, path\" data-hsk=\"JLPT N5\"><span class=\"si\">道</span><rt>みち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふなれ\" data-defn=\"unfamiliar\" data-hsk=\"JLPT N3\"><span class=\"si\">不慣れ</span><rt>ふなれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だっ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きけん\" data-defn=\"danger\" data-hsk=\"JLPT N4\"><span class=\"si\">危険</span><rt>きけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たに\" data-defn=\"valley\" data-hsk=\"JLPT N4\"><span class=\"si\">谷</span><rt>たに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まよいこん\" data-defn=\"to stray into/to lose one&#x27;s way (and enter)/to wander into (迷い込む)\" data-hsk=\"JLPT N5\"><span class=\"si\">迷い込ん</span><rt>まよいこん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しまい\" data-defn=\"to finish/to stop/to end/to put an end to/to bring to a close; to close (a business,  (しまう)\" data-hsk=\"JLPT N5\"><span class=\"si\">しまい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"そこで\" data-defn=\"so/accordingly/now/then/thereupon/therefore\" data-hsk=\"\"><span class=\"si\">そこで</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かしこい\" data-defn=\"wise/clever/smart\" data-hsk=\"JLPT N5\"><span class=\"si\">賢い</span><rt>かしこい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぐんし\" data-defn=\"military strategist\" data-hsk=\"JLPT N2\"><span class=\"si\">軍師</span><rt>ぐんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろう\" data-defn=\"old age/age/old people/the old/the aged/senior/elder; I/me/my humble self\" data-hsk=\"\"><span class=\"si\">老</span><rt>ろう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うま\" data-defn=\"horse; horse racing\" data-hsk=\"\"><span class=\"si\">馬</span><rt>うま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どんなに\" data-defn=\"how/how much/to what extent; no matter how (much)/however\" data-hsk=\"\"><span class=\"si\">どんなに</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とおく\" data-defn=\"far away/distant/at a distance/distant place/by far\" data-hsk=\"\"><span class=\"si\">遠く</span><rt>とおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たび\" data-defn=\"travel/trip/journey\" data-hsk=\"\"><span class=\"si\">旅</span><rt>たび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かならず\" data-defn=\"always/without exception/necessarily/certainly/without fail/positively/invariably\" data-hsk=\"\"><span class=\"si\">必ず</span><rt>かならず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえりみち\" data-defn=\"the way back/the way home/return trip\" data-hsk=\"\"><span class=\"si\">帰り道</span><rt>かえりみち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みつけ\" data-defn=\"to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo (見つける)\" data-hsk=\"JLPT N5\"><span class=\"si\">見つけ</span><rt>みつけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"られる\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form\" data-hsk=\"JLPT N5\"><span class=\"si\">られる</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じっさい\" data-defn=\"reality/actuality/truth/fact/actual conditions; practice (as opposed to theory)\" data-hsk=\"\"><span class=\"si\">実際</span><rt>じっさい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"へいし\" data-defn=\"soldier\" data-hsk=\"JLPT N4\"><span class=\"si\">兵士</span><rt>へいし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろう\" data-defn=\"old age/age/old people/the old/the aged/senior/elder; I/me/my humble self\" data-hsk=\"\"><span class=\"si\">老</span><rt>ろう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うま\" data-defn=\"horse; horse racing\" data-hsk=\"\"><span class=\"si\">馬</span><rt>うま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のち\" data-defn=\"behind/rear; after/later\" data-hsk=\"\"><span class=\"si\">後</span><rt>のち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ついていき\" data-defn=\"to accompany/to follow/to keep up with (ついて行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">ついて行き</span><rt>ついていき</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ぶじ\" data-defn=\"safety/security/peace/quiet; safely/without incident/successfully\" data-hsk=\"\"><span class=\"si\">無事</span><rt>ぶじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たに\" data-defn=\"valley\" data-hsk=\"JLPT N4\"><span class=\"si\">谷</span><rt>たに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぬけだし\" data-defn=\"to slip out/to sneak away/to break free/to get through (a difficult situation); to br (抜け出す)\" data-hsk=\"JLPT N5\"><span class=\"si\">抜け出し</span><rt>ぬけだし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みち\" data-defn=\"way, path\" data-hsk=\"JLPT N5\"><span class=\"si\">道</span><rt>みち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みつけ\" data-defn=\"to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo (見つける)\" data-hsk=\"JLPT N5\"><span class=\"si\">見つけ</span><rt>みつけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろう\" data-defn=\"old age/age/old people/the old/the aged/senior/elder; I/me/my humble self\" data-hsk=\"\"><span class=\"si\">老</span><rt>ろう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うま\" data-defn=\"horse; horse racing\" data-hsk=\"\"><span class=\"si\">馬</span><rt>うま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しきどう\" data-defn=\"know the way\" data-hsk=\"JLPT N1\"><span class=\"si\">識途</span><rt>しきどう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"という\" data-defn=\"called/named/that says/that; as many as/as much as\" data-hsk=\"\"><span class=\"si\">という</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいご\" data-defn=\"set phrase/idiomatic expression\" data-hsk=\"\"><span class=\"si\">成語</span><rt>せいご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"けいけん\" data-defn=\"experience\" data-hsk=\"JLPT N4\"><span class=\"si\">経験</span><rt>けいけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほうふ\" data-defn=\"abundant/plentiful/rich/ample\" data-hsk=\"\"><span class=\"si\">豊富</span><rt>ほうふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひと\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>ひと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ものごと\" data-defn=\"things/everything\" data-hsk=\"\"><span class=\"si\">物事</span><rt>ものごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいつう\" data-defn=\"having deep knowledge of/being expert in/being well versed in/being conversant with; \" data-hsk=\"\"><span class=\"si\">精通</span><rt>せいつう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いみ\" data-defn=\"meaning/significance/sense\" data-hsk=\"\"><span class=\"si\">意味</span><rt>いみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしゅ\" data-defn=\"species/kind/variety\" data-hsk=\"\"><span class=\"si\">一種</span><rt>いっしゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょうさん\" data-defn=\"praise\" data-hsk=\"JLPT N2\"><span class=\"si\">称賛</span><rt>しょうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_5590_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "戦国時代の中国、斉国が別の国を攻撃しました。",
+      "text_en": "During the Warring States period in ancient China, the State of Qi attacked another country.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"せんごく\" data-defn=\"country in civil war/country disarrayed by war; Warring States period (Japan, China)\" data-hsk=\"\"><span class=\"si\">戦国</span><rt>せんごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じだい\" data-defn=\"period/epoch/era/age; the times/those days\" data-hsk=\"\"><span class=\"si\">時代</span><rt>じだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ひとし\" data-defn=\"Qi (kingdom in China during the Spring and Autumn Period and the Period of the Warrin\" data-hsk=\"\"><span class=\"si\">斉</span><rt>ひとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こく\" data-defn=\"country/state; region\" data-hsk=\"\"><span class=\"si\">国</span><rt>こく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"べつ\" data-defn=\"distinction/difference/discrimination; separate/different/another/extra\" data-hsk=\"\"><span class=\"si\">別</span><rt>べつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くに\" data-defn=\"country/state; region\" data-hsk=\"\"><span class=\"si\">国</span><rt>くに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうげき\" data-defn=\"attack/assault/raid/onslaught/offensive; criticism/censure/denunciation/condemnation\" data-hsk=\"\"><span class=\"si\">攻撃</span><rt>こうげき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 5.831,
+      "duration": 5.731
+    },
+    {
+      "id": "story_5590_p0_c1",
+      "chunk_index": 1,
+      "paragraph_index": 0,
+      "sentence_index": 1,
+      "text": "斉国の軍隊が勝利を収めて帰る途中、道に不慣れだったため、危険な谷に迷い込んでしまいました。",
+      "text_en": "During the Warring States period in ancient China, the State of Qi attacked another country.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ひとし\" data-defn=\"Qi (kingdom in China during the Spring and Autumn Period and the Period of the Warrin\" data-hsk=\"\"><span class=\"si\">斉</span><rt>ひとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こく\" data-defn=\"country/state; region\" data-hsk=\"\"><span class=\"si\">国</span><rt>こく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぐんたい\" data-defn=\"armed forces/military/troops\" data-hsk=\"\"><span class=\"si\">軍隊</span><rt>ぐんたい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょうり\" data-defn=\"victory/triumph/conquest/success/win\" data-hsk=\"\"><span class=\"si\">勝利</span><rt>しょうり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おさめ\" data-defn=\"to dedicate/to make an offering/to pay (fees); to supply (収める)\" data-hsk=\"JLPT N5\"><span class=\"si\">収め</span><rt>おさめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえる\" data-defn=\"to return/to come home/to go home/to go back; to leave\" data-hsk=\"JLPT N5\"><span class=\"si\">帰る</span><rt>かえる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とちゅう\" data-defn=\"on the way/en route/halfway; in the middle of/midway\" data-hsk=\"\"><span class=\"si\">途中</span><rt>とちゅう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みち\" data-defn=\"road/path/street/lane/passage; route/way\" data-hsk=\"JLPT N5\"><span class=\"si\">道</span><rt>みち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふなれ\" data-defn=\"inexperienced/unfamiliar (with)/unversed/lacking experience\" data-hsk=\"\"><span class=\"si\">不慣れ</span><rt>ふなれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だっ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きけん\" data-defn=\"danger/peril/hazard; risk\" data-hsk=\"\"><span class=\"si\">危険</span><rt>きけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たに\" data-defn=\"valley\" data-hsk=\"\"><span class=\"si\">谷</span><rt>たに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"まよいこん\" data-defn=\"to stray into/to lose one&#x27;s way (and enter)/to wander into (迷い込む)\" data-hsk=\"JLPT N5\"><span class=\"si\">迷い込ん</span><rt>まよいこん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しまい\" data-defn=\"to finish/to stop/to end/to put an end to/to bring to a close; to close (a business,  (しまう)\" data-hsk=\"JLPT N5\"><span class=\"si\">しまい</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 5.781,
+      "end": 14.583,
+      "duration": 8.802
+    },
+    {
+      "id": "story_5590_p0_c2",
+      "chunk_index": 2,
+      "paragraph_index": 0,
+      "sentence_index": 2,
+      "text": "そこで、賢い軍師が言いました。",
+      "text_en": "When the Qi army returned victorious, they got lost in a dangerous valley because they were unfamiliar with the route.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"そこで\" data-defn=\"so/accordingly/now/then/thereupon/therefore\" data-hsk=\"\"><span class=\"si\">そこで</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かしこい\" data-defn=\"wise/clever/smart\" data-hsk=\"JLPT N5\"><span class=\"si\">賢い</span><rt>かしこい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぐんし\" data-defn=\"strategist/tactician/schemer\" data-hsk=\"\"><span class=\"si\">軍師</span><rt>ぐんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いい\" data-defn=\"to say/to utter/to declare; to name/to call (言う)\" data-hsk=\"JLPT N5\"><span class=\"si\">言い</span><rt>いい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 14.583,
+      "end": 18.086,
+      "duration": 3.503
+    },
+    {
+      "id": "story_5590_p0_c3",
+      "chunk_index": 3,
+      "paragraph_index": 0,
+      "sentence_index": 3,
+      "text": "「老馬はどんなに遠くを旅しても、必ず帰り道を見つけられる。」",
+      "text_en": "When the Qi army returned victorious, they got lost in a dangerous valley because they were unfamiliar with the route.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろう\" data-defn=\"old age/age/old people/the old/the aged/senior/elder; I/me/my humble self\" data-hsk=\"\"><span class=\"si\">老</span><rt>ろう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うま\" data-defn=\"horse; horse racing\" data-hsk=\"\"><span class=\"si\">馬</span><rt>うま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どんなに\" data-defn=\"how/how much/to what extent; no matter how (much)/however\" data-hsk=\"\"><span class=\"si\">どんなに</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とおく\" data-defn=\"far away/distant/at a distance/distant place/by far\" data-hsk=\"\"><span class=\"si\">遠く</span><rt>とおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たび\" data-defn=\"travel/trip/journey\" data-hsk=\"\"><span class=\"si\">旅</span><rt>たび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かならず\" data-defn=\"always/without exception/necessarily/certainly/without fail/positively/invariably\" data-hsk=\"\"><span class=\"si\">必ず</span><rt>かならず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かえりみち\" data-defn=\"the way back/the way home/return trip\" data-hsk=\"\"><span class=\"si\">帰り道</span><rt>かえりみち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みつけ\" data-defn=\"to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo (見つける)\" data-hsk=\"JLPT N5\"><span class=\"si\">見つけ</span><rt>みつけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"られる\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form\" data-hsk=\"JLPT N5\"><span class=\"si\">られる</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby>",
+      "start": 18.086,
+      "end": 23.815,
+      "duration": 5.729
+    },
+    {
+      "id": "story_5590_p0_c4",
+      "chunk_index": 4,
+      "paragraph_index": 0,
+      "sentence_index": 4,
+      "text": "実際に、兵士たちは老馬の後について行き、無事に谷を抜け出し、道を見つけました。",
+      "text_en": "The clever strategist of Qi said, \"An old horse, no matter how far it has traveled, can always find its way back.\" Indeed, the soldiers followed the old horse and managed to find their way out of the valley.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"じっさい\" data-defn=\"reality/actuality/truth/fact/actual conditions; practice (as opposed to theory)\" data-hsk=\"\"><span class=\"si\">実際</span><rt>じっさい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"へいし\" data-defn=\"soldier\" data-hsk=\"\"><span class=\"si\">兵士</span><rt>へいし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろう\" data-defn=\"old age/age/old people/the old/the aged/senior/elder; I/me/my humble self\" data-hsk=\"\"><span class=\"si\">老</span><rt>ろう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うま\" data-defn=\"horse; horse racing\" data-hsk=\"\"><span class=\"si\">馬</span><rt>うま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のち\" data-defn=\"behind/rear; after/later\" data-hsk=\"\"><span class=\"si\">後</span><rt>のち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ついていき\" data-defn=\"to accompany/to follow/to keep up with (ついて行く)\" data-hsk=\"JLPT N5\"><span class=\"si\">ついて行き</span><rt>ついていき</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ぶじ\" data-defn=\"safety/security/peace/quiet; safely/without incident/successfully\" data-hsk=\"\"><span class=\"si\">無事</span><rt>ぶじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たに\" data-defn=\"valley\" data-hsk=\"\"><span class=\"si\">谷</span><rt>たに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぬけだし\" data-defn=\"to slip out/to sneak away/to break free/to get through (a difficult situation); to br (抜け出す)\" data-hsk=\"JLPT N5\"><span class=\"si\">抜け出し</span><rt>ぬけだし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"みち\" data-defn=\"road/path/street/lane/passage; route/way\" data-hsk=\"JLPT N5\"><span class=\"si\">道</span><rt>みち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みつけ\" data-defn=\"to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo (見つける)\" data-hsk=\"JLPT N5\"><span class=\"si\">見つけ</span><rt>みつけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ました\" data-defn=\"verb polite suffix (past: did / -ed)\" data-hsk=\"JLPT N5\"><span class=\"si\">ました</span><rt></rt></ruby>。",
+      "start": 23.815,
+      "end": 31.615,
+      "duration": 7.799
+    },
+    {
+      "id": "story_5590_p1_c0",
+      "chunk_index": 5,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "「老馬識途」という成語は、経験豊富な人が物事に精通していることを意味し、これは一種の称賛です。",
+      "text_en": "The idiom \"an old horse knows the way\" means that experienced people are more familiar with matters, and it is a form of praise.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ろう\" data-defn=\"old age/age/old people/the old/the aged/senior/elder; I/me/my humble self\" data-hsk=\"\"><span class=\"si\">老</span><rt>ろう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うま\" data-defn=\"horse; horse racing\" data-hsk=\"\"><span class=\"si\">馬</span><rt>うま</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しきと\" data-defn=\"しきと (word)\" data-hsk=\"\"><span class=\"si\">識途</span><rt>しきと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"という\" data-defn=\"called/named/that says/that; as many as/as much as\" data-hsk=\"\"><span class=\"si\">という</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいご\" data-defn=\"set phrase/idiomatic expression\" data-hsk=\"\"><span class=\"si\">成語</span><rt>せいご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"けいけん\" data-defn=\"experience\" data-hsk=\"\"><span class=\"si\">経験</span><rt>けいけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほうふ\" data-defn=\"abundant/plentiful/rich/ample\" data-hsk=\"\"><span class=\"si\">豊富</span><rt>ほうふ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひと\" data-defn=\"person / people (counter)\" data-hsk=\"JLPT N5\"><span class=\"si\">人</span><rt>ひと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ものごと\" data-defn=\"things/everything\" data-hsk=\"\"><span class=\"si\">物事</span><rt>ものごと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいつう\" data-defn=\"having deep knowledge of/being expert in/being well versed in/being conversant with; \" data-hsk=\"\"><span class=\"si\">精通</span><rt>せいつう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いみ\" data-defn=\"meaning/significance/sense\" data-hsk=\"\"><span class=\"si\">意味</span><rt>いみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"これ\" data-defn=\"this/this one; this person\" data-hsk=\"\"><span class=\"si\">これ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いっしゅ\" data-defn=\"species/kind/variety\" data-hsk=\"\"><span class=\"si\">一種</span><rt>いっしゅ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しょうさん\" data-defn=\"praise/admiration/commendation/approbation\" data-hsk=\"\"><span class=\"si\">称賛</span><rt>しょうさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 31.615,
+      "end": 41.341,
+      "duration": 9.727
+    }
+  ],
+  "total_chunks": 6,
+  "has_chunk_audio": true,
+  "audio_duration": 41.341
+}

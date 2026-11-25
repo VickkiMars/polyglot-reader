@@ -1,0 +1,545 @@
+{
+  "id": 722,
+  "title": "The Waking of Insects",
+  "japanese_title": "虫の目覚め",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK4"
+  ],
+  "slug": "the-waking-of-insects",
+  "audio_url": "/audio/japanese/722_the-waking-of-insects.mp3",
+  "english_paragraphs": [
+    "Today marks the third solar term of the 24 solar terms—Jingzhe, or \"Awakening of Insects.\"",
+    "When spring thunder first strikes, hibernating animals are awakened, which is why this day is called \"Jingzhe.\"",
+    "It usually falls on March 5th or March 6th each year.",
+    "This solar term signifies the beginning of warmer weather, with the gradual arrival of spring thunder and increased rainfall. Most regions in China also enter the spring plowing season.",
+    "In many places, it is customary to eat pears."
+  ],
+  "english_full": "Today marks the third solar term of the 24 solar terms—Jingzhe, or \"Awakening of Insects.\"\n\nWhen spring thunder first strikes, hibernating animals are awakened, which is why this day is called \"Jingzhe.\"\n\nIt usually falls on March 5th or March 6th each year.\n\nThis solar term signifies the beginning of warmer weather, with the gradual arrival of spring thunder and increased rainfall. Most regions in China also enter the spring plowing season.\n\nIn many places, it is customary to eat pears.",
+  "japanese_paragraphs": [
+    "今日は二十四節気の中で三番目の節気、驚蛰（きょうちょく）です。",
+    "春の雷が初めて鳴ると、冬眠していた動物たちが目を覚ますので、この日は「驚蛰」と呼ばれています。",
+    "通常、毎年3月5日か6日頃にあたります。",
+    "この節気は、暖かい気候の始まりを示し、春の雷が徐々に訪れ、雨も増えていきます。中国のほとんどの地域では春耕の季節にも入ります。",
+    "多くの場所では、梨を食べる習慣があります。"
+  ],
+  "reading_paragraphs": [
+    "きょうはにじゅうよんせっきのなかでさんばんめのせっき、きょうちょくです。",
+    "はるのかみなりがはじめてなると、とうみんしていたどうぶつたちがめをさますので、このひは「きょうちょく」とよばれています。",
+    "つうじょう、まいとし3がつ5にちか6にちごろにあたります。",
+    "このせっきは、あたたかいきこうのはじまりをしめし、はるのかみなりがじょじょにおとずれ、あめもふえていきます。ちゅうごくのほとんどのちいきではしゅんこうのきせつにもはいります。",
+    "おおくのばしょでは、なしをたべるしゅうかんがあります。"
+  ],
+  "vocabulary": [
+    {
+      "word": "今日",
+      "reading": "きょう",
+      "definition": "today/this day; these days/recently/nowadays",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "二",
+      "reading": "に",
+      "definition": "two",
+      "jlpt": "-"
+    },
+    {
+      "word": "十",
+      "reading": "じゅう",
+      "definition": "ten; ten years of age",
+      "jlpt": "-"
+    },
+    {
+      "word": "四",
+      "reading": "よん",
+      "definition": "four",
+      "jlpt": "-"
+    },
+    {
+      "word": "節気",
+      "reading": "せっき",
+      "definition": "solar term",
+      "jlpt": "N1"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "中",
+      "reading": "なか",
+      "definition": "inside/interior/in; among/within",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "三",
+      "reading": "さん",
+      "definition": "three; tri-",
+      "jlpt": "-"
+    },
+    {
+      "word": "番目",
+      "reading": "ばんめ",
+      "definition": "indicates position in a sequence; divisions of a kabuki performance",
+      "jlpt": "-"
+    },
+    {
+      "word": "驚",
+      "reading": "おどろき",
+      "definition": "おどろき (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "蛰",
+      "reading": "",
+      "definition": " (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "きょう",
+      "reading": "きょう",
+      "definition": "imperial capital (esp. Kyoto); final word of an iroha poem",
+      "jlpt": "-"
+    },
+    {
+      "word": "ちょく",
+      "reading": "ちょく",
+      "definition": "sake cup; small deep porcelain bowl for serving food",
+      "jlpt": "-"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "春",
+      "reading": "はる",
+      "definition": "spring",
+      "jlpt": "N5"
+    },
+    {
+      "word": "雷",
+      "reading": "かみなり",
+      "definition": "thunder",
+      "jlpt": "N4"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "初めて",
+      "reading": "はじめて",
+      "definition": "for the first time; only after ... is it .../only when ... do you ...",
+      "jlpt": "-"
+    },
+    {
+      "word": "鳴る",
+      "reading": "なる",
+      "definition": "to sound/to ring/to resound/to echo/to roar/to rumble",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "冬眠",
+      "reading": "とうみん",
+      "definition": "hibernation",
+      "jlpt": "N2"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "動物",
+      "reading": "どうぶつ",
+      "definition": "animal",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たち",
+      "reading": "たち",
+      "definition": "plural suffix (group, e.g. 私たち: we)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "目",
+      "reading": "め",
+      "definition": "eye/eyeball; eyesight/sight/vision",
+      "jlpt": "N5"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "覚ます",
+      "reading": "さます",
+      "definition": "to awaken/to arouse from sleep; to bring to one's senses/to disabuse (someone of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ので",
+      "reading": "ので",
+      "definition": "that being the case/because of .../the reason is .../given that ...",
+      "jlpt": "-"
+    },
+    {
+      "word": "この",
+      "reading": "この",
+      "definition": "nine",
+      "jlpt": "-"
+    },
+    {
+      "word": "日",
+      "reading": "ひ",
+      "definition": "day / date",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "呼ば",
+      "reading": "よば",
+      "definition": "to call out (to)/to call/to invoke; to summon (a doctor, etc.) (呼ぶ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "れ",
+      "reading": "れ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "通常",
+      "reading": "つうじょう",
+      "definition": "usual/ordinary/normal/regular/general/common",
+      "jlpt": "-"
+    },
+    {
+      "word": "毎年",
+      "reading": "まいとし",
+      "definition": "every year/yearly/annually",
+      "jlpt": "-"
+    },
+    {
+      "word": "3月",
+      "reading": "3がつ",
+      "definition": "3月 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "5日",
+      "reading": "5にち",
+      "definition": "5日 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "6日",
+      "reading": "6にち",
+      "definition": "6日 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "頃",
+      "reading": "ごろ",
+      "definition": "(approximate) time/around/about/toward; suitable time (or condition)",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あたり",
+      "reading": "あたり",
+      "definition": "to be hit/to strike; to touch/to be in contact/to be affixed (あたる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "暖かい",
+      "reading": "あたたかい",
+      "definition": "warm/mild/(pleasantly) hot; considerate/kind/genial",
+      "jlpt": "N5"
+    },
+    {
+      "word": "気候",
+      "reading": "きこう",
+      "definition": "climate",
+      "jlpt": "-"
+    },
+    {
+      "word": "始まり",
+      "reading": "はじまり",
+      "definition": "origin/beginning",
+      "jlpt": "-"
+    },
+    {
+      "word": "示し",
+      "reading": "しめし",
+      "definition": "to (take out and) show/to demonstrate/to tell/to exemplify/to make apparent; to point (示す)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "徐々に",
+      "reading": "じょじょに",
+      "definition": "gradually/steadily/slowly/little by little/step by step/by degrees",
+      "jlpt": "-"
+    },
+    {
+      "word": "訪れ",
+      "reading": "おとずれ",
+      "definition": "to visit/to call on; to arrive (season, time, situation, etc.)/to come/to appear (訪れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "雨",
+      "reading": "あめ",
+      "definition": "rain",
+      "jlpt": "N5"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "増え",
+      "reading": "ふえ",
+      "definition": "to increase/to multiply (増える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いき",
+      "reading": "いき",
+      "definition": "reverence/awe/fear (いく)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "中国",
+      "reading": "ちゅうごく",
+      "definition": "China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ほとんど",
+      "reading": "ほとんど",
+      "definition": "mostly/nearly/practically/well-nigh/almost invariably/all but/just about/almost",
+      "jlpt": "-"
+    },
+    {
+      "word": "地域",
+      "reading": "ちいき",
+      "definition": "region",
+      "jlpt": "N3"
+    },
+    {
+      "word": "春耕",
+      "reading": "しゅんこう",
+      "definition": "spring plowing",
+      "jlpt": "-"
+    },
+    {
+      "word": "季節",
+      "reading": "きせつ",
+      "definition": "season",
+      "jlpt": "N5"
+    },
+    {
+      "word": "入り",
+      "reading": "はいり",
+      "definition": "to get in/to go in/to come in/to flow into/to set/to set in (入る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "多く",
+      "reading": "おおく",
+      "definition": "many/much/plenty/a lot; majority (of)/greater part (of)",
+      "jlpt": "-"
+    },
+    {
+      "word": "場所",
+      "reading": "ばしょ",
+      "definition": "place/location/spot/position; room/space",
+      "jlpt": "-"
+    },
+    {
+      "word": "梨",
+      "reading": "なし",
+      "definition": "pear",
+      "jlpt": "N5"
+    },
+    {
+      "word": "食べる",
+      "reading": "たべる",
+      "definition": "to eat; to live on (e.g. a salary)/to live off/to subsist on",
+      "jlpt": "N5"
+    },
+    {
+      "word": "習慣",
+      "reading": "しゅうかん",
+      "definition": "custom, habit",
+      "jlpt": "N3"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten; ten years of age\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よん\" data-defn=\"four\" data-hsk=\"\"><span class=\"si\">四</span><rt>よん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"solar term\" data-hsk=\"JLPT N1\"><span class=\"si\">節気</span><rt>せっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さん\" data-defn=\"three; tri-\" data-hsk=\"\"><span class=\"si\">三</span><rt>さん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんめ\" data-defn=\"indicates position in a sequence; divisions of a kabuki performance\" data-hsk=\"\"><span class=\"si\">番目</span><rt>ばんめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"solar term\" data-hsk=\"JLPT N1\"><span class=\"si\">節気</span><rt>せっき</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おどろき\" data-defn=\"おどろき (word)\" data-hsk=\"\"><span class=\"si\">驚</span><rt>おどろき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">蛰</span><rt></rt></ruby>（<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"imperial capital (esp. Kyoto); final word of an iroha poem\" data-hsk=\"\"><span class=\"si\">きょう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちょく\" data-defn=\"sake cup; small deep porcelain bowl for serving food\" data-hsk=\"\"><span class=\"si\">ちょく</span><rt></rt></ruby>）<ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"はる\" data-defn=\"spring\" data-hsk=\"JLPT N5\"><span class=\"si\">春</span><rt>はる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かみなり\" data-defn=\"thunder\" data-hsk=\"JLPT N4\"><span class=\"si\">雷</span><rt>かみなり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじめて\" data-defn=\"for the first time; only after ... is it .../only when ... do you ...\" data-hsk=\"\"><span class=\"si\">初めて</span><rt>はじめて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to sound/to ring/to resound/to echo/to roar/to rumble\" data-hsk=\"JLPT N5\"><span class=\"si\">鳴る</span><rt>なる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうみん\" data-defn=\"hibernation\" data-hsk=\"JLPT N2\"><span class=\"si\">冬眠</span><rt>とうみん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どうぶつ\" data-defn=\"animal\" data-hsk=\"JLPT N5\"><span class=\"si\">動物</span><rt>どうぶつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"め\" data-defn=\"eye/eyeball; eyesight/sight/vision\" data-hsk=\"JLPT N5\"><span class=\"si\">目</span><rt>め</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さます\" data-defn=\"to awaken/to arouse from sleep; to bring to one&#x27;s senses/to disabuse (someone of)\" data-hsk=\"JLPT N5\"><span class=\"si\">覚ます</span><rt>さます</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おどろき\" data-defn=\"おどろき (word)\" data-hsk=\"\"><span class=\"si\">驚</span><rt>おどろき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">蛰</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よば\" data-defn=\"to call out (to)/to call/to invoke; to summon (a doctor, etc.) (呼ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">呼ば</span><rt>よば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"つうじょう\" data-defn=\"usual/ordinary/normal/regular/general/common\" data-hsk=\"\"><span class=\"si\">通常</span><rt>つうじょう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"まいとし\" data-defn=\"every year/yearly/annually\" data-hsk=\"\"><span class=\"si\">毎年</span><rt>まいとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"3がつ\" data-defn=\"3月 (number / counter)\" data-hsk=\"\"><span class=\"si\">3月</span><rt>3がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"5にち\" data-defn=\"5日 (number / counter)\" data-hsk=\"\"><span class=\"si\">5日</span><rt>5にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"6にち\" data-defn=\"6日 (number / counter)\" data-hsk=\"\"><span class=\"si\">6日</span><rt>6にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごろ\" data-defn=\"(approximate) time/around/about/toward; suitable time (or condition)\" data-hsk=\"\"><span class=\"si\">頃</span><rt>ごろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あたり\" data-defn=\"to be hit/to strike; to touch/to be in contact/to be affixed (あたる)\" data-hsk=\"JLPT N5\"><span class=\"si\">あたり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"solar term\" data-hsk=\"JLPT N1\"><span class=\"si\">節気</span><rt>せっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あたたかい\" data-defn=\"warm/mild/(pleasantly) hot; considerate/kind/genial\" data-hsk=\"JLPT N5\"><span class=\"si\">暖かい</span><rt>あたたかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きこう\" data-defn=\"climate\" data-hsk=\"\"><span class=\"si\">気候</span><rt>きこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじまり\" data-defn=\"origin/beginning\" data-hsk=\"\"><span class=\"si\">始まり</span><rt>はじまり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しめし\" data-defn=\"to (take out and) show/to demonstrate/to tell/to exemplify/to make apparent; to point (示す)\" data-hsk=\"JLPT N5\"><span class=\"si\">示し</span><rt>しめし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"はる\" data-defn=\"spring\" data-hsk=\"JLPT N5\"><span class=\"si\">春</span><rt>はる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かみなり\" data-defn=\"thunder\" data-hsk=\"JLPT N4\"><span class=\"si\">雷</span><rt>かみなり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょじょに\" data-defn=\"gradually/steadily/slowly/little by little/step by step/by degrees\" data-hsk=\"\"><span class=\"si\">徐々に</span><rt>じょじょに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとずれ\" data-defn=\"to visit/to call on; to arrive (season, time, situation, etc.)/to come/to appear (訪れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">訪れ</span><rt>おとずれ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あめ\" data-defn=\"rain\" data-hsk=\"JLPT N5\"><span class=\"si\">雨</span><rt>あめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふえ\" data-defn=\"to increase/to multiply (増える)\" data-hsk=\"JLPT N5\"><span class=\"si\">増え</span><rt>ふえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"reverence/awe/fear (いく)\" data-hsk=\"JLPT N5\"><span class=\"si\">いき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほとんど\" data-defn=\"mostly/nearly/practically/well-nigh/almost invariably/all but/just about/almost\" data-hsk=\"\"><span class=\"si\">ほとんど</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちいき\" data-defn=\"region\" data-hsk=\"JLPT N3\"><span class=\"si\">地域</span><rt>ちいき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅんこう\" data-defn=\"spring plowing\" data-hsk=\"\"><span class=\"si\">春耕</span><rt>しゅんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きせつ\" data-defn=\"season\" data-hsk=\"JLPT N5\"><span class=\"si\">季節</span><rt>きせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はいり\" data-defn=\"to get in/to go in/to come in/to flow into/to set/to set in (入る)\" data-hsk=\"JLPT N5\"><span class=\"si\">入り</span><rt>はいり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばしょ\" data-defn=\"place/location/spot/position; room/space\" data-hsk=\"\"><span class=\"si\">場所</span><rt>ばしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なし\" data-defn=\"pear\" data-hsk=\"JLPT N5\"><span class=\"si\">梨</span><rt>なし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべる\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on\" data-hsk=\"JLPT N5\"><span class=\"si\">食べる</span><rt>たべる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅうかん\" data-defn=\"custom, habit\" data-hsk=\"JLPT N3\"><span class=\"si\">習慣</span><rt>しゅうかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_722_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "今日は二十四節気の中で三番目の節気、驚蛰（きょうちょく）です。",
+      "text_en": "Today marks the third solar term of the 24 solar terms—Jingzhe, or \"Awakening of Insects.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"two\" data-hsk=\"\"><span class=\"si\">二</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅう\" data-defn=\"ten; ten years of age\" data-hsk=\"\"><span class=\"si\">十</span><rt>じゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よん\" data-defn=\"four\" data-hsk=\"\"><span class=\"si\">四</span><rt>よん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"24 divisions of the solar year/24 terms used to denote the changing of the seasons\" data-hsk=\"\"><span class=\"si\">節気</span><rt>せっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なか\" data-defn=\"inside/interior/in; among/within\" data-hsk=\"\"><span class=\"si\">中</span><rt>なか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さん\" data-defn=\"three; tri-\" data-hsk=\"\"><span class=\"si\">三</span><rt>さん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんめ\" data-defn=\"indicates position in a sequence; divisions of a kabuki performance\" data-hsk=\"\"><span class=\"si\">番目</span><rt>ばんめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"24 divisions of the solar year/24 terms used to denote the changing of the seasons\" data-hsk=\"\"><span class=\"si\">節気</span><rt>せっき</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"おどろき\" data-defn=\"おどろき (word)\" data-hsk=\"\"><span class=\"si\">驚</span><rt>おどろき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">蛰</span><rt></rt></ruby>（<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"imperial capital (esp. Kyoto); final word of an iroha poem\" data-hsk=\"\"><span class=\"si\">きょう</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちょく\" data-defn=\"sake cup; small deep porcelain bowl for serving food\" data-hsk=\"\"><span class=\"si\">ちょく</span><rt></rt></ruby>）<ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 0.1,
+      "end": 6.613,
+      "duration": 6.513
+    },
+    {
+      "id": "story_722_p1_c0",
+      "chunk_index": 1,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "春の雷が初めて鳴ると、冬眠していた動物たちが目を覚ますので、この日は「驚蛰」と呼ばれています。",
+      "text_en": "When spring thunder first strikes, hibernating animals are awakened, which is why this day is called \"Jingzhe.\"",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"はる\" data-defn=\"spring/springtime; New Year\" data-hsk=\"JLPT N5\"><span class=\"si\">春</span><rt>はる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かみなり\" data-defn=\"lightning/thunder/thunderbolt; god of thunder/god of lightning\" data-hsk=\"\"><span class=\"si\">雷</span><rt>かみなり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじめて\" data-defn=\"for the first time; only after ... is it .../only when ... do you ...\" data-hsk=\"\"><span class=\"si\">初めて</span><rt>はじめて</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なる\" data-defn=\"to sound/to ring/to resound/to echo/to roar/to rumble\" data-hsk=\"JLPT N5\"><span class=\"si\">鳴る</span><rt>なる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"とうみん\" data-defn=\"hibernation/winter sleep/torpor\" data-hsk=\"\"><span class=\"si\">冬眠</span><rt>とうみん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どうぶつ\" data-defn=\"animal\" data-hsk=\"\"><span class=\"si\">動物</span><rt>どうぶつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"め\" data-defn=\"eye/eyeball; eyesight/sight/vision\" data-hsk=\"JLPT N5\"><span class=\"si\">目</span><rt>め</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さます\" data-defn=\"to awaken/to arouse from sleep; to bring to one&#x27;s senses/to disabuse (someone of)\" data-hsk=\"JLPT N5\"><span class=\"si\">覚ます</span><rt>さます</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひ\" data-defn=\"day / date\" data-hsk=\"JLPT N5\"><span class=\"si\">日</span><rt>ひ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おどろき\" data-defn=\"おどろき (word)\" data-hsk=\"\"><span class=\"si\">驚</span><rt>おどろき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"\" data-defn=\" (word)\" data-hsk=\"\"><span class=\"si\">蛰</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よば\" data-defn=\"to call out (to)/to call/to invoke; to summon (a doctor, etc.) (呼ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">呼ば</span><rt>よば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 6.563,
+      "end": 16.25,
+      "duration": 9.688
+    },
+    {
+      "id": "story_722_p2_c0",
+      "chunk_index": 2,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "通常、毎年3月5日か6日頃にあたります。",
+      "text_en": "It usually falls on March 5th or March 6th each year.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"つうじょう\" data-defn=\"usual/ordinary/normal/regular/general/common\" data-hsk=\"\"><span class=\"si\">通常</span><rt>つうじょう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"まいとし\" data-defn=\"every year/yearly/annually\" data-hsk=\"\"><span class=\"si\">毎年</span><rt>まいとし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"3がつ\" data-defn=\"3月 (number / counter)\" data-hsk=\"\"><span class=\"si\">3月</span><rt>3がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"5にち\" data-defn=\"5日 (number / counter)\" data-hsk=\"\"><span class=\"si\">5日</span><rt>5にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"6にち\" data-defn=\"6日 (number / counter)\" data-hsk=\"\"><span class=\"si\">6日</span><rt>6にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごろ\" data-defn=\"(approximate) time/around/about/toward; suitable time (or condition)\" data-hsk=\"\"><span class=\"si\">頃</span><rt>ごろ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あたり\" data-defn=\"to be hit/to strike; to touch/to be in contact/to be affixed (あたる)\" data-hsk=\"JLPT N5\"><span class=\"si\">あたり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 16.25,
+      "end": 21.198,
+      "duration": 4.948
+    },
+    {
+      "id": "story_722_p3_c0",
+      "chunk_index": 3,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "この節気は、暖かい気候の始まりを示し、春の雷が徐々に訪れ、雨も増えていきます。",
+      "text_en": "This solar term signifies the beginning of warmer weather, with the gradual arrival of spring thunder and increased rainfall.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"この\" data-defn=\"nine\" data-hsk=\"\"><span class=\"si\">この</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せっき\" data-defn=\"24 divisions of the solar year/24 terms used to denote the changing of the seasons\" data-hsk=\"\"><span class=\"si\">節気</span><rt>せっき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あたたかい\" data-defn=\"warm/mild/(pleasantly) hot; considerate/kind/genial\" data-hsk=\"JLPT N5\"><span class=\"si\">暖かい</span><rt>あたたかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きこう\" data-defn=\"climate\" data-hsk=\"\"><span class=\"si\">気候</span><rt>きこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじまり\" data-defn=\"origin/beginning\" data-hsk=\"\"><span class=\"si\">始まり</span><rt>はじまり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しめし\" data-defn=\"to (take out and) show/to demonstrate/to tell/to exemplify/to make apparent; to point (示す)\" data-hsk=\"JLPT N5\"><span class=\"si\">示し</span><rt>しめし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"はる\" data-defn=\"spring/springtime; New Year\" data-hsk=\"JLPT N5\"><span class=\"si\">春</span><rt>はる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かみなり\" data-defn=\"lightning/thunder/thunderbolt; god of thunder/god of lightning\" data-hsk=\"\"><span class=\"si\">雷</span><rt>かみなり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょじょに\" data-defn=\"gradually/steadily/slowly/little by little/step by step/by degrees\" data-hsk=\"\"><span class=\"si\">徐々に</span><rt>じょじょに</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おとずれ\" data-defn=\"to visit/to call on; to arrive (season, time, situation, etc.)/to come/to appear (訪れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">訪れ</span><rt>おとずれ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あめ\" data-defn=\"rain; rainy day/rainy weather\" data-hsk=\"JLPT N5\"><span class=\"si\">雨</span><rt>あめ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふえ\" data-defn=\"to increase/to multiply (増える)\" data-hsk=\"JLPT N5\"><span class=\"si\">増え</span><rt>ふえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いき\" data-defn=\"reverence/awe/fear (いく)\" data-hsk=\"JLPT N5\"><span class=\"si\">いき</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 21.198,
+      "end": 29.961,
+      "duration": 8.763
+    },
+    {
+      "id": "story_722_p3_c1",
+      "chunk_index": 4,
+      "paragraph_index": 3,
+      "sentence_index": 1,
+      "text": "中国のほとんどの地域では春耕の季節にも入ります。",
+      "text_en": "Most regions in China also enter the spring plowing season.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほとんど\" data-defn=\"mostly/nearly/practically/well-nigh/almost invariably/all but/just about/almost\" data-hsk=\"\"><span class=\"si\">ほとんど</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちいき\" data-defn=\"area/region\" data-hsk=\"\"><span class=\"si\">地域</span><rt>ちいき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅんこう\" data-defn=\"spring plowing\" data-hsk=\"\"><span class=\"si\">春耕</span><rt>しゅんこう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きせつ\" data-defn=\"season/time of year\" data-hsk=\"\"><span class=\"si\">季節</span><rt>きせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はいり\" data-defn=\"to get in/to go in/to come in/to flow into/to set/to set in (入る)\" data-hsk=\"JLPT N5\"><span class=\"si\">入り</span><rt>はいり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 29.961,
+      "end": 35.286,
+      "duration": 5.326
+    },
+    {
+      "id": "story_722_p4_c0",
+      "chunk_index": 5,
+      "paragraph_index": 4,
+      "sentence_index": 0,
+      "text": "多くの場所では、梨を食べる習慣があります。",
+      "text_en": "In many places, it is customary to eat pears.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばしょ\" data-defn=\"place/location/spot/position; room/space\" data-hsk=\"\"><span class=\"si\">場所</span><rt>ばしょ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なし\" data-defn=\"nashi (Pyrus pyrifolia, esp. var. culta)/Japanese pear/Asian pear/sand pear/apple pea\" data-hsk=\"\"><span class=\"si\">梨</span><rt>なし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たべる\" data-defn=\"to eat; to live on (e.g. a salary)/to live off/to subsist on\" data-hsk=\"JLPT N5\"><span class=\"si\">食べる</span><rt>たべる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅうかん\" data-defn=\"habit; (social) custom/practice/convention\" data-hsk=\"\"><span class=\"si\">習慣</span><rt>しゅうかん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 35.286,
+      "end": 39.727,
+      "duration": 4.44
+    }
+  ],
+  "total_chunks": 6,
+  "has_chunk_audio": true,
+  "audio_duration": 39.727
+}

@@ -1,0 +1,591 @@
+{
+  "id": 16753,
+  "title": "Pay the bill at a restaurant",
+  "japanese_title": "レストランでの支払い",
+  "level": "Advanced",
+  "hsk_tags": [
+    "HSK5"
+  ],
+  "slug": "pay-the-bill-at-a-restaurant",
+  "audio_url": "/audio/japanese/16753_pay-the-bill-at-a-restaurant.mp3",
+  "english_paragraphs": [
+    "Conversation (1)",
+    "Customer: Waiter, pay the bill.",
+    "Waiter: Okay, a total of 850 yuan.",
+    "Customer: I’ll pay first, and then you can transfer it to me via WeChat. Can I pay by credit card?",
+    "Waiter: Sorry, the card swiping machine is broken today.",
+    "Customer: Then I’ll pay in cash.",
+    "Waiter: No problem.",
+    "Conversation (2)",
+    "Customer: How much?",
+    "Waiter: A total of 490 yuan. WeChat or Alipay?",
+    "Customer: I use Alipay. Pack the remaining dishes.",
+    "Waiter: Okay, you scan here."
+  ],
+  "english_full": "Conversation (1)\n\nCustomer: Waiter, pay the bill.\n\nWaiter: Okay, a total of 850 yuan.\n\nCustomer: I’ll pay first, and then you can transfer it to me via WeChat. Can I pay by credit card?\n\nWaiter: Sorry, the card swiping machine is broken today.\n\nCustomer: Then I’ll pay in cash.\n\nWaiter: No problem.\n\nConversation (2)\n\nCustomer: How much?\n\nWaiter: A total of 490 yuan. WeChat or Alipay?\n\nCustomer: I use Alipay. Pack the remaining dishes.\n\nWaiter: Okay, you scan here.",
+  "japanese_paragraphs": [
+    "会話（1）",
+    "客：ウェイター、会計をお願いします。",
+    "ウェイター：はい、合計850元です。",
+    "客：先に支払いますので、後で微信で振り込んでください。クレジットカードで支払えますか？",
+    "ウェイター：申し訳ありませんが、今日はカードリーダーが壊れています。",
+    "客：それなら現金で支払います。",
+    "ウェイター：問題ありません。",
+    "会話（2）",
+    "客：いくらですか？",
+    "ウェイター：合計490元です。微信ですか、それとも支付宝ですか？",
+    "客：支付宝を使います。残りの料理を持ち帰り用に包んでください。",
+    "ウェイター：はい、こちらをスキャンしてください。"
+  ],
+  "reading_paragraphs": [
+    "かいわ（1）",
+    "きゃく：ウェイター、かいけいをおねがいします。",
+    "ウェイター：はい、ごうけい850げんです。",
+    "きゃく：さきにしはらいますので、あとでウィーチャットでふりこみんでください。クレジットカードでしはらえますか？",
+    "ウェイター：もうしわけありませんが、きょうはカードリーダーがこわれています。",
+    "きゃく：それならげんきんでしはらいます。",
+    "ウェイター：もんだいありません。",
+    "かいわ（2）",
+    "きゃく：いくらですか？",
+    "ウェイター：ごうけい490げんです。ウィーチャットですか、それともアリペイですか？",
+    "きゃく：アリペイをつかいます。のこりのりょうりをもちかえりようにぱんでください。",
+    "ウェイター：はい、こちらをスキャンしてください。"
+  ],
+  "vocabulary": [
+    {
+      "word": "会話",
+      "reading": "かいわ",
+      "definition": "conversation",
+      "jlpt": "-"
+    },
+    {
+      "word": "1",
+      "reading": "1",
+      "definition": "1 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "客",
+      "reading": "きゃく",
+      "definition": "guest/visitor; customer/client/shopper/spectator/audience/tourist/sightseer/passenger",
+      "jlpt": "-"
+    },
+    {
+      "word": "：",
+      "reading": "：",
+      "definition": "： (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "ウェイター",
+      "reading": "うぇいたー",
+      "definition": "waiter",
+      "jlpt": "-"
+    },
+    {
+      "word": "会計",
+      "reading": "かいけい",
+      "definition": "bill, account",
+      "jlpt": "N3"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "お願い",
+      "reading": "おねがい",
+      "definition": "request/favour (to ask)/wish; please",
+      "jlpt": "-"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "はい",
+      "reading": "はい",
+      "definition": "yes/that is correct; understood/I see/OK/okay",
+      "jlpt": "-"
+    },
+    {
+      "word": "合計",
+      "reading": "ごうけい",
+      "definition": "total",
+      "jlpt": "N3"
+    },
+    {
+      "word": "850",
+      "reading": "850",
+      "definition": "850 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "元",
+      "reading": "げん",
+      "definition": "origin/source; base/basis/foundation/root",
+      "jlpt": "-"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "先",
+      "reading": "さき",
+      "definition": "a short while ago/a moment ago/just now/some time ago",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "支払い",
+      "reading": "しはらい",
+      "definition": "to pay (支払う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ので",
+      "reading": "ので",
+      "definition": "that being the case/because of .../the reason is .../given that ...",
+      "jlpt": "-"
+    },
+    {
+      "word": "後で",
+      "reading": "あとで",
+      "definition": "afterwards",
+      "jlpt": "-"
+    },
+    {
+      "word": "微",
+      "reading": "び",
+      "definition": "minuteness; one millionth",
+      "jlpt": "-"
+    },
+    {
+      "word": "信",
+      "reading": "しん",
+      "definition": "honesty/sincerity/fidelity; trust/reliance/confidence",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "振り込ん",
+      "reading": "ふりこん",
+      "definition": "to make a payment via bank deposit transfer; to discard another player's winning tile (振り込む)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ください",
+      "reading": "ください",
+      "definition": "to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "クレジットカード",
+      "reading": "くれじっとかーど",
+      "definition": "credit card",
+      "jlpt": "-"
+    },
+    {
+      "word": "支払え",
+      "reading": "しはらえ",
+      "definition": "しはらえ (word)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "申し訳",
+      "reading": "もうしわけ",
+      "definition": "apology/excuse",
+      "jlpt": "-"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "今日",
+      "reading": "きょう",
+      "definition": "today/this day; these days/recently/nowadays",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "カード",
+      "reading": "かーど",
+      "definition": "card (information, filing, etc.); card (greetings, congratulations, etc.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "リーダー",
+      "reading": "りーだー",
+      "definition": "leader; reader/reading book",
+      "jlpt": "-"
+    },
+    {
+      "word": "壊れ",
+      "reading": "こわれ",
+      "definition": "to be broken/to break; to fall through/to come to nothing (壊れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "それなら",
+      "reading": "それなら",
+      "definition": "if that's the case .../if so .../that being the case ...",
+      "jlpt": "-"
+    },
+    {
+      "word": "現金",
+      "reading": "げんきん",
+      "definition": "cash",
+      "jlpt": "N4"
+    },
+    {
+      "word": "問題",
+      "reading": "もんだい",
+      "definition": "problem",
+      "jlpt": "N4"
+    },
+    {
+      "word": "2",
+      "reading": "2",
+      "definition": "2 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "いくら",
+      "reading": "いくら",
+      "definition": "how much; something over/and something/-odd",
+      "jlpt": "-"
+    },
+    {
+      "word": "490",
+      "reading": "490",
+      "definition": "490 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "それとも",
+      "reading": "それとも",
+      "definition": "or/or else",
+      "jlpt": "-"
+    },
+    {
+      "word": "支付宝",
+      "reading": "しつきたから",
+      "definition": "しつきたから (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "使い",
+      "reading": "つかい",
+      "definition": "to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "残り",
+      "reading": "のこり",
+      "definition": "remaining",
+      "jlpt": "N3"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "料理",
+      "reading": "りょうり",
+      "definition": "dish, cuisine",
+      "jlpt": "N4"
+    },
+    {
+      "word": "持ち帰り",
+      "reading": "もちかえり",
+      "definition": "takeout (i.e. food)/take-out/takeaway/take-away",
+      "jlpt": "-"
+    },
+    {
+      "word": "用",
+      "reading": "よう",
+      "definition": "business/task/errand/engagement; use/purpose",
+      "jlpt": "-"
+    },
+    {
+      "word": "包ん",
+      "reading": "つつん",
+      "definition": "to wrap up/to pack/to bundle/to do up; to cover/to envelop/to shroud/to engulf (包む)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こちら",
+      "reading": "こちら",
+      "definition": "this way, here",
+      "jlpt": "N5"
+    },
+    {
+      "word": "スキャン",
+      "reading": "スキャン",
+      "definition": "scan",
+      "jlpt": "N/A"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"かいわ\" data-defn=\"conversation\" data-hsk=\"\"><span class=\"si\">会話</span><rt>かいわ</rt></ruby>（<ruby class=\"mb-tooltip\" data-py=\"1\" data-defn=\"1 (number / counter)\" data-hsk=\"\"><span class=\"si\">1</span><rt></rt></ruby>）",
+    "<ruby class=\"mb-tooltip\" data-py=\"きゃく\" data-defn=\"guest/visitor; customer/client/shopper/spectator/audience/tourist/sightseer/passenger\" data-hsk=\"\"><span class=\"si\">客</span><rt>きゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かいけい\" data-defn=\"bill, account\" data-hsk=\"JLPT N3\"><span class=\"si\">会計</span><rt>かいけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おねがい\" data-defn=\"request/favour (to ask)/wish; please\" data-hsk=\"\"><span class=\"si\">お願い</span><rt>おねがい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ごうけい\" data-defn=\"total\" data-hsk=\"JLPT N3\"><span class=\"si\">合計</span><rt>ごうけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"850\" data-defn=\"850 (number / counter)\" data-hsk=\"\"><span class=\"si\">850</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げん\" data-defn=\"origin/source; base/basis/foundation/root\" data-hsk=\"\"><span class=\"si\">元</span><rt>げん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"きゃく\" data-defn=\"guest/visitor; customer/client/shopper/spectator/audience/tourist/sightseer/passenger\" data-hsk=\"\"><span class=\"si\">客</span><rt>きゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さき\" data-defn=\"a short while ago/a moment ago/just now/some time ago\" data-hsk=\"\"><span class=\"si\">先</span><rt>さき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しはらい\" data-defn=\"to pay (支払う)\" data-hsk=\"JLPT N5\"><span class=\"si\">支払い</span><rt>しはらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あとで\" data-defn=\"afterwards\" data-hsk=\"\"><span class=\"si\">後で</span><rt>あとで</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"び\" data-defn=\"minuteness; one millionth\" data-hsk=\"\"><span class=\"si\">微</span><rt>び</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しん\" data-defn=\"honesty/sincerity/fidelity; trust/reliance/confidence\" data-hsk=\"\"><span class=\"si\">信</span><rt>しん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふりこん\" data-defn=\"to make a payment via bank deposit transfer; to discard another player&#x27;s winning tile (振り込む)\" data-hsk=\"JLPT N5\"><span class=\"si\">振り込ん</span><rt>ふりこん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"くれじっとかーど\" data-defn=\"credit card\" data-hsk=\"\"><span class=\"si\">クレジットカード</span><rt>くれじっとかーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しはらえ\" data-defn=\"しはらえ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">支払え</span><rt>しはらえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もうしわけ\" data-defn=\"apology/excuse\" data-hsk=\"\"><span class=\"si\">申し訳</span><rt>もうしわけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かーど\" data-defn=\"card (information, filing, etc.); card (greetings, congratulations, etc.)\" data-hsk=\"\"><span class=\"si\">カード</span><rt>かーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りーだー\" data-defn=\"leader; reader/reading book\" data-hsk=\"\"><span class=\"si\">リーダー</span><rt>りーだー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こわれ\" data-defn=\"to be broken/to break; to fall through/to come to nothing (壊れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">壊れ</span><rt>こわれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"きゃく\" data-defn=\"guest/visitor; customer/client/shopper/spectator/audience/tourist/sightseer/passenger\" data-hsk=\"\"><span class=\"si\">客</span><rt>きゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"それなら\" data-defn=\"if that&#x27;s the case .../if so .../that being the case ...\" data-hsk=\"\"><span class=\"si\">それなら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんきん\" data-defn=\"cash\" data-hsk=\"JLPT N4\"><span class=\"si\">現金</span><rt>げんきん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しはらい\" data-defn=\"to pay (支払う)\" data-hsk=\"JLPT N5\"><span class=\"si\">支払い</span><rt>しはらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"problem\" data-hsk=\"JLPT N4\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"かいわ\" data-defn=\"conversation\" data-hsk=\"\"><span class=\"si\">会話</span><rt>かいわ</rt></ruby>（<ruby class=\"mb-tooltip\" data-py=\"2\" data-defn=\"2 (number / counter)\" data-hsk=\"\"><span class=\"si\">2</span><rt></rt></ruby>）",
+    "<ruby class=\"mb-tooltip\" data-py=\"きゃく\" data-defn=\"guest/visitor; customer/client/shopper/spectator/audience/tourist/sightseer/passenger\" data-hsk=\"\"><span class=\"si\">客</span><rt>きゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いくら\" data-defn=\"how much; something over/and something/-odd\" data-hsk=\"\"><span class=\"si\">いくら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごうけい\" data-defn=\"total\" data-hsk=\"JLPT N3\"><span class=\"si\">合計</span><rt>ごうけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"490\" data-defn=\"490 (number / counter)\" data-hsk=\"\"><span class=\"si\">490</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げん\" data-defn=\"origin/source; base/basis/foundation/root\" data-hsk=\"\"><span class=\"si\">元</span><rt>げん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"び\" data-defn=\"minuteness; one millionth\" data-hsk=\"\"><span class=\"si\">微</span><rt>び</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しん\" data-defn=\"honesty/sincerity/fidelity; trust/reliance/confidence\" data-hsk=\"\"><span class=\"si\">信</span><rt>しん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それとも\" data-defn=\"or/or else\" data-hsk=\"\"><span class=\"si\">それとも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しつきたから\" data-defn=\"しつきたから (word)\" data-hsk=\"\"><span class=\"si\">支付宝</span><rt>しつきたから</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"きゃく\" data-defn=\"guest/visitor; customer/client/shopper/spectator/audience/tourist/sightseer/passenger\" data-hsk=\"\"><span class=\"si\">客</span><rt>きゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しつきたから\" data-defn=\"しつきたから (word)\" data-hsk=\"\"><span class=\"si\">支付宝</span><rt>しつきたから</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかい\" data-defn=\"to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)\" data-hsk=\"JLPT N5\"><span class=\"si\">使い</span><rt>つかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"のこり\" data-defn=\"remaining\" data-hsk=\"JLPT N3\"><span class=\"si\">残り</span><rt>のこり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りょうり\" data-defn=\"dish, cuisine\" data-hsk=\"JLPT N4\"><span class=\"si\">料理</span><rt>りょうり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もちかえり\" data-defn=\"takeout (i.e. food)/take-out/takeaway/take-away\" data-hsk=\"\"><span class=\"si\">持ち帰り</span><rt>もちかえり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"business/task/errand/engagement; use/purpose\" data-hsk=\"\"><span class=\"si\">用</span><rt>よう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つつん\" data-defn=\"to wrap up/to pack/to bundle/to do up; to cover/to envelop/to shroud/to engulf (包む)\" data-hsk=\"JLPT N5\"><span class=\"si\">包ん</span><rt>つつん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こちら\" data-defn=\"this way, here\" data-hsk=\"JLPT N5\"><span class=\"si\">こちら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"スキャン\" data-defn=\"scan\" data-hsk=\"JLPT N/A\"><span class=\"si\">スキャン</span><rt>スキャン</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_16753_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "会話（1）",
+      "text_en": "Conversation (1)",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かいわ\" data-defn=\"conversation\" data-hsk=\"\"><span class=\"si\">会話</span><rt>かいわ</rt></ruby>（<ruby class=\"mb-tooltip\" data-py=\"1\" data-defn=\"1 (number / counter)\" data-hsk=\"\"><span class=\"si\">1</span><rt></rt></ruby>）",
+      "start": 0.1,
+      "end": 1.951,
+      "duration": 1.851
+    },
+    {
+      "id": "story_16753_p1_c0",
+      "chunk_index": 1,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "客：ウェイター、会計をお願いします。",
+      "text_en": "Customer: Waiter, pay the bill.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きゃく\" data-defn=\"guest/visitor; customer/client/shopper/spectator/audience/tourist/sightseer/passenger\" data-hsk=\"\"><span class=\"si\">客</span><rt>きゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"かいけい\" data-defn=\"accounting/finance/account/reckoning; bill (at a restaurant)/check\" data-hsk=\"\"><span class=\"si\">会計</span><rt>かいけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おねがい\" data-defn=\"request/favour (to ask)/wish; please\" data-hsk=\"\"><span class=\"si\">お願い</span><rt>おねがい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 1.901,
+      "end": 6.081,
+      "duration": 4.18
+    },
+    {
+      "id": "story_16753_p2_c0",
+      "chunk_index": 2,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "ウェイター：はい、合計850元です。",
+      "text_en": "Waiter: Okay, a total of 850 yuan.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ごうけい\" data-defn=\"sum total/total amount\" data-hsk=\"\"><span class=\"si\">合計</span><rt>ごうけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"850\" data-defn=\"850 (number / counter)\" data-hsk=\"\"><span class=\"si\">850</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げん\" data-defn=\"origin/source; base/basis/foundation/root\" data-hsk=\"\"><span class=\"si\">元</span><rt>げん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 6.081,
+      "end": 10.586,
+      "duration": 4.505
+    },
+    {
+      "id": "story_16753_p3_c0",
+      "chunk_index": 3,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "客：先に支払いますので、後で微信で振り込んでください。",
+      "text_en": "Customer: I’ll pay first, and then you can transfer it to me via WeChat.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きゃく\" data-defn=\"guest/visitor; customer/client/shopper/spectator/audience/tourist/sightseer/passenger\" data-hsk=\"\"><span class=\"si\">客</span><rt>きゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さき\" data-defn=\"a short while ago/a moment ago/just now/some time ago\" data-hsk=\"\"><span class=\"si\">先</span><rt>さき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しはらい\" data-defn=\"to pay (支払う)\" data-hsk=\"JLPT N5\"><span class=\"si\">支払い</span><rt>しはらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ので\" data-defn=\"that being the case/because of .../the reason is .../given that ...\" data-hsk=\"\"><span class=\"si\">ので</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"あとで\" data-defn=\"afterwards\" data-hsk=\"\"><span class=\"si\">後で</span><rt>あとで</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"び\" data-defn=\"minuteness; one millionth\" data-hsk=\"\"><span class=\"si\">微</span><rt>び</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しん\" data-defn=\"honesty/sincerity/fidelity; trust/reliance/confidence\" data-hsk=\"\"><span class=\"si\">信</span><rt>しん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふりこん\" data-defn=\"to make a payment via bank deposit transfer; to discard another player&#x27;s winning tile (振り込む)\" data-hsk=\"JLPT N5\"><span class=\"si\">振り込ん</span><rt>ふりこん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
+      "start": 10.586,
+      "end": 16.211,
+      "duration": 5.625
+    },
+    {
+      "id": "story_16753_p3_c1",
+      "chunk_index": 4,
+      "paragraph_index": 3,
+      "sentence_index": 1,
+      "text": "クレジットカードで支払えますか？",
+      "text_en": "Can I pay by credit card?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"くれじっとかーど\" data-defn=\"credit card\" data-hsk=\"\"><span class=\"si\">クレジットカード</span><rt>くれじっとかーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しはらえ\" data-defn=\"しはらえ (word)\" data-hsk=\"JLPT N5\"><span class=\"si\">支払え</span><rt>しはらえ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 16.211,
+      "end": 19.31,
+      "duration": 3.099
+    },
+    {
+      "id": "story_16753_p4_c0",
+      "chunk_index": 5,
+      "paragraph_index": 4,
+      "sentence_index": 0,
+      "text": "ウェイター：申し訳ありませんが、今日はカードリーダーが壊れています。",
+      "text_en": "Waiter: Sorry, the card swiping machine is broken today.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もうしわけ\" data-defn=\"apology/excuse\" data-hsk=\"\"><span class=\"si\">申し訳</span><rt>もうしわけ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きょう\" data-defn=\"today/this day; these days/recently/nowadays\" data-hsk=\"JLPT N5\"><span class=\"si\">今日</span><rt>きょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かーど\" data-defn=\"card (information, filing, etc.); card (greetings, congratulations, etc.)\" data-hsk=\"\"><span class=\"si\">カード</span><rt>かーど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りーだー\" data-defn=\"leader; reader/reading book\" data-hsk=\"\"><span class=\"si\">リーダー</span><rt>りーだー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こわれ\" data-defn=\"to be broken/to break; to fall through/to come to nothing (壊れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">壊れ</span><rt>こわれ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 19.31,
+      "end": 25.078,
+      "duration": 5.768
+    },
+    {
+      "id": "story_16753_p5_c0",
+      "chunk_index": 6,
+      "paragraph_index": 5,
+      "sentence_index": 0,
+      "text": "客：それなら現金で支払います。",
+      "text_en": "Customer: Then I’ll pay in cash.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きゃく\" data-defn=\"guest/visitor; customer/client/shopper/spectator/audience/tourist/sightseer/passenger\" data-hsk=\"\"><span class=\"si\">客</span><rt>きゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"それなら\" data-defn=\"if that&#x27;s the case .../if so .../that being the case ...\" data-hsk=\"\"><span class=\"si\">それなら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げんきん\" data-defn=\"cash/ready money/money on hand/currency; mercenary/self-interested/calculating\" data-hsk=\"\"><span class=\"si\">現金</span><rt>げんきん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しはらい\" data-defn=\"to pay (支払う)\" data-hsk=\"JLPT N5\"><span class=\"si\">支払い</span><rt>しはらい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 25.078,
+      "end": 28.464,
+      "duration": 3.385
+    },
+    {
+      "id": "story_16753_p6_c0",
+      "chunk_index": 7,
+      "paragraph_index": 6,
+      "sentence_index": 0,
+      "text": "ウェイター：問題ありません。",
+      "text_en": "Waiter: No problem.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もんだい\" data-defn=\"question (e.g. on a test)/problem; problem (e.g. societal, political)/question/issue/\" data-hsk=\"\"><span class=\"si\">問題</span><rt>もんだい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 28.464,
+      "end": 31.211,
+      "duration": 2.747
+    },
+    {
+      "id": "story_16753_p7_c0",
+      "chunk_index": 8,
+      "paragraph_index": 7,
+      "sentence_index": 0,
+      "text": "会話（2）",
+      "text_en": "Conversation (2)",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"かいわ\" data-defn=\"conversation\" data-hsk=\"\"><span class=\"si\">会話</span><rt>かいわ</rt></ruby>（<ruby class=\"mb-tooltip\" data-py=\"2\" data-defn=\"2 (number / counter)\" data-hsk=\"\"><span class=\"si\">2</span><rt></rt></ruby>）",
+      "start": 31.211,
+      "end": 32.917,
+      "duration": 1.706
+    },
+    {
+      "id": "story_16753_p8_c0",
+      "chunk_index": 9,
+      "paragraph_index": 8,
+      "sentence_index": 0,
+      "text": "客：いくらですか？",
+      "text_en": "Customer: How much?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きゃく\" data-defn=\"guest/visitor; customer/client/shopper/spectator/audience/tourist/sightseer/passenger\" data-hsk=\"\"><span class=\"si\">客</span><rt>きゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いくら\" data-defn=\"how much; something over/and something/-odd\" data-hsk=\"\"><span class=\"si\">いくら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 32.917,
+      "end": 35.26,
+      "duration": 2.344
+    },
+    {
+      "id": "story_16753_p9_c0",
+      "chunk_index": 10,
+      "paragraph_index": 9,
+      "sentence_index": 0,
+      "text": "ウェイター：合計490元です。",
+      "text_en": "Waiter: A total of 490 yuan.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごうけい\" data-defn=\"sum total/total amount\" data-hsk=\"\"><span class=\"si\">合計</span><rt>ごうけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"490\" data-defn=\"490 (number / counter)\" data-hsk=\"\"><span class=\"si\">490</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"げん\" data-defn=\"origin/source; base/basis/foundation/root\" data-hsk=\"\"><span class=\"si\">元</span><rt>げん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 35.26,
+      "end": 39.01,
+      "duration": 3.75
+    },
+    {
+      "id": "story_16753_p9_c1",
+      "chunk_index": 11,
+      "paragraph_index": 9,
+      "sentence_index": 1,
+      "text": "微信ですか、それとも支付宝ですか？",
+      "text_en": "WeChat or Alipay?",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"び\" data-defn=\"minuteness; one millionth\" data-hsk=\"\"><span class=\"si\">微</span><rt>び</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しん\" data-defn=\"honesty/sincerity/fidelity; trust/reliance/confidence\" data-hsk=\"\"><span class=\"si\">信</span><rt>しん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"それとも\" data-defn=\"or/or else\" data-hsk=\"\"><span class=\"si\">それとも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しつきたから\" data-defn=\"しつきたから (word)\" data-hsk=\"\"><span class=\"si\">支付宝</span><rt>しつきたから</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby>？",
+      "start": 39.01,
+      "end": 42.786,
+      "duration": 3.776
+    },
+    {
+      "id": "story_16753_p10_c0",
+      "chunk_index": 12,
+      "paragraph_index": 10,
+      "sentence_index": 0,
+      "text": "客：支付宝を使います。",
+      "text_en": "Customer: I use Alipay.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"きゃく\" data-defn=\"guest/visitor; customer/client/shopper/spectator/audience/tourist/sightseer/passenger\" data-hsk=\"\"><span class=\"si\">客</span><rt>きゃく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しつきたから\" data-defn=\"しつきたから (word)\" data-hsk=\"\"><span class=\"si\">支付宝</span><rt>しつきたから</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つかい\" data-defn=\"to use (a thing, method, etc.)/to make use of/to put to use; to use (a person, animal (使う)\" data-hsk=\"JLPT N5\"><span class=\"si\">使い</span><rt>つかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 42.786,
+      "end": 45.911,
+      "duration": 3.125
+    },
+    {
+      "id": "story_16753_p10_c1",
+      "chunk_index": 13,
+      "paragraph_index": 10,
+      "sentence_index": 1,
+      "text": "残りの料理を持ち帰り用に包んでください。",
+      "text_en": "Pack the remaining dishes.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"のこり\" data-defn=\"remnant/residue/remaining/left-over\" data-hsk=\"\"><span class=\"si\">残り</span><rt>のこり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りょうり\" data-defn=\"cooking/cookery/cuisine/meal/food/dish/item on a menu; dealing with something/handlin\" data-hsk=\"\"><span class=\"si\">料理</span><rt>りょうり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もちかえり\" data-defn=\"takeout (i.e. food)/take-out/takeaway/take-away\" data-hsk=\"\"><span class=\"si\">持ち帰り</span><rt>もちかえり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よう\" data-defn=\"business/task/errand/engagement; use/purpose\" data-hsk=\"\"><span class=\"si\">用</span><rt>よう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"つつん\" data-defn=\"to wrap up/to pack/to bundle/to do up; to cover/to envelop/to shroud/to engulf (包む)\" data-hsk=\"JLPT N5\"><span class=\"si\">包ん</span><rt>つつん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
+      "start": 45.911,
+      "end": 50.026,
+      "duration": 4.115
+    },
+    {
+      "id": "story_16753_p11_c0",
+      "chunk_index": 14,
+      "paragraph_index": 11,
+      "sentence_index": 0,
+      "text": "ウェイター：はい、こちらをスキャンしてください。",
+      "text_en": "Waiter: Okay, you scan here.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"うぇいたー\" data-defn=\"waiter\" data-hsk=\"\"><span class=\"si\">ウェイター</span><rt>うぇいたー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"：\" data-defn=\"： (word)\" data-hsk=\"\"><span class=\"si\">：</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はい\" data-defn=\"yes/that is correct; understood/I see/OK/okay\" data-hsk=\"\"><span class=\"si\">はい</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こちら\" data-defn=\"this way/this direction; here\" data-hsk=\"\"><span class=\"si\">こちら</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すきゃん\" data-defn=\"scan\" data-hsk=\"\"><span class=\"si\">スキャン</span><rt>すきゃん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ください\" data-defn=\"to give/to confer/to bestow; to kindly do for one/to oblige/to favour/to favor (くださる)\" data-hsk=\"JLPT N5\"><span class=\"si\">ください</span><rt></rt></ruby>。",
+      "start": 50.026,
+      "end": 54.336,
+      "duration": 4.31
+    }
+  ],
+  "total_chunks": 15,
+  "has_chunk_audio": true,
+  "audio_duration": 54.336
+}

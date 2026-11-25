@@ -1,0 +1,787 @@
+{
+  "id": 1438,
+  "title": "Freezing Egg Tour",
+  "japanese_title": "卵子凍結ツアー",
+  "level": "Advanced",
+  "hsk_tags": [
+    "HSK6"
+  ],
+  "slug": "freezing-egg-tour",
+  "audio_url": "/audio/japanese/1438_freezing-egg-tour.mp3",
+  "english_paragraphs": [
+    "The number of single people is increasing around the world, and China is no exception.",
+    "More and more Chinese women believe that egg freezing is \"the only regret remedy in the world,\" allowing them to delay their childbearing plans and balance both career and family. Some women feel reassured by completing the egg freezing process, as it gives them a sense of control over their biological clock. At the very least, they feel they have taken a step for themselves and preserved a bit of hope.",
+    "The pursuit of a free lifestyle, career development, and the difficulty of finding a suitable partner are all reasons why Chinese women decide to undergo egg freezing procedures.",
+    "Due to the ban on egg freezing for single women in mainland China, some women with the means choose to go abroad for the procedure, freezing and storing their eggs to extend their fertility age. In addition to the United States, Taiwan and Hong Kong are also popular destinations."
+  ],
+  "english_full": "The number of single people is increasing around the world, and China is no exception.\n\nMore and more Chinese women believe that egg freezing is \"the only regret remedy in the world,\" allowing them to delay their childbearing plans and balance both career and family. Some women feel reassured by completing the egg freezing process, as it gives them a sense of control over their biological clock. At the very least, they feel they have taken a step for themselves and preserved a bit of hope.\n\nThe pursuit of a free lifestyle, career development, and the difficulty of finding a suitable partner are all reasons why Chinese women decide to undergo egg freezing procedures.\n\nDue to the ban on egg freezing for single women in mainland China, some women with the means choose to go abroad for the procedure, freezing and storing their eggs to extend their fertility age. In addition to the United States, Taiwan and Hong Kong are also popular destinations.",
+  "japanese_paragraphs": [
+    "世界中で独身者の数が増加しており、中国も例外ではありません。",
+    "ますます多くの中国の女性が、卵子凍結を「世界で唯一の後悔の薬」と考え、出産計画を遅らせ、キャリアと家庭の両立を図っています。卵子凍結の手続きを終えることで、いくつかの女性は生物学的な時計に対するコントロール感を得て安心感を感じています。少なくとも、自分のために一歩踏み出し、希望を少しでも保ったと感じるのです。",
+    "自由なライフスタイルの追求、キャリアの発展、そして適切なパートナーを見つけることの難しさなどが、中国の女性が卵子凍結手術を決断する理由です。",
+    "中国本土では独身女性の卵子凍結が禁止されているため、条件の整った女性たちは海外で手術を受けることを選び、卵子を冷凍・保存して生育年齢を延ばしています。アメリカの他にも、台湾や香港も人気の目的地となっています。"
+  ],
+  "reading_paragraphs": [
+    "せかいじゅうでどくしんしゃのすうがぞうかしており、ちゅうごくもれいがいではありません。",
+    "ますますおおくのちゅうごくのじょせいが、らんしとうけつを「せかいでゆいいつのこうかいのくすり」とかんがえ、しゅっさんけいかくをおくらせ、キャリアとかていのりょうりつをはかっています。らんしとうけつのてつづきをおえることで、いくつかのじょせいはせいぶつがくてきなとけいにたいするコントロールかんをえてあんしんかんをかんじています。すくなくとも、じぶんのためにいっぽふみだし、きぼうをすこしでもたもったとかんじるのです。",
+    "じゆうなライフスタイルのついきゅう、キャリアのはってん、そしててきせつなパートナーをみつけることのむずかしさなどが、ちゅうごくのじょせいがらんしとうけつしゅじゅつをけっていするりゆうです。",
+    "ちゅうごくほんどではどくしんじょせいのらんしとうけつがきんしされているため、じょうけんのととのったじょせいたちはかいがいでしゅじゅつをうけることをえらび、らんしをれいとう・ほぞんしてせいくねんれいをのばしています。アメリカのほかにも、たいわんやほんこんもにんきのもくてきちとなっています。"
+  ],
+  "vocabulary": [
+    {
+      "word": "世界中",
+      "reading": "せかいじゅう",
+      "definition": "around the world/throughout the world",
+      "jlpt": "-"
+    },
+    {
+      "word": "で",
+      "reading": "で",
+      "definition": "location / means marker (at/in/by)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "独身",
+      "reading": "どくしん",
+      "definition": "single, unmarried",
+      "jlpt": "N3"
+    },
+    {
+      "word": "者",
+      "reading": "しゃ",
+      "definition": "person",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "数",
+      "reading": "かず",
+      "definition": "often/again and again/frequently/repeatedly",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "増加",
+      "reading": "ぞうか",
+      "definition": "increase",
+      "jlpt": "N3"
+    },
+    {
+      "word": "し",
+      "reading": "し",
+      "definition": "to do (stem of する)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "おり",
+      "reading": "おり",
+      "definition": "to weave (おる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "中国",
+      "reading": "ちゅうごく",
+      "definition": "China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a",
+      "jlpt": "N5"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "例外",
+      "reading": "れいがい",
+      "definition": "exception",
+      "jlpt": "-"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "あり",
+      "reading": "あり",
+      "definition": "there is / to exist (stem)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ません",
+      "reading": "ません",
+      "definition": "verb polite suffix (negative: do not)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ますます",
+      "reading": "ますます",
+      "definition": "increasingly/more and more/decreasingly (when declining)/less and less",
+      "jlpt": "-"
+    },
+    {
+      "word": "多く",
+      "reading": "おおく",
+      "definition": "many/much/plenty/a lot; majority (of)/greater part (of)",
+      "jlpt": "-"
+    },
+    {
+      "word": "女性",
+      "reading": "じょせい",
+      "definition": "woman, female",
+      "jlpt": "N5"
+    },
+    {
+      "word": "卵子",
+      "reading": "らんし",
+      "definition": "egg (female reproductive cell)",
+      "jlpt": "N1"
+    },
+    {
+      "word": "凍結",
+      "reading": "とうけつ",
+      "definition": "freezing",
+      "jlpt": "N1"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "世界",
+      "reading": "せかい",
+      "definition": "the world/society/the universe; sphere/circle/world",
+      "jlpt": "-"
+    },
+    {
+      "word": "唯一",
+      "reading": "ゆいいつ",
+      "definition": "only/sole/unique",
+      "jlpt": "-"
+    },
+    {
+      "word": "後悔",
+      "reading": "こうかい",
+      "definition": "regret/repentance/remorse",
+      "jlpt": "-"
+    },
+    {
+      "word": "薬",
+      "reading": "くすり",
+      "definition": "medicine/pharmaceuticals/(legal) drugs/pill/ointment/salve; efficacious chemical (gun",
+      "jlpt": "N5"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "考え",
+      "reading": "かんがえ",
+      "definition": "to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "出産",
+      "reading": "しゅっさん",
+      "definition": "childbirth",
+      "jlpt": "N3"
+    },
+    {
+      "word": "計画",
+      "reading": "けいかく",
+      "definition": "plan/project/schedule/scheme/program/programme",
+      "jlpt": "-"
+    },
+    {
+      "word": "遅らせ",
+      "reading": "おくらせ",
+      "definition": "to delay/to postpone/to put off/to slow down/to hold up/to retard/to put back (a cloc (遅らせる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "キャリア",
+      "reading": "きゃりあ",
+      "definition": "career",
+      "jlpt": "N1"
+    },
+    {
+      "word": "家庭",
+      "reading": "かてい",
+      "definition": "home/family/household",
+      "jlpt": "-"
+    },
+    {
+      "word": "両立",
+      "reading": "りょうりつ",
+      "definition": "compatibility/coexistence/standing together",
+      "jlpt": "-"
+    },
+    {
+      "word": "図っ",
+      "reading": "はかっ",
+      "definition": "to plan/to attempt/to devise; to plot/to conspire/to scheme (図る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "手続き",
+      "reading": "てつづき",
+      "definition": "procedure/process/proceedings/formalities",
+      "jlpt": "-"
+    },
+    {
+      "word": "終える",
+      "reading": "おえる",
+      "definition": "to finish; to graduate",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いくつ",
+      "reading": "いくつ",
+      "definition": "how many?; how old?",
+      "jlpt": "-"
+    },
+    {
+      "word": "か",
+      "reading": "か",
+      "definition": "question particle (?)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "生物",
+      "reading": "せいぶつ",
+      "definition": "living thing/organism/creature/life; biology",
+      "jlpt": "-"
+    },
+    {
+      "word": "学",
+      "reading": "がく",
+      "definition": "learning/scholarship/study/erudition/knowledge/education; study of .../-ology/-ics",
+      "jlpt": "-"
+    },
+    {
+      "word": "的",
+      "reading": "てき",
+      "definition": "-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of",
+      "jlpt": "-"
+    },
+    {
+      "word": "な",
+      "reading": "な",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "時計",
+      "reading": "とけい",
+      "definition": "clock/watch/timepiece",
+      "jlpt": "-"
+    },
+    {
+      "word": "に対する",
+      "reading": "にたいする",
+      "definition": "regarding/in/to/towards/with regards to",
+      "jlpt": "-"
+    },
+    {
+      "word": "コントロール",
+      "reading": "こんとろーる",
+      "definition": "control",
+      "jlpt": "-"
+    },
+    {
+      "word": "感",
+      "reading": "かん",
+      "definition": "feeling/sensation/emotion/admiration/impression; interjection",
+      "jlpt": "-"
+    },
+    {
+      "word": "得",
+      "reading": "え",
+      "definition": "to be able to .../can ...; to get/to acquire/to obtain/to procure/to earn/to win/to g (得る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "安心",
+      "reading": "あんしん",
+      "definition": "relief, peace of mind",
+      "jlpt": "N3"
+    },
+    {
+      "word": "感じ",
+      "reading": "かんじ",
+      "definition": "to feel/to sense/to experience (感じる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "少なくとも",
+      "reading": "すくなくとも",
+      "definition": "at least",
+      "jlpt": "-"
+    },
+    {
+      "word": "自分",
+      "reading": "じぶん",
+      "definition": "myself/yourself/oneself/himself/herself; I/me",
+      "jlpt": "N4"
+    },
+    {
+      "word": "ため",
+      "reading": "ため",
+      "definition": "good/advantage/benefit/welfare; sake/purpose/objective/aim",
+      "jlpt": "-"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一",
+      "reading": "いち",
+      "definition": "one; best",
+      "jlpt": "-"
+    },
+    {
+      "word": "歩",
+      "reading": "ほ",
+      "definition": "pawn",
+      "jlpt": "-"
+    },
+    {
+      "word": "踏み出し",
+      "reading": "ふみだし",
+      "definition": "to step forward/to step forth/to advance; to start/to embark on/to set forth on/to ta (踏み出す)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "希望",
+      "reading": "きぼう",
+      "definition": "hope/wish/aspiration",
+      "jlpt": "-"
+    },
+    {
+      "word": "少し",
+      "reading": "すこし",
+      "definition": "small quantity/little/few/something; little while",
+      "jlpt": "-"
+    },
+    {
+      "word": "でも",
+      "reading": "でも",
+      "definition": "even / or something / but",
+      "jlpt": "N5"
+    },
+    {
+      "word": "保っ",
+      "reading": "たもっ",
+      "definition": "to keep/to preserve/to hold/to retain/to maintain/to sustain; to last/to endure/to ke (保つ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "感じる",
+      "reading": "かんじる",
+      "definition": "to feel/to sense/to experience",
+      "jlpt": "N5"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "自由",
+      "reading": "じゆう",
+      "definition": "freedom/liberty",
+      "jlpt": "-"
+    },
+    {
+      "word": "ライフスタイル",
+      "reading": "らいふすたいる",
+      "definition": "lifestyle",
+      "jlpt": "-"
+    },
+    {
+      "word": "追求",
+      "reading": "ついきゅう",
+      "definition": "pursuit",
+      "jlpt": "N2"
+    },
+    {
+      "word": "発展",
+      "reading": "はってん",
+      "definition": "development/growth/expansion/extension/flourishing; development (of a situation, stor",
+      "jlpt": "-"
+    },
+    {
+      "word": "そして",
+      "reading": "そして",
+      "definition": "and/and then/thus/and now/and finally",
+      "jlpt": "-"
+    },
+    {
+      "word": "適切",
+      "reading": "てきせつ",
+      "definition": "appropriate, suitable",
+      "jlpt": "N2"
+    },
+    {
+      "word": "パートナー",
+      "reading": "ぱーとなー",
+      "definition": "partner",
+      "jlpt": "-"
+    },
+    {
+      "word": "見つける",
+      "reading": "みつける",
+      "definition": "to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo",
+      "jlpt": "N5"
+    },
+    {
+      "word": "難し",
+      "reading": "むずかし",
+      "definition": "difficult/hard/troublesome/complicated/serious (disease, problem, etc.); impossible/u (難しい)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "さ",
+      "reading": "さ",
+      "definition": "difference/variation; difference",
+      "jlpt": "-"
+    },
+    {
+      "word": "など",
+      "reading": "など",
+      "definition": "and so on / etc.",
+      "jlpt": "N4"
+    },
+    {
+      "word": "手術",
+      "reading": "しゅじゅつ",
+      "definition": "surgery, operation",
+      "jlpt": "N2"
+    },
+    {
+      "word": "決断",
+      "reading": "けつだん",
+      "definition": "decision/determination",
+      "jlpt": "-"
+    },
+    {
+      "word": "する",
+      "reading": "する",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "理由",
+      "reading": "りゆう",
+      "definition": "reason/pretext/motive",
+      "jlpt": "-"
+    },
+    {
+      "word": "本土",
+      "reading": "ほんど",
+      "definition": "mainland/the country proper; native country/country where one was born",
+      "jlpt": "-"
+    },
+    {
+      "word": "禁止",
+      "reading": "きんし",
+      "definition": "prohibition/inhibition/ban",
+      "jlpt": "-"
+    },
+    {
+      "word": "れ",
+      "reading": "れ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "条件",
+      "reading": "じょうけん",
+      "definition": "condition, requirement",
+      "jlpt": "N3"
+    },
+    {
+      "word": "整っ",
+      "reading": "ととのっ",
+      "definition": "to be ready/to be prepared/to be arranged; to be in order/to be put in order/to be we (整う)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "たち",
+      "reading": "たち",
+      "definition": "plural suffix (group, e.g. 私たち: we)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "海外",
+      "reading": "かいがい",
+      "definition": "foreign/abroad/overseas",
+      "jlpt": "-"
+    },
+    {
+      "word": "受ける",
+      "reading": "うける",
+      "definition": "to receive/to get; to catch (e.g. a ball)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "選び",
+      "reading": "えらび",
+      "definition": "to choose/to select (選ぶ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "冷凍",
+      "reading": "れいとう",
+      "definition": "freezing/cold storage/refrigeration",
+      "jlpt": "-"
+    },
+    {
+      "word": "・",
+      "reading": "・",
+      "definition": "・ (loanword / name)",
+      "jlpt": "-"
+    },
+    {
+      "word": "保存",
+      "reading": "ほぞん",
+      "definition": "preservation, storage",
+      "jlpt": "N2"
+    },
+    {
+      "word": "生育",
+      "reading": "せいいく",
+      "definition": "birth and growth/giving birth and raising/development/breeding",
+      "jlpt": "-"
+    },
+    {
+      "word": "年齢",
+      "reading": "ねんれい",
+      "definition": "age",
+      "jlpt": "N5"
+    },
+    {
+      "word": "延ばし",
+      "reading": "のばし",
+      "definition": "to grow long (e.g. hair, nails); to lengthen/to extend/to stretch (延ばす)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "アメリカ",
+      "reading": "あめりか",
+      "definition": "America; United States of America",
+      "jlpt": "-"
+    },
+    {
+      "word": "他",
+      "reading": "ほか",
+      "definition": "other (place, thing, person)/the rest; outside/beyond",
+      "jlpt": "-"
+    },
+    {
+      "word": "台湾",
+      "reading": "たいわん",
+      "definition": "Taiwan",
+      "jlpt": "-"
+    },
+    {
+      "word": "や",
+      "reading": "や",
+      "definition": "melting",
+      "jlpt": "-"
+    },
+    {
+      "word": "香港",
+      "reading": "ほんこん",
+      "definition": "Hong Kong/Hongkong",
+      "jlpt": "-"
+    },
+    {
+      "word": "人気",
+      "reading": "にんき",
+      "definition": "popularity",
+      "jlpt": "N5"
+    },
+    {
+      "word": "目的",
+      "reading": "もくてき",
+      "definition": "purpose/goal/aim/objective/intention",
+      "jlpt": "-"
+    },
+    {
+      "word": "地",
+      "reading": "ち",
+      "definition": "earth/ground/land/soil; place",
+      "jlpt": "-"
+    },
+    {
+      "word": "なっ",
+      "reading": "なっ",
+      "definition": "to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"せかいじゅう\" data-defn=\"around the world/throughout the world\" data-hsk=\"\"><span class=\"si\">世界中</span><rt>せかいじゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どくしん\" data-defn=\"single, unmarried\" data-hsk=\"JLPT N3\"><span class=\"si\">独身</span><rt>どくしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃ\" data-defn=\"person\" data-hsk=\"\"><span class=\"si\">者</span><rt>しゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かず\" data-defn=\"often/again and again/frequently/repeatedly\" data-hsk=\"\"><span class=\"si\">数</span><rt>かず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぞうか\" data-defn=\"increase\" data-hsk=\"JLPT N3\"><span class=\"si\">増加</span><rt>ぞうか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れいがい\" data-defn=\"exception\" data-hsk=\"\"><span class=\"si\">例外</span><rt>れいがい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ますます\" data-defn=\"increasingly/more and more/decreasingly (when declining)/less and less\" data-hsk=\"\"><span class=\"si\">ますます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman, female\" data-hsk=\"JLPT N5\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"らんし\" data-defn=\"egg (female reproductive cell)\" data-hsk=\"JLPT N1\"><span class=\"si\">卵子</span><rt>らんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうけつ\" data-defn=\"freezing\" data-hsk=\"JLPT N1\"><span class=\"si\">凍結</span><rt>とうけつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せかい\" data-defn=\"the world/society/the universe; sphere/circle/world\" data-hsk=\"\"><span class=\"si\">世界</span><rt>せかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゆいいつ\" data-defn=\"only/sole/unique\" data-hsk=\"\"><span class=\"si\">唯一</span><rt>ゆいいつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうかい\" data-defn=\"regret/repentance/remorse\" data-hsk=\"\"><span class=\"si\">後悔</span><rt>こうかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くすり\" data-defn=\"medicine/pharmaceuticals/(legal) drugs/pill/ointment/salve; efficacious chemical (gun\" data-hsk=\"JLPT N5\"><span class=\"si\">薬</span><rt>くすり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しゅっさん\" data-defn=\"childbirth\" data-hsk=\"JLPT N3\"><span class=\"si\">出産</span><rt>しゅっさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいかく\" data-defn=\"plan/project/schedule/scheme/program/programme\" data-hsk=\"\"><span class=\"si\">計画</span><rt>けいかく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくらせ\" data-defn=\"to delay/to postpone/to put off/to slow down/to hold up/to retard/to put back (a cloc (遅らせる)\" data-hsk=\"JLPT N5\"><span class=\"si\">遅らせ</span><rt>おくらせ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きゃりあ\" data-defn=\"career\" data-hsk=\"JLPT N1\"><span class=\"si\">キャリア</span><rt>きゃりあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かてい\" data-defn=\"home/family/household\" data-hsk=\"\"><span class=\"si\">家庭</span><rt>かてい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りょうりつ\" data-defn=\"compatibility/coexistence/standing together\" data-hsk=\"\"><span class=\"si\">両立</span><rt>りょうりつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はかっ\" data-defn=\"to plan/to attempt/to devise; to plot/to conspire/to scheme (図る)\" data-hsk=\"JLPT N5\"><span class=\"si\">図っ</span><rt>はかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"らんし\" data-defn=\"egg (female reproductive cell)\" data-hsk=\"JLPT N1\"><span class=\"si\">卵子</span><rt>らんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうけつ\" data-defn=\"freezing\" data-hsk=\"JLPT N1\"><span class=\"si\">凍結</span><rt>とうけつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てつづき\" data-defn=\"procedure/process/proceedings/formalities\" data-hsk=\"\"><span class=\"si\">手続き</span><rt>てつづき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おえる\" data-defn=\"to finish; to graduate\" data-hsk=\"JLPT N5\"><span class=\"si\">終える</span><rt>おえる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いくつ\" data-defn=\"how many?; how old?\" data-hsk=\"\"><span class=\"si\">いくつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman, female\" data-hsk=\"JLPT N5\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいぶつ\" data-defn=\"living thing/organism/creature/life; biology\" data-hsk=\"\"><span class=\"si\">生物</span><rt>せいぶつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"がく\" data-defn=\"learning/scholarship/study/erudition/knowledge/education; study of .../-ology/-ics\" data-hsk=\"\"><span class=\"si\">学</span><rt>がく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とけい\" data-defn=\"clock/watch/timepiece\" data-hsk=\"\"><span class=\"si\">時計</span><rt>とけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にたいする\" data-defn=\"regarding/in/to/towards/with regards to\" data-hsk=\"\"><span class=\"si\">に対する</span><rt>にたいする</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こんとろーる\" data-defn=\"control\" data-hsk=\"\"><span class=\"si\">コントロール</span><rt>こんとろーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かん\" data-defn=\"feeling/sensation/emotion/admiration/impression; interjection\" data-hsk=\"\"><span class=\"si\">感</span><rt>かん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"え\" data-defn=\"to be able to .../can ...; to get/to acquire/to obtain/to procure/to earn/to win/to g (得る)\" data-hsk=\"JLPT N5\"><span class=\"si\">得</span><rt>え</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あんしん\" data-defn=\"relief, peace of mind\" data-hsk=\"JLPT N3\"><span class=\"si\">安心</span><rt>あんしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かん\" data-defn=\"feeling/sensation/emotion/admiration/impression; interjection\" data-hsk=\"\"><span class=\"si\">感</span><rt>かん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんじ\" data-defn=\"to feel/to sense/to experience (感じる)\" data-hsk=\"JLPT N5\"><span class=\"si\">感じ</span><rt>かんじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"すくなくとも\" data-defn=\"at least\" data-hsk=\"\"><span class=\"si\">少なくとも</span><rt>すくなくとも</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほ\" data-defn=\"pawn\" data-hsk=\"\"><span class=\"si\">歩</span><rt>ほ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふみだし\" data-defn=\"to step forward/to step forth/to advance; to start/to embark on/to set forth on/to ta (踏み出す)\" data-hsk=\"JLPT N5\"><span class=\"si\">踏み出し</span><rt>ふみだし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きぼう\" data-defn=\"hope/wish/aspiration\" data-hsk=\"\"><span class=\"si\">希望</span><rt>きぼう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すこし\" data-defn=\"small quantity/little/few/something; little while\" data-hsk=\"\"><span class=\"si\">少し</span><rt>すこし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でも\" data-defn=\"even / or something / but\" data-hsk=\"JLPT N5\"><span class=\"si\">でも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たもっ\" data-defn=\"to keep/to preserve/to hold/to retain/to maintain/to sustain; to last/to endure/to ke (保つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">保っ</span><rt>たもっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんじる\" data-defn=\"to feel/to sense/to experience\" data-hsk=\"JLPT N5\"><span class=\"si\">感じる</span><rt>かんじる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"じゆう\" data-defn=\"freedom/liberty\" data-hsk=\"\"><span class=\"si\">自由</span><rt>じゆう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"らいふすたいる\" data-defn=\"lifestyle\" data-hsk=\"\"><span class=\"si\">ライフスタイル</span><rt>らいふすたいる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ついきゅう\" data-defn=\"pursuit\" data-hsk=\"JLPT N2\"><span class=\"si\">追求</span><rt>ついきゅう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きゃりあ\" data-defn=\"career\" data-hsk=\"JLPT N1\"><span class=\"si\">キャリア</span><rt>きゃりあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はってん\" data-defn=\"development/growth/expansion/extension/flourishing; development (of a situation, stor\" data-hsk=\"\"><span class=\"si\">発展</span><rt>はってん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そして\" data-defn=\"and/and then/thus/and now/and finally\" data-hsk=\"\"><span class=\"si\">そして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てきせつ\" data-defn=\"appropriate, suitable\" data-hsk=\"JLPT N2\"><span class=\"si\">適切</span><rt>てきせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぱーとなー\" data-defn=\"partner\" data-hsk=\"\"><span class=\"si\">パートナー</span><rt>ぱーとなー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みつける\" data-defn=\"to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo\" data-hsk=\"JLPT N5\"><span class=\"si\">見つける</span><rt>みつける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むずかし\" data-defn=\"difficult/hard/troublesome/complicated/serious (disease, problem, etc.); impossible/u (難しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">難し</span><rt>むずかし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"difference/variation; difference\" data-hsk=\"\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"など\" data-defn=\"and so on / etc.\" data-hsk=\"JLPT N4\"><span class=\"si\">など</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman, female\" data-hsk=\"JLPT N5\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"らんし\" data-defn=\"egg (female reproductive cell)\" data-hsk=\"JLPT N1\"><span class=\"si\">卵子</span><rt>らんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうけつ\" data-defn=\"freezing\" data-hsk=\"JLPT N1\"><span class=\"si\">凍結</span><rt>とうけつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅじゅつ\" data-defn=\"surgery, operation\" data-hsk=\"JLPT N2\"><span class=\"si\">手術</span><rt>しゅじゅつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けつだん\" data-defn=\"decision/determination\" data-hsk=\"\"><span class=\"si\">決断</span><rt>けつだん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゆう\" data-defn=\"reason/pretext/motive\" data-hsk=\"\"><span class=\"si\">理由</span><rt>りゆう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほんど\" data-defn=\"mainland/the country proper; native country/country where one was born\" data-hsk=\"\"><span class=\"si\">本土</span><rt>ほんど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どくしん\" data-defn=\"single, unmarried\" data-hsk=\"JLPT N3\"><span class=\"si\">独身</span><rt>どくしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman, female\" data-hsk=\"JLPT N5\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"らんし\" data-defn=\"egg (female reproductive cell)\" data-hsk=\"JLPT N1\"><span class=\"si\">卵子</span><rt>らんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうけつ\" data-defn=\"freezing\" data-hsk=\"JLPT N1\"><span class=\"si\">凍結</span><rt>とうけつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きんし\" data-defn=\"prohibition/inhibition/ban\" data-hsk=\"\"><span class=\"si\">禁止</span><rt>きんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じょうけん\" data-defn=\"condition, requirement\" data-hsk=\"JLPT N3\"><span class=\"si\">条件</span><rt>じょうけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ととのっ\" data-defn=\"to be ready/to be prepared/to be arranged; to be in order/to be put in order/to be we (整う)\" data-hsk=\"JLPT N5\"><span class=\"si\">整っ</span><rt>ととのっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman, female\" data-hsk=\"JLPT N5\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいがい\" data-defn=\"foreign/abroad/overseas\" data-hsk=\"\"><span class=\"si\">海外</span><rt>かいがい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅじゅつ\" data-defn=\"surgery, operation\" data-hsk=\"JLPT N2\"><span class=\"si\">手術</span><rt>しゅじゅつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うける\" data-defn=\"to receive/to get; to catch (e.g. a ball)\" data-hsk=\"JLPT N5\"><span class=\"si\">受ける</span><rt>うける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えらび\" data-defn=\"to choose/to select (選ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">選び</span><rt>えらび</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"らんし\" data-defn=\"egg (female reproductive cell)\" data-hsk=\"JLPT N1\"><span class=\"si\">卵子</span><rt>らんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れいとう\" data-defn=\"freezing/cold storage/refrigeration\" data-hsk=\"\"><span class=\"si\">冷凍</span><rt>れいとう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"・\" data-defn=\"・ (loanword / name)\" data-hsk=\"\"><span class=\"si\">・</span><rt>・</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほぞん\" data-defn=\"preservation, storage\" data-hsk=\"JLPT N2\"><span class=\"si\">保存</span><rt>ほぞん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいいく\" data-defn=\"birth and growth/giving birth and raising/development/breeding\" data-hsk=\"\"><span class=\"si\">生育</span><rt>せいいく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねんれい\" data-defn=\"age\" data-hsk=\"JLPT N5\"><span class=\"si\">年齢</span><rt>ねんれい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のばし\" data-defn=\"to grow long (e.g. hair, nails); to lengthen/to extend/to stretch (延ばす)\" data-hsk=\"JLPT N5\"><span class=\"si\">延ばし</span><rt>のばし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"あめりか\" data-defn=\"America; United States of America\" data-hsk=\"\"><span class=\"si\">アメリカ</span><rt>あめりか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほか\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>ほか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"たいわん\" data-defn=\"Taiwan\" data-hsk=\"\"><span class=\"si\">台湾</span><rt>たいわん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほんこん\" data-defn=\"Hong Kong/Hongkong\" data-hsk=\"\"><span class=\"si\">香港</span><rt>ほんこん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんき\" data-defn=\"popularity\" data-hsk=\"JLPT N5\"><span class=\"si\">人気</span><rt>にんき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もくてき\" data-defn=\"purpose/goal/aim/objective/intention\" data-hsk=\"\"><span class=\"si\">目的</span><rt>もくてき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ち\" data-defn=\"earth/ground/land/soil; place\" data-hsk=\"\"><span class=\"si\">地</span><rt>ち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_1438_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "世界中で独身者の数が増加しており、中国も例外ではありません。",
+      "text_en": "The number of single people is increasing around the world, and China is no exception.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"せかいじゅう\" data-defn=\"around the world/throughout the world\" data-hsk=\"\"><span class=\"si\">世界中</span><rt>せかいじゅう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どくしん\" data-defn=\"bachelorhood/single/unmarried/celibate\" data-hsk=\"\"><span class=\"si\">独身</span><rt>どくしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゃ\" data-defn=\"person\" data-hsk=\"\"><span class=\"si\">者</span><rt>しゃ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かず\" data-defn=\"often/again and again/frequently/repeatedly\" data-hsk=\"\"><span class=\"si\">数</span><rt>かず</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぞうか\" data-defn=\"increase/rise/growth/addition/increment\" data-hsk=\"\"><span class=\"si\">増加</span><rt>ぞうか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れいがい\" data-defn=\"exception\" data-hsk=\"\"><span class=\"si\">例外</span><rt>れいがい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あり\" data-defn=\"there is / to exist (stem)\" data-hsk=\"JLPT N5\"><span class=\"si\">あり</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ません\" data-defn=\"verb polite suffix (negative: do not)\" data-hsk=\"JLPT N5\"><span class=\"si\">ません</span><rt></rt></ruby>。",
+      "start": 0.0,
+      "end": 6.456,
+      "duration": 6.456
+    },
+    {
+      "id": "story_1438_p1_c0",
+      "chunk_index": 1,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "ますます多くの中国の女性が、卵子凍結を「世界で唯一の後悔の薬」と考え、出産計画を遅らせ、キャリアと家庭の両立を図っています。",
+      "text_en": "More and more Chinese women believe that egg freezing is \"the only regret remedy in the world,\" allowing them to delay their childbearing plans and balance both career and family.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ますます\" data-defn=\"increasingly/more and more/decreasingly (when declining)/less and less\" data-hsk=\"\"><span class=\"si\">ますます</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"らんし\" data-defn=\"ovum/ovule/egg cell\" data-hsk=\"\"><span class=\"si\">卵子</span><rt>らんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうけつ\" data-defn=\"freezing (e.g. water); freezing (prices, wages, assets, etc.)/moratorium/suspension (\" data-hsk=\"\"><span class=\"si\">凍結</span><rt>とうけつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せかい\" data-defn=\"the world/society/the universe; sphere/circle/world\" data-hsk=\"\"><span class=\"si\">世界</span><rt>せかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ゆいいつ\" data-defn=\"only/sole/unique\" data-hsk=\"\"><span class=\"si\">唯一</span><rt>ゆいいつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こうかい\" data-defn=\"regret/repentance/remorse\" data-hsk=\"\"><span class=\"si\">後悔</span><rt>こうかい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くすり\" data-defn=\"medicine/pharmaceuticals/(legal) drugs/pill/ointment/salve; efficacious chemical (gun\" data-hsk=\"JLPT N5\"><span class=\"si\">薬</span><rt>くすり</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんがえ\" data-defn=\"to think (about, of)/to think over/to ponder/to contemplate/to reflect (on)/to medita (考える)\" data-hsk=\"JLPT N5\"><span class=\"si\">考え</span><rt>かんがえ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"しゅっさん\" data-defn=\"childbirth/(giving) birth/delivery/parturition/confinement; production (of goods)\" data-hsk=\"\"><span class=\"si\">出産</span><rt>しゅっさん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けいかく\" data-defn=\"plan/project/schedule/scheme/program/programme\" data-hsk=\"\"><span class=\"si\">計画</span><rt>けいかく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おくらせ\" data-defn=\"to delay/to postpone/to put off/to slow down/to hold up/to retard/to put back (a cloc (遅らせる)\" data-hsk=\"JLPT N5\"><span class=\"si\">遅らせ</span><rt>おくらせ</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きゃりあ\" data-defn=\"career; carrier (disease, signal, warship, etc.)\" data-hsk=\"\"><span class=\"si\">キャリア</span><rt>きゃりあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かてい\" data-defn=\"home/family/household\" data-hsk=\"\"><span class=\"si\">家庭</span><rt>かてい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りょうりつ\" data-defn=\"compatibility/coexistence/standing together\" data-hsk=\"\"><span class=\"si\">両立</span><rt>りょうりつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はかっ\" data-defn=\"to plan/to attempt/to devise; to plot/to conspire/to scheme (図る)\" data-hsk=\"JLPT N5\"><span class=\"si\">図っ</span><rt>はかっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 6.456,
+      "end": 20.284,
+      "duration": 13.828
+    },
+    {
+      "id": "story_1438_p1_c1",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "卵子凍結の手続きを終えることで、いくつかの女性は生物学的な時計に対するコントロール感を得て安心感を感じています。",
+      "text_en": "Some women feel reassured by completing the egg freezing process, as it gives them a sense of control over their biological clock.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"らんし\" data-defn=\"ovum/ovule/egg cell\" data-hsk=\"\"><span class=\"si\">卵子</span><rt>らんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうけつ\" data-defn=\"freezing (e.g. water); freezing (prices, wages, assets, etc.)/moratorium/suspension (\" data-hsk=\"\"><span class=\"si\">凍結</span><rt>とうけつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てつづき\" data-defn=\"procedure/process/proceedings/formalities\" data-hsk=\"\"><span class=\"si\">手続き</span><rt>てつづき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おえる\" data-defn=\"to finish; to graduate\" data-hsk=\"JLPT N5\"><span class=\"si\">終える</span><rt>おえる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"いくつ\" data-defn=\"how many?; how old?\" data-hsk=\"\"><span class=\"si\">いくつ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"か\" data-defn=\"question particle (?)\" data-hsk=\"JLPT N5\"><span class=\"si\">か</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいぶつ\" data-defn=\"living thing/organism/creature/life; biology\" data-hsk=\"\"><span class=\"si\">生物</span><rt>せいぶつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"がく\" data-defn=\"learning/scholarship/study/erudition/knowledge/education; study of .../-ology/-ics\" data-hsk=\"\"><span class=\"si\">学</span><rt>がく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てき\" data-defn=\"-ical/-ive/-al/-ic/-y; -like/-ish/-sort of/-kind of\" data-hsk=\"\"><span class=\"si\">的</span><rt>てき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とけい\" data-defn=\"clock/watch/timepiece\" data-hsk=\"\"><span class=\"si\">時計</span><rt>とけい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にたいする\" data-defn=\"regarding/in/to/towards/with regards to\" data-hsk=\"\"><span class=\"si\">に対する</span><rt>にたいする</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こんとろーる\" data-defn=\"control\" data-hsk=\"\"><span class=\"si\">コントロール</span><rt>こんとろーる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かん\" data-defn=\"feeling/sensation/emotion/admiration/impression; interjection\" data-hsk=\"\"><span class=\"si\">感</span><rt>かん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"え\" data-defn=\"to be able to .../can ...; to get/to acquire/to obtain/to procure/to earn/to win/to g (得る)\" data-hsk=\"JLPT N5\"><span class=\"si\">得</span><rt>え</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あんしん\" data-defn=\"relief/peace of mind\" data-hsk=\"\"><span class=\"si\">安心</span><rt>あんしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かん\" data-defn=\"feeling/sensation/emotion/admiration/impression; interjection\" data-hsk=\"\"><span class=\"si\">感</span><rt>かん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんじ\" data-defn=\"to feel/to sense/to experience (感じる)\" data-hsk=\"JLPT N5\"><span class=\"si\">感じ</span><rt>かんじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 20.284,
+      "end": 24.151,
+      "duration": 3.867
+    },
+    {
+      "id": "story_1438_p1_c2",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 2,
+      "text": "少なくとも、自分のために一歩踏み出し、希望を少しでも保ったと感じるのです。",
+      "text_en": "At the very least, they feel they have taken a step for themselves and preserved a bit of hope.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"すくなくとも\" data-defn=\"at least\" data-hsk=\"\"><span class=\"si\">少なくとも</span><rt>すくなくとも</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じぶん\" data-defn=\"myself/yourself/oneself/himself/herself; I/me\" data-hsk=\"JLPT N4\"><span class=\"si\">自分</span><rt>じぶん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いち\" data-defn=\"one; best\" data-hsk=\"\"><span class=\"si\">一</span><rt>いち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほ\" data-defn=\"pawn\" data-hsk=\"\"><span class=\"si\">歩</span><rt>ほ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふみだし\" data-defn=\"to step forward/to step forth/to advance; to start/to embark on/to set forth on/to ta (踏み出す)\" data-hsk=\"JLPT N5\"><span class=\"si\">踏み出し</span><rt>ふみだし</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きぼう\" data-defn=\"hope/wish/aspiration\" data-hsk=\"\"><span class=\"si\">希望</span><rt>きぼう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すこし\" data-defn=\"small quantity/little/few/something; little while\" data-hsk=\"\"><span class=\"si\">少し</span><rt>すこし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でも\" data-defn=\"even / or something / but\" data-hsk=\"JLPT N5\"><span class=\"si\">でも</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たもっ\" data-defn=\"to keep/to preserve/to hold/to retain/to maintain/to sustain; to last/to endure/to ke (保つ)\" data-hsk=\"JLPT N5\"><span class=\"si\">保っ</span><rt>たもっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんじる\" data-defn=\"to feel/to sense/to experience\" data-hsk=\"JLPT N5\"><span class=\"si\">感じる</span><rt>かんじる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 24.151,
+      "end": 31.662,
+      "duration": 7.511
+    },
+    {
+      "id": "story_1438_p2_c0",
+      "chunk_index": 4,
+      "paragraph_index": 2,
+      "sentence_index": 0,
+      "text": "自由なライフスタイルの追求、キャリアの発展、そして適切なパートナーを見つけることの難しさなどが、中国の女性が卵子凍結手術を決断する理由です。",
+      "text_en": "The pursuit of a free lifestyle, career development, and the difficulty of finding a suitable partner are all reasons why Chinese women decide to undergo egg freezing procedures.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"じゆう\" data-defn=\"freedom/liberty\" data-hsk=\"\"><span class=\"si\">自由</span><rt>じゆう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"らいふすたいる\" data-defn=\"lifestyle\" data-hsk=\"\"><span class=\"si\">ライフスタイル</span><rt>らいふすたいる</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ついきゅう\" data-defn=\"pursuit (of a goal, ideal, etc.)/search/chase/seeking after\" data-hsk=\"\"><span class=\"si\">追求</span><rt>ついきゅう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"きゃりあ\" data-defn=\"career; carrier (disease, signal, warship, etc.)\" data-hsk=\"\"><span class=\"si\">キャリア</span><rt>きゃりあ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はってん\" data-defn=\"development/growth/expansion/extension/flourishing; development (of a situation, stor\" data-hsk=\"\"><span class=\"si\">発展</span><rt>はってん</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"そして\" data-defn=\"and/and then/thus/and now/and finally\" data-hsk=\"\"><span class=\"si\">そして</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"てきせつ\" data-defn=\"appropriate/suitable/fitting/apt/proper/right/pertinent/relevant\" data-hsk=\"\"><span class=\"si\">適切</span><rt>てきせつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぱーとなー\" data-defn=\"partner\" data-hsk=\"\"><span class=\"si\">パートナー</span><rt>ぱーとなー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みつける\" data-defn=\"to discover/to find (e.g. an error in a book)/to come across/to detect/to spot; to lo\" data-hsk=\"JLPT N5\"><span class=\"si\">見つける</span><rt>みつける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"むずかし\" data-defn=\"difficult/hard/troublesome/complicated/serious (disease, problem, etc.); impossible/u (難しい)\" data-hsk=\"JLPT N5\"><span class=\"si\">難し</span><rt>むずかし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"difference/variation; difference\" data-hsk=\"\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"など\" data-defn=\"and so on / etc.\" data-hsk=\"JLPT N4\"><span class=\"si\">など</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"らんし\" data-defn=\"ovum/ovule/egg cell\" data-hsk=\"\"><span class=\"si\">卵子</span><rt>らんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうけつ\" data-defn=\"freezing (e.g. water); freezing (prices, wages, assets, etc.)/moratorium/suspension (\" data-hsk=\"\"><span class=\"si\">凍結</span><rt>とうけつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅじゅつ\" data-defn=\"surgery/operation/procedure; skill with one&#x27;s hands/sleight of hand\" data-hsk=\"\"><span class=\"si\">手術</span><rt>しゅじゅつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"けつだん\" data-defn=\"decision/determination\" data-hsk=\"\"><span class=\"si\">決断</span><rt>けつだん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"する\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">する</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"りゆう\" data-defn=\"reason/pretext/motive\" data-hsk=\"\"><span class=\"si\">理由</span><rt>りゆう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 31.662,
+      "end": 44.982,
+      "duration": 13.32
+    },
+    {
+      "id": "story_1438_p3_c0",
+      "chunk_index": 5,
+      "paragraph_index": 3,
+      "sentence_index": 0,
+      "text": "中国本土では独身女性の卵子凍結が禁止されているため、条件の整った女性たちは海外で手術を受けることを選び、卵子を冷凍・保存して生育年齢を延ばしています。",
+      "text_en": "Due to the ban on egg freezing for single women in mainland China, some women with the means choose to go abroad for the procedure, freezing and storing their eggs to extend their fertility age.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほんど\" data-defn=\"mainland/the country proper; native country/country where one was born\" data-hsk=\"\"><span class=\"si\">本土</span><rt>ほんど</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"どくしん\" data-defn=\"bachelorhood/single/unmarried/celibate\" data-hsk=\"\"><span class=\"si\">独身</span><rt>どくしん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"らんし\" data-defn=\"ovum/ovule/egg cell\" data-hsk=\"\"><span class=\"si\">卵子</span><rt>らんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"とうけつ\" data-defn=\"freezing (e.g. water); freezing (prices, wages, assets, etc.)/moratorium/suspension (\" data-hsk=\"\"><span class=\"si\">凍結</span><rt>とうけつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きんし\" data-defn=\"prohibition/inhibition/ban\" data-hsk=\"\"><span class=\"si\">禁止</span><rt>きんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"じょうけん\" data-defn=\"condition/term/requirement/qualification/prerequisite\" data-hsk=\"\"><span class=\"si\">条件</span><rt>じょうけん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ととのっ\" data-defn=\"to be ready/to be prepared/to be arranged; to be in order/to be put in order/to be we (整う)\" data-hsk=\"JLPT N5\"><span class=\"si\">整っ</span><rt>ととのっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じょせい\" data-defn=\"woman/female; feminine gender\" data-hsk=\"\"><span class=\"si\">女性</span><rt>じょせい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"たち\" data-defn=\"plural suffix (group, e.g. 私たち: we)\" data-hsk=\"JLPT N5\"><span class=\"si\">たち</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かいがい\" data-defn=\"foreign/abroad/overseas\" data-hsk=\"\"><span class=\"si\">海外</span><rt>かいがい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"で\" data-defn=\"location / means marker (at/in/by)\" data-hsk=\"JLPT N5\"><span class=\"si\">で</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"しゅじゅつ\" data-defn=\"surgery/operation/procedure; skill with one&#x27;s hands/sleight of hand\" data-hsk=\"\"><span class=\"si\">手術</span><rt>しゅじゅつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"うける\" data-defn=\"to receive/to get; to catch (e.g. a ball)\" data-hsk=\"JLPT N5\"><span class=\"si\">受ける</span><rt>うける</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えらび\" data-defn=\"to choose/to select (選ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">選び</span><rt>えらび</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"らんし\" data-defn=\"ovum/ovule/egg cell\" data-hsk=\"\"><span class=\"si\">卵子</span><rt>らんし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れいとう\" data-defn=\"freezing/cold storage/refrigeration\" data-hsk=\"\"><span class=\"si\">冷凍</span><rt>れいとう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"・\" data-defn=\"・ (loanword / name)\" data-hsk=\"\"><span class=\"si\">・</span><rt>・</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほぞん\" data-defn=\"preservation/conservation/storage/maintenance; saving (e.g. to disk)\" data-hsk=\"\"><span class=\"si\">保存</span><rt>ほぞん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"to do (stem of する)\" data-hsk=\"JLPT N5\"><span class=\"si\">し</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"せいいく\" data-defn=\"birth and growth/giving birth and raising/development/breeding\" data-hsk=\"\"><span class=\"si\">生育</span><rt>せいいく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ねんれい\" data-defn=\"age/years\" data-hsk=\"\"><span class=\"si\">年齢</span><rt>ねんれい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"のばし\" data-defn=\"to grow long (e.g. hair, nails); to lengthen/to extend/to stretch (延ばす)\" data-hsk=\"JLPT N5\"><span class=\"si\">延ばし</span><rt>のばし</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 44.982,
+      "end": 60.464,
+      "duration": 15.482
+    },
+    {
+      "id": "story_1438_p3_c1",
+      "chunk_index": 6,
+      "paragraph_index": 3,
+      "sentence_index": 1,
+      "text": "アメリカの他にも、台湾や香港も人気の目的地となっています。",
+      "text_en": "In addition to the United States, Taiwan and Hong Kong are also popular destinations.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"あめりか\" data-defn=\"America; United States of America\" data-hsk=\"\"><span class=\"si\">アメリカ</span><rt>あめりか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほか\" data-defn=\"other (place, thing, person)/the rest; outside/beyond\" data-hsk=\"\"><span class=\"si\">他</span><rt>ほか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"たいわん\" data-defn=\"Taiwan\" data-hsk=\"\"><span class=\"si\">台湾</span><rt>たいわん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほんこん\" data-defn=\"Hong Kong/Hongkong\" data-hsk=\"\"><span class=\"si\">香港</span><rt>ほんこん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"にんき\" data-defn=\"popularity/public favor; condition (e.g. market)/tone/character/nature\" data-hsk=\"\"><span class=\"si\">人気</span><rt>にんき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もくてき\" data-defn=\"purpose/goal/aim/objective/intention\" data-hsk=\"\"><span class=\"si\">目的</span><rt>もくてき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ち\" data-defn=\"earth/ground/land/soil; place\" data-hsk=\"\"><span class=\"si\">地</span><rt>ち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なっ\" data-defn=\"to become/to get/to grow/to be/to reach/to attain; to result in/to prove to be (なる)\" data-hsk=\"JLPT N5\"><span class=\"si\">なっ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 60.464,
+      "end": 66.556,
+      "duration": 6.092
+    }
+  ],
+  "total_chunks": 7,
+  "has_chunk_audio": true,
+  "audio_duration": 66.556
+}

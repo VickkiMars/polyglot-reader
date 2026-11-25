@@ -1,0 +1,599 @@
+{
+  "id": 5731,
+  "title": "Auspicious numbers",
+  "japanese_title": "縁起の良い数字",
+  "level": "Intermediate",
+  "hsk_tags": [
+    "HSK3"
+  ],
+  "slug": "auspicious-numbers",
+  "audio_url": "/audio/japanese/5731_auspicious-numbers.mp3",
+  "english_paragraphs": [
+    "If you are familiar with Chinese culture, you would not find it strange that the Beijing Olympics began at 8 PM on August 8, 2008.",
+    "Auspicious numbers have always been an important part of Chinese culture. Many Chinese people choose lucky numbers when selecting room numbers, phone numbers, license plates, and so on. Even numbers are considered more auspicious than odd numbers, such as two, six, and eight. Of course, the number four is definitely seen as very unlucky because \"four\" sounds like \"death,\" which is one of the meanings that Chinese people dislike the most."
+  ],
+  "english_full": "If you are familiar with Chinese culture, you would not find it strange that the Beijing Olympics began at 8 PM on August 8, 2008.\n\nAuspicious numbers have always been an important part of Chinese culture. Many Chinese people choose lucky numbers when selecting room numbers, phone numbers, license plates, and so on. Even numbers are considered more auspicious than odd numbers, such as two, six, and eight. Of course, the number four is definitely seen as very unlucky because \"four\" sounds like \"death,\" which is one of the meanings that Chinese people dislike the most.",
+  "japanese_paragraphs": [
+    "中国文化に詳しい方なら、2008年8月8日の午後8時に北京オリンピックが始まったことに不思議を感じないでしょう。",
+    "縁起の良い数字は中国文化の重要な一部です。多くの中国人は、部屋番号や電話番号、ナンバープレートなどを選ぶ際に、幸運な数字を選びます。偶数は奇数よりも縁起が良いとされており、例えば2、6、8などが挙げられます。もちろん、数字の4は非常に不吉なものと見なされています。なぜなら、「4」という数字は「死」と似ているため、中国人が最も嫌う意味の一つだからです。"
+  ],
+  "reading_paragraphs": [
+    "ちゅうごくぶんかにくわしいかたなら、2008ねん8がつ8にちのごご8じにぺきんオリンピックがはじまったことにふしぎをかんじないでしょう。",
+    "えんぎのよいすうじはちゅうごくぶんかのじゅうようなひとぶんです。おおくのちゅうごくじんは、へやばんごうやでんわばんごう、ナンバープレートなどをえらぶさいに、こううんなしゅうじをえらびます。ぐうすうはきすうよりもえんぎがよいとされており、たとえば2、6、8などがあげられます。もちろん、すうじの4はひじょうにふきつなものとみなされています。なぜなら、「4」というすうじは「し」とにているため、ちゅうごくじんがもっともきらういみのひとつだからです。"
+  ],
+  "vocabulary": [
+    {
+      "word": "中国",
+      "reading": "ちゅうごく",
+      "definition": "China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a",
+      "jlpt": "N5"
+    },
+    {
+      "word": "文化",
+      "reading": "ぶんか",
+      "definition": "culture",
+      "jlpt": "N5"
+    },
+    {
+      "word": "に",
+      "reading": "に",
+      "definition": "target / time / direction marker (to/at/in)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "詳しい",
+      "reading": "くわしい",
+      "definition": "detailed/full/minute; knowing very well/knowledgeable (about)/well-acquainted (with)/",
+      "jlpt": "N5"
+    },
+    {
+      "word": "方",
+      "reading": "ほう",
+      "definition": "direction/way; person/lady/gentleman",
+      "jlpt": "-"
+    },
+    {
+      "word": "なら",
+      "reading": "なら",
+      "definition": "if / in case",
+      "jlpt": "N4"
+    },
+    {
+      "word": "2008年",
+      "reading": "2008ねん",
+      "definition": "2008年 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "8月",
+      "reading": "8がつ",
+      "definition": "8月 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "8日",
+      "reading": "8にち",
+      "definition": "8日 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "の",
+      "reading": "の",
+      "definition": "possessive particle ('s / of)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "午後",
+      "reading": "ごご",
+      "definition": "afternoon/p.m.",
+      "jlpt": "N5"
+    },
+    {
+      "word": "8時",
+      "reading": "8とき",
+      "definition": "8時 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "北京",
+      "reading": "ぺきん",
+      "definition": "Beijing (China)/Peking",
+      "jlpt": "-"
+    },
+    {
+      "word": "オリンピック",
+      "reading": "おりんぴっく",
+      "definition": "Olympics",
+      "jlpt": "-"
+    },
+    {
+      "word": "が",
+      "reading": "が",
+      "definition": "subject marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "始まっ",
+      "reading": "はじまっ",
+      "definition": "to begin/to start/to commence; to happen (again)/to begin (anew) (始まる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "た",
+      "reading": "た",
+      "definition": "past tense auxiliary (-ed / completed)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "こと",
+      "reading": "こと",
+      "definition": "thing / matter / fact",
+      "jlpt": "N5"
+    },
+    {
+      "word": "不思議",
+      "reading": "ふしぎ",
+      "definition": "wonderful/marvelous/strange/incredible/amazing/curious/miraculous/mysterious; strange",
+      "jlpt": "-"
+    },
+    {
+      "word": "を",
+      "reading": "を",
+      "definition": "direct object marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "感じ",
+      "reading": "かんじ",
+      "definition": "to feel/to sense/to experience (感じる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ない",
+      "reading": "ない",
+      "definition": "not / non-existent",
+      "jlpt": "N5"
+    },
+    {
+      "word": "でしょ",
+      "reading": "でしょ",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "う",
+      "reading": "う",
+      "definition": "cormorant (Phalacrocoracidae spp.)",
+      "jlpt": "-"
+    },
+    {
+      "word": "縁起",
+      "reading": "えんぎ",
+      "definition": "omen/sign of luck; origin/history/causation",
+      "jlpt": "-"
+    },
+    {
+      "word": "良い",
+      "reading": "よい",
+      "definition": "good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared",
+      "jlpt": "N5"
+    },
+    {
+      "word": "数字",
+      "reading": "すうじ",
+      "definition": "number",
+      "jlpt": "N5"
+    },
+    {
+      "word": "は",
+      "reading": "は",
+      "definition": "topic marker",
+      "jlpt": "N5"
+    },
+    {
+      "word": "重要",
+      "reading": "じゅうよう",
+      "definition": "important",
+      "jlpt": "N3"
+    },
+    {
+      "word": "な",
+      "reading": "な",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一部",
+      "reading": "いちぶ",
+      "definition": "one part/one portion/one section/some; one copy (e.g. of a document)",
+      "jlpt": "-"
+    },
+    {
+      "word": "です",
+      "reading": "です",
+      "definition": "be / is / are (polite copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "多く",
+      "reading": "おおく",
+      "definition": "many",
+      "jlpt": "N5"
+    },
+    {
+      "word": "中国人",
+      "reading": "ちゅうごくじん",
+      "definition": "Chinese person",
+      "jlpt": "-"
+    },
+    {
+      "word": "部屋",
+      "reading": "へや",
+      "definition": "room",
+      "jlpt": "N5"
+    },
+    {
+      "word": "番号",
+      "reading": "ばんごう",
+      "definition": "number/series of digits",
+      "jlpt": "-"
+    },
+    {
+      "word": "や",
+      "reading": "や",
+      "definition": "melting",
+      "jlpt": "-"
+    },
+    {
+      "word": "電話",
+      "reading": "でんわ",
+      "definition": "telephone",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ナンバー",
+      "reading": "なんばー",
+      "definition": "number; number plate/license plate",
+      "jlpt": "-"
+    },
+    {
+      "word": "プレート",
+      "reading": "ぷれーと",
+      "definition": "plate (often as in \"tectonic plate\")",
+      "jlpt": "-"
+    },
+    {
+      "word": "など",
+      "reading": "など",
+      "definition": "and so on / etc.",
+      "jlpt": "N4"
+    },
+    {
+      "word": "選ぶ",
+      "reading": "えらぶ",
+      "definition": "to choose/to select",
+      "jlpt": "N5"
+    },
+    {
+      "word": "際",
+      "reading": "さい",
+      "definition": "edge/brink/verge/side; time/moment of",
+      "jlpt": "-"
+    },
+    {
+      "word": "幸運",
+      "reading": "こううん",
+      "definition": "good luck/fortune",
+      "jlpt": "-"
+    },
+    {
+      "word": "選び",
+      "reading": "えらび",
+      "definition": "to choose/to select (選ぶ)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ます",
+      "reading": "ます",
+      "definition": "verb polite suffix (present/future)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "偶数",
+      "reading": "ぐうすう",
+      "definition": "even number",
+      "jlpt": "N2"
+    },
+    {
+      "word": "奇数",
+      "reading": "きすう",
+      "definition": "odd number",
+      "jlpt": "N2"
+    },
+    {
+      "word": "より",
+      "reading": "より",
+      "definition": "more than / comparison",
+      "jlpt": "N4"
+    },
+    {
+      "word": "も",
+      "reading": "も",
+      "definition": "also / too",
+      "jlpt": "N5"
+    },
+    {
+      "word": "と",
+      "reading": "と",
+      "definition": "and / with",
+      "jlpt": "N5"
+    },
+    {
+      "word": "さ",
+      "reading": "さ",
+      "definition": "to do",
+      "jlpt": "N5"
+    },
+    {
+      "word": "れ",
+      "reading": "れ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (れる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "て",
+      "reading": "て",
+      "definition": "conjunctive particle (and / -ing)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "おり",
+      "reading": "おり",
+      "definition": "to weave (おる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "例えば",
+      "reading": "たとえば",
+      "definition": "for example/for instance/e.g.",
+      "jlpt": "-"
+    },
+    {
+      "word": "2",
+      "reading": "2",
+      "definition": "2 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "6",
+      "reading": "6",
+      "definition": "6 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "8",
+      "reading": "8",
+      "definition": "8 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "挙げ",
+      "reading": "あげ",
+      "definition": "to raise/to elevate; to do up (one's hair) (挙げる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "られ",
+      "reading": "られ",
+      "definition": "indicates passive voice (incl. the \"suffering passive\"); indicates the potential form (られる)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "もちろん",
+      "reading": "もちろん",
+      "definition": "of course/certainly/naturally",
+      "jlpt": "-"
+    },
+    {
+      "word": "4",
+      "reading": "4",
+      "definition": "4 (number / counter)",
+      "jlpt": "-"
+    },
+    {
+      "word": "非常",
+      "reading": "ひじょう",
+      "definition": "emergency; extraordinary/unusual",
+      "jlpt": "-"
+    },
+    {
+      "word": "不吉",
+      "reading": "ふきつ",
+      "definition": "unlucky",
+      "jlpt": "N2"
+    },
+    {
+      "word": "もの",
+      "reading": "もの",
+      "definition": "thing / object / item",
+      "jlpt": "N5"
+    },
+    {
+      "word": "見なさ",
+      "reading": "みなさ",
+      "definition": "to consider as/to regard (as equivalent)/to deem (as)/to equate (見なす)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "い",
+      "reading": "い",
+      "definition": "to be / to exist (auxiliary verb)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "なぜなら",
+      "reading": "なぜなら",
+      "definition": "because/the reason is/if you want to know why",
+      "jlpt": "-"
+    },
+    {
+      "word": "「",
+      "reading": "「",
+      "definition": "「 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "」",
+      "reading": "」",
+      "definition": "」 (word)",
+      "jlpt": "-"
+    },
+    {
+      "word": "という",
+      "reading": "という",
+      "definition": "called/named/that says/that; as many as/as much as",
+      "jlpt": "-"
+    },
+    {
+      "word": "死",
+      "reading": "し",
+      "definition": "death",
+      "jlpt": "N5"
+    },
+    {
+      "word": "似",
+      "reading": "に",
+      "definition": "to resemble/to look like/to be like/to be alike/to be similar/to take after (似る)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "いる",
+      "reading": "いる",
+      "definition": "to be / to exist (progressive state / animate)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "ため",
+      "reading": "ため",
+      "definition": "good/advantage/benefit/welfare; sake/purpose/objective/aim",
+      "jlpt": "-"
+    },
+    {
+      "word": "最も",
+      "reading": "もっとも",
+      "definition": "most/extremely",
+      "jlpt": "-"
+    },
+    {
+      "word": "嫌う",
+      "reading": "きらう",
+      "definition": "to hate/to dislike/to loathe",
+      "jlpt": "N5"
+    },
+    {
+      "word": "意味",
+      "reading": "いみ",
+      "definition": "meaning",
+      "jlpt": "N5"
+    },
+    {
+      "word": "一つ",
+      "reading": "ひとつ",
+      "definition": "one; for one thing",
+      "jlpt": "-"
+    },
+    {
+      "word": "だ",
+      "reading": "だ",
+      "definition": "be / is (plain copula)",
+      "jlpt": "N5"
+    },
+    {
+      "word": "から",
+      "reading": "から",
+      "definition": "from / because / since",
+      "jlpt": "N5"
+    }
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶんか\" data-defn=\"culture\" data-hsk=\"JLPT N5\"><span class=\"si\">文化</span><rt>ぶんか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くわしい\" data-defn=\"detailed/full/minute; knowing very well/knowledgeable (about)/well-acquainted (with)/\" data-hsk=\"JLPT N5\"><span class=\"si\">詳しい</span><rt>くわしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なら\" data-defn=\"if / in case\" data-hsk=\"JLPT N4\"><span class=\"si\">なら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"2008ねん\" data-defn=\"2008年 (number / counter)\" data-hsk=\"\"><span class=\"si\">2008年</span><rt>2008ねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"8がつ\" data-defn=\"8月 (number / counter)\" data-hsk=\"\"><span class=\"si\">8月</span><rt>8がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"8にち\" data-defn=\"8日 (number / counter)\" data-hsk=\"\"><span class=\"si\">8日</span><rt>8にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごご\" data-defn=\"afternoon/p.m.\" data-hsk=\"JLPT N5\"><span class=\"si\">午後</span><rt>ごご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"8とき\" data-defn=\"8時 (number / counter)\" data-hsk=\"\"><span class=\"si\">8時</span><rt>8とき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺきん\" data-defn=\"Beijing (China)/Peking\" data-hsk=\"\"><span class=\"si\">北京</span><rt>ぺきん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おりんぴっく\" data-defn=\"Olympics\" data-hsk=\"\"><span class=\"si\">オリンピック</span><rt>おりんぴっく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじまっ\" data-defn=\"to begin/to start/to commence; to happen (again)/to begin (anew) (始まる)\" data-hsk=\"JLPT N5\"><span class=\"si\">始まっ</span><rt>はじまっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふしぎ\" data-defn=\"wonderful/marvelous/strange/incredible/amazing/curious/miraculous/mysterious; strange\" data-hsk=\"\"><span class=\"si\">不思議</span><rt>ふしぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんじ\" data-defn=\"to feel/to sense/to experience (感じる)\" data-hsk=\"JLPT N5\"><span class=\"si\">感じ</span><rt>かんじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でしょ\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でしょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+    "<ruby class=\"mb-tooltip\" data-py=\"えんぎ\" data-defn=\"omen/sign of luck; origin/history/causation\" data-hsk=\"\"><span class=\"si\">縁起</span><rt>えんぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すうじ\" data-defn=\"number\" data-hsk=\"JLPT N5\"><span class=\"si\">数字</span><rt>すうじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶんか\" data-defn=\"culture\" data-hsk=\"JLPT N5\"><span class=\"si\">文化</span><rt>ぶんか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうよう\" data-defn=\"important\" data-hsk=\"JLPT N3\"><span class=\"si\">重要</span><rt>じゅうよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いちぶ\" data-defn=\"one part/one portion/one section/some; one copy (e.g. of a document)\" data-hsk=\"\"><span class=\"si\">一部</span><rt>いちぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many\" data-hsk=\"JLPT N5\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごくじん\" data-defn=\"Chinese person\" data-hsk=\"\"><span class=\"si\">中国人</span><rt>ちゅうごくじん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"へや\" data-defn=\"room\" data-hsk=\"JLPT N5\"><span class=\"si\">部屋</span><rt>へや</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number/series of digits\" data-hsk=\"\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number/series of digits\" data-hsk=\"\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なんばー\" data-defn=\"number; number plate/license plate\" data-hsk=\"\"><span class=\"si\">ナンバー</span><rt>なんばー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぷれーと\" data-defn=\"plate (often as in &quot;tectonic plate&quot;)\" data-hsk=\"\"><span class=\"si\">プレート</span><rt>ぷれーと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"など\" data-defn=\"and so on / etc.\" data-hsk=\"JLPT N4\"><span class=\"si\">など</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えらぶ\" data-defn=\"to choose/to select\" data-hsk=\"JLPT N5\"><span class=\"si\">選ぶ</span><rt>えらぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さい\" data-defn=\"edge/brink/verge/side; time/moment of\" data-hsk=\"\"><span class=\"si\">際</span><rt>さい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こううん\" data-defn=\"good luck/fortune\" data-hsk=\"\"><span class=\"si\">幸運</span><rt>こううん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すうじ\" data-defn=\"number\" data-hsk=\"JLPT N5\"><span class=\"si\">数字</span><rt>すうじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えらび\" data-defn=\"to choose/to select (選ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">選び</span><rt>えらび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"ぐうすう\" data-defn=\"even number\" data-hsk=\"JLPT N2\"><span class=\"si\">偶数</span><rt>ぐうすう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きすう\" data-defn=\"odd number\" data-hsk=\"JLPT N2\"><span class=\"si\">奇数</span><rt>きすう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えんぎ\" data-defn=\"omen/sign of luck; origin/history/causation\" data-hsk=\"\"><span class=\"si\">縁起</span><rt>えんぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"たとえば\" data-defn=\"for example/for instance/e.g.\" data-hsk=\"\"><span class=\"si\">例えば</span><rt>たとえば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"2\" data-defn=\"2 (number / counter)\" data-hsk=\"\"><span class=\"si\">2</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"6\" data-defn=\"6 (number / counter)\" data-hsk=\"\"><span class=\"si\">6</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"8\" data-defn=\"8 (number / counter)\" data-hsk=\"\"><span class=\"si\">8</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"など\" data-defn=\"and so on / etc.\" data-hsk=\"JLPT N4\"><span class=\"si\">など</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あげ\" data-defn=\"to raise/to elevate; to do up (one&#x27;s hair) (挙げる)\" data-hsk=\"JLPT N5\"><span class=\"si\">挙げ</span><rt>あげ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"られ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (られる)\" data-hsk=\"JLPT N5\"><span class=\"si\">られ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"もちろん\" data-defn=\"of course/certainly/naturally\" data-hsk=\"\"><span class=\"si\">もちろん</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"すうじ\" data-defn=\"number\" data-hsk=\"JLPT N5\"><span class=\"si\">数字</span><rt>すうじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"4\" data-defn=\"4 (number / counter)\" data-hsk=\"\"><span class=\"si\">4</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひじょう\" data-defn=\"emergency; extraordinary/unusual\" data-hsk=\"\"><span class=\"si\">非常</span><rt>ひじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふきつ\" data-defn=\"unlucky\" data-hsk=\"JLPT N2\"><span class=\"si\">不吉</span><rt>ふきつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなさ\" data-defn=\"to consider as/to regard (as equivalent)/to deem (as)/to equate (見なす)\" data-hsk=\"JLPT N5\"><span class=\"si\">見なさ</span><rt>みなさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"なぜなら\" data-defn=\"because/the reason is/if you want to know why\" data-hsk=\"\"><span class=\"si\">なぜなら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"4\" data-defn=\"4 (number / counter)\" data-hsk=\"\"><span class=\"si\">4</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"という\" data-defn=\"called/named/that says/that; as many as/as much as\" data-hsk=\"\"><span class=\"si\">という</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すうじ\" data-defn=\"number\" data-hsk=\"JLPT N5\"><span class=\"si\">数字</span><rt>すうじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"death\" data-hsk=\"JLPT N5\"><span class=\"si\">死</span><rt>し</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"to resemble/to look like/to be like/to be alike/to be similar/to take after (似る)\" data-hsk=\"JLPT N5\"><span class=\"si\">似</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ちゅうごくじん\" data-defn=\"Chinese person\" data-hsk=\"\"><span class=\"si\">中国人</span><rt>ちゅうごくじん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっとも\" data-defn=\"most/extremely\" data-hsk=\"\"><span class=\"si\">最も</span><rt>もっとも</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きらう\" data-defn=\"to hate/to dislike/to loathe\" data-hsk=\"JLPT N5\"><span class=\"si\">嫌う</span><rt>きらう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いみ\" data-defn=\"meaning\" data-hsk=\"JLPT N5\"><span class=\"si\">意味</span><rt>いみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとつ\" data-defn=\"one; for one thing\" data-hsk=\"\"><span class=\"si\">一つ</span><rt>ひとつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。"
+  ],
+  "chunks": [
+    {
+      "id": "story_5731_p0_c0",
+      "chunk_index": 0,
+      "paragraph_index": 0,
+      "sentence_index": 0,
+      "text": "中国文化に詳しい方なら、2008年8月8日の午後8時に北京オリンピックが始まったことに不思議を感じないでしょう。",
+      "text_en": "If you are familiar with Chinese culture, you would not find it strange that the Beijing Olympics began at 8 PM on August 8, 2008.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶんか\" data-defn=\"culture/civilization/civilisation; Bunka era (1804.2.11-1818.4.22)\" data-hsk=\"\"><span class=\"si\">文化</span><rt>ぶんか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"くわしい\" data-defn=\"detailed/full/minute; knowing very well/knowledgeable (about)/well-acquainted (with)/\" data-hsk=\"JLPT N5\"><span class=\"si\">詳しい</span><rt>くわしい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ほう\" data-defn=\"direction/way; person/lady/gentleman\" data-hsk=\"\"><span class=\"si\">方</span><rt>ほう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"なら\" data-defn=\"if / in case\" data-hsk=\"JLPT N4\"><span class=\"si\">なら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"2008ねん\" data-defn=\"2008年 (number / counter)\" data-hsk=\"\"><span class=\"si\">2008年</span><rt>2008ねん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"8がつ\" data-defn=\"8月 (number / counter)\" data-hsk=\"\"><span class=\"si\">8月</span><rt>8がつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"8にち\" data-defn=\"8日 (number / counter)\" data-hsk=\"\"><span class=\"si\">8日</span><rt>8にち</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ごご\" data-defn=\"afternoon/p.m.\" data-hsk=\"JLPT N5\"><span class=\"si\">午後</span><rt>ごご</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"8とき\" data-defn=\"8時 (number / counter)\" data-hsk=\"\"><span class=\"si\">8時</span><rt>8とき</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぺきん\" data-defn=\"Beijing (China)/Peking\" data-hsk=\"\"><span class=\"si\">北京</span><rt>ぺきん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おりんぴっく\" data-defn=\"Olympics\" data-hsk=\"\"><span class=\"si\">オリンピック</span><rt>おりんぴっく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"はじまっ\" data-defn=\"to begin/to start/to commence; to happen (again)/to begin (anew) (始まる)\" data-hsk=\"JLPT N5\"><span class=\"si\">始まっ</span><rt>はじまっ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"た\" data-defn=\"past tense auxiliary (-ed / completed)\" data-hsk=\"JLPT N5\"><span class=\"si\">た</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"こと\" data-defn=\"thing / matter / fact\" data-hsk=\"JLPT N5\"><span class=\"si\">こと</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふしぎ\" data-defn=\"wonderful/marvelous/strange/incredible/amazing/curious/miraculous/mysterious; strange\" data-hsk=\"\"><span class=\"si\">不思議</span><rt>ふしぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"かんじ\" data-defn=\"to feel/to sense/to experience (感じる)\" data-hsk=\"JLPT N5\"><span class=\"si\">感じ</span><rt>かんじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ない\" data-defn=\"not / non-existent\" data-hsk=\"JLPT N5\"><span class=\"si\">ない</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でしょ\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">でしょ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"う\" data-defn=\"cormorant (Phalacrocoracidae spp.)\" data-hsk=\"\"><span class=\"si\">う</span><rt></rt></ruby>。",
+      "start": 0.0,
+      "end": 3.709,
+      "duration": 3.709
+    },
+    {
+      "id": "story_5731_p1_c0",
+      "chunk_index": 1,
+      "paragraph_index": 1,
+      "sentence_index": 0,
+      "text": "縁起の良い数字は中国文化の重要な一部です。",
+      "text_en": "Auspicious numbers have always been an important part of Chinese culture.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"えんぎ\" data-defn=\"omen/sign of luck; origin/history/causation\" data-hsk=\"\"><span class=\"si\">縁起</span><rt>えんぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すうじ\" data-defn=\"numeral/figure/digit/numeric character\" data-hsk=\"\"><span class=\"si\">数字</span><rt>すうじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごく\" data-defn=\"China; Chūgoku region of western Honshu (incl. Okayama, Hiroshima, Shimane, Tottori a\" data-hsk=\"JLPT N5\"><span class=\"si\">中国</span><rt>ちゅうごく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぶんか\" data-defn=\"culture/civilization/civilisation; Bunka era (1804.2.11-1818.4.22)\" data-hsk=\"\"><span class=\"si\">文化</span><rt>ぶんか</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"じゅうよう\" data-defn=\"important/momentous/essential/principal/major\" data-hsk=\"\"><span class=\"si\">重要</span><rt>じゅうよう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いちぶ\" data-defn=\"one part/one portion/one section/some; one copy (e.g. of a document)\" data-hsk=\"\"><span class=\"si\">一部</span><rt>いちぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 3.709,
+      "end": 8.876,
+      "duration": 5.167
+    },
+    {
+      "id": "story_5731_p1_c1",
+      "chunk_index": 2,
+      "paragraph_index": 1,
+      "sentence_index": 1,
+      "text": "多くの中国人は、部屋番号や電話番号、ナンバープレートなどを選ぶ際に、幸運な数字を選びます。",
+      "text_en": "Auspicious numbers have always been an important part of Chinese culture.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"おおく\" data-defn=\"many/much/plenty/a lot; majority (of)/greater part (of)\" data-hsk=\"\"><span class=\"si\">多く</span><rt>おおく</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ちゅうごくじん\" data-defn=\"Chinese person\" data-hsk=\"\"><span class=\"si\">中国人</span><rt>ちゅうごくじん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"へや\" data-defn=\"room/chamber; apartment/flat/pad\" data-hsk=\"JLPT N5\"><span class=\"si\">部屋</span><rt>へや</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number/series of digits\" data-hsk=\"\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"や\" data-defn=\"melting\" data-hsk=\"\"><span class=\"si\">や</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"でんわ\" data-defn=\"telephone call/phone call; telephone (device)/phone\" data-hsk=\"JLPT N5\"><span class=\"si\">電話</span><rt>でんわ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ばんごう\" data-defn=\"number/series of digits\" data-hsk=\"\"><span class=\"si\">番号</span><rt>ばんごう</rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"なんばー\" data-defn=\"number; number plate/license plate\" data-hsk=\"\"><span class=\"si\">ナンバー</span><rt>なんばー</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ぷれーと\" data-defn=\"plate (often as in &quot;tectonic plate&quot;)\" data-hsk=\"\"><span class=\"si\">プレート</span><rt>ぷれーと</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"など\" data-defn=\"and so on / etc.\" data-hsk=\"JLPT N4\"><span class=\"si\">など</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えらぶ\" data-defn=\"to choose/to select\" data-hsk=\"JLPT N5\"><span class=\"si\">選ぶ</span><rt>えらぶ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さい\" data-defn=\"edge/brink/verge/side; time/moment of\" data-hsk=\"\"><span class=\"si\">際</span><rt>さい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"こううん\" data-defn=\"good luck/fortune\" data-hsk=\"\"><span class=\"si\">幸運</span><rt>こううん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すうじ\" data-defn=\"numeral/figure/digit/numeric character\" data-hsk=\"\"><span class=\"si\">数字</span><rt>すうじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"を\" data-defn=\"direct object marker\" data-hsk=\"JLPT N5\"><span class=\"si\">を</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えらび\" data-defn=\"to choose/to select (選ぶ)\" data-hsk=\"JLPT N5\"><span class=\"si\">選び</span><rt>えらび</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 8.876,
+      "end": 18.121,
+      "duration": 9.245
+    },
+    {
+      "id": "story_5731_p1_c2",
+      "chunk_index": 3,
+      "paragraph_index": 1,
+      "sentence_index": 2,
+      "text": "偶数は奇数よりも縁起が良いとされており、例えば2、6、8などが挙げられます。",
+      "text_en": "Many Chinese people choose lucky numbers when selecting room numbers, phone numbers, license plates, and so on.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"ぐうすう\" data-defn=\"even number\" data-hsk=\"\"><span class=\"si\">偶数</span><rt>ぐうすう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きすう\" data-defn=\"odd number\" data-hsk=\"\"><span class=\"si\">奇数</span><rt>きすう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"より\" data-defn=\"more than / comparison\" data-hsk=\"JLPT N4\"><span class=\"si\">より</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"も\" data-defn=\"also / too\" data-hsk=\"JLPT N5\"><span class=\"si\">も</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"えんぎ\" data-defn=\"omen/sign of luck; origin/history/causation\" data-hsk=\"\"><span class=\"si\">縁起</span><rt>えんぎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"よい\" data-defn=\"good/excellent/fine/nice/pleasant/agreeable; sufficient/enough/ready/prepared\" data-hsk=\"JLPT N5\"><span class=\"si\">良い</span><rt>よい</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"さ\" data-defn=\"to do\" data-hsk=\"JLPT N5\"><span class=\"si\">さ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"おり\" data-defn=\"to weave (おる)\" data-hsk=\"JLPT N5\"><span class=\"si\">おり</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"たとえば\" data-defn=\"for example/for instance/e.g.\" data-hsk=\"\"><span class=\"si\">例えば</span><rt>たとえば</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"2\" data-defn=\"2 (number / counter)\" data-hsk=\"\"><span class=\"si\">2</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"6\" data-defn=\"6 (number / counter)\" data-hsk=\"\"><span class=\"si\">6</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"8\" data-defn=\"8 (number / counter)\" data-hsk=\"\"><span class=\"si\">8</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"など\" data-defn=\"and so on / etc.\" data-hsk=\"JLPT N4\"><span class=\"si\">など</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"あげ\" data-defn=\"to raise/to elevate; to do up (one&#x27;s hair) (挙げる)\" data-hsk=\"JLPT N5\"><span class=\"si\">挙げ</span><rt>あげ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"られ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (られる)\" data-hsk=\"JLPT N5\"><span class=\"si\">られ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 18.121,
+      "end": 25.918,
+      "duration": 7.797
+    },
+    {
+      "id": "story_5731_p1_c3",
+      "chunk_index": 4,
+      "paragraph_index": 1,
+      "sentence_index": 3,
+      "text": "もちろん、数字の4は非常に不吉なものと見なされています。",
+      "text_en": "Even numbers are considered more auspicious than odd numbers, such as two, six, and eight.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"もちろん\" data-defn=\"of course/certainly/naturally\" data-hsk=\"\"><span class=\"si\">もちろん</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"すうじ\" data-defn=\"numeral/figure/digit/numeric character\" data-hsk=\"\"><span class=\"si\">数字</span><rt>すうじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"4\" data-defn=\"4 (number / counter)\" data-hsk=\"\"><span class=\"si\">4</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひじょう\" data-defn=\"emergency; extraordinary/unusual\" data-hsk=\"\"><span class=\"si\">非常</span><rt>ひじょう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"target / time / direction marker (to/at/in)\" data-hsk=\"JLPT N5\"><span class=\"si\">に</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ふきつ\" data-defn=\"ominous/sinister/unlucky/inauspicious\" data-hsk=\"\"><span class=\"si\">不吉</span><rt>ふきつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"な\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">な</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もの\" data-defn=\"thing / object / item\" data-hsk=\"JLPT N5\"><span class=\"si\">もの</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"みなさ\" data-defn=\"to consider as/to regard (as equivalent)/to deem (as)/to equate (見なす)\" data-hsk=\"JLPT N5\"><span class=\"si\">見なさ</span><rt>みなさ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"れ\" data-defn=\"indicates passive voice (incl. the &quot;suffering passive&quot;); indicates the potential form (れる)\" data-hsk=\"JLPT N5\"><span class=\"si\">れ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"い\" data-defn=\"to be / to exist (auxiliary verb)\" data-hsk=\"JLPT N5\"><span class=\"si\">い</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ます\" data-defn=\"verb polite suffix (present/future)\" data-hsk=\"JLPT N5\"><span class=\"si\">ます</span><rt></rt></ruby>。",
+      "start": 25.918,
+      "end": 31.632,
+      "duration": 5.714
+    },
+    {
+      "id": "story_5731_p1_c4",
+      "chunk_index": 5,
+      "paragraph_index": 1,
+      "sentence_index": 4,
+      "text": "なぜなら、「4」という数字は「死」と似ているため、中国人が最も嫌う意味の一つだからです。",
+      "text_en": "Of course, the number four is definitely seen as very unlucky because \"four\" sounds like \"death,\" which is one of the meanings that Chinese people dislike the most.",
+      "ruby": "<ruby class=\"mb-tooltip\" data-py=\"なぜなら\" data-defn=\"because/the reason is/if you want to know why\" data-hsk=\"\"><span class=\"si\">なぜなら</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"4\" data-defn=\"4 (number / counter)\" data-hsk=\"\"><span class=\"si\">4</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"という\" data-defn=\"called/named/that says/that; as many as/as much as\" data-hsk=\"\"><span class=\"si\">という</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"すうじ\" data-defn=\"numeral/figure/digit/numeric character\" data-hsk=\"\"><span class=\"si\">数字</span><rt>すうじ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"は\" data-defn=\"topic marker\" data-hsk=\"JLPT N5\"><span class=\"si\">は</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"「\" data-defn=\"「 (word)\" data-hsk=\"\"><span class=\"si\">「</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"し\" data-defn=\"death/decease; death penalty (by strangulation or decapitation)\" data-hsk=\"\"><span class=\"si\">死</span><rt>し</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"」\" data-defn=\"」 (word)\" data-hsk=\"\"><span class=\"si\">」</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"と\" data-defn=\"and / with\" data-hsk=\"JLPT N5\"><span class=\"si\">と</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"に\" data-defn=\"to resemble/to look like/to be like/to be alike/to be similar/to take after (似る)\" data-hsk=\"JLPT N5\"><span class=\"si\">似</span><rt>に</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"て\" data-defn=\"conjunctive particle (and / -ing)\" data-hsk=\"JLPT N5\"><span class=\"si\">て</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いる\" data-defn=\"to be / to exist (progressive state / animate)\" data-hsk=\"JLPT N5\"><span class=\"si\">いる</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ため\" data-defn=\"good/advantage/benefit/welfare; sake/purpose/objective/aim\" data-hsk=\"\"><span class=\"si\">ため</span><rt></rt></ruby>、<ruby class=\"mb-tooltip\" data-py=\"ちゅうごくじん\" data-defn=\"Chinese person\" data-hsk=\"\"><span class=\"si\">中国人</span><rt>ちゅうごくじん</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"が\" data-defn=\"subject marker\" data-hsk=\"JLPT N5\"><span class=\"si\">が</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"もっとも\" data-defn=\"most/extremely\" data-hsk=\"\"><span class=\"si\">最も</span><rt>もっとも</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"きらう\" data-defn=\"to hate/to dislike/to loathe\" data-hsk=\"JLPT N5\"><span class=\"si\">嫌う</span><rt>きらう</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"いみ\" data-defn=\"meaning/significance/sense\" data-hsk=\"\"><span class=\"si\">意味</span><rt>いみ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"の\" data-defn=\"possessive particle (&#x27;s / of)\" data-hsk=\"JLPT N5\"><span class=\"si\">の</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"ひとつ\" data-defn=\"one; for one thing\" data-hsk=\"\"><span class=\"si\">一つ</span><rt>ひとつ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"だ\" data-defn=\"be / is (plain copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">だ</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"から\" data-defn=\"from / because / since\" data-hsk=\"JLPT N5\"><span class=\"si\">から</span><rt></rt></ruby><ruby class=\"mb-tooltip\" data-py=\"です\" data-defn=\"be / is / are (polite copula)\" data-hsk=\"JLPT N5\"><span class=\"si\">です</span><rt></rt></ruby>。",
+      "start": 31.632,
+      "end": 40.343,
+      "duration": 8.711
+    }
+  ],
+  "total_chunks": 6,
+  "has_chunk_audio": true,
+  "audio_duration": 40.343
+}

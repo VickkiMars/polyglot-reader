@@ -1,0 +1,951 @@
+{
+  "id": 12695,
+  "title": "Shopping",
+  "slug": "shopping",
+  "url": "/story/shopping",
+  "date": "2022-05-18T14:37:00",
+  "level": "Advanced",
+  "categories": [
+    "Advanced"
+  ],
+  "tags": [
+    "HSK5",
+    "Culture"
+  ],
+  "hsk_tags": [
+    "HSK5"
+  ],
+  "audio_url": "/audio/mandarin/12695_shopping.mp3",
+  "original_audio_url": "https://traffic.libsyn.com/secure/learnchinese/5122.mp3",
+  "simplified_paragraphs": [
+    "我们知道“东”和“西”都是表示方位的词，东边和西边。但是为什么我们会说“买东西”而不是“买南北”呢？",
+    "有一种说法是中国古代的五行学说，金木水火土和东西南北中相对应。东方属木，代表一切植物；西方属金，代表一切金银铜铁等矿物；南方属火，北方属水，中方属土。而篮子可以装金木类物体，不能装水火类物体。所以我们会说“买东西”，而不是“买南北”。",
+    "另一种说法，东汉时期有两个首都，东都洛阳和西都长安。商人们大部分都集中在这两个大都市。“买东”就是去东都洛阳购物，“买西”就是到西都长安购物，后来我们就用“东西”称呼货物，就有了现在通用的“买东西”。",
+    "还有一种很流行的说法。唐朝时期，中国是世界上最强盛的国家，当时的首都长安是最大最繁荣的国际大都市，世界各地的商人都来长安做生意。长安城有六条大道，十二座城门，中轴线是朱雀大街。这条大街把长安城分成了东西对称的两部分。东部和西部各有一个商业区，被称为东市和西市。其中，东市有很多奢侈品售卖，西市则主要售卖世界各地各种各样的日用品。所有想买的货品都能从东市和西市买到，慢慢就有了“买东西”这种说法。除了以上这三种，你还知道哪些有趣的说法？"
+  ],
+  "traditional_paragraphs": [
+    "我們知道“東”和“西”都是表示方位的詞，東邊和西邊。但是為什麼我們會說“買東西”而不是“買南北”呢？",
+    "有一種說法是中國古代的五行學說，金木水火土和東西南北中相對應。東方屬木，代表一切植物；西方屬金，代表一切金銀銅鐵等礦物；南方屬火，北方屬水，中方屬土。而籃子可以裝金木類物體，不能裝水火類物體。所以我們會說“買東西”，而不是“買南北”。",
+    "另一種說法，東漢時期有兩個首都，東都洛陽和西都長安。商人們大部分都集中在這兩個大都市。“買東”就是去東都洛陽購物，“買西”就是到西都長安購物，後來我們就用“東西”稱呼貨物，就有了現在通用的“買東西”。",
+    "還有一種很流行的說法。唐朝時期，中國是世界上最強盛的國家，當時的首都長安是最大最繁榮的國際大都市，世界各地的商人都來長安做生意。長安城有六條大道，十二座城門，中軸線是朱雀大街。這條大街把長安城分成了東西對稱的兩部分。東部和西部各有一個商業區，被稱為東市和西市。其中，東市有很多奢侈品售賣，西市則主要售賣世界各地各種各樣的日用品。所有想買的貨品都能從東市和西市買到，慢慢就有了“買東西”這種說法。除了以上這三種，你還知道哪些有趣的說法？"
+  ],
+  "pinyin_paragraphs": [
+    "wǒ men zhī dào“ dōng” hé“ xī” dōu shì biǎo shì fāng wèi de cí， dōng bian hé xī biān。 dàn shì wèi shén me wǒ men huì shuō“ mǎi dōng xī” ér bù shì“ mǎi nán běi” ne？",
+    "yǒu yī zhǒng shuō fa shì Zhōng guó gǔ dài de wǔ xíng xué shuō， jīn mù shuǐ huǒ tǔ hé dōng xī nán běi zhōng xiāng duì yìng。 dōng fāng shǔ mù， dài biǎo yī qiè zhí wù； Xī fāng shǔ jīn， dài biǎo yī qiè jīn yín tóng tiě děng kuàng wù； nán fāng shǔ huǒ， běi fāng shǔ shuǐ， Zhōng fāng shǔ tǔ。 ér lán zi kě yǐ zhuāng jīn mù lèi wù tǐ， bù néng zhuāng shuǐ huǒ lèi wù tǐ。 suǒ yǐ wǒ men huì shuō“ mǎi dōng xī”， ér bù shì“ mǎi nán běi”。",
+    "lìng yī zhǒng shuō fa， Dōng hàn shí qī yǒu liǎng gè shǒu dū， dōng dū Luò yáng hé xī dū Cháng ān。 shāng rén men dà bù fen dōu jí zhōng zài zhè liǎng gè dà dū shì。“ mǎi dōng” jiù shì qù dōng dū Luò yáng gòu wù，“ mǎi xī” jiù shì dào xī dū Cháng ān gòu wù， hòu lái wǒ men jiù yòng“ dōng xi” chēng hu huò wù， jiù yǒu le xiàn zài tōng yòng de“ mǎi dōng xi”。",
+    "hái yǒu yī zhǒng hěn liú xíng de shuō fa。 Táng cháo shí qī， Zhōng guó shì shì jiè shàng zuì qiáng shèng de guó jiā， dāng shí de shǒu dū Cháng ān shì zuì dà zuì fán róng de guó jì dà dū shì， shì jiè gè dì de shāng rén dōu lái Cháng ān zuò shēng yi。 Cháng ān chéng yǒu liù tiáo dà dào， shí èr zuò chéng mén， zhōng zhóu xiàn shì Zhū què dà jiē。 zhè tiáo dà jiē bǎ Cháng ān chéng fēn chéng le dōng xī duì chèn de liǎng bù fen。 dōng bù hé xī bù gè yǒu yī gè shāng yè qū， bèi chēng wéi dōng shì hé xī shì。 qí zhōng， dōng shì yǒu hěn duō shē chǐ pǐn shòu mài， xī shì zé zhǔ yào shòu mài shì jiè gè dì gè zhǒng gè yàng de rì yòng pǐn。 suǒ yǒu xiǎng mǎi de huò pǐn dōu néng cóng dōng shì hé xī shì mǎi dào， màn màn jiù yǒu le“ mǎi dōng xi” zhè zhǒng shuō fa。 chú le yǐ shàng zhè sān zhǒng， nǐ hái zhī dào nǎ xiē yǒu qù de shuō fa？"
+  ],
+  "ruby_paragraphs": [
+    "<ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhī dào\" data-defn=\"to know; to become aware of\" data-hsk=\"HSK 1\"><span class=\"si\">知道</span><span class=\"tr\">知道</span><rt>zhī dào</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"dōng\" data-defn=\"east / host / landlord\" data-hsk=\"HSK 3\"><span class=\"si\">东</span><span class=\"tr\">東</span><rt>dōng</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"xī\" data-defn=\"west\" data-hsk=\"HSK 3\"><span class=\"si\">西</span><span class=\"tr\">西</span><rt>xī</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"biǎo shì\" data-defn=\"(of sb) to express; to state; to show / (of sth) to indicate; to signify; to show\" data-hsk=\"HSK 4\"><span class=\"si\">表示</span><span class=\"tr\">表示</span><rt>biǎo shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fāng wèi\" data-defn=\"direction / points of the compass / bearing / position / azimuth\" data-hsk=\"HSK 6\"><span class=\"si\">方位</span><span class=\"tr\">方位</span><rt>fāng wèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cí\" data-defn=\"word\" data-hsk=\"HSK 2\"><span class=\"si\">词</span><span class=\"tr\">詞</span><rt>cí</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dōng bian\" data-defn=\"east / east side / eastern part\" data-hsk=\"\"><span class=\"si\">东边</span><span class=\"tr\">東邊</span><rt>dōng bian</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī biān\" data-defn=\"west / west side / western part\" data-hsk=\"\"><span class=\"si\">西边</span><span class=\"tr\">西邊</span><rt>xī biān</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"dàn shì\" data-defn=\"but; however\" data-hsk=\"HSK 2\"><span class=\"si\">但是</span><span class=\"tr\">但是</span><rt>dàn shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wèi shén me\" data-defn=\"why? / for what reason?\" data-hsk=\"HSK 2\"><span class=\"si\">为什么</span><span class=\"tr\">為什麼</span><rt>wèi shén me</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō\" data-defn=\"to speak; to talk; to say\" data-hsk=\"HSK 1\"><span class=\"si\">说</span><span class=\"tr\">說</span><rt>shuō</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōng\" data-defn=\"east / host / landlord\" data-hsk=\"HSK 3\"><span class=\"si\">东</span><span class=\"tr\">東</span><rt>dōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī\" data-defn=\"west\" data-hsk=\"HSK 3\"><span class=\"si\">西</span><span class=\"tr\">西</span><rt>xī</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"ér\" data-defn=\"but (not) / yet (not) / (indicates contrast)\" data-hsk=\"HSK 4\"><span class=\"si\">而</span><span class=\"tr\">而</span><rt>ér</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù shì\" data-defn=\"no / not\" data-hsk=\"\"><span class=\"si\">不是</span><span class=\"tr\">不是</span><rt>bù shì</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nán\" data-defn=\"south\" data-hsk=\"HSK 3\"><span class=\"si\">南</span><span class=\"tr\">南</span><rt>nán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"běi\" data-defn=\"north\" data-hsk=\"HSK 3\"><span class=\"si\">北</span><span class=\"tr\">北</span><rt>běi</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"ne\" data-defn=\"(sentence-final particle) used in questions to link back to prior discourse or context (&quot;what about...?&quot;, &quot;and...?&quot;)\" data-hsk=\"HSK 1\"><span class=\"si\">呢</span><span class=\"tr\">呢</span><rt>ne</rt></ruby>？",
+    "<ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǒng\" data-defn=\"classifier for types, kinds, sorts\" data-hsk=\"HSK 3\"><span class=\"si\">种</span><span class=\"tr\">種</span><rt>zhǒng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō fa\" data-defn=\"way of speaking / wording / formulation / one&#x27;s version (of events) / statement / theory / hypothesis / interpretation\" data-hsk=\"\"><span class=\"si\">说法</span><span class=\"tr\">說法</span><rt>shuō fa</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Zhōng guó\" data-defn=\"China\" data-hsk=\"HSK 1\"><span class=\"si\">中国</span><span class=\"tr\">中國</span><rt>Zhōng guó</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gǔ dài\" data-defn=\"ancient times\" data-hsk=\"HSK 5\"><span class=\"si\">古代</span><span class=\"tr\">古代</span><rt>gǔ dài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǔ xíng\" data-defn=\"five phases of Chinese philosophy: wood 木, fire 火, earth 土, metal 金, water 水\" data-hsk=\"\"><span class=\"si\">五行</span><span class=\"tr\">五行</span><rt>wǔ xíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xué shuō\" data-defn=\"theory / doctrine\" data-hsk=\"HSK 7-9\"><span class=\"si\">学说</span><span class=\"tr\">學說</span><rt>xué shuō</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jīn\" data-defn=\"gold / chemical element Au / generic term for lustrous and ductile metals / money\" data-hsk=\"\"><span class=\"si\">金</span><span class=\"tr\">金</span><rt>jīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mù\" data-defn=\"(bound form) tree / (bound form) wood\" data-hsk=\"\"><span class=\"si\">木</span><span class=\"tr\">木</span><rt>mù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuǐ\" data-defn=\"water / (after a name) ... River / (bound form) additional cost; extra income\" data-hsk=\"HSK 1\"><span class=\"si\">水</span><span class=\"tr\">水</span><rt>shuǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huǒ\" data-defn=\"fire / ammunition / internal heat (Chinese medicine) / Kangxi radical 86\" data-hsk=\"HSK 4\"><span class=\"si\">火</span><span class=\"tr\">火</span><rt>huǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tǔ\" data-defn=\"earth / dust / clay / crude opium\" data-hsk=\"HSK 4(6)\"><span class=\"si\">土</span><span class=\"tr\">土</span><rt>tǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōng\" data-defn=\"east / host / landlord\" data-hsk=\"HSK 3\"><span class=\"si\">东</span><span class=\"tr\">東</span><rt>dōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī\" data-defn=\"west\" data-hsk=\"HSK 3\"><span class=\"si\">西</span><span class=\"tr\">西</span><rt>xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nán\" data-defn=\"south\" data-hsk=\"HSK 3\"><span class=\"si\">南</span><span class=\"tr\">南</span><rt>nán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"běi\" data-defn=\"north\" data-hsk=\"HSK 3\"><span class=\"si\">北</span><span class=\"tr\">北</span><rt>běi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhōng\" data-defn=\"middle; center\" data-hsk=\"HSK 3\"><span class=\"si\">中</span><span class=\"tr\">中</span><rt>zhōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiāng\" data-defn=\"each other / one another / mutually\" data-hsk=\"\"><span class=\"si\">相</span><span class=\"tr\">相</span><rt>xiāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì yìng\" data-defn=\"to correspond (to); to be equivalent to; to be a counterpart to\" data-hsk=\"HSK 6\"><span class=\"si\">对应</span><span class=\"tr\">對應</span><rt>duì yìng</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"dōng fāng\" data-defn=\"east\" data-hsk=\"HSK 3\"><span class=\"si\">东方</span><span class=\"tr\">東方</span><rt>dōng fāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǔ\" data-defn=\"to belong to / to be / to prove to be / to constitute\" data-hsk=\"HSK 6\"><span class=\"si\">属</span><span class=\"tr\">屬</span><rt>shǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mù\" data-defn=\"(bound form) tree / (bound form) wood\" data-hsk=\"\"><span class=\"si\">木</span><span class=\"tr\">木</span><rt>mù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dài biǎo\" data-defn=\"to represent / to stand for\" data-hsk=\"HSK 5\"><span class=\"si\">代表</span><span class=\"tr\">代表</span><rt>dài biǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī qiè\" data-defn=\"every / all\" data-hsk=\"HSK 4\"><span class=\"si\">一切</span><span class=\"tr\">一切</span><rt>yī qiè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhí wù\" data-defn=\"plant / vegetation\" data-hsk=\"HSK 4\"><span class=\"si\">植物</span><span class=\"tr\">植物</span><rt>zhí wù</rt></ruby>；<ruby class=\"mb-tooltip\" data-py=\"Xī fāng\" data-defn=\"the West / the Occident / Western countries\" data-hsk=\"HSK 3\"><span class=\"si\">西方</span><span class=\"tr\">西方</span><rt>Xī fāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǔ\" data-defn=\"to belong to / to be / to prove to be / to constitute\" data-hsk=\"HSK 6\"><span class=\"si\">属</span><span class=\"tr\">屬</span><rt>shǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jīn\" data-defn=\"gold / chemical element Au / generic term for lustrous and ductile metals / money\" data-hsk=\"\"><span class=\"si\">金</span><span class=\"tr\">金</span><rt>jīn</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dài biǎo\" data-defn=\"to represent / to stand for\" data-hsk=\"HSK 5\"><span class=\"si\">代表</span><span class=\"tr\">代表</span><rt>dài biǎo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī qiè\" data-defn=\"every / all\" data-hsk=\"HSK 4\"><span class=\"si\">一切</span><span class=\"tr\">一切</span><rt>yī qiè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jīn\" data-defn=\"gold / chemical element Au / generic term for lustrous and ductile metals / money\" data-hsk=\"\"><span class=\"si\">金</span><span class=\"tr\">金</span><rt>jīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yín\" data-defn=\"silver\" data-hsk=\"HSK 6\"><span class=\"si\">银</span><span class=\"tr\">銀</span><rt>yín</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tóng\" data-defn=\"copper (chemistry)\" data-hsk=\"HSK 6\"><span class=\"si\">铜</span><span class=\"tr\">銅</span><rt>tóng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiě\" data-defn=\"iron (metal) / arms / weapons\" data-hsk=\"HSK 7-9\"><span class=\"si\">铁</span><span class=\"tr\">鐵</span><rt>tiě</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"děng\" data-defn=\"and so on; etc.; et al. / (used to end an enumeration)\" data-hsk=\"HSK 2(4)(5)\"><span class=\"si\">等</span><span class=\"tr\">等</span><rt>děng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kuàng wù\" data-defn=\"mineral\" data-hsk=\"\"><span class=\"si\">矿物</span><span class=\"tr\">礦物</span><rt>kuàng wù</rt></ruby>；<ruby class=\"mb-tooltip\" data-py=\"nán fāng\" data-defn=\"south; southern direction / (in China) southern regions, often referring to areas south of the Yangtze River\" data-hsk=\"HSK 3\"><span class=\"si\">南方</span><span class=\"tr\">南方</span><rt>nán fāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǔ\" data-defn=\"to belong to / to be / to prove to be / to constitute\" data-hsk=\"HSK 6\"><span class=\"si\">属</span><span class=\"tr\">屬</span><rt>shǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huǒ\" data-defn=\"fire / ammunition / internal heat (Chinese medicine) / Kangxi radical 86\" data-hsk=\"HSK 4\"><span class=\"si\">火</span><span class=\"tr\">火</span><rt>huǒ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"běi fāng\" data-defn=\"north / the northern part a country / China north of the Yellow River\" data-hsk=\"HSK 3\"><span class=\"si\">北方</span><span class=\"tr\">北方</span><rt>běi fāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǔ\" data-defn=\"to belong to / to be / to prove to be / to constitute\" data-hsk=\"HSK 6\"><span class=\"si\">属</span><span class=\"tr\">屬</span><rt>shǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuǐ\" data-defn=\"water / (after a name) ... River / (bound form) additional cost; extra income\" data-hsk=\"HSK 1\"><span class=\"si\">水</span><span class=\"tr\">水</span><rt>shuǐ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"Zhōng fāng\" data-defn=\"the Chinese side (in an international venture)\" data-hsk=\"\"><span class=\"si\">中方</span><span class=\"tr\">中方</span><rt>Zhōng fāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǔ\" data-defn=\"to belong to / to be / to prove to be / to constitute\" data-hsk=\"HSK 6\"><span class=\"si\">属</span><span class=\"tr\">屬</span><rt>shǔ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tǔ\" data-defn=\"earth / dust / clay / crude opium\" data-hsk=\"HSK 4(6)\"><span class=\"si\">土</span><span class=\"tr\">土</span><rt>tǔ</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"ér\" data-defn=\"and / as well as\" data-hsk=\"HSK 4\"><span class=\"si\">而</span><span class=\"tr\">而</span><rt>ér</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lán zi\" data-defn=\"basket\" data-hsk=\"\"><span class=\"si\">篮子</span><span class=\"tr\">籃子</span><rt>lán zi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"kě yǐ\" data-defn=\"can / may / possible / able to\" data-hsk=\"HSK 1\"><span class=\"si\">可以</span><span class=\"tr\">可以</span><rt>kě yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhuāng\" data-defn=\"to adorn / to play a role / to pretend / to install / to fix / to wrap (sth in a bag) / to load / to pack\" data-hsk=\"HSK 4\"><span class=\"si\">装</span><span class=\"tr\">裝</span><rt>zhuāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jīn\" data-defn=\"gold / chemical element Au / generic term for lustrous and ductile metals / money\" data-hsk=\"\"><span class=\"si\">金</span><span class=\"tr\">金</span><rt>jīn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mù\" data-defn=\"(bound form) tree / (bound form) wood\" data-hsk=\"\"><span class=\"si\">木</span><span class=\"tr\">木</span><rt>mù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lèi\" data-defn=\"kind; type; class; category / (classifier) kind; type\" data-hsk=\"HSK 5\"><span class=\"si\">类</span><span class=\"tr\">類</span><rt>lèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wù tǐ\" data-defn=\"object; body; substance\" data-hsk=\"HSK 6\"><span class=\"si\">物体</span><span class=\"tr\">物體</span><rt>wù tǐ</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bù\" data-defn=\"no; not so\" data-hsk=\"HSK 1\"><span class=\"si\">不</span><span class=\"tr\">不</span><rt>bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"néng\" data-defn=\"can / to be able to / might possibly\" data-hsk=\"HSK 1\"><span class=\"si\">能</span><span class=\"tr\">能</span><rt>néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhuāng\" data-defn=\"to adorn / to play a role / to pretend / to install / to fix / to wrap (sth in a bag) / to load / to pack\" data-hsk=\"HSK 4\"><span class=\"si\">装</span><span class=\"tr\">裝</span><rt>zhuāng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuǐ\" data-defn=\"water / (after a name) ... River / (bound form) additional cost; extra income\" data-hsk=\"HSK 1\"><span class=\"si\">水</span><span class=\"tr\">水</span><rt>shuǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huǒ\" data-defn=\"fire / ammunition / internal heat (Chinese medicine) / Kangxi radical 86\" data-hsk=\"HSK 4\"><span class=\"si\">火</span><span class=\"tr\">火</span><rt>huǒ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lèi\" data-defn=\"kind; type; class; category / (classifier) kind; type\" data-hsk=\"HSK 5\"><span class=\"si\">类</span><span class=\"tr\">類</span><rt>lèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wù tǐ\" data-defn=\"object; body; substance\" data-hsk=\"HSK 6\"><span class=\"si\">物体</span><span class=\"tr\">物體</span><rt>wù tǐ</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"suǒ yǐ\" data-defn=\"therefore / as a result / so\" data-hsk=\"HSK 2\"><span class=\"si\">所以</span><span class=\"tr\">所以</span><rt>suǒ yǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huì\" data-defn=\"to be likely to; to be sure to\" data-hsk=\"HSK 1(3)\"><span class=\"si\">会</span><span class=\"tr\">會</span><rt>huì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō\" data-defn=\"to speak; to talk; to say\" data-hsk=\"HSK 1\"><span class=\"si\">说</span><span class=\"tr\">說</span><rt>shuō</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōng\" data-defn=\"east / host / landlord\" data-hsk=\"HSK 3\"><span class=\"si\">东</span><span class=\"tr\">東</span><rt>dōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī\" data-defn=\"west\" data-hsk=\"HSK 3\"><span class=\"si\">西</span><span class=\"tr\">西</span><rt>xī</rt></ruby>”，<ruby class=\"mb-tooltip\" data-py=\"ér\" data-defn=\"but (not) / yet (not) / (indicates contrast)\" data-hsk=\"HSK 4\"><span class=\"si\">而</span><span class=\"tr\">而</span><rt>ér</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù shì\" data-defn=\"no / not\" data-hsk=\"\"><span class=\"si\">不是</span><span class=\"tr\">不是</span><rt>bù shì</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nán\" data-defn=\"south\" data-hsk=\"HSK 3\"><span class=\"si\">南</span><span class=\"tr\">南</span><rt>nán</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"běi\" data-defn=\"north\" data-hsk=\"HSK 3\"><span class=\"si\">北</span><span class=\"tr\">北</span><rt>běi</rt></ruby>”。",
+    "<ruby class=\"mb-tooltip\" data-py=\"lìng\" data-defn=\"other / another / separate\" data-hsk=\"HSK 4(6)\"><span class=\"si\">另</span><span class=\"tr\">另</span><rt>lìng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǒng\" data-defn=\"classifier for types, kinds, sorts\" data-hsk=\"HSK 3\"><span class=\"si\">种</span><span class=\"tr\">種</span><rt>zhǒng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō fa\" data-defn=\"way of speaking / wording / formulation / one&#x27;s version (of events) / statement / theory / hypothesis / interpretation\" data-hsk=\"\"><span class=\"si\">说法</span><span class=\"tr\">說法</span><rt>shuō fa</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"Dōng hàn\" data-defn=\"Eastern or later Han dynasty, 25-220\" data-hsk=\"\"><span class=\"si\">东汉</span><span class=\"tr\">東漢</span><rt>Dōng hàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí qī\" data-defn=\"period / phase\" data-hsk=\"HSK 5\"><span class=\"si\">时期</span><span class=\"tr\">時期</span><rt>shí qī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǒu dū\" data-defn=\"capital (city)\" data-hsk=\"HSK 4\"><span class=\"si\">首都</span><span class=\"tr\">首都</span><rt>shǒu dū</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dōng\" data-defn=\"east / host / landlord\" data-hsk=\"HSK 3\"><span class=\"si\">东</span><span class=\"tr\">東</span><rt>dōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dū\" data-defn=\"capital city / metropolis\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Luò yáng\" data-defn=\"Luoyang, a city in Henan; historically an important Chinese capital, especially the Eastern Han’s eastern capital.\" data-hsk=\"\"><span class=\"si\">洛阳</span><span class=\"tr\">洛陽</span><rt>Luò yáng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī\" data-defn=\"west\" data-hsk=\"HSK 3\"><span class=\"si\">西</span><span class=\"tr\">西</span><rt>xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dū\" data-defn=\"capital city / metropolis\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Cháng ān\" data-defn=\"Chang&#x27;an (ancient name of Xi&#x27;an), capital of several Chinese dynasties from 202 BC to 907 CE\" data-hsk=\"\"><span class=\"si\">长安</span><span class=\"tr\">長安</span><rt>Cháng ān</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"shāng rén\" data-defn=\"merchant / businessman\" data-hsk=\"HSK 5\"><span class=\"si\">商人</span><span class=\"tr\">商人</span><rt>shāng rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"men\" data-defn=\"plural marker for pronouns, and nouns referring to individuals\" data-hsk=\"HSK 1\"><span class=\"si\">们</span><span class=\"tr\">們</span><rt>men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù fen\" data-defn=\"part; portion; piece\" data-hsk=\"HSK 4\"><span class=\"si\">部分</span><span class=\"tr\">部分</span><rt>bù fen</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jí zhōng\" data-defn=\"to concentrate / to centralize / to focus / to put together\" data-hsk=\"HSK 5\"><span class=\"si\">集中</span><span class=\"tr\">集中</span><rt>jí zhōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zài\" data-defn=\"(of sb or sth) to be (located) at\" data-hsk=\"HSK 1\"><span class=\"si\">在</span><span class=\"tr\">在</span><rt>zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dū shì\" data-defn=\"city; metropolis\" data-hsk=\"HSK 6\"><span class=\"si\">都市</span><span class=\"tr\">都市</span><rt>dū shì</rt></ruby>。“<ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōng\" data-defn=\"east / host / landlord\" data-hsk=\"HSK 3\"><span class=\"si\">东</span><span class=\"tr\">東</span><rt>dōng</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"merely; nothing else but; simply; just; precisely; exactly\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qù\" data-defn=\"to go, to go to\" data-hsk=\"HSK 1\"><span class=\"si\">去</span><span class=\"tr\">去</span><rt>qù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōng\" data-defn=\"east / host / landlord\" data-hsk=\"HSK 3\"><span class=\"si\">东</span><span class=\"tr\">東</span><rt>dōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dū\" data-defn=\"capital city / metropolis\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Luò yáng\" data-defn=\"Luoyang, a city in Henan; historically an important Chinese capital, especially the Eastern Han’s eastern capital.\" data-hsk=\"\"><span class=\"si\">洛阳</span><span class=\"tr\">洛陽</span><rt>Luò yáng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gòu wù\" data-defn=\"shopping\" data-hsk=\"HSK 4\"><span class=\"si\">购物</span><span class=\"tr\">購物</span><rt>gòu wù</rt></ruby>，“<ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī\" data-defn=\"west\" data-hsk=\"HSK 3\"><span class=\"si\">西</span><span class=\"tr\">西</span><rt>xī</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"merely; nothing else but; simply; just; precisely; exactly\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to leave for; to go to\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī\" data-defn=\"west\" data-hsk=\"HSK 3\"><span class=\"si\">西</span><span class=\"tr\">西</span><rt>xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dū\" data-defn=\"capital city / metropolis\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Cháng ān\" data-defn=\"Chang&#x27;an (ancient name of Xi&#x27;an), capital of several Chinese dynasties from 202 BC to 907 CE\" data-hsk=\"\"><span class=\"si\">长安</span><span class=\"tr\">長安</span><rt>Cháng ān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gòu wù\" data-defn=\"shopping\" data-hsk=\"HSK 4\"><span class=\"si\">购物</span><span class=\"tr\">購物</span><rt>gòu wù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"hòu lái\" data-defn=\"afterwards; later\" data-hsk=\"HSK 3\"><span class=\"si\">后来</span><span class=\"tr\">後來</span><rt>hòu lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wǒ men\" data-defn=\"we; us; ourselves; our\" data-hsk=\"HSK 1\"><span class=\"si\">我们</span><span class=\"tr\">我們</span><rt>wǒ men</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"in that case; then\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yòng\" data-defn=\"to use; to make use of; to employ / (coverb) with; using\" data-hsk=\"HSK 3\"><span class=\"si\">用</span><span class=\"tr\">用</span><rt>yòng</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"dōng xi\" data-defn=\"thing / stuff / person\" data-hsk=\"HSK 1\"><span class=\"si\">东西</span><span class=\"tr\">東西</span><rt>dōng xi</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"chēng hu\" data-defn=\"to call; to address as\" data-hsk=\"HSK 6\"><span class=\"si\">称呼</span><span class=\"tr\">稱呼</span><rt>chēng hu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huò wù\" data-defn=\"goods / commodity / merchandise\" data-hsk=\"HSK 5\"><span class=\"si\">货物</span><span class=\"tr\">貨物</span><rt>huò wù</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"in that case; then\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiàn zài\" data-defn=\"now; at present; currently\" data-hsk=\"HSK 1\"><span class=\"si\">现在</span><span class=\"tr\">現在</span><rt>xiàn zài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tōng yòng\" data-defn=\"to use anywhere, anytime / to be used by everyone\" data-hsk=\"HSK 6\"><span class=\"si\">通用</span><span class=\"tr\">通用</span><rt>tōng yòng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōng xi\" data-defn=\"thing / stuff / person\" data-hsk=\"HSK 1\"><span class=\"si\">东西</span><span class=\"tr\">東西</span><rt>dōng xi</rt></ruby>”。",
+    "<ruby class=\"mb-tooltip\" data-py=\"hái yǒu\" data-defn=\"in addition\" data-hsk=\"\"><span class=\"si\">还有</span><span class=\"tr\">還有</span><rt>hái yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǒng\" data-defn=\"classifier for types, kinds, sorts\" data-hsk=\"HSK 3\"><span class=\"si\">种</span><span class=\"tr\">種</span><rt>zhǒng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hěn\" data-defn=\"very; quite\" data-hsk=\"HSK 1\"><span class=\"si\">很</span><span class=\"tr\">很</span><rt>hěn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liú xíng\" data-defn=\"(of a style of clothing, song etc) popular / fashionable\" data-hsk=\"HSK 4\"><span class=\"si\">流行</span><span class=\"tr\">流行</span><rt>liú xíng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō fa\" data-defn=\"way of speaking / wording / formulation / one&#x27;s version (of events) / statement / theory / hypothesis / interpretation\" data-hsk=\"\"><span class=\"si\">说法</span><span class=\"tr\">說法</span><rt>shuō fa</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"Táng cháo\" data-defn=\"Tang dynasty (618-907)\" data-hsk=\"\"><span class=\"si\">唐朝</span><span class=\"tr\">唐朝</span><rt>Táng cháo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shí qī\" data-defn=\"period / phase\" data-hsk=\"HSK 5\"><span class=\"si\">时期</span><span class=\"tr\">時期</span><rt>shí qī</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"Zhōng guó\" data-defn=\"China\" data-hsk=\"HSK 1\"><span class=\"si\">中国</span><span class=\"tr\">中國</span><rt>Zhōng guó</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì jiè\" data-defn=\"world\" data-hsk=\"HSK 3\"><span class=\"si\">世界</span><span class=\"tr\">世界</span><rt>shì jiè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shàng\" data-defn=\"(noun suffix) on; above\" data-hsk=\"HSK 1\"><span class=\"si\">上</span><span class=\"tr\">上</span><rt>shàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuì\" data-defn=\"(before an adjective or verb) to the highest degree; (the) most ...; -est\" data-hsk=\"HSK 2\"><span class=\"si\">最</span><span class=\"tr\">最</span><rt>zuì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qiáng shèng\" data-defn=\"rich and powerful\" data-hsk=\"\"><span class=\"si\">强盛</span><span class=\"tr\">強盛</span><rt>qiáng shèng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guó jiā\" data-defn=\"country; nation; state\" data-hsk=\"HSK 3\"><span class=\"si\">国家</span><span class=\"tr\">國家</span><rt>guó jiā</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dāng shí\" data-defn=\"then; at that time\" data-hsk=\"HSK 4\"><span class=\"si\">当时</span><span class=\"tr\">當時</span><rt>dāng shí</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shǒu dū\" data-defn=\"capital (city)\" data-hsk=\"HSK 4\"><span class=\"si\">首都</span><span class=\"tr\">首都</span><rt>shǒu dū</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Cháng ān\" data-defn=\"Chang&#x27;an (ancient name of Xi&#x27;an), capital of several Chinese dynasties from 202 BC to 907 CE\" data-hsk=\"\"><span class=\"si\">长安</span><span class=\"tr\">長安</span><rt>Cháng ān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuì\" data-defn=\"(before an adjective or verb) to the highest degree; (the) most ...; -est\" data-hsk=\"HSK 2\"><span class=\"si\">最</span><span class=\"tr\">最</span><rt>zuì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuì\" data-defn=\"(before an adjective or verb) to the highest degree; (the) most ...; -est\" data-hsk=\"HSK 2\"><span class=\"si\">最</span><span class=\"tr\">最</span><rt>zuì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fán róng\" data-defn=\"prosperous; booming\" data-hsk=\"HSK 5\"><span class=\"si\">繁荣</span><span class=\"tr\">繁榮</span><rt>fán róng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"guó jì\" data-defn=\"international\" data-hsk=\"HSK 4\"><span class=\"si\">国际</span><span class=\"tr\">國際</span><rt>guó jì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà\" data-defn=\"big; large; great / older (than another person) / eldest\" data-hsk=\"HSK 1\"><span class=\"si\">大</span><span class=\"tr\">大</span><rt>dà</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dū shì\" data-defn=\"city; metropolis\" data-hsk=\"HSK 6\"><span class=\"si\">都市</span><span class=\"tr\">都市</span><rt>dū shì</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"shì jiè\" data-defn=\"world\" data-hsk=\"HSK 3\"><span class=\"si\">世界</span><span class=\"tr\">世界</span><rt>shì jiè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"each / every\" data-hsk=\"HSK 4\"><span class=\"si\">各</span><span class=\"tr\">各</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì\" data-defn=\"earth / ground / field / place / land\" data-hsk=\"HSK 3\"><span class=\"si\">地</span><span class=\"tr\">地</span><rt>dì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shāng rén\" data-defn=\"merchant / businessman\" data-hsk=\"HSK 5\"><span class=\"si\">商人</span><span class=\"tr\">商人</span><rt>shāng rén</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"lái\" data-defn=\"to come\" data-hsk=\"HSK 1\"><span class=\"si\">来</span><span class=\"tr\">來</span><rt>lái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Cháng ān\" data-defn=\"Chang&#x27;an (ancient name of Xi&#x27;an), capital of several Chinese dynasties from 202 BC to 907 CE\" data-hsk=\"\"><span class=\"si\">长安</span><span class=\"tr\">長安</span><rt>Cháng ān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"to do; to engage in; to hold (a party etc)\" data-hsk=\"HSK 1\"><span class=\"si\">做</span><span class=\"tr\">做</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shēng yi\" data-defn=\"business\" data-hsk=\"HSK 4\"><span class=\"si\">生意</span><span class=\"tr\">生意</span><rt>shēng yi</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"Cháng ān\" data-defn=\"Chang&#x27;an (ancient name of Xi&#x27;an), capital of several Chinese dynasties from 202 BC to 907 CE\" data-hsk=\"\"><span class=\"si\">长安</span><span class=\"tr\">長安</span><rt>Cháng ān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng\" data-defn=\"city walls / city / town\" data-hsk=\"HSK 4\"><span class=\"si\">城</span><span class=\"tr\">城</span><rt>chéng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liù\" data-defn=\"six / 6\" data-hsk=\"HSK 1\"><span class=\"si\">六</span><span class=\"tr\">六</span><rt>liù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiáo\" data-defn=\"classifier for long thin things\" data-hsk=\"HSK 2(5)\"><span class=\"si\">条</span><span class=\"tr\">條</span><rt>tiáo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà dào\" data-defn=\"main street / avenue\" data-hsk=\"\"><span class=\"si\">大道</span><span class=\"tr\">大道</span><rt>dà dào</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"shí èr\" data-defn=\"twelve / 12\" data-hsk=\"\"><span class=\"si\">十二</span><span class=\"tr\">十二</span><rt>shí èr</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zuò\" data-defn=\"classifier for large immovable objects\" data-hsk=\"HSK 4\"><span class=\"si\">座</span><span class=\"tr\">座</span><rt>zuò</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng mén\" data-defn=\"city gate\" data-hsk=\"\"><span class=\"si\">城门</span><span class=\"tr\">城門</span><rt>chéng mén</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"zhōng zhóu\" data-defn=\"axis / (bicycle) bottom bracket\" data-hsk=\"\"><span class=\"si\">中轴</span><span class=\"tr\">中軸</span><rt>zhōng zhóu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiàn\" data-defn=\"thread / string / wire / line / (after a number) tier (unofficial ranking of a Chinese city)\" data-hsk=\"HSK 6\"><span class=\"si\">线</span><span class=\"tr\">線</span><rt>xiàn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì\" data-defn=\"to be (followed by substantives only)\" data-hsk=\"HSK 1\"><span class=\"si\">是</span><span class=\"tr\">是</span><rt>shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Zhū què\" data-defn=\"(ancient Chinese astronomy) Zhuque, the Vermilion Bird (the southern quadrant of the sky) / (Daoism) the guardian deity of the south\" data-hsk=\"\"><span class=\"si\">朱雀</span><span class=\"tr\">朱雀</span><rt>Zhū què</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà jiē\" data-defn=\"street / main street\" data-hsk=\"\"><span class=\"si\">大街</span><span class=\"tr\">大街</span><rt>dà jiē</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"tiáo\" data-defn=\"classifier for long thin things\" data-hsk=\"HSK 2(5)\"><span class=\"si\">条</span><span class=\"tr\">條</span><rt>tiáo</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dà jiē\" data-defn=\"street / main street\" data-hsk=\"\"><span class=\"si\">大街</span><span class=\"tr\">大街</span><rt>dà jiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bǎ\" data-defn=\"(used to put the object before the verb: 把[ba3] + {noun} + {verb})\" data-hsk=\"HSK 3\"><span class=\"si\">把</span><span class=\"tr\">把</span><rt>bǎ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"Cháng ān\" data-defn=\"Chang&#x27;an (ancient name of Xi&#x27;an), capital of several Chinese dynasties from 202 BC to 907 CE\" data-hsk=\"\"><span class=\"si\">长安</span><span class=\"tr\">長安</span><rt>Cháng ān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chéng\" data-defn=\"city walls / city / town\" data-hsk=\"HSK 4\"><span class=\"si\">城</span><span class=\"tr\">城</span><rt>chéng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"fēn chéng\" data-defn=\"to divide (into) / to split a bonus / to break into\" data-hsk=\"HSK 7-9\"><span class=\"si\">分成</span><span class=\"tr\">分成</span><rt>fēn chéng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōng\" data-defn=\"east / host / landlord\" data-hsk=\"HSK 3\"><span class=\"si\">东</span><span class=\"tr\">東</span><rt>dōng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī\" data-defn=\"west\" data-hsk=\"HSK 3\"><span class=\"si\">西</span><span class=\"tr\">西</span><rt>xī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"duì chèn\" data-defn=\"symmetrical\" data-hsk=\"HSK 6\"><span class=\"si\">对称</span><span class=\"tr\">對稱</span><rt>duì chèn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"liǎng\" data-defn=\"two / both / some / a few\" data-hsk=\"HSK 1(4)\"><span class=\"si\">两</span><span class=\"tr\">兩</span><rt>liǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"bù fen\" data-defn=\"part; portion; piece\" data-hsk=\"HSK 4\"><span class=\"si\">部分</span><span class=\"tr\">部分</span><rt>bù fen</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"dōng bù\" data-defn=\"the east / eastern part\" data-hsk=\"HSK 4\"><span class=\"si\">东部</span><span class=\"tr\">東部</span><rt>dōng bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī bù\" data-defn=\"western part\" data-hsk=\"HSK 4\"><span class=\"si\">西部</span><span class=\"tr\">西部</span><rt>xī bù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"each / every\" data-hsk=\"HSK 4\"><span class=\"si\">各</span><span class=\"tr\">各</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yī\" data-defn=\"one / single / a (article)\" data-hsk=\"HSK 1\"><span class=\"si\">一</span><span class=\"tr\">一</span><rt>yī</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"classifier for people or objects in general\" data-hsk=\"HSK 1\"><span class=\"si\">个</span><span class=\"tr\">個</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shāng yè\" data-defn=\"business / trade / commerce\" data-hsk=\"HSK 5\"><span class=\"si\">商业</span><span class=\"tr\">商業</span><rt>shāng yè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"qū\" data-defn=\"area / region / district\" data-hsk=\"HSK 4\"><span class=\"si\">区</span><span class=\"tr\">區</span><rt>qū</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"bèi\" data-defn=\"used to indicate passive voice (placed before the doer of the action like &quot;by&quot; in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes\" data-hsk=\"HSK 3\"><span class=\"si\">被</span><span class=\"tr\">被</span><rt>bèi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"chēng\" data-defn=\"to name\" data-hsk=\"HSK 5\"><span class=\"si\">称</span><span class=\"tr\">稱</span><rt>chēng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"wéi\" data-defn=\"as (in the capacity of)\" data-hsk=\"HSK 4(5)\"><span class=\"si\">为</span><span class=\"tr\">為</span><rt>wéi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōng shì\" data-defn=\"the east market; the eastern commercial district\" data-hsk=\"\"><span class=\"si\">东市</span><span class=\"tr\">東市</span><rt>dōng shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī shì\" data-defn=\"the west market; a commercial district on the west side\" data-hsk=\"\"><span class=\"si\">西市</span><span class=\"tr\">西市</span><rt>xī shì</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"qí zhōng\" data-defn=\"among / in / included among these\" data-hsk=\"HSK 4\"><span class=\"si\">其中</span><span class=\"tr\">其中</span><rt>qí zhōng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"dōng shì\" data-defn=\"the east market; the eastern commercial district\" data-hsk=\"\"><span class=\"si\">东市</span><span class=\"tr\">東市</span><rt>dōng shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hěn duō\" data-defn=\"many; a lot of\" data-hsk=\"\"><span class=\"si\">很多</span><span class=\"tr\">很多</span><rt>hěn duō</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shē chǐ pǐn\" data-defn=\"luxury good\" data-hsk=\"\"><span class=\"si\">奢侈品</span><span class=\"tr\">奢侈品</span><rt>shē chǐ pǐn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shòu mài\" data-defn=\"to sell\" data-hsk=\"\"><span class=\"si\">售卖</span><span class=\"tr\">售賣</span><rt>shòu mài</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"xī shì\" data-defn=\"the west market; a commercial district on the west side\" data-hsk=\"\"><span class=\"si\">西市</span><span class=\"tr\">西市</span><rt>xī shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zé\" data-defn=\"(literary) (conjunction used to express contrast with a previous clause) but; then\" data-hsk=\"HSK 6(7-9)\"><span class=\"si\">则</span><span class=\"tr\">則</span><rt>zé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǔ yào\" data-defn=\"main; principal; major; primary\" data-hsk=\"HSK 3\"><span class=\"si\">主要</span><span class=\"tr\">主要</span><rt>zhǔ yào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shòu mài\" data-defn=\"to sell\" data-hsk=\"\"><span class=\"si\">售卖</span><span class=\"tr\">售賣</span><rt>shòu mài</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shì jiè\" data-defn=\"world\" data-hsk=\"HSK 3\"><span class=\"si\">世界</span><span class=\"tr\">世界</span><rt>shì jiè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè\" data-defn=\"each / every\" data-hsk=\"HSK 4\"><span class=\"si\">各</span><span class=\"tr\">各</span><rt>gè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dì\" data-defn=\"earth / ground / field / place / land\" data-hsk=\"HSK 3\"><span class=\"si\">地</span><span class=\"tr\">地</span><rt>dì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"gè zhǒng gè yàng\" data-defn=\"various kinds / all sorts\" data-hsk=\"\"><span class=\"si\">各种各样</span><span class=\"tr\">各種各樣</span><rt>gè zhǒng gè yàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"rì yòng pǐn\" data-defn=\"articles for daily use\" data-hsk=\"HSK 5\"><span class=\"si\">日用品</span><span class=\"tr\">日用品</span><rt>rì yòng pǐn</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"suǒ yǒu\" data-defn=\"all\" data-hsk=\"HSK 4(5)\"><span class=\"si\">所有</span><span class=\"tr\">所有</span><rt>suǒ yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xiǎng\" data-defn=\"to desire; to want (to)\" data-hsk=\"HSK 1\"><span class=\"si\">想</span><span class=\"tr\">想</span><rt>xiǎng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"huò pǐn\" data-defn=\"goods\" data-hsk=\"\"><span class=\"si\">货品</span><span class=\"tr\">貨品</span><rt>huò pǐn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōu\" data-defn=\"all; both; entirely\" data-hsk=\"HSK 1\"><span class=\"si\">都</span><span class=\"tr\">都</span><rt>dōu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"néng\" data-defn=\"can / to be able to / might possibly\" data-hsk=\"HSK 1\"><span class=\"si\">能</span><span class=\"tr\">能</span><rt>néng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"cóng\" data-defn=\"from; through; via / (bound form) retainer; attendant / (bound form) assistant; auxiliary; subordinate / (bound form) related by common paternal grandfather or earlier ancestor\" data-hsk=\"HSK 2(4)\"><span class=\"si\">从</span><span class=\"tr\">從</span><rt>cóng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōng shì\" data-defn=\"the east market; the eastern commercial district\" data-hsk=\"\"><span class=\"si\">东市</span><span class=\"tr\">東市</span><rt>dōng shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hé\" data-defn=\"and; together with\" data-hsk=\"HSK 1(7-9)\"><span class=\"si\">和</span><span class=\"tr\">和</span><rt>hé</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"xī shì\" data-defn=\"the west market; a commercial district on the west side\" data-hsk=\"\"><span class=\"si\">西市</span><span class=\"tr\">西市</span><rt>xī shì</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dào\" data-defn=\"to reach; to arrive / to (a place); until (a time); up to (a point) / (verb complement indicating arriving at a place or reaching a point)\" data-hsk=\"HSK 1\"><span class=\"si\">到</span><span class=\"tr\">到</span><rt>dào</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"màn màn\" data-defn=\"slowly; gradually\" data-hsk=\"\"><span class=\"si\">慢慢</span><span class=\"tr\">慢慢</span><rt>màn màn</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"jiù\" data-defn=\"in that case; then\" data-hsk=\"HSK 2(7-9)\"><span class=\"si\">就</span><span class=\"tr\">就</span><rt>jiù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu\" data-defn=\"to have; there is\" data-hsk=\"HSK 1\"><span class=\"si\">有</span><span class=\"tr\">有</span><rt>yǒu</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"le\" data-defn=\"(completed action marker) / (modal particle indicating change of state, situation now)\" data-hsk=\"HSK 1\"><span class=\"si\">了</span><span class=\"tr\">了</span><rt>le</rt></ruby>“<ruby class=\"mb-tooltip\" data-py=\"mǎi\" data-defn=\"to buy / to purchase\" data-hsk=\"HSK 1\"><span class=\"si\">买</span><span class=\"tr\">買</span><rt>mǎi</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"dōng xi\" data-defn=\"thing / stuff / person\" data-hsk=\"HSK 1\"><span class=\"si\">东西</span><span class=\"tr\">東西</span><rt>dōng xi</rt></ruby>”<ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǒng\" data-defn=\"classifier for types, kinds, sorts\" data-hsk=\"HSK 3\"><span class=\"si\">种</span><span class=\"tr\">種</span><rt>zhǒng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō fa\" data-defn=\"way of speaking / wording / formulation / one&#x27;s version (of events) / statement / theory / hypothesis / interpretation\" data-hsk=\"\"><span class=\"si\">说法</span><span class=\"tr\">說法</span><rt>shuō fa</rt></ruby>。<ruby class=\"mb-tooltip\" data-py=\"chú le\" data-defn=\"apart from; besides; in addition to\" data-hsk=\"HSK 3\"><span class=\"si\">除了</span><span class=\"tr\">除了</span><rt>chú le</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǐ shàng\" data-defn=\"the above-mentioned\" data-hsk=\"HSK 3\"><span class=\"si\">以上</span><span class=\"tr\">以上</span><rt>yǐ shàng</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhè\" data-defn=\"this; these\" data-hsk=\"HSK 1\"><span class=\"si\">这</span><span class=\"tr\">這</span><rt>zhè</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"sān\" data-defn=\"three / 3\" data-hsk=\"HSK 1\"><span class=\"si\">三</span><span class=\"tr\">三</span><rt>sān</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhǒng\" data-defn=\"classifier for types, kinds, sorts\" data-hsk=\"HSK 3\"><span class=\"si\">种</span><span class=\"tr\">種</span><rt>zhǒng</rt></ruby>，<ruby class=\"mb-tooltip\" data-py=\"nǐ\" data-defn=\"you\" data-hsk=\"HSK 1\"><span class=\"si\">你</span><span class=\"tr\">你</span><rt>nǐ</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"hái\" data-defn=\"in addition, also, else, even\" data-hsk=\"HSK 1\"><span class=\"si\">还</span><span class=\"tr\">還</span><rt>hái</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"zhī dào\" data-defn=\"to know; to become aware of\" data-hsk=\"HSK 1\"><span class=\"si\">知道</span><span class=\"tr\">知道</span><rt>zhī dào</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"nǎ xiē\" data-defn=\"which ones? / who? / what?\" data-hsk=\"HSK 1\"><span class=\"si\">哪些</span><span class=\"tr\">哪些</span><rt>nǎ xiē</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"yǒu qù\" data-defn=\"interesting; fascinating; amusing\" data-hsk=\"HSK 4\"><span class=\"si\">有趣</span><span class=\"tr\">有趣</span><rt>yǒu qù</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"de\" data-defn=\"possessive particle (of; &#x27;s) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)\" data-hsk=\"HSK 1\"><span class=\"si\">的</span><span class=\"tr\">的</span><rt>de</rt></ruby><ruby class=\"mb-tooltip\" data-py=\"shuō fa\" data-defn=\"way of speaking / wording / formulation / one&#x27;s version (of events) / statement / theory / hypothesis / interpretation\" data-hsk=\"\"><span class=\"si\">说法</span><span class=\"tr\">說法</span><rt>shuō fa</rt></ruby>？"
+  ],
+  "english_paragraphs": [
+    "We know that \"east\" and \"west\" are both directional terms, referring to the eastern and western sides. But why do we say \"buy things\" instead of \"buy south and north\"?",
+    "One explanation comes from the ancient Chinese theory of the five elements, which corresponds to the directions: wood, metal, water, fire, and earth. The east is associated with wood, representing all plants; the west is associated with metal, representing minerals like gold, silver, copper, and iron; the south is associated with fire, and the north with water, while the center is associated with earth. A basket can hold items made of wood and metal, but not those related to water and fire. Therefore, we say \"buy things\" instead of \"buy south and north.\"",
+    "Another explanation is that during the Eastern Han Dynasty, there were two capitals: the Eastern Capital, Luoyang, and the Western Capital, Chang'an. Most merchants concentrated in these two major cities. \"Buying east\" meant shopping in Luoyang, while \"buying west\" referred to shopping in Chang'an. Over time, we began to use \"east and west\" to refer to goods, leading to the common phrase \"buy things\" today.",
+    "There is also a popular explanation related to the Tang Dynasty, when China was the most powerful country in the world, and its capital, Chang'an, was the largest and most prosperous international metropolis. Merchants from all over the world came to do business in Chang'an. The city had six main avenues and twelve city gates, with the central axis being Zhuque Avenue, which divided the city into symmetrical eastern and western parts. Each side had a commercial district known as the East Market and the West Market. The East Market sold many luxury goods, while the West Market primarily sold various daily necessities from around the world. Almost all the goods one could want were available in these markets, which gradually led to the phrase \"buy things.\"",
+    "Besides these three explanations, do you know any other interesting theories?"
+  ],
+  "simplified_full": "我们知道“东”和“西”都是表示方位的词，东边和西边。但是为什么我们会说“买东西”而不是“买南北”呢？\n\n有一种说法是中国古代的五行学说，金木水火土和东西南北中相对应。东方属木，代表一切植物；西方属金，代表一切金银铜铁等矿物；南方属火，北方属水，中方属土。而篮子可以装金木类物体，不能装水火类物体。所以我们会说“买东西”，而不是“买南北”。\n\n另一种说法，东汉时期有两个首都，东都洛阳和西都长安。商人们大部分都集中在这两个大都市。“买东”就是去东都洛阳购物，“买西”就是到西都长安购物，后来我们就用“东西”称呼货物，就有了现在通用的“买东西”。\n\n还有一种很流行的说法。唐朝时期，中国是世界上最强盛的国家，当时的首都长安是最大最繁荣的国际大都市，世界各地的商人都来长安做生意。长安城有六条大道，十二座城门，中轴线是朱雀大街。这条大街把长安城分成了东西对称的两部分。东部和西部各有一个商业区，被称为东市和西市。其中，东市有很多奢侈品售卖，西市则主要售卖世界各地各种各样的日用品。所有想买的货品都能从东市和西市买到，慢慢就有了“买东西”这种说法。除了以上这三种，你还知道哪些有趣的说法？",
+  "traditional_full": "我們知道“東”和“西”都是表示方位的詞，東邊和西邊。但是為什麼我們會說“買東西”而不是“買南北”呢？\n\n有一種說法是中國古代的五行學說，金木水火土和東西南北中相對應。東方屬木，代表一切植物；西方屬金，代表一切金銀銅鐵等礦物；南方屬火，北方屬水，中方屬土。而籃子可以裝金木類物體，不能裝水火類物體。所以我們會說“買東西”，而不是“買南北”。\n\n另一種說法，東漢時期有兩個首都，東都洛陽和西都長安。商人們大部分都集中在這兩個大都市。“買東”就是去東都洛陽購物，“買西”就是到西都長安購物，後來我們就用“東西”稱呼貨物，就有了現在通用的“買東西”。\n\n還有一種很流行的說法。唐朝時期，中國是世界上最強盛的國家，當時的首都長安是最大最繁榮的國際大都市，世界各地的商人都來長安做生意。長安城有六條大道，十二座城門，中軸線是朱雀大街。這條大街把長安城分成了東西對稱的兩部分。東部和西部各有一個商業區，被稱為東市和西市。其中，東市有很多奢侈品售賣，西市則主要售賣世界各地各種各樣的日用品。所有想買的貨品都能從東市和西市買到，慢慢就有了“買東西”這種說法。除了以上這三種，你還知道哪些有趣的說法？",
+  "pinyin_full": "wǒ men zhī dào“ dōng” hé“ xī” dōu shì biǎo shì fāng wèi de cí， dōng bian hé xī biān。 dàn shì wèi shén me wǒ men huì shuō“ mǎi dōng xī” ér bù shì“ mǎi nán běi” ne？\n\nyǒu yī zhǒng shuō fa shì Zhōng guó gǔ dài de wǔ xíng xué shuō， jīn mù shuǐ huǒ tǔ hé dōng xī nán běi zhōng xiāng duì yìng。 dōng fāng shǔ mù， dài biǎo yī qiè zhí wù； Xī fāng shǔ jīn， dài biǎo yī qiè jīn yín tóng tiě děng kuàng wù； nán fāng shǔ huǒ， běi fāng shǔ shuǐ， Zhōng fāng shǔ tǔ。 ér lán zi kě yǐ zhuāng jīn mù lèi wù tǐ， bù néng zhuāng shuǐ huǒ lèi wù tǐ。 suǒ yǐ wǒ men huì shuō“ mǎi dōng xī”， ér bù shì“ mǎi nán běi”。\n\nlìng yī zhǒng shuō fa， Dōng hàn shí qī yǒu liǎng gè shǒu dū， dōng dū Luò yáng hé xī dū Cháng ān。 shāng rén men dà bù fen dōu jí zhōng zài zhè liǎng gè dà dū shì。“ mǎi dōng” jiù shì qù dōng dū Luò yáng gòu wù，“ mǎi xī” jiù shì dào xī dū Cháng ān gòu wù， hòu lái wǒ men jiù yòng“ dōng xi” chēng hu huò wù， jiù yǒu le xiàn zài tōng yòng de“ mǎi dōng xi”。\n\nhái yǒu yī zhǒng hěn liú xíng de shuō fa。 Táng cháo shí qī， Zhōng guó shì shì jiè shàng zuì qiáng shèng de guó jiā， dāng shí de shǒu dū Cháng ān shì zuì dà zuì fán róng de guó jì dà dū shì， shì jiè gè dì de shāng rén dōu lái Cháng ān zuò shēng yi。 Cháng ān chéng yǒu liù tiáo dà dào， shí èr zuò chéng mén， zhōng zhóu xiàn shì Zhū què dà jiē。 zhè tiáo dà jiē bǎ Cháng ān chéng fēn chéng le dōng xī duì chèn de liǎng bù fen。 dōng bù hé xī bù gè yǒu yī gè shāng yè qū， bèi chēng wéi dōng shì hé xī shì。 qí zhōng， dōng shì yǒu hěn duō shē chǐ pǐn shòu mài， xī shì zé zhǔ yào shòu mài shì jiè gè dì gè zhǒng gè yàng de rì yòng pǐn。 suǒ yǒu xiǎng mǎi de huò pǐn dōu néng cóng dōng shì hé xī shì mǎi dào， màn màn jiù yǒu le“ mǎi dōng xi” zhè zhǒng shuō fa。 chú le yǐ shàng zhè sān zhǒng， nǐ hái zhī dào nǎ xiē yǒu qù de shuō fa？",
+  "english_full": "We know that \"east\" and \"west\" are both directional terms, referring to the eastern and western sides. But why do we say \"buy things\" instead of \"buy south and north\"?\n\nOne explanation comes from the ancient Chinese theory of the five elements, which corresponds to the directions: wood, metal, water, fire, and earth. The east is associated with wood, representing all plants; the west is associated with metal, representing minerals like gold, silver, copper, and iron; the south is associated with fire, and the north with water, while the center is associated with earth. A basket can hold items made of wood and metal, but not those related to water and fire. Therefore, we say \"buy things\" instead of \"buy south and north.\"\n\nAnother explanation is that during the Eastern Han Dynasty, there were two capitals: the Eastern Capital, Luoyang, and the Western Capital, Chang'an. Most merchants concentrated in these two major cities. \"Buying east\" meant shopping in Luoyang, while \"buying west\" referred to shopping in Chang'an. Over time, we began to use \"east and west\" to refer to goods, leading to the common phrase \"buy things\" today.\n\nThere is also a popular explanation related to the Tang Dynasty, when China was the most powerful country in the world, and its capital, Chang'an, was the largest and most prosperous international metropolis. Merchants from all over the world came to do business in Chang'an. The city had six main avenues and twelve city gates, with the central axis being Zhuque Avenue, which divided the city into symmetrical eastern and western parts. Each side had a commercial district known as the East Market and the West Market. The East Market sold many luxury goods, while the West Market primarily sold various daily necessities from around the world. Almost all the goods one could want were available in these markets, which gradually led to the phrase \"buy things.\" \n\nBesides these three explanations, do you know any other interesting theories?",
+  "vocabulary": [
+    {
+      "word": "我们",
+      "pinyin": "wǒ men",
+      "translation": "we; us; ourselves; our",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "知道",
+      "pinyin": "zhī dào",
+      "translation": "to know; to become aware of",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "东",
+      "pinyin": "dōng",
+      "translation": "east / host / landlord",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "translation": "and; together with",
+      "hsk": "HSK 1(7-9)"
+    },
+    {
+      "word": "西",
+      "pinyin": "xī",
+      "translation": "west",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "都",
+      "pinyin": "dōu",
+      "translation": "all; both; entirely",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "是",
+      "pinyin": "shì",
+      "translation": "to be (followed by substantives only)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "表示",
+      "pinyin": "biǎo shì",
+      "translation": "(of sb) to express; to state; to show / (of sth) to indicate; to signify; to show",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "方位",
+      "pinyin": "fāng wèi",
+      "translation": "direction / points of the compass / bearing / position / azimuth",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "translation": "possessive particle (of; 's) / modifying particle (used after an attribute to modify a noun or to form a nominal expression)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "词",
+      "pinyin": "cí",
+      "translation": "word",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "东边",
+      "pinyin": "dōng bian",
+      "translation": "east / east side / eastern part",
+      "hsk": ""
+    },
+    {
+      "word": "西边",
+      "pinyin": "xī biān",
+      "translation": "west / west side / western part",
+      "hsk": ""
+    },
+    {
+      "word": "但是",
+      "pinyin": "dàn shì",
+      "translation": "but; however",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "为什么",
+      "pinyin": "wèi shén me",
+      "translation": "why? / for what reason?",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "会",
+      "pinyin": "huì",
+      "translation": "to be likely to; to be sure to",
+      "hsk": "HSK 1(3)"
+    },
+    {
+      "word": "说",
+      "pinyin": "shuō",
+      "translation": "to speak; to talk; to say",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "买",
+      "pinyin": "mǎi",
+      "translation": "to buy / to purchase",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "而",
+      "pinyin": "ér",
+      "translation": "but (not) / yet (not) / (indicates contrast)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "不是",
+      "pinyin": "bù shì",
+      "translation": "no / not",
+      "hsk": ""
+    },
+    {
+      "word": "南",
+      "pinyin": "nán",
+      "translation": "south",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "北",
+      "pinyin": "běi",
+      "translation": "north",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "呢",
+      "pinyin": "ne",
+      "translation": "(sentence-final particle) used in questions to link back to prior discourse or context (\"what about...?\", \"and...?\")",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "有",
+      "pinyin": "yǒu",
+      "translation": "to have; there is",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "translation": "one / single / a (article)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "种",
+      "pinyin": "zhǒng",
+      "translation": "classifier for types, kinds, sorts",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "说法",
+      "pinyin": "shuō fa",
+      "translation": "way of speaking / wording / formulation / one's version (of events) / statement / theory / hypothesis / interpretation",
+      "hsk": ""
+    },
+    {
+      "word": "中国",
+      "pinyin": "Zhōng guó",
+      "translation": "China",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "古代",
+      "pinyin": "gǔ dài",
+      "translation": "ancient times",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "五行",
+      "pinyin": "wǔ xíng",
+      "translation": "five phases of Chinese philosophy: wood 木, fire 火, earth 土, metal 金, water 水",
+      "hsk": ""
+    },
+    {
+      "word": "学说",
+      "pinyin": "xué shuō",
+      "translation": "theory / doctrine",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "金",
+      "pinyin": "jīn",
+      "translation": "gold / chemical element Au / generic term for lustrous and ductile metals / money",
+      "hsk": ""
+    },
+    {
+      "word": "木",
+      "pinyin": "mù",
+      "translation": "(bound form) tree / (bound form) wood",
+      "hsk": ""
+    },
+    {
+      "word": "水",
+      "pinyin": "shuǐ",
+      "translation": "water / (after a name) ... River / (bound form) additional cost; extra income",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "火",
+      "pinyin": "huǒ",
+      "translation": "fire / ammunition / internal heat (Chinese medicine) / Kangxi radical 86",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "土",
+      "pinyin": "tǔ",
+      "translation": "earth / dust / clay / crude opium",
+      "hsk": "HSK 4(6)"
+    },
+    {
+      "word": "中",
+      "pinyin": "zhōng",
+      "translation": "middle; center",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "相",
+      "pinyin": "xiāng",
+      "translation": "each other / one another / mutually",
+      "hsk": ""
+    },
+    {
+      "word": "对应",
+      "pinyin": "duì yìng",
+      "translation": "to correspond (to); to be equivalent to; to be a counterpart to",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "东方",
+      "pinyin": "dōng fāng",
+      "translation": "east",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "属",
+      "pinyin": "shǔ",
+      "translation": "to belong to / to be / to prove to be / to constitute",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "代表",
+      "pinyin": "dài biǎo",
+      "translation": "to represent / to stand for",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "一切",
+      "pinyin": "yī qiè",
+      "translation": "every / all",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "植物",
+      "pinyin": "zhí wù",
+      "translation": "plant / vegetation",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "西方",
+      "pinyin": "Xī fāng",
+      "translation": "the West / the Occident / Western countries",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "银",
+      "pinyin": "yín",
+      "translation": "silver",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "铜",
+      "pinyin": "tóng",
+      "translation": "copper (chemistry)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "铁",
+      "pinyin": "tiě",
+      "translation": "iron (metal) / arms / weapons",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "等",
+      "pinyin": "děng",
+      "translation": "and so on; etc.; et al. / (used to end an enumeration)",
+      "hsk": "HSK 2(4)(5)"
+    },
+    {
+      "word": "矿物",
+      "pinyin": "kuàng wù",
+      "translation": "mineral",
+      "hsk": ""
+    },
+    {
+      "word": "南方",
+      "pinyin": "nán fāng",
+      "translation": "south; southern direction / (in China) southern regions, often referring to areas south of the Yangtze River",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "北方",
+      "pinyin": "běi fāng",
+      "translation": "north / the northern part a country / China north of the Yellow River",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "中方",
+      "pinyin": "Zhōng fāng",
+      "translation": "the Chinese side (in an international venture)",
+      "hsk": ""
+    },
+    {
+      "word": "篮子",
+      "pinyin": "lán zi",
+      "translation": "basket",
+      "hsk": ""
+    },
+    {
+      "word": "可以",
+      "pinyin": "kě yǐ",
+      "translation": "can / may / possible / able to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "装",
+      "pinyin": "zhuāng",
+      "translation": "to adorn / to play a role / to pretend / to install / to fix / to wrap (sth in a bag) / to load / to pack",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "类",
+      "pinyin": "lèi",
+      "translation": "kind; type; class; category / (classifier) kind; type",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "物体",
+      "pinyin": "wù tǐ",
+      "translation": "object; body; substance",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "不",
+      "pinyin": "bù",
+      "translation": "no; not so",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "能",
+      "pinyin": "néng",
+      "translation": "can / to be able to / might possibly",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "所以",
+      "pinyin": "suǒ yǐ",
+      "translation": "therefore / as a result / so",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "另",
+      "pinyin": "lìng",
+      "translation": "other / another / separate",
+      "hsk": "HSK 4(6)"
+    },
+    {
+      "word": "东汉",
+      "pinyin": "Dōng hàn",
+      "translation": "Eastern or later Han dynasty, 25-220",
+      "hsk": ""
+    },
+    {
+      "word": "时期",
+      "pinyin": "shí qī",
+      "translation": "period / phase",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "两",
+      "pinyin": "liǎng",
+      "translation": "two / both / some / a few",
+      "hsk": "HSK 1(4)"
+    },
+    {
+      "word": "个",
+      "pinyin": "gè",
+      "translation": "classifier for people or objects in general",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "首都",
+      "pinyin": "shǒu dū",
+      "translation": "capital (city)",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "洛阳",
+      "pinyin": "Luò yáng",
+      "translation": "Luoyang, a city in Henan; historically an important Chinese capital, especially the Eastern Han’s eastern capital.",
+      "hsk": ""
+    },
+    {
+      "word": "长安",
+      "pinyin": "Cháng ān",
+      "translation": "Chang'an (ancient name of Xi'an), capital of several Chinese dynasties from 202 BC to 907 CE",
+      "hsk": ""
+    },
+    {
+      "word": "商人",
+      "pinyin": "shāng rén",
+      "translation": "merchant / businessman",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "们",
+      "pinyin": "men",
+      "translation": "plural marker for pronouns, and nouns referring to individuals",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "大",
+      "pinyin": "dà",
+      "translation": "big; large; great / older (than another person) / eldest",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "部分",
+      "pinyin": "bù fen",
+      "translation": "part; portion; piece",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "集中",
+      "pinyin": "jí zhōng",
+      "translation": "to concentrate / to centralize / to focus / to put together",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "translation": "(of sb or sth) to be (located) at",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "这",
+      "pinyin": "zhè",
+      "translation": "this; these",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "都市",
+      "pinyin": "dū shì",
+      "translation": "city; metropolis",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "就",
+      "pinyin": "jiù",
+      "translation": "merely; nothing else but; simply; just; precisely; exactly",
+      "hsk": "HSK 2(7-9)"
+    },
+    {
+      "word": "去",
+      "pinyin": "qù",
+      "translation": "to go, to go to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "购物",
+      "pinyin": "gòu wù",
+      "translation": "shopping",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "到",
+      "pinyin": "dào",
+      "translation": "to leave for; to go to",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "后来",
+      "pinyin": "hòu lái",
+      "translation": "afterwards; later",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "用",
+      "pinyin": "yòng",
+      "translation": "to use; to make use of; to employ / (coverb) with; using",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "东西",
+      "pinyin": "dōng xi",
+      "translation": "thing / stuff / person",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "称呼",
+      "pinyin": "chēng hu",
+      "translation": "to call; to address as",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "货物",
+      "pinyin": "huò wù",
+      "translation": "goods / commodity / merchandise",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "translation": "(completed action marker) / (modal particle indicating change of state, situation now)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "现在",
+      "pinyin": "xiàn zài",
+      "translation": "now; at present; currently",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "通用",
+      "pinyin": "tōng yòng",
+      "translation": "to use anywhere, anytime / to be used by everyone",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "还有",
+      "pinyin": "hái yǒu",
+      "translation": "in addition",
+      "hsk": ""
+    },
+    {
+      "word": "很",
+      "pinyin": "hěn",
+      "translation": "very; quite",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "流行",
+      "pinyin": "liú xíng",
+      "translation": "(of a style of clothing, song etc) popular / fashionable",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "唐朝",
+      "pinyin": "Táng cháo",
+      "translation": "Tang dynasty (618-907)",
+      "hsk": ""
+    },
+    {
+      "word": "世界",
+      "pinyin": "shì jiè",
+      "translation": "world",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "上",
+      "pinyin": "shàng",
+      "translation": "(noun suffix) on; above",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "最",
+      "pinyin": "zuì",
+      "translation": "(before an adjective or verb) to the highest degree; (the) most ...; -est",
+      "hsk": "HSK 2"
+    },
+    {
+      "word": "强盛",
+      "pinyin": "qiáng shèng",
+      "translation": "rich and powerful",
+      "hsk": ""
+    },
+    {
+      "word": "国家",
+      "pinyin": "guó jiā",
+      "translation": "country; nation; state",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "当时",
+      "pinyin": "dāng shí",
+      "translation": "then; at that time",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "繁荣",
+      "pinyin": "fán róng",
+      "translation": "prosperous; booming",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "国际",
+      "pinyin": "guó jì",
+      "translation": "international",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "各",
+      "pinyin": "gè",
+      "translation": "each / every",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "地",
+      "pinyin": "dì",
+      "translation": "earth / ground / field / place / land",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "来",
+      "pinyin": "lái",
+      "translation": "to come",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "做",
+      "pinyin": "zuò",
+      "translation": "to do; to engage in; to hold (a party etc)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "生意",
+      "pinyin": "shēng yi",
+      "translation": "business",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "城",
+      "pinyin": "chéng",
+      "translation": "city walls / city / town",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "六",
+      "pinyin": "liù",
+      "translation": "six / 6",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "条",
+      "pinyin": "tiáo",
+      "translation": "classifier for long thin things",
+      "hsk": "HSK 2(5)"
+    },
+    {
+      "word": "大道",
+      "pinyin": "dà dào",
+      "translation": "main street / avenue",
+      "hsk": ""
+    },
+    {
+      "word": "十二",
+      "pinyin": "shí èr",
+      "translation": "twelve / 12",
+      "hsk": ""
+    },
+    {
+      "word": "座",
+      "pinyin": "zuò",
+      "translation": "classifier for large immovable objects",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "城门",
+      "pinyin": "chéng mén",
+      "translation": "city gate",
+      "hsk": ""
+    },
+    {
+      "word": "中轴",
+      "pinyin": "zhōng zhóu",
+      "translation": "axis / (bicycle) bottom bracket",
+      "hsk": ""
+    },
+    {
+      "word": "线",
+      "pinyin": "xiàn",
+      "translation": "thread / string / wire / line / (after a number) tier (unofficial ranking of a Chinese city)",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "朱雀",
+      "pinyin": "Zhū què",
+      "translation": "(ancient Chinese astronomy) Zhuque, the Vermilion Bird (the southern quadrant of the sky) / (Daoism) the guardian deity of the south",
+      "hsk": ""
+    },
+    {
+      "word": "大街",
+      "pinyin": "dà jiē",
+      "translation": "street / main street",
+      "hsk": ""
+    },
+    {
+      "word": "把",
+      "pinyin": "bǎ",
+      "translation": "(used to put the object before the verb: 把[ba3] + {noun} + {verb})",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "分成",
+      "pinyin": "fēn chéng",
+      "translation": "to divide (into) / to split a bonus / to break into",
+      "hsk": "HSK 7-9"
+    },
+    {
+      "word": "对称",
+      "pinyin": "duì chèn",
+      "translation": "symmetrical",
+      "hsk": "HSK 6"
+    },
+    {
+      "word": "东部",
+      "pinyin": "dōng bù",
+      "translation": "the east / eastern part",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "西部",
+      "pinyin": "xī bù",
+      "translation": "western part",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "商业",
+      "pinyin": "shāng yè",
+      "translation": "business / trade / commerce",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "区",
+      "pinyin": "qū",
+      "translation": "area / region / district",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "被",
+      "pinyin": "bèi",
+      "translation": "used to indicate passive voice (placed before the doer of the action like \"by\" in English passive-voice sentences, or, if the doer is not mentioned, before the verb) / (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "称",
+      "pinyin": "chēng",
+      "translation": "to name",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "为",
+      "pinyin": "wéi",
+      "translation": "as (in the capacity of)",
+      "hsk": "HSK 4(5)"
+    },
+    {
+      "word": "东市",
+      "pinyin": "dōng shì",
+      "translation": "the east market; the eastern commercial district",
+      "hsk": ""
+    },
+    {
+      "word": "西市",
+      "pinyin": "xī shì",
+      "translation": "the west market; a commercial district on the west side",
+      "hsk": ""
+    },
+    {
+      "word": "其中",
+      "pinyin": "qí zhōng",
+      "translation": "among / in / included among these",
+      "hsk": "HSK 4"
+    },
+    {
+      "word": "很多",
+      "pinyin": "hěn duō",
+      "translation": "many; a lot of",
+      "hsk": ""
+    },
+    {
+      "word": "奢侈品",
+      "pinyin": "shē chǐ pǐn",
+      "translation": "luxury good",
+      "hsk": ""
+    },
+    {
+      "word": "售卖",
+      "pinyin": "shòu mài",
+      "translation": "to sell",
+      "hsk": ""
+    },
+    {
+      "word": "则",
+      "pinyin": "zé",
+      "translation": "(literary) (conjunction used to express contrast with a previous clause) but; then",
+      "hsk": "HSK 6(7-9)"
+    },
+    {
+      "word": "主要",
+      "pinyin": "zhǔ yào",
+      "translation": "main; principal; major; primary",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "各种各样",
+      "pinyin": "gè zhǒng gè yàng",
+      "translation": "various kinds / all sorts",
+      "hsk": ""
+    },
+    {
+      "word": "日用品",
+      "pinyin": "rì yòng pǐn",
+      "translation": "articles for daily use",
+      "hsk": "HSK 5"
+    },
+    {
+      "word": "所有",
+      "pinyin": "suǒ yǒu",
+      "translation": "all",
+      "hsk": "HSK 4(5)"
+    },
+    {
+      "word": "想",
+      "pinyin": "xiǎng",
+      "translation": "to desire; to want (to)",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "货品",
+      "pinyin": "huò pǐn",
+      "translation": "goods",
+      "hsk": ""
+    },
+    {
+      "word": "从",
+      "pinyin": "cóng",
+      "translation": "from; through; via / (bound form) retainer; attendant / (bound form) assistant; auxiliary; subordinate / (bound form) related by common paternal grandfather or earlier ancestor",
+      "hsk": "HSK 2(4)"
+    },
+    {
+      "word": "慢慢",
+      "pinyin": "màn màn",
+      "translation": "slowly; gradually",
+      "hsk": ""
+    },
+    {
+      "word": "除了",
+      "pinyin": "chú le",
+      "translation": "apart from; besides; in addition to",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "以上",
+      "pinyin": "yǐ shàng",
+      "translation": "the above-mentioned",
+      "hsk": "HSK 3"
+    },
+    {
+      "word": "三",
+      "pinyin": "sān",
+      "translation": "three / 3",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "你",
+      "pinyin": "nǐ",
+      "translation": "you",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "还",
+      "pinyin": "hái",
+      "translation": "in addition, also, else, even",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "哪些",
+      "pinyin": "nǎ xiē",
+      "translation": "which ones? / who? / what?",
+      "hsk": "HSK 1"
+    },
+    {
+      "word": "有趣",
+      "pinyin": "yǒu qù",
+      "translation": "interesting; fascinating; amusing",
+      "hsk": "HSK 4"
+    }
+  ]
+}

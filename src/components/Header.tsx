@@ -49,7 +49,7 @@ export default function Header({
     const vocabCount = Object.values(progressStore.vocabulary).filter(
       (v) => v.language === currentLanguage
     ).length;
-    const streak = progressManager.getStreakMetrics().currentStreak;
+    const streak = progressManager.getStreakMetrics(new Date(), progressStore).currentStreak;
     return {
       completedForLang: completed,
       currentStreak: streak,

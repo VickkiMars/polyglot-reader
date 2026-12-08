@@ -47,15 +47,17 @@ export default function ProgressPage() {
   const playsCatalog = playsCatalogData as unknown as PlayCatalogItem[];
   const store = useProgressStore();
 
-  const [currentLanguage, setCurrentLanguage] = useState<Language>(() => {
-    if (typeof window !== "undefined") {
-      const saved = localStorage.getItem("polyglot_preferred_lang") as Language;
+  const [currentLanguage, setCurrentLanguage] = useState<Language>("mandarin");
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    try {
+      const saved = localStorage.getItem("polyglot_preferred_lang") as Language | null;
       if (saved === "mandarin" || saved === "japanese" || saved === "russian") {
-        return saved;
+        setCurrentLanguage(saved);
       }
-    }
-    return "mandarin";
-  });
+    } catch {}
+  }, []);
 
   const [activeWorkspace, setActiveWorkspace] = useState<WorkspaceTab>("analytics");
   const [gaugeFocus, setGaugeFocus] = useState<GaugeFocus>("catalog");
@@ -80,13 +82,11 @@ export default function ProgressPage() {
   };
 
   const streak = useMemo(() => {
-    void store;
-    return progressManager.getStreakMetrics();
+    return progressManager.getStreakMetrics(new Date(), store);
   }, [store]);
 
   const overview = useMemo(() => {
-    void store;
-    return progressManager.getLanguageOverview(currentLanguage, stories, playsCatalog);
+    return progressManager.getLanguageOverview(currentLanguage, stories, playsCatalog, store);
   }, [store, currentLanguage, stories, playsCatalog]);
 
   const activeDaysLast14 = useMemo(() => {

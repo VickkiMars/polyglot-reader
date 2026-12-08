@@ -11,15 +11,7 @@ import { StoryCatalogItem, Language } from "@/types";
 
 export default function HomePage() {
   const stories = allStoriesData as StoryCatalogItem[];
-  const [currentLanguage, setCurrentLanguage] = useState<Language>(() => {
-    if (typeof window !== "undefined") {
-      const saved = localStorage.getItem("polyglot_preferred_lang") as Language;
-      if (saved === "mandarin" || saved === "japanese" || saved === "russian") {
-        return saved;
-      }
-    }
-    return "mandarin";
-  });
+  const [currentLanguage, setCurrentLanguage] = useState<Language>("mandarin");
   const [externalOpenModal, setExternalOpenModal] = useState(false);
   const [targetModalLang, setTargetModalLang] = useState<Language>("japanese");
   const [externalSelectedStory, setExternalSelectedStory] = useState<StoryCatalogItem | null>(null);
@@ -42,6 +34,13 @@ export default function HomePage() {
       setCurrentLanguage(langParam);
       try {
         localStorage.setItem("polyglot_preferred_lang", langParam);
+      } catch {}
+    } else {
+      try {
+        const saved = localStorage.getItem("polyglot_preferred_lang") as Language | null;
+        if (saved === "mandarin" || saved === "japanese" || saved === "russian") {
+          setCurrentLanguage(saved);
+        }
       } catch {}
     }
 

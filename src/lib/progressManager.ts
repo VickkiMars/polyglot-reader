@@ -678,13 +678,16 @@ export class ProgressManager {
   /**
    * Compute current streak, longest streak, and 14-day recent activity window.
    */
-  public getStreakMetrics(referenceDate: Date = new Date()): StreakMetrics {
+  public getStreakMetrics(
+    referenceDate: Date = new Date(),
+    storeOverride: UserProgressStore = this.store
+  ): StreakMetrics {
     const todayKey = getLocalDateKey(referenceDate);
     const yesterdayDate = new Date(referenceDate.getFullYear(), referenceDate.getMonth(), referenceDate.getDate() - 1);
     const yesterdayKey = getLocalDateKey(yesterdayDate);
 
-    const activeDateKeys = Object.keys(this.store.dailyActivity)
-      .filter((k) => isRecordActive(this.store.dailyActivity[k]))
+    const activeDateKeys = Object.keys(storeOverride.dailyActivity)
+      .filter((k) => isRecordActive(storeOverride.dailyActivity[k]))
       .sort();
 
     const activeSet = new Set(activeDateKeys);
@@ -732,7 +735,7 @@ export class ProgressManager {
     for (let offset = 13; offset >= 0; offset--) {
       const d = new Date(referenceDate.getFullYear(), referenceDate.getMonth(), referenceDate.getDate() - offset);
       const k = getLocalDateKey(d);
-      const rec = this.store.dailyActivity[k];
+      const rec = storeOverride.dailyActivity[k];
       recentDays.push(
         rec
           ? { ...rec }
@@ -761,14 +764,15 @@ export class ProgressManager {
   public getLanguageOverview(
     language: Language,
     storiesCatalog: StoryCatalogItem[],
-    playsCatalog: PlayCatalogItem[] = []
+    playsCatalog: PlayCatalogItem[] = [],
+    storeOverride: UserProgressStore = this.store
   ): LanguageOverviewStats {
     let completedCount = 0;
     let inProgressCount = 0;
     let storyListenedSeconds = 0;
 
     for (const story of storiesCatalog) {
-      const rec = this.getStoryProgress(language, story.id);
+      const rec = storeOverride.stories[this.getStoryKey(language, story.id)];
       if (rec) {
         storyListenedSeconds += rec.listenedSeconds || 0;
         if (rec.status === "completed") {
@@ -813,7 +817,7 @@ export class ProgressManager {
       let lvlCompleted = 0;
       let lvlInProgress = 0;
       for (const s of matchingStories) {
-        const rec = this.getStoryProgress(language, s.id);
+        const rec = storeOverride.stories[this.getStoryKey(language, s.id)];
         if (rec?.status === "completed") lvlCompleted += 1;
         else if (rec?.status === "in_progress") lvlInProgress += 1;
       }
@@ -836,7 +840,7 @@ export class ProgressManager {
     let masteredVocabCount = 0;
     let totalVocabLookups = 0;
 
-    for (const item of Object.values(this.store.vocabulary)) {
+    for (const item of Object.values(storeOverride.vocabulary)) {
       if (item.language !== language) continue;
       totalVocabLookups += item.lookupCount || 1;
       if (item.status === "mastered") {
@@ -855,7 +859,7 @@ export class ProgressManager {
 
     if (language === "japanese") {
       for (const play of playsCatalog) {
-        const pRec = this.store.plays[play.id];
+        const pRec = storeOverride.plays[play.id];
         if (pRec) {
           playListenedSeconds += pRec.listenedSeconds || 0;
           if (pRec.listenedSeconds > 0 || pRec.completedScenes.length > 0) {
@@ -956,7 +960,9 @@ export class ProgressManager {
 export const progressManager = new ProgressManager();
 
 export function useProgressStore(): UserProgressStore {
-  const [store, setStore] = useState<UserProgressStore>(() => progressManager.getStore());
+  // Start with an empty store so SSR and initial client hydration render identically,
+  // then hydrate from localStorage inside useEffect.
+  const [store, setStore] = useState<UserProgressStore>(() => createEmptyStore());
 
   useEffect(() => {
     setStore(progressManager.getStore());

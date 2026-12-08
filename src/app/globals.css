@@ -177,27 +177,45 @@ ruby {
   margin: 0 1px;
   padding: 1px 3px;
   border-radius: var(--md-sys-shape-corner-xs);
-  cursor: pointer;
   position: relative;
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation;
   transition: background-color 150ms ease, box-shadow 150ms ease;
 }
 
-ruby:hover,
-ruby:active {
+ruby .si,
+ruby .tr,
+ruby rt {
+  white-space: nowrap;
+}
+
+.story-ruby-interactive ruby {
+  cursor: pointer;
+  text-decoration: underline dotted color-mix(in srgb, var(--md-sys-color-primary) 38%, transparent);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+}
+
+.story-ruby-interactive ruby:hover,
+.story-ruby-interactive ruby:active {
   background-color: var(--md-sys-color-primary-container);
   color: var(--md-sys-color-on-primary-container);
+  text-decoration-color: var(--md-sys-color-primary);
 }
 
 rt {
-  font-size: 0.65em;
+  font-size: max(0.68em, 11px);
   font-weight: 600;
   color: var(--md-sys-color-primary);
   user-select: none;
   font-family: "Roboto", sans-serif;
   letter-spacing: 0.02em;
-  line-height: 1;
+  line-height: 1.25;
+  padding-bottom: 0.45em;
+}
+
+rt:empty {
+  padding-bottom: 0;
 }
 
 /* Hide readings / pinyin off */
@@ -246,6 +264,9 @@ input[type="range"] {
 }
 .safe-top {
   padding-top: env(safe-area-inset-top, 0px);
+}
+.modal-scroll-contain {
+  overscroll-behavior: contain;
 }
 
 /* Orchestrated Data Visualization & Chart Motion Grammar */

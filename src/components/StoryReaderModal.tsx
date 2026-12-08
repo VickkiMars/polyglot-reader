@@ -8,19 +8,17 @@ import {
   RotateCcw,
   Volume2,
   VolumeX,
-  Languages,
   BookOpen,
-  ExternalLink,
-  ChevronDown,
   Check,
   Loader2,
   AlignLeft,
   Layers,
-  Sparkles,
+  SlidersHorizontal,
 } from "lucide-react";
 import { StoryCatalogItem, StoryDetail, VocabularyItem, Language } from "@/types";
 import { kanaToRomaji, convertRubyHtmlToRomaji } from "@/lib/japaneseRomaji";
 import { progressManager, useProgressStore } from "@/lib/progressManager";
+import { useModalDialog } from "@/lib/useModalDialog";
 
 interface StoryReaderModalProps {
   story: StoryCatalogItem | null;
@@ -64,6 +62,13 @@ export default function StoryReaderModal({
   const [showTranslation, setShowTranslation] = useState(true);
   const [activeTab, setActiveTab] = useState<"story" | "vocabulary">("story");
   const [fontSize, setFontSize] = useState<"normal" | "large" | "xlarge">("large");
+  const [isDisplayMenuOpen, setIsDisplayMenuOpen] = useState(false);
+  const [statusFeedback, setStatusFeedback] = useState<string | null>(null);
+  const dialogContainerRef = useRef<HTMLDivElement | null>(null);
+  const readerBodyRef = useRef<HTMLDivElement | null>(null);
+  const feedbackTimerRef = useRef<number | null>(null);
+
+  useModalDialog(dialogContainerRef, Boolean(story));
 
   // Word Tooltip state with on-screen collision clamping and directional arrow
   const [tooltip, setTooltip] = useState<{
@@ -190,6 +195,9 @@ export default function StoryReaderModal({
   // Pause audio and cleanup when modal is closed / unmounted
   useEffect(() => {
     return () => {
+      if (feedbackTimerRef.current) {
+        window.clearTimeout(feedbackTimerRef.current);
+      }
       if (audioRef.current) {
         audioRef.current.pause();
         audioRef.current.removeAttribute("src");
@@ -198,10 +206,20 @@ export default function StoryReaderModal({
     };
   }, []);
 
-  // Keyboard shortcut: ESC to close, Space to toggle audio
+  // Keyboard shortcut: ESC closes popover/tooltip before modal, Space toggles audio
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
+        if (isDisplayMenuOpen) {
+          e.preventDefault();
+          setIsDisplayMenuOpen(false);
+          return;
+        }
+        if (tooltip.visible) {
+          e.preventDefault();
+          closeTooltip();
+          return;
+        }
         onClose();
       } else if (e.key === " " && e.target === document.body) {
         e.preventDefault();
@@ -210,7 +228,7 @@ export default function StoryReaderModal({
     };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [isPlaying]);
+  }, [isPlaying, isDisplayMenuOpen, tooltip.visible]);
 
   // Auto-scroll active card into view in Cards mode
   useEffect(() => {
@@ -352,6 +370,32 @@ export default function StoryReaderModal({
     }
   };
 
+  const SPEED_OPTIONS = [0.75, 1.0, 1.25, 1.5];
+
+  const cycleSpeed = () => {
+    const idx = SPEED_OPTIONS.indexOf(playbackSpeed);
+    const next = SPEED_OPTIONS[(idx + 1) % SPEED_OPTIONS.length];
+    handleSpeedChange(next);
+  };
+
+  const toggleMute = () => {
+    const nextMuted = !isMuted;
+    setIsMuted(nextMuted);
+    if (audioRef.current) {
+      audioRef.current.muted = nextMuted;
+    }
+  };
+
+  const triggerFeedback = (msg: string) => {
+    setStatusFeedback(msg);
+    if (feedbackTimerRef.current) {
+      window.clearTimeout(feedbackTimerRef.current);
+    }
+    feedbackTimerRef.current = window.setTimeout(() => {
+      setStatusFeedback(null);
+    }, 2400);
+  };
+
   const formatTime = (seconds: number) => {
     if (isNaN(seconds)) return "0:00";
     const mins = Math.floor(seconds / 60);
@@ -420,8 +464,8 @@ export default function StoryReaderModal({
       return;
     }
 
-    // Automatically log vocabulary lookup when inspecting a word
-    if (story && (e.type === "click" || tooltip.targetWord !== wordText)) {
+    // Automatically log vocabulary lookup only on explicit click/tap (never on passive mouseover)
+    if (story && e.type === "click") {
       const targetWordKey = (reading || wordText).trim();
       if (targetWordKey) {
         progressManager.recordVocabLookup(
@@ -440,6 +484,15 @@ export default function StoryReaderModal({
     }
 
     const rect = ruby.getBoundingClientRect();
+    const rtEl = ruby.querySelector("rt");
+    const rtRect =
+      rtEl && getComputedStyle(rtEl).display !== "none" && rtEl.textContent?.trim()
+        ? rtEl.getBoundingClientRect()
+        : null;
+    const topBoundary = rtRect ? Math.min(rect.top, rtRect.top) : rect.top;
+    const bodyTop = readerBodyRef.current
+      ? readerBodyRef.current.getBoundingClientRect().top
+      : 200;
     const vw = typeof window !== "undefined" ? window.innerWidth : 375;
     const vh = typeof window !== "undefined" ? window.innerHeight : 667;
     const padding = 12; // 12px safe boundary from viewport edges
@@ -452,15 +505,12 @@ export default function StoryReaderModal({
     // Arrow points directly at the center of the character, clamped to card body
     const arrowX = Math.max(16, Math.min(tooltipWidth - 16, targetX - clampedLeft));
 
-    // Vertical collision detection: flip to bottom if character is near header/top of viewport
-    const estimatedHeight = 135;
+    // Vertical collision detection: flip below word if placing above would cross sticky header/audio bars
+    const estimatedHeight = 152;
     let placement: "top" | "bottom" = "top";
-    let y = rect.top - 10;
+    let y = topBoundary - 10;
 
-    if (rect.top < 150) {
-      placement = "bottom";
-      y = rect.bottom + 10;
-    } else if (rect.top - estimatedHeight < 20) {
+    if (topBoundary - estimatedHeight - 12 < bodyTop) {
       placement = "bottom";
       y = Math.min(vh - estimatedHeight - padding, rect.bottom + 10);
     }
@@ -501,30 +551,48 @@ export default function StoryReaderModal({
   // Font size class mapping
   const fontSizeClass =
     fontSize === "normal"
-      ? "text-base sm:text-lg leading-[2.2]"
+      ? `text-base sm:text-lg ${showReading ? "leading-[2.6]" : "leading-relaxed"}`
       : fontSize === "large"
-      ? "text-lg sm:text-2xl leading-[2.4]"
-      : "text-xl sm:text-3xl leading-[2.6]";
+      ? `text-lg sm:text-2xl ${showReading ? "leading-[2.6]" : "leading-relaxed"}`
+      : `text-xl sm:text-3xl ${showReading ? "leading-[2.65]" : "leading-relaxed"}`;
+
+  const primaryTitle = isMandarin
+    ? story.title
+    : isJapanese
+    ? story.japanese?.title || story.title
+    : story.russian?.title || story.title;
+  const subtitleText =
+    primaryTitle !== story.title ? `${story.title} · ${story.level}` : story.level;
+  const vocabCount =
+    detail?.vocabulary?.length ||
+    (isRussian
+      ? story.russian?.vocab_count || 0
+      : isJapanese
+      ? story.japanese?.vocab_count || 0
+      : story.mandarin?.vocab_count || 0);
 
   return (
     <div
       role="dialog"
       aria-modal="true"
-      aria-label={story.title}
-      className="fixed inset-0 z-50 flex items-center justify-center p-0 sm:p-4 bg-black/60 backdrop-blur-xs transition-opacity"
+      aria-labelledby="story-modal-title"
+      className="fixed inset-0 z-50 flex items-center justify-center p-0 sm:p-4 bg-black/60 backdrop-blur-xs transition-opacity modal-scroll-contain"
       onClick={onClose}
     >
       <div
-        className="bg-[var(--md-sys-color-surface-container-lowest)] border-0 sm:border border-[var(--md-sys-color-outline-variant)] rounded-none sm:rounded-2xl w-full max-w-4xl h-full sm:h-auto sm:max-h-[92vh] flex flex-col shadow-2xl overflow-hidden transition-all duration-200"
+        ref={dialogContainerRef}
+        tabIndex={-1}
+        className="bg-[var(--md-sys-color-surface-container-lowest)] border-0 sm:border border-[var(--md-sys-color-outline-variant)] rounded-none sm:rounded-2xl w-full max-w-4xl h-full sm:h-auto sm:max-h-[92vh] flex flex-col shadow-2xl overflow-hidden transition-all duration-200 relative outline-none"
         onClick={(e) => {
           e.stopPropagation();
           closeTooltip();
+          setIsDisplayMenuOpen(false);
         }}
       >
         {/* Modal Top App Bar */}
-        <div className="px-4 py-3 sm:px-5 sm:py-4 bg-[var(--md-sys-color-surface-container-low)] border-b border-[var(--md-sys-color-outline-variant)]/60 flex items-center justify-between gap-3 shrink-0">
-          <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
-            <span className="px-2.5 py-1 rounded-full text-xs font-semibold bg-[var(--md-sys-color-primary-container)] text-[var(--md-sys-color-on-primary-container)] shrink-0">
+        <div className="px-3 py-1.5 sm:px-5 sm:py-2.5 bg-[var(--md-sys-color-surface-container-low)] border-b border-[var(--md-sys-color-outline-variant)]/60 flex items-center justify-between gap-2 sm:gap-3 shrink-0">
+          <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+            <span className="px-2.5 py-1 rounded-full text-xs font-semibold bg-[var(--md-sys-color-primary-container)] text-[var(--md-sys-color-on-primary-container)] shrink-0 whitespace-nowrap">
               {isMandarin
                 ? story.hsk
                 : isJapanese
@@ -536,39 +604,48 @@ export default function StoryReaderModal({
                 : story.level || "A1"}
             </span>
             <div className="min-w-0">
-              <h2 className="font-montserrat font-bold text-base sm:text-lg text-[var(--md-sys-color-on-surface)] truncate">
-                {isMandarin
-                  ? story.title
-                  : isJapanese
-                  ? story.japanese?.title || story.title
-                  : story.russian?.title || story.title}
+              <h2
+                id="story-modal-title"
+                className="font-montserrat font-bold text-sm sm:text-lg text-[var(--md-sys-color-on-surface)] truncate"
+              >
+                {primaryTitle}
               </h2>
-              <p className="text-xs text-[var(--md-sys-color-on-surface-variant)] truncate">
-                {story.title} • {story.level}
+              <p className="text-[11px] sm:text-xs text-[var(--md-sys-color-on-surface-variant)] truncate">
+                {subtitleText}
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <button
               type="button"
-              onClick={() => progressManager.toggleStoryCompleted(language, story.id)}
-              className={`px-3 py-1.5 rounded-full text-xs font-semibold transition-all cursor-pointer min-h-[36px] flex items-center gap-1.5 border-none ${
+              onClick={() => {
+                const nextCompleted = !isStoryCompleted;
+                progressManager.toggleStoryCompleted(language, story.id);
+                triggerFeedback(
+                  nextCompleted ? "Story marked completed" : "Moved back to in progress"
+                );
+              }}
+              aria-pressed={isStoryCompleted}
+              aria-label={isStoryCompleted ? "Completed — click to mark in progress" : "Mark story complete"}
+              className={`px-3 sm:px-3.5 py-2 rounded-full text-xs font-semibold transition-all cursor-pointer min-h-[44px] flex items-center gap-1.5 border-none whitespace-nowrap ${
                 isStoryCompleted
                   ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
                   : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-secondary)] hover:text-[var(--md-sys-color-on-secondary)]"
               }`}
               title={isStoryCompleted ? "Story completed (click to mark in progress)" : "Mark this story as completed"}
             >
-              <Check className="w-3.5 h-3.5" />
+              <Check className="w-4 h-4 shrink-0" />
+              <span className="sm:hidden">{isStoryCompleted ? "Done" : "Complete"}</span>
               <span className="hidden sm:inline">
                 {isStoryCompleted ? "Completed" : "Mark Complete"}
               </span>
             </button>
 
             <button
+              type="button"
               onClick={onClose}
-              className="p-2 text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container)] rounded-full transition-colors cursor-pointer min-w-[40px] min-h-[40px] flex items-center justify-center shrink-0"
+              className="p-2 text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-high)] rounded-full transition-colors cursor-pointer min-w-[44px] min-h-[44px] flex items-center justify-center shrink-0 border-none"
               aria-label="Close reader"
             >
               <X className="w-5 h-5" />
@@ -576,8 +653,19 @@ export default function StoryReaderModal({
           </div>
         </div>
 
+        {/* Polite live status banner for completion milestone */}
+        <div className="sr-only" role="status" aria-live="polite">
+          {statusFeedback || ""}
+        </div>
+        {statusFeedback && (
+          <div className="pointer-events-none fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] px-4 py-2 rounded-full bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] text-xs font-semibold shadow-lg flex items-center gap-1.5 animate-in fade-in slide-in-from-bottom-2 duration-150">
+            <Check className="w-3.5 h-3.5" />
+            <span>{statusFeedback}</span>
+          </div>
+        )}
+
         {/* Embedded Neural Audio Player Bar */}
-        <div className="px-4 py-2.5 sm:px-5 sm:py-3 bg-[var(--md-sys-color-surface-container)] border-b border-[var(--md-sys-color-outline-variant)]/40 shrink-0">
+        <div className="px-3 py-1.5 sm:px-5 sm:py-2 bg-[var(--md-sys-color-surface-container)] border-b border-[var(--md-sys-color-outline-variant)]/40 shrink-0">
           <audio
             ref={audioRef}
             src={audioSrc}
@@ -629,11 +717,12 @@ export default function StoryReaderModal({
             }}
           />
 
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-3">
-            <div className="flex items-center gap-2.5 sm:gap-3 flex-1 min-w-0">
+          <div className="flex items-center justify-between gap-2 sm:gap-3">
+            <div className="flex items-center gap-2 sm:gap-3 flex-1 min-w-0">
               <button
+                type="button"
                 onClick={togglePlay}
-                className="w-10 h-10 rounded-full bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] flex items-center justify-center hover:opacity-90 shadow-xs cursor-pointer transition-transform active:scale-95 shrink-0"
+                className="w-11 h-11 rounded-full bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] flex items-center justify-center hover:opacity-90 shadow-xs cursor-pointer transition-transform active:scale-95 shrink-0 border-none"
                 aria-label={isAudioBuffering ? "Buffering audio" : isPlaying ? "Pause audio" : "Play audio"}
               >
                 {isAudioBuffering ? (
@@ -645,10 +734,11 @@ export default function StoryReaderModal({
                 )}
               </button>
 
-              {/* Progress Slider */}
-              <div className="flex-1 min-w-[80px]">
+              {/* Progress Slider with 44px touch wrapper */}
+              <div className="flex-1 min-w-[60px] h-11 flex items-center">
                 <input
                   type="range"
+                  aria-label="Audio playback progress"
                   min="0"
                   max={duration || 100}
                   step="0.1"
@@ -658,23 +748,51 @@ export default function StoryReaderModal({
                 />
               </div>
 
-              <div className="text-[11px] sm:text-xs font-mono text-[var(--md-sys-color-on-surface-variant)] shrink-0">
+              <div className="text-xs font-mono text-[var(--md-sys-color-on-surface-variant)] shrink-0 tabular-nums">
                 <span>{formatTime(currentTime)}</span>
                 <span> / </span>
                 <span>{formatTime(duration)}</span>
               </div>
             </div>
 
-            {/* Speed & Playback Mode Controls */}
-            <div className="flex items-center justify-between sm:justify-start gap-2">
+            {/* Mute, Playback Mode & Speed Controls */}
+            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+              <button
+                type="button"
+                onClick={toggleMute}
+                aria-pressed={isMuted}
+                aria-label={isMuted ? "Unmute audio" : "Mute audio"}
+                className={`w-11 h-11 rounded-full flex items-center justify-center transition-colors cursor-pointer border-none shrink-0 ${
+                  isMuted
+                    ? "bg-[var(--md-sys-color-primary-container)] text-[var(--md-sys-color-on-primary-container)]"
+                    : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
+                }`}
+                title={isMuted ? "Unmute audio" : "Mute audio"}
+              >
+                {isMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+              </button>
+
+              {/* Mobile Speed Cycler (< md) */}
+              <button
+                type="button"
+                onClick={cycleSpeed}
+                aria-label={`Playback speed ${playbackSpeed}x, tap to cycle`}
+                className="md:hidden min-w-[44px] min-h-[44px] px-2.5 rounded-full bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] text-xs font-bold flex items-center justify-center cursor-pointer border-none whitespace-nowrap"
+                title="Tap to change playback speed"
+              >
+                {playbackSpeed}×
+              </button>
+
+              {/* Desktop Playback Mode & Speed Tracks (md+) */}
               {hasChunks && (
-                <div className="flex items-center gap-1 bg-[var(--md-sys-color-surface-container-lowest)] p-0.5 rounded-full shadow-2xs">
+                <div className="hidden md:flex items-center gap-1 bg-[var(--md-sys-color-surface-container-high)] p-1 rounded-full">
                   <button
                     type="button"
                     onClick={() => setPlaybackMode("continuous")}
-                    className={`px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all cursor-pointer border-none ${
+                    aria-pressed={playbackMode === "continuous"}
+                    className={`px-3 min-h-[36px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none whitespace-nowrap ${
                       playbackMode === "continuous"
-                        ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
+                        ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
                         : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                     }`}
                     title="Continuous playback across entire story"
@@ -684,9 +802,10 @@ export default function StoryReaderModal({
                   <button
                     type="button"
                     onClick={() => setPlaybackMode("chunk")}
-                    className={`px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all cursor-pointer border-none ${
+                    aria-pressed={playbackMode === "chunk"}
+                    className={`px-3 min-h-[36px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none whitespace-nowrap ${
                       playbackMode === "chunk"
-                        ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
+                        ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
                         : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                     }`}
                     title="Pause after each sentence for shadowing rehearsal"
@@ -696,14 +815,16 @@ export default function StoryReaderModal({
                 </div>
               )}
 
-              <div className="flex items-center gap-1 bg-[var(--md-sys-color-surface-container-lowest)] p-0.5 rounded-full shadow-2xs">
-                {[0.75, 1.0, 1.25, 1.5].map((speed) => (
+              <div className="hidden md:flex items-center gap-1 bg-[var(--md-sys-color-surface-container-high)] p-1 rounded-full">
+                {SPEED_OPTIONS.map((speed) => (
                   <button
                     key={speed}
+                    type="button"
                     onClick={() => handleSpeedChange(speed)}
-                    className={`px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all cursor-pointer border-none ${
+                    aria-pressed={playbackSpeed === speed}
+                    className={`px-2.5 min-h-[36px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none whitespace-nowrap ${
                       playbackSpeed === speed
-                        ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-xs"
+                        ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
                         : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                     }`}
                   >
@@ -715,217 +836,54 @@ export default function StoryReaderModal({
           </div>
         </div>
 
-        {/* Reader Action Ribbon & Toggle Controls */}
-        <div className="px-3.5 py-2 sm:px-5 sm:py-2.5 bg-[var(--md-sys-color-surface-container-low)] border-b border-[var(--md-sys-color-outline-variant)]/40 shrink-0">
-          {/* Mobile Layout (< sm): Stacked Two-Tier Controls */}
-          <div className="flex sm:hidden flex-col gap-2 text-xs">
-            {/* Top Tier: Tabs and Font Size Selector */}
-            <div className="flex items-center justify-between gap-2">
-              <div className="flex items-center gap-1 bg-[var(--md-sys-color-surface-container)] p-0.5 rounded-full shadow-2xs">
-                <button
-                  onClick={() => setActiveTab("story")}
-                  className={`px-3 py-1 rounded-full font-semibold transition-all cursor-pointer min-h-[32px] text-[11px] ${
-                    activeTab === "story"
-                      ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-xs"
-                      : "text-[var(--md-sys-color-on-surface-variant)] hover:bg-[var(--md-sys-color-surface-container-high)]"
-                  }`}
-                >
-                  Story Text
-                </button>
-                <button
-                  onClick={() => setActiveTab("vocabulary")}
-                  className={`px-3 py-1 rounded-full font-semibold transition-all cursor-pointer min-h-[32px] text-[11px] ${
-                    activeTab === "vocabulary"
-                      ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-xs"
-                      : "text-[var(--md-sys-color-on-surface-variant)] hover:bg-[var(--md-sys-color-surface-container-high)]"
-                  }`}
-                >
-                  Vocab ({detail?.vocabulary?.length || (isRussian ? (story.russian?.vocab_count || 0) : isJapanese ? (story.japanese?.vocab_count || 0) : (story.mandarin?.vocab_count || 0))})
-                </button>
-              </div>
-
-              {/* Font Size Selector on Mobile */}
-              {activeTab === "story" && (
-                <div className="flex items-center rounded-full bg-[var(--md-sys-color-surface-container-high)] p-0.5">
-                  <button
-                    onClick={() => setFontSize("normal")}
-                    className={`w-7 h-7 rounded-full text-xs font-semibold flex items-center justify-center transition-colors cursor-pointer ${
-                      fontSize === "normal"
-                        ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
-                        : "text-[var(--md-sys-color-on-surface-variant)]"
-                    }`}
-                    title="Normal font size"
-                  >
-                    A
-                  </button>
-                  <button
-                    onClick={() => setFontSize("large")}
-                    className={`w-7 h-7 rounded-full text-xs font-semibold flex items-center justify-center transition-colors cursor-pointer ${
-                      fontSize === "large"
-                        ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
-                        : "text-[var(--md-sys-color-on-surface-variant)]"
-                    }`}
-                    title="Large font size"
-                  >
-                    A+
-                  </button>
-                  <button
-                    onClick={() => setFontSize("xlarge")}
-                    className={`w-7 h-7 rounded-full text-xs font-semibold flex items-center justify-center transition-colors cursor-pointer ${
-                      fontSize === "xlarge"
-                        ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
-                        : "text-[var(--md-sys-color-on-surface-variant)]"
-                    }`}
-                    title="Extra large font size"
-                  >
-                    A++
-                  </button>
-                </div>
-              )}
-            </div>
-
-            {/* Bottom Tier: Reading & Display Toggles on Mobile */}
-            {activeTab === "story" && (
-              <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 -mx-1 px-1">
-                {hasChunks && (
-                  <div className="flex items-center rounded-full bg-[var(--md-sys-color-surface-container-high)] p-0.5 border-none shrink-0">
-                    <button
-                      type="button"
-                      onClick={() => setLayoutMode("flow")}
-                      className={`px-2 py-1 rounded-full text-[11px] font-semibold flex items-center gap-1 transition-all cursor-pointer border-none ${
-                        layoutMode === "flow"
-                          ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
-                          : "text-[var(--md-sys-color-on-surface-variant)]"
-                      }`}
-                      title="Flow Reading"
-                    >
-                      <AlignLeft className="w-3.5 h-3.5" />
-                      <span>Flow</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setLayoutMode("cards")}
-                      className={`px-2 py-1 rounded-full text-[11px] font-semibold flex items-center gap-1 transition-all cursor-pointer border-none ${
-                        layoutMode === "cards"
-                          ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
-                          : "text-[var(--md-sys-color-on-surface-variant)]"
-                      }`}
-                      title="Sentence Rehearsal Cards"
-                    >
-                      <Layers className="w-3.5 h-3.5" />
-                      <span>Cards</span>
-                    </button>
-                  </div>
-                )}
-                {isMandarin && (
-                  <button
-                    onClick={() => setIsTraditional(!isTraditional)}
-                    className={`px-2.5 py-1 rounded-full transition-all cursor-pointer font-medium text-[11px] whitespace-nowrap min-h-[32px] ${
-                      isTraditional
-                        ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
-                        : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
-                    }`}
-                  >
-                    {isTraditional ? "Traditional" : "Simplified"}
-                  </button>
-                )}
-
-                {isJapanese && (
-                  <button
-                    onClick={() => setJapaneseReadingMode(japaneseReadingMode === "furigana" ? "romaji" : "furigana")}
-                    className={`px-2.5 py-1 rounded-full transition-all cursor-pointer font-medium text-[11px] whitespace-nowrap min-h-[32px] ${
-                      japaneseReadingMode === "romaji"
-                        ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
-                        : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
-                    }`}
-                  >
-                    {japaneseReadingMode === "romaji" ? "Romaji" : "Furigana"}
-                  </button>
-                )}
-
-                <button
-                  onClick={() => setShowReading(!showReading)}
-                  className={`px-2.5 py-1 rounded-full transition-all cursor-pointer font-medium text-[11px] whitespace-nowrap min-h-[32px] ${
-                    showReading
-                      ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
-                      : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
-                  }`}
-                >
-                  {isMandarin
-                    ? showReading
-                    ? "Pinyin On"
-                    : "Pinyin Off"
-                    : isJapanese
-                    ? showReading
-                      ? `${japaneseReadingMode === "romaji" ? "Romaji" : "Furigana"} On`
-                      : "Reading Off"
-                    : showReading
-                    ? "Translit On"
-                    : "Translit Off"}
-                </button>
-
-                <button
-                  onClick={() => setIsSpaceOn(!isSpaceOn)}
-                  className={`px-2.5 py-1 rounded-full transition-all cursor-pointer font-medium text-[11px] whitespace-nowrap min-h-[32px] ${
-                    isSpaceOn
-                      ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
-                      : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
-                  }`}
-                >
-                  {isSpaceOn ? "Spaces On" : "Spaces Off"}
-                </button>
-
-                <button
-                  onClick={() => setShowTranslation(!showTranslation)}
-                  className={`px-2.5 py-1 rounded-full transition-all cursor-pointer font-medium text-[11px] whitespace-nowrap min-h-[32px] ${
-                    showTranslation
-                      ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
-                      : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
-                  }`}
-                >
-                  {showTranslation ? "Translation On" : "Translation Off"}
-                </button>
-              </div>
-            )}
-          </div>
-
-          {/* Tablet & Desktop Layout (sm+) */}
-          <div className="hidden sm:flex items-center justify-between gap-3 text-xs">
-            {/* Tabs: Story Text vs Vocabulary List */}
-            <div className="flex items-center gap-1">
+        {/* Reader Action Ribbon & Display Popover Anchor */}
+        <div className="relative z-20 px-3 py-1.5 sm:px-5 sm:py-2 bg-[var(--md-sys-color-surface-container-low)] border-b border-[var(--md-sys-color-outline-variant)]/40 shrink-0">
+          <div className="flex items-center justify-between gap-2 text-xs">
+            {/* Shared Segmented Primary View Tabs (Mobile & Desktop) */}
+            <div className="flex items-center gap-1 bg-[var(--md-sys-color-surface-container-high)] p-1 rounded-full shrink-0">
               <button
+                type="button"
                 onClick={() => setActiveTab("story")}
-                className={`px-3 py-1.5 rounded-full font-semibold transition-all cursor-pointer ${
+                aria-pressed={activeTab === "story"}
+                className={`px-3.5 min-h-[44px] sm:min-h-[38px] rounded-full font-semibold transition-all cursor-pointer border-none whitespace-nowrap ${
                   activeTab === "story"
                     ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-xs"
-                    : "text-[var(--md-sys-color-on-surface-variant)] hover:bg-[var(--md-sys-color-surface-container)]"
+                    : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                 }`}
               >
-                Story Reading
+                <span className="sm:hidden">Story</span>
+                <span className="hidden sm:inline">Story Reading</span>
               </button>
               <button
-                onClick={() => setActiveTab("vocabulary")}
-                className={`px-3 py-1.5 rounded-full font-semibold transition-all cursor-pointer ${
+                type="button"
+                onClick={() => {
+                  setActiveTab("vocabulary");
+                  setIsDisplayMenuOpen(false);
+                }}
+                aria-pressed={activeTab === "vocabulary"}
+                className={`px-3.5 min-h-[44px] sm:min-h-[38px] rounded-full font-semibold transition-all cursor-pointer border-none whitespace-nowrap ${
                   activeTab === "vocabulary"
                     ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-xs"
-                    : "text-[var(--md-sys-color-on-surface-variant)] hover:bg-[var(--md-sys-color-surface-container)]"
+                    : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                 }`}
               >
-                Vocabulary ({detail?.vocabulary?.length || (isRussian ? (story.russian?.vocab_count || 0) : isJapanese ? (story.japanese?.vocab_count || 0) : (story.mandarin?.vocab_count || 0))})
+                <span className="sm:hidden">Vocab ({vocabCount})</span>
+                <span className="hidden sm:inline">Vocabulary ({vocabCount})</span>
               </button>
             </div>
 
-            {/* Reading Toggles */}
+            {/* Right Controls: Desktop Inline Flow/Cards + Display Popover Trigger */}
             {activeTab === "story" && (
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex items-center gap-2 shrink-0">
                 {hasChunks && (
-                  <div className="flex items-center rounded-full bg-[var(--md-sys-color-surface-container-high)] p-0.5 border-none">
+                  <div className="hidden sm:flex items-center rounded-full bg-[var(--md-sys-color-surface-container-high)] p-1 border-none">
                     <button
                       type="button"
                       onClick={() => setLayoutMode("flow")}
-                      className={`px-2.5 py-1 rounded-full text-[11px] font-semibold flex items-center gap-1 transition-all cursor-pointer border-none ${
+                      aria-pressed={layoutMode === "flow"}
+                      className={`px-3 min-h-[36px] rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all cursor-pointer border-none whitespace-nowrap ${
                         layoutMode === "flow"
-                          ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
+                          ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
                           : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                       }`}
                       title="Paragraph Flow View"
@@ -936,9 +894,10 @@ export default function StoryReaderModal({
                     <button
                       type="button"
                       onClick={() => setLayoutMode("cards")}
-                      className={`px-2.5 py-1 rounded-full text-[11px] font-semibold flex items-center gap-1 transition-all cursor-pointer border-none ${
+                      aria-pressed={layoutMode === "cards"}
+                      className={`px-3 min-h-[36px] rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all cursor-pointer border-none whitespace-nowrap ${
                         layoutMode === "cards"
-                          ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
+                          ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
                           : "text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)]"
                       }`}
                       title="Sentence Rehearsal Cards"
@@ -948,119 +907,265 @@ export default function StoryReaderModal({
                     </button>
                   </div>
                 )}
-                {isMandarin && (
-                  <button
-                    onClick={() => setIsTraditional(!isTraditional)}
-                    className={`px-3 py-1 rounded-full transition-all cursor-pointer font-medium ${
-                      isTraditional
-                        ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
-                        : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
-                    }`}
-                  >
-                    {isTraditional ? "Traditional" : "Simplified"}
-                  </button>
-                )}
-
-                {isJapanese && (
-                  <button
-                    onClick={() => setJapaneseReadingMode(japaneseReadingMode === "furigana" ? "romaji" : "furigana")}
-                    className={`px-3 py-1 rounded-full transition-all cursor-pointer font-medium ${
-                      japaneseReadingMode === "romaji"
-                        ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
-                        : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
-                    }`}
-                  >
-                    {japaneseReadingMode === "romaji" ? "Romaji" : "Furigana"}
-                  </button>
-                )}
 
                 <button
-                  onClick={() => setShowReading(!showReading)}
-                  className={`px-3 py-1 rounded-full transition-all cursor-pointer font-medium ${
-                    showReading
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setIsDisplayMenuOpen((prev) => !prev);
+                  }}
+                  aria-expanded={isDisplayMenuOpen}
+                  aria-controls="story-display-popover"
+                  className={`px-3.5 min-h-[44px] sm:min-h-[38px] rounded-full font-semibold flex items-center gap-1.5 transition-all cursor-pointer border-none whitespace-nowrap ${
+                    isDisplayMenuOpen
                       ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
                       : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
                   }`}
                 >
-                  {isMandarin
-                    ? showReading
-                      ? "Pinyin On"
-                      : "Pinyin Off"
-                    : isJapanese
-                    ? showReading
-                      ? `${japaneseReadingMode === "romaji" ? "Romaji" : "Furigana"} On`
-                      : "Reading Off"
-                    : showReading
-                    ? "Translit On"
-                    : "Translit Off"}
+                  <SlidersHorizontal className="w-4 h-4" />
+                  <span>Display</span>
                 </button>
-
-                <button
-                  onClick={() => setIsSpaceOn(!isSpaceOn)}
-                  className={`px-3 py-1 rounded-full transition-all cursor-pointer font-medium ${
-                    isSpaceOn
-                      ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
-                      : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
-                  }`}
-                >
-                  {isSpaceOn ? "Space On" : "Space Off"}
-                </button>
-
-                <button
-                  onClick={() => setShowTranslation(!showTranslation)}
-                  className={`px-3 py-1 rounded-full transition-all cursor-pointer font-medium ${
-                    showTranslation
-                      ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
-                      : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container-highest)]"
-                  }`}
-                >
-                  {showTranslation ? "Translation On" : "Translation Off"}
-                </button>
-
-                {/* Font Size Selector */}
-                <div className="flex items-center rounded-full bg-[var(--md-sys-color-surface-container-high)] p-0.5 overflow-hidden">
-                  <button
-                    onClick={() => setFontSize("normal")}
-                    className={`px-2 py-0.5 text-xs font-semibold rounded-full transition-colors ${
-                      fontSize === "normal"
-                        ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
-                        : "text-[var(--md-sys-color-on-surface-variant)]"
-                    }`}
-                    title="Normal font size"
-                  >
-                    A
-                  </button>
-                  <button
-                    onClick={() => setFontSize("large")}
-                    className={`px-2 py-0.5 text-xs font-semibold rounded-full transition-colors ${
-                      fontSize === "large"
-                        ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
-                        : "text-[var(--md-sys-color-on-surface-variant)]"
-                    }`}
-                    title="Large font size"
-                  >
-                    A+
-                  </button>
-                  <button
-                    onClick={() => setFontSize("xlarge")}
-                    className={`px-2 py-0.5 text-xs font-semibold rounded-full transition-colors ${
-                      fontSize === "xlarge"
-                        ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
-                        : "text-[var(--md-sys-color-on-surface-variant)]"
-                    }`}
-                    title="Extra large font size"
-                  >
-                    A++
-                  </button>
-                </div>
               </div>
             )}
           </div>
+
+          {/* Display Settings Popover (on-demand disclosure — zero horizontal overflow) */}
+          {activeTab === "story" && isDisplayMenuOpen && (
+            <div
+              id="story-display-popover"
+              onClick={(e) => e.stopPropagation()}
+              className="absolute left-3 right-3 sm:left-auto sm:right-5 top-full mt-2 sm:w-80 rounded-2xl bg-[var(--md-sys-color-surface-container-lowest)] shadow-2xl p-4 space-y-4 z-30 max-h-[65vh] overflow-y-auto ring-1 ring-[var(--md-sys-color-outline-variant)]/50"
+            >
+              {/* Reading View & Audio Playback Mode */}
+              {hasChunks && (
+                <div className="space-y-3">
+                  <div className="space-y-1.5 sm:hidden">
+                    <div className="text-[11px] font-semibold uppercase tracking-wider text-[var(--md-sys-color-on-surface-variant)]">
+                      Reading View
+                    </div>
+                    <div className="grid grid-cols-2 gap-1.5 bg-[var(--md-sys-color-surface-container-high)] p-1 rounded-full">
+                      <button
+                        type="button"
+                        onClick={() => setLayoutMode("flow")}
+                        aria-pressed={layoutMode === "flow"}
+                        className={`min-h-[44px] rounded-full text-xs font-semibold flex items-center justify-center gap-1.5 transition-all cursor-pointer border-none ${
+                          layoutMode === "flow"
+                            ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
+                            : "text-[var(--md-sys-color-on-surface-variant)]"
+                        }`}
+                      >
+                        <AlignLeft className="w-3.5 h-3.5" />
+                        <span>Flow</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setLayoutMode("cards")}
+                        aria-pressed={layoutMode === "cards"}
+                        className={`min-h-[44px] rounded-full text-xs font-semibold flex items-center justify-center gap-1.5 transition-all cursor-pointer border-none ${
+                          layoutMode === "cards"
+                            ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
+                            : "text-[var(--md-sys-color-on-surface-variant)]"
+                        }`}
+                      >
+                        <Layers className="w-3.5 h-3.5" />
+                        <span>Cards</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div className="space-y-1.5 md:hidden">
+                    <div className="text-[11px] font-semibold uppercase tracking-wider text-[var(--md-sys-color-on-surface-variant)]">
+                      Audio Playback
+                    </div>
+                    <div className="grid grid-cols-2 gap-1.5 bg-[var(--md-sys-color-surface-container-high)] p-1 rounded-full">
+                      <button
+                        type="button"
+                        onClick={() => setPlaybackMode("continuous")}
+                        aria-pressed={playbackMode === "continuous"}
+                        className={`min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none ${
+                          playbackMode === "continuous"
+                            ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
+                            : "text-[var(--md-sys-color-on-surface-variant)]"
+                        }`}
+                      >
+                        Continuous
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setPlaybackMode("chunk")}
+                        aria-pressed={playbackMode === "chunk"}
+                        className={`min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none ${
+                          playbackMode === "chunk"
+                            ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
+                            : "text-[var(--md-sys-color-on-surface-variant)]"
+                        }`}
+                      >
+                        By Sentence
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              {/* Script / Alphabet Mode Selector */}
+              {(isMandarin || isJapanese) && (
+                <div className="space-y-1.5">
+                  <div className="text-[11px] font-semibold uppercase tracking-wider text-[var(--md-sys-color-on-surface-variant)]">
+                    {isMandarin ? "Character Script" : "Reading Alphabet"}
+                  </div>
+                  {isMandarin ? (
+                    <div className="grid grid-cols-2 gap-1.5 bg-[var(--md-sys-color-surface-container-high)] p-1 rounded-full">
+                      <button
+                        type="button"
+                        onClick={() => setIsTraditional(false)}
+                        aria-pressed={!isTraditional}
+                        className={`min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none ${
+                          !isTraditional
+                            ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
+                            : "text-[var(--md-sys-color-on-surface-variant)]"
+                        }`}
+                      >
+                        Simplified
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setIsTraditional(true)}
+                        aria-pressed={isTraditional}
+                        className={`min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none ${
+                          isTraditional
+                            ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
+                            : "text-[var(--md-sys-color-on-surface-variant)]"
+                        }`}
+                      >
+                        Traditional
+                      </button>
+                    </div>
+                  ) : (
+                    <div className="grid grid-cols-2 gap-1.5 bg-[var(--md-sys-color-surface-container-high)] p-1 rounded-full">
+                      <button
+                        type="button"
+                        onClick={() => setJapaneseReadingMode("furigana")}
+                        aria-pressed={japaneseReadingMode === "furigana"}
+                        className={`min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none ${
+                          japaneseReadingMode === "furigana"
+                            ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
+                            : "text-[var(--md-sys-color-on-surface-variant)]"
+                        }`}
+                      >
+                        Furigana
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setJapaneseReadingMode("romaji")}
+                        aria-pressed={japaneseReadingMode === "romaji"}
+                        className={`min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none ${
+                          japaneseReadingMode === "romaji"
+                            ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
+                            : "text-[var(--md-sys-color-on-surface-variant)]"
+                        }`}
+                      >
+                        Romaji
+                      </button>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {/* Boolean Annotations & Translation Toggles (Deep Jade On-state) */}
+              <div className="space-y-1.5">
+                <div className="text-[11px] font-semibold uppercase tracking-wider text-[var(--md-sys-color-on-surface-variant)]">
+                  Annotations &amp; Translation
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setShowReading(!showReading)}
+                    aria-pressed={showReading}
+                    className={`px-3.5 min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none ${
+                      showReading
+                        ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
+                        : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]"
+                    }`}
+                  >
+                    {isMandarin
+                      ? showReading
+                        ? "Pinyin: On"
+                        : "Pinyin: Off"
+                      : isJapanese
+                      ? showReading
+                        ? "Readings: On"
+                        : "Readings: Off"
+                      : showReading
+                      ? "Translit: On"
+                      : "Translit: Off"}
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setIsSpaceOn(!isSpaceOn)}
+                    aria-pressed={isSpaceOn}
+                    className={`px-3.5 min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none ${
+                      isSpaceOn
+                        ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
+                        : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]"
+                    }`}
+                  >
+                    {isSpaceOn ? "Spaces: On" : "Spaces: Off"}
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setShowTranslation(!showTranslation)}
+                    aria-pressed={showTranslation}
+                    className={`px-3.5 min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none ${
+                      showTranslation
+                        ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-xs"
+                        : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]"
+                    }`}
+                  >
+                    {showTranslation ? "Translation: On" : "Translation: Off"}
+                  </button>
+                </div>
+              </div>
+
+              {/* Font Size Selector */}
+              <div className="space-y-1.5">
+                <div className="text-[11px] font-semibold uppercase tracking-wider text-[var(--md-sys-color-on-surface-variant)]">
+                  Text Size
+                </div>
+                <div className="grid grid-cols-3 gap-1.5 bg-[var(--md-sys-color-surface-container-high)] p-1 rounded-full">
+                  {(
+                    [
+                      { key: "normal", label: "A", title: "Normal font size" },
+                      { key: "large", label: "A+", title: "Large font size" },
+                      { key: "xlarge", label: "A++", title: "Extra large font size" },
+                    ] as const
+                  ).map((opt) => (
+                    <button
+                      key={opt.key}
+                      type="button"
+                      onClick={() => setFontSize(opt.key)}
+                      aria-pressed={fontSize === opt.key}
+                      title={opt.title}
+                      className={`min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none ${
+                        fontSize === opt.key
+                          ? "bg-[var(--md-sys-color-surface-container-lowest)] text-[var(--md-sys-color-on-surface)] shadow-xs"
+                          : "text-[var(--md-sys-color-on-surface-variant)]"
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
         </div>
 
         {/* Scrollable Reader Body */}
         <div
-          className="flex-1 overflow-y-auto p-4 sm:p-6 sm:p-8 safe-bottom"
+          ref={readerBodyRef}
+          className="flex-1 overflow-y-auto overflow-x-hidden px-4 py-5 sm:p-8 safe-bottom modal-scroll-contain"
           onScroll={() => closeTooltip()}
         >
           {loading ? (
@@ -1070,7 +1175,7 @@ export default function StoryReaderModal({
             </div>
           ) : activeTab === "story" ? (
             <div
-              className={`${isRussian ? 'font-montserrat' : 'font-cjk'} ${fontSizeClass} text-[var(--md-sys-color-on-surface)] space-y-8 select-text ${
+              className={`max-w-2xl mx-auto story-ruby-interactive ${isRussian ? 'font-montserrat' : 'font-cjk'} ${fontSizeClass} text-[var(--md-sys-color-on-surface)] space-y-8 select-text ${
                 !showReading ? "hide-readings pinyin-off" : ""
               } ${!isSpaceOn ? "space-off" : ""} ${isTraditional ? "traditional" : ""}`}
               onClick={(e) => handleWordInteraction(e, detail?.vocabulary || [])}
@@ -1111,11 +1216,13 @@ export default function StoryReaderModal({
                         <div className="flex items-start justify-between gap-3">
                           <div className="flex-1 min-w-0 space-y-1.5">
                             <div
-                              className="text-base sm:text-xl font-medium tracking-wide leading-relaxed text-[var(--md-sys-color-on-surface)]"
+                              className={`text-base sm:text-xl font-medium tracking-wide text-[var(--md-sys-color-on-surface)] ${
+                                showReading ? "leading-[2.55] pt-1" : "leading-relaxed"
+                              }`}
                               dangerouslySetInnerHTML={{ __html: chunk.ruby }}
                             />
                             {showReading && (chunk.reading || chunk.transliteration || chunk.romaji) && (
-                              <div className="text-xs sm:text-sm font-mono text-[var(--md-sys-color-primary)] leading-normal">
+                              <div className="text-xs sm:text-sm font-mono text-[var(--md-sys-color-primary)] leading-normal pt-0.5">
                                 {isJapanese && japaneseReadingMode === "romaji"
                                   ? chunk.romaji || kanaToRomaji(chunk.reading || chunk.text)
                                   : isJapanese
@@ -1131,7 +1238,7 @@ export default function StoryReaderModal({
                           </div>
 
                           <div className="flex flex-col items-end gap-1.5 shrink-0">
-                            <span className="font-mono text-[10px] sm:text-[11px] text-[var(--md-sys-color-on-surface-variant)] px-2 py-0.5 rounded-full bg-[var(--md-sys-color-surface-container-highest)]">
+                            <span className="font-mono text-[11px] text-[var(--md-sys-color-on-surface-variant)] px-2 py-0.5 rounded-full bg-[var(--md-sys-color-surface-container-highest)]">
                               {formatTime(chunk.start)}
                             </span>
                             <button
@@ -1140,7 +1247,7 @@ export default function StoryReaderModal({
                                 e.stopPropagation();
                                 playChunk(idx, true);
                               }}
-                              className={`p-2 rounded-full transition-transform active:scale-95 border-none cursor-pointer ${
+                              className={`w-11 h-11 rounded-full flex items-center justify-center transition-transform active:scale-95 border-none cursor-pointer ${
                                 isActive && isPlaying
                                   ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)]"
                                   : "bg-[var(--md-sys-color-surface-container-highest)] text-[var(--md-sys-color-primary)] hover:bg-[var(--md-sys-color-primary-container)]"
@@ -1149,9 +1256,9 @@ export default function StoryReaderModal({
                               aria-label={`Play sentence ${idx + 1}`}
                             >
                               {isActive && isPlaying ? (
-                                <Pause className="w-3.5 h-3.5" />
+                                <Pause className="w-4 h-4" />
                               ) : (
-                                <Play className="w-3.5 h-3.5 ml-0.5" />
+                                <Play className="w-4 h-4 ml-0.5" />
                               )}
                             </button>
                           </div>
@@ -1164,7 +1271,7 @@ export default function StoryReaderModal({
                 /* Interactive Paragraph Flow View */
                 groupedParagraphChunks.map((paraChunks, pIdx) => (
                   <div key={pIdx} className="space-y-3">
-                    <div className="text-[var(--md-sys-color-on-surface)] font-medium tracking-wide leading-loose">
+                    <div className="text-[var(--md-sys-color-on-surface)] font-medium tracking-wide">
                       {paraChunks.map((chunk) => {
                         const isActive = activeChunkIndex === chunk.chunk_index;
                         return (
@@ -1188,18 +1295,18 @@ export default function StoryReaderModal({
                                 e.stopPropagation();
                                 playChunk(chunk.chunk_index, true);
                               }}
-                              className={`inline-flex items-center justify-center w-5 h-5 mx-1 rounded-full border-none align-middle cursor-pointer transition-opacity ${
+                              className={`inline-flex items-center justify-center w-6 h-6 mx-1 rounded-full border-none align-middle cursor-pointer transition-opacity ${
                                 isActive
                                   ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] opacity-100 shadow-2xs"
-                                  : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-primary)] opacity-0 group-hover/chunk:opacity-90"
+                                  : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-primary)] opacity-75 sm:opacity-0 sm:group-hover/chunk:opacity-95"
                               }`}
                               title={isActive && isPlaying ? "Replay sentence" : "Play sentence"}
                               aria-label={`Play sentence ${chunk.chunk_index + 1}`}
                             >
                               {isActive && isPlaying ? (
-                                <RotateCcw className="w-2.5 h-2.5" />
+                                <RotateCcw className="w-3 h-3" />
                               ) : (
-                                <Play className="w-2.5 h-2.5 ml-0.5" />
+                                <Play className="w-3 h-3 ml-0.5" />
                               )}
                             </button>
                           </span>
@@ -1218,7 +1325,7 @@ export default function StoryReaderModal({
                 renderedParagraphs.map((para, idx) => (
                   <div key={idx} className="space-y-3">
                     <div
-                      className="text-[var(--md-sys-color-on-surface)] font-medium tracking-wide leading-loose cursor-pointer touch-manipulation"
+                      className="text-[var(--md-sys-color-on-surface)] font-medium tracking-wide cursor-pointer touch-manipulation"
                       dangerouslySetInnerHTML={{ __html: para }}
                     />
                     {showTranslation && detail?.english_paragraphs?.[idx] && (
@@ -1252,7 +1359,7 @@ export default function StoryReaderModal({
                         story.title
                       )
                     }
-                    className="self-start sm:self-auto px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] hover:opacity-95 transition-opacity cursor-pointer flex items-center gap-1.5 min-h-[34px] shadow-2xs border-none shrink-0"
+                    className="self-start sm:self-auto px-4 py-2 rounded-full text-xs font-semibold bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] hover:opacity-95 transition-opacity cursor-pointer flex items-center gap-1.5 min-h-[44px] shadow-2xs border-none shrink-0"
                   >
                     <Check className="w-3.5 h-3.5" />
                     <span>Mark All Mastered</span>
@@ -1326,7 +1433,7 @@ export default function StoryReaderModal({
                                 story.title
                               )
                             }
-                            className={`px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all cursor-pointer border-none ${
+                            className={`px-3.5 min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer border-none ${
                               isLearning
                                 ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] shadow-2xs"
                                 : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]"
@@ -1351,7 +1458,7 @@ export default function StoryReaderModal({
                                 story.title
                               )
                             }
-                            className={`px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all cursor-pointer flex items-center gap-1 border-none ${
+                            className={`px-3.5 min-h-[44px] rounded-full text-xs font-semibold transition-all cursor-pointer flex items-center gap-1 border-none ${
                               isMastered
                                 ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)] shadow-2xs"
                                 : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]"
@@ -1530,10 +1637,10 @@ export default function StoryReaderModal({
                 <button
                   type="button"
                   onClick={closeTooltip}
-                  className="w-5 h-5 -mr-1 rounded-full flex items-center justify-center text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container)] cursor-pointer"
+                  className="w-8 h-8 -mr-1 rounded-full flex items-center justify-center text-[var(--md-sys-color-on-surface-variant)] hover:text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-surface-container)] cursor-pointer border-none"
                   aria-label="Close word details"
                 >
-                  <X className="w-3.5 h-3.5" />
+                  <X className="w-4 h-4" />
                 </button>
               </div>
             </div>
@@ -1579,7 +1686,7 @@ export default function StoryReaderModal({
                           story.title
                         )
                       }
-                      className={`px-2 py-0.5 rounded-full text-[10px] font-semibold transition-all cursor-pointer border-none ${
+                      className={`px-3 min-h-[36px] rounded-full text-[11px] font-semibold transition-all cursor-pointer border-none ${
                         isLearning
                           ? "bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)]"
                           : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]"
@@ -1604,7 +1711,7 @@ export default function StoryReaderModal({
                           story.title
                         )
                       }
-                      className={`px-2 py-0.5 rounded-full text-[10px] font-semibold transition-all cursor-pointer flex items-center gap-0.5 border-none ${
+                      className={`px-3 min-h-[36px] rounded-full text-[11px] font-semibold transition-all cursor-pointer flex items-center gap-1 border-none ${
                         isMastered
                           ? "bg-[var(--md-sys-color-secondary)] text-[var(--md-sys-color-on-secondary)]"
                           : "bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] hover:bg-[var(--md-sys-color-secondary)] hover:text-[var(--md-sys-color-on-secondary)]"
